@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-0jjgQq9HOolm/TKiYWdItdXBu7aC+BjPJcTxrmypHuk=' 'sha256-XI/V2stABx8L9F4Cmj/W6anJrYk22ChajDovaLYWOEg=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-CedCSylioI0wPKqIYtvelDkYcm9jWmAzL6Rnvswlyqc=' 'sha256-jFZuWDiOrqyN/8IRTgUp5c5Gbw+hykGd7yHsELNUDZg=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -4452,6 +4452,22 @@ button.cq-cell:active { transform: scale(.99); }
 .px-root[data-px="advkarte"] .px-top .px-hud { margin-left: auto; }
 .px-top .px-zw { min-width: 52px; font-size: 22px; }
 }
+.emm-main{display:flex;flex-direction:column;gap:14px;padding-bottom:28px}
+.emm-tipp{margin:0;font-weight:700;color:var(--ink-soft)}
+.emm-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.emm-k{position:relative;border:0;border-radius:18px;background:#fff7e8;box-shadow:0 0 0 3px #f0c070 inset,0 3px 0 #e0a040;padding:12px 6px 10px;display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;font-family:inherit;color:var(--ink);touch-action:manipulation}
+.emm-k b{font-family:var(--f-display);font-size:30px;line-height:1}.emm-k b small{font-size:15px;margin-left:1px}
+.emm-st{color:#f0a030;font-size:18px;letter-spacing:1px}
+.emm-bar{display:block;width:80%;height:8px;border-radius:5px;background:#f0e2c8;overflow:hidden}.emm-bar i{display:block;height:100%;background:#3fae55;border-radius:5px}
+.emm-k small{font-size:12px;color:var(--ink-soft);font-weight:700}
+.emm-k em{position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:#3b7cf0;color:#fff;font-style:normal;font-weight:800;font-size:11px;padding:2px 8px;border-radius:9px;white-space:nowrap}
+.emm-k.vor{box-shadow:0 0 0 3px #3b7cf0 inset,0 3px 0 #2456c8;background:#eef4ff}
+.emm-k.voll{background:#fff3c4}
+.emm-k:active{transform:translateY(2px)}
+.emm-mix{display:flex;align-items:center;justify-content:space-between;gap:12px}.emm-mix div{display:flex;flex-direction:column;gap:3px}.emm-mix span{color:var(--ink-soft);font-size:.95em}
+.emm-mix.zu{opacity:.7}
+.emm-urk{display:flex;align-items:center;gap:14px;background:#fff3c4}.emm-urk div{display:flex;flex-direction:column;gap:3px}.emm-pokal{font-size:44px}
+@media (max-width:620px){.emm-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .es-cuento { width: min(100%, 680px); margin: 0 auto; padding: 14px 18px; border-radius: 18px; background: var(--surface); box-shadow: inset 0 0 0 2px var(--line-deep); text-align: left; }
 .es-cuento-h { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
 .es-cuento-h .em { font-size: 32px; }
@@ -10189,8 +10205,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.2.3';
-var MAP = {"probe":0,"files":[[10179,"fehler_kern.js"],[10467,null],[10469,"data.js"],[11199,"data_more.js"],[11571,"data_su2.js"],[11798,"data_es.js"],[12166,"data_wissen.js"],[12367,"data_v21.js"],[13052,"data_v24.js"],[13540,"data_v25.js"],[14029,"data_v26.js"],[14128,"data_v29.js"],[14436,"data_v30.js"],[14770,"data_v31.js"],[15076,"data_kunst.js"],[15273,"data_v214.js"],[15376,"data_v216.js"],[15669,"schrift.js"],[15973,"eingabe.js"],[16184,"data_k34m.js"],[16702,"data_k34d.js"],[17056,"data_k34s.js"],[17510,"data_v224.js"],[18383,"data_v225w.js"],[18752,"data_v225k.js"],[19196,"data_herz.js"],[19550,"data_fb226.js"],[19693,"data_tf226.js"],[19900,"data_v227a.js"],[21000,"data_v227b.js"],[21954,"data_h28b.js"],[21994,"data_l28a.js"],[22860,"data_l28b.js"],[24040,"data_schaetz.js"],[24522,"data_party8.js"],[24572,"data_alce.js"],[25243,"data_alce2.js"],[25492,"data_alce3.js"],[25907,"registry.js"],[26421,"app.js"],[27718,"fun.js"],[28306,"fun2.js"],[28622,"atelier.js"],[28996,"kunst225.js"],[29186,"herz.js"],[29550,"reise.js"],[29852,"iglu.js"],[30018,"offline.js"],[30128,"party.js"],[30612,"meine.js"],[30968,"loeffel.js"],[31139,"trend.js"],[31681,"fun228a.js"],[32542,"fun228b.js"],[33219,"kueche.js"],[34258,"stimme.js"],[34313,"klassen.js"],[34466,"freunde_vorab.js"],[34487,"mut.js"],[34909,"schule.js"],[35398,"fussball226.js"],[35720,"schaetzen.js"],[36151,"party8.js"],[36770,"tiere.js"],[37229,"fussball232.js"],[37444,"party8b.js"],[37746,"weg.js"],[37967,"px.js"],[38387,"px_fein.js"],[38464,"px_data.js"],[38721,"pxwelt.js"],[38805,"px_abenteuer.js"],[39638,"px_abenteuer2.js"],[40393,"px_abenteuer3.js"],[40784,"px_abenteuer4.js"],[40994,"px_baukasten.js"],[41121,"px_abenteuer_fein.js"],[41350,"px_abenteuer_fein2.js"],[41702,"px_abenteuer5.js"],[42109,"px_abenteuer6.js"],[42386,"px_abenteuer7.js"],[42742,"px_level300.js"],[43293,"px_schwach300.js"],[43367,"px_zwei300.js"],[43481,"px_abenteuer8.js"],[43838,"px_abenteuer9.js"],[44192,"px_level660.js"],[44533,"lumicheckt300.js"],[44726,"schreiben300.js"],[44940,"rechenkarte300.js"],[45060,"lerncheck300.js"],[45283,"material300.js"],[45613,"lernweg300.js"],[46137,"px_ski.js"],[46779,"px_wurf.js"],[47308,"px_insel.js"],[48509,"px_kicker.js"],[49444,"px_eis.js"],[50430,"px_run.js"],[51645,"px_brk.js"],[52607,"px_pol.js"],[53958,"px_frog.js"],[55218,"px_angel.js"],[56533,"px_golf.js"],[57567,"px_tauch.js"],[58832,"px_hockey.js"],[59788,"px_lab.js"],[61123,"px_plopp.js"],[62329,"px_stadion.js"],[63840,"px_stadion2.js"],[63892,"px_training.js"],[64261,"cm.js"],[64751,"cmwelt.js"],[64807,"cm_baeck.js"],[65600,"cm_bahn.js"],[66364,"cm_detek.js"],[67081,"cm_markt.js"],[67794,"ff.js"],[67951,"ff_mathe.js"],[69941,"ff_deutsch.js"],[71529,"ff_sach_a.js"],[73778,"ff_sach_b.js"],[76007,"ff_sprachen.js"],[78415,"zm.js"],[79328,"tt.js"],[79541,"data_tagebuch.js"],[79584,"data_hoerspiel.js"],[79743,"leseecke.js"],[80070,"kt.js"],[80373,"comicbuch.js"],[80651,"alce.js"],[80814,"alce_aufg.js"],[81005,"formen.js"],[81456,"data_formen.js"],[81697,"data_formen2.js"],[81919,"spielzeit.js"],[82141,"data_faktmeinung.js"],[82260,"data_es248.js"],[82524,"data_en249.js"],[82763,"data_wissen249.js"],[83194,"data_kunst249.js"],[83477,"data_fussball250.js"],[83601,"data_werte252.js"],[83854,"data_lesen252.js"],[83915,"data_k34_252.js"],[84001,"art254.js"],[84119,"data_werte255.js"],[84257,"data_lesen255.js"],[84393,"forscher255.js"],[84541,"zufall250.js"],[84587,"stufe259.js"],[84597,"advent.js"],[84860,"wdh.js"],[84958,"eswarm288.js"],[85009,"abwechslung294.js"],[85084,"bilder293a.js"],[85174,"bilder293b.js"],[85304,"bilder293c.js"],[85402,"bilder293d.js"],[85524,"bilder293e.js"],[85688,"bilder293f.js"],[85769,"bilder292.js"],[86215,"denk.js"],[86252,"data_viaje265.js"],[86395,"klassenarbeit.js"],[86528,"quizduell.js"],[86651,"neu267.js"],[86916,"prog.js"],[87021,"lernstand.js"],[87088,"blatt.js"],[87190,"uebung295.js"],[87512,"schuh296.js"],[87720,"uebung297.js"],[88107,"minus298.js"],[88348,"schrift299.js"],[88476,"data_es271.js"],[88590,"plus269.js"],[88684,"schach.js"],[88916,"schachtaktik.js"],[89168,"fun270.js"],[89331,"data_neu274.js"],[89540,"plus272.js"],[89594,"spiele274.js"],[89717,"kasten.js"],[89821,"erklaer.js"],[89934,"apa.js"],[90015,"neu276.js"],[90156,"spiele276.js"],[90206,"neu277.js"],[90384,"spiele277.js"],[90639,"lernen278.js"],[90899,"spiele278.js"],[91242,"lernen279.js"],[91567,"lernen279b.js"],[91965,"spanisch280.js"],[92257,"spanisch283.js"],[92490,"mehr281.js"],[92636,"grafik280.js"],[93015,"tiefsee280.js"],[93293,"abenteuer280.js"],[93505,"abenteuer281.js"],[93617,"design281.js"],[93749,"party281.js"],[93880,"grafik281.js"],[94097,"traumtor292.js"],[94304,"kart293.js"],[94581,"lumi_live.js"],[94697,"sicher.js"],[94881,"stil.js"],[94935,"zurueck287.js"],[94978,"nfbilder300.js"],[95141,"formen300.js"],[95748,"musik300.js"],[95960,"lernweg300b.js"],[96083,"lernweg300c.js"],[96243,"espanol300.js"],[96349,"fabel310_bild.js"],[96600,"fabel310.js"],[96991,"eisbude310.js"],[97217,"turbo310.js"],[97422,"sumo310.js"],[97557,"beifahrer310.js"],[97632,"dreier310.js"],[97748,"ring310.js"],[97857,"loch330.js"],[98207,"reise340.js"],[98277,"fisch340.js"],[98833,"rutsche340.js"],[99244,"knobel340.js"],[99482,"frucht350.js"],[99787,"vulkan350.js"],[100030,"delfin350.js"],[100225,"musik350.js"],[100395,"arcade360.js"],[100511,"strasse360.js"],[100807,"blasen360.js"],[101015,"meer360.js"],[101184,"spirale360.js"],[101348,"sterne360.js"],[101555,"alt360a.js"],[101825,"alt360b.js"],[102018,"alt360c.js"],[102272,"alt360d.js"],[102435,"alt370a.js"],[102632,"alt370b.js"],[102836,"alt370c.js"],[102974,"gl390.js"],[103217,"lauf390.js"],[103726,"ab3_level.js"],[104071,"abenteuer400.js"],[104565,"figuren410.js"],[104660,"kart410.js"],[105013,"show410.js"],[105328,"ball410.js"],[105641,"fussball420.js"],[106066,"farbe420.js"],[106347,"flug430.js"],[106537,"sport430.js"],[106908,"insel440.js"],[107188,"buddel440.js"],[107547,"party450.js"],[107955,"tiere450.js"],[108367,"malbuch460a.js"],[108690,"malbuch460b.js"],[108949,"malbuch460c.js"],[109054,"malkunst590.js"],[109596,"airhockey470.js"],[109873,"zwei480.js"],[109907,"minigolf480.js"],[110184,"schneeball480.js"],[110482,"billard480.js"],[110707,"kissen490.js"],[111053,"gleiter490.js"],[111427,"koch490.js"],[111861,"pxzwei501.js"],[111884,"belohnung311.js"],[112045,"belohnung480.js"],[112128,"einst502.js"],[112169,"pixmal510_bilder.js"],[112481,"pixmal530_bilder.js"],[112603,"pixmal510.js"],[113205,"druck311.js"],[113387,"zwei580.js"],[113574,"gym550.js"],[113897,"gym550_mathe5.js"],[114165,"gym550_deutsch5.js"],[114367,"gym550_englisch5.js"],[114477,"gym550_nawi5.js"],[114740,"gym550_gesell5.js"],[114974,"gym550_mehr5.js"],[115128,"gym600_mathe6.js"],[115374,"gym600_deutsch6.js"],[115536,"gym600_englisch6.js"],[115689,"gym600_nawi6.js"],[115977,"gym600_gesell6.js"],[116182,"gym630_mathe7.js"],[116458,"gym630_mathe8.js"],[116674,"gym630_deutsch.js"],[116946,"gym630_englisch.js"],[117166,"gym630_nawi7.js"],[117414,"gym630_nawi8.js"],[117654,"gym630_gesell.js"],[118030,"gym630_mehr.js"],[118398,"gym700_5.js"],[118933,"gym700_6a.js"],[119324,"gym700_6b.js"],[119684,"gym720_7a.js"],[119989,"gym720_7b.js"],[120378,"gym720_8a.js"],[120661,"gym720_8b.js"],[121176,"gym730_56.js"],[121393,"k2_610.js"],[121470,"k2_sach610a.js"],[121719,"k2_sach610b.js"],[122214,"k2_deutsch610.js"],[122548,"k2_englisch610.js"],[122713,"k34_650.js"],[122990,"k34_sach650b.js"],[123299,"k34_sach650c.js"],[123728,"k34_deutsch650.js"],[124107,"k34_mehr650.js"],[124779,"lern670.js"],[124855,"werte680.js"],[125277,"kunst680.js"],[125683,"englisch680.js"],[125903,"kunst690.js"],[125997,"hoeren690.js"],[126139,"werte700.js"],[126409,"kunst700.js"],[126741,"es710.js"],[127196,"mehr710.js"],[127553,"es720.js"],[128065,"mehr730.js"],[128332,"pixel611.js"],[128368,"px620.js"],[128555,"px_arena.js"],[128948,"px_billard.js"],[129209,"px_koch.js"],[129608,"px_kart.js"],[129968,"px640.js"],[129991,"px_kissen.js"],[130372,"px_autoball.js"],[130667,"px_buddel.js"],[130899,"px_inselab.js"],[131131,"px720.js"],[131250,"px_tennis.js"],[131643,"px_natur.js"],[132200,"px_zweiweg.js"],[132578,"px_takt.js"],[132922,"px_buch.js"],[133296,"px_dorf.js"],[133706,"freunde.js"],[133843,"start.js"],[133853,null],[133863,null]]};
+var VER = '7.3.0';
+var MAP = {"probe":0,"files":[[10195,"fehler_kern.js"],[10484,null],[10486,"data.js"],[11216,"data_more.js"],[11588,"data_su2.js"],[11815,"data_es.js"],[12183,"data_wissen.js"],[12384,"data_v21.js"],[13069,"data_v24.js"],[13557,"data_v25.js"],[14046,"data_v26.js"],[14145,"data_v29.js"],[14453,"data_v30.js"],[14787,"data_v31.js"],[15093,"data_kunst.js"],[15290,"data_v214.js"],[15393,"data_v216.js"],[15686,"schrift.js"],[15990,"eingabe.js"],[16201,"data_k34m.js"],[16719,"data_k34d.js"],[17073,"data_k34s.js"],[17527,"data_v224.js"],[18400,"data_v225w.js"],[18769,"data_v225k.js"],[19213,"data_herz.js"],[19567,"data_fb226.js"],[19710,"data_tf226.js"],[19917,"data_v227a.js"],[21017,"data_v227b.js"],[21971,"data_h28b.js"],[22011,"data_l28a.js"],[22877,"data_l28b.js"],[24057,"data_schaetz.js"],[24539,"data_party8.js"],[24589,"data_alce.js"],[25260,"data_alce2.js"],[25509,"data_alce3.js"],[25924,"registry.js"],[26438,"app.js"],[27736,"fun.js"],[28324,"fun2.js"],[28640,"atelier.js"],[29014,"kunst225.js"],[29204,"herz.js"],[29568,"reise.js"],[29870,"iglu.js"],[30036,"offline.js"],[30146,"party.js"],[30630,"meine.js"],[30986,"loeffel.js"],[31157,"trend.js"],[31699,"fun228a.js"],[32560,"fun228b.js"],[33237,"kueche.js"],[34276,"stimme.js"],[34331,"klassen.js"],[34484,"freunde_vorab.js"],[34505,"mut.js"],[34927,"schule.js"],[35416,"fussball226.js"],[35738,"schaetzen.js"],[36169,"party8.js"],[36788,"tiere.js"],[37247,"fussball232.js"],[37462,"party8b.js"],[37764,"weg.js"],[37985,"px.js"],[38405,"px_fein.js"],[38482,"px_data.js"],[38739,"pxwelt.js"],[38823,"px_abenteuer.js"],[39656,"px_abenteuer2.js"],[40411,"px_abenteuer3.js"],[40802,"px_abenteuer4.js"],[41012,"px_baukasten.js"],[41139,"px_abenteuer_fein.js"],[41368,"px_abenteuer_fein2.js"],[41720,"px_abenteuer5.js"],[42127,"px_abenteuer6.js"],[42404,"px_abenteuer7.js"],[42760,"px_level300.js"],[43311,"px_schwach300.js"],[43385,"px_zwei300.js"],[43499,"px_abenteuer8.js"],[43856,"px_abenteuer9.js"],[44210,"px_level660.js"],[44551,"px_abenteuer10.js"],[44700,"px_level730.js"],[44789,"lumicheckt300.js"],[44982,"schreiben300.js"],[45196,"rechenkarte300.js"],[45316,"einmaleins730.js"],[45493,"lerncheck300.js"],[45716,"material300.js"],[46046,"lernweg300.js"],[46570,"px_ski.js"],[47212,"px_wurf.js"],[47741,"px_insel.js"],[48942,"px_kicker.js"],[49877,"px_eis.js"],[50863,"px_run.js"],[52078,"px_brk.js"],[53040,"px_pol.js"],[54391,"px_frog.js"],[55651,"px_angel.js"],[56966,"px_golf.js"],[58000,"px_tauch.js"],[59265,"px_hockey.js"],[60221,"px_lab.js"],[61556,"px_plopp.js"],[62762,"px_stadion.js"],[64273,"px_stadion2.js"],[64325,"px_training.js"],[64694,"cm.js"],[65184,"cmwelt.js"],[65240,"cm_baeck.js"],[66033,"cm_bahn.js"],[66797,"cm_detek.js"],[67514,"cm_markt.js"],[68227,"ff.js"],[68384,"ff_mathe.js"],[70374,"ff_deutsch.js"],[71962,"ff_sach_a.js"],[74211,"ff_sach_b.js"],[76440,"ff_sprachen.js"],[78848,"zm.js"],[79761,"tt.js"],[79974,"data_tagebuch.js"],[80017,"data_hoerspiel.js"],[80176,"leseecke.js"],[80503,"kt.js"],[80806,"comicbuch.js"],[81084,"alce.js"],[81247,"alce_aufg.js"],[81438,"formen.js"],[81889,"data_formen.js"],[82130,"data_formen2.js"],[82352,"spielzeit.js"],[82574,"data_faktmeinung.js"],[82693,"data_es248.js"],[82957,"data_en249.js"],[83196,"data_wissen249.js"],[83627,"data_kunst249.js"],[83910,"data_fussball250.js"],[84034,"data_werte252.js"],[84287,"data_lesen252.js"],[84348,"data_k34_252.js"],[84434,"art254.js"],[84552,"data_werte255.js"],[84690,"data_lesen255.js"],[84826,"forscher255.js"],[84974,"zufall250.js"],[85020,"stufe259.js"],[85030,"advent.js"],[85293,"wdh.js"],[85391,"eswarm288.js"],[85442,"abwechslung294.js"],[85517,"bilder293a.js"],[85607,"bilder293b.js"],[85737,"bilder293c.js"],[85835,"bilder293d.js"],[85957,"bilder293e.js"],[86121,"bilder293f.js"],[86202,"bilder292.js"],[86648,"denk.js"],[86685,"data_viaje265.js"],[86828,"klassenarbeit.js"],[86961,"quizduell.js"],[87084,"neu267.js"],[87349,"prog.js"],[87454,"lernstand.js"],[87521,"blatt.js"],[87623,"uebung295.js"],[87945,"schuh296.js"],[88153,"uebung297.js"],[88540,"minus298.js"],[88781,"schrift299.js"],[88909,"data_es271.js"],[89023,"plus269.js"],[89117,"schach.js"],[89349,"schachtaktik.js"],[89601,"fun270.js"],[89764,"data_neu274.js"],[89973,"plus272.js"],[90027,"spiele274.js"],[90150,"kasten.js"],[90254,"erklaer.js"],[90367,"apa.js"],[90448,"neu276.js"],[90589,"spiele276.js"],[90639,"neu277.js"],[90817,"spiele277.js"],[91072,"lernen278.js"],[91332,"spiele278.js"],[91675,"lernen279.js"],[92000,"lernen279b.js"],[92398,"spanisch280.js"],[92690,"spanisch283.js"],[92923,"mehr281.js"],[93069,"grafik280.js"],[93448,"tiefsee280.js"],[93726,"abenteuer280.js"],[93938,"abenteuer281.js"],[94050,"design281.js"],[94182,"party281.js"],[94313,"grafik281.js"],[94530,"traumtor292.js"],[94737,"kart293.js"],[95014,"lumi_live.js"],[95130,"sicher.js"],[95314,"stil.js"],[95368,"zurueck287.js"],[95411,"nfbilder300.js"],[95574,"formen300.js"],[96181,"musik300.js"],[96393,"lernweg300b.js"],[96516,"lernweg300c.js"],[96676,"espanol300.js"],[96782,"fabel310_bild.js"],[97033,"fabel310.js"],[97424,"eisbude310.js"],[97650,"turbo310.js"],[97855,"sumo310.js"],[97990,"beifahrer310.js"],[98065,"dreier310.js"],[98181,"ring310.js"],[98290,"loch330.js"],[98640,"reise340.js"],[98710,"fisch340.js"],[99266,"rutsche340.js"],[99677,"knobel340.js"],[99915,"frucht350.js"],[100220,"vulkan350.js"],[100463,"delfin350.js"],[100658,"musik350.js"],[100828,"arcade360.js"],[100944,"strasse360.js"],[101240,"blasen360.js"],[101448,"meer360.js"],[101617,"spirale360.js"],[101781,"sterne360.js"],[101988,"alt360a.js"],[102258,"alt360b.js"],[102451,"alt360c.js"],[102705,"alt360d.js"],[102868,"alt370a.js"],[103065,"alt370b.js"],[103269,"alt370c.js"],[103407,"gl390.js"],[103650,"lauf390.js"],[104159,"ab3_level.js"],[104504,"abenteuer400.js"],[104998,"figuren410.js"],[105093,"kart410.js"],[105446,"show410.js"],[105761,"ball410.js"],[106074,"fussball420.js"],[106499,"farbe420.js"],[106780,"flug430.js"],[106970,"sport430.js"],[107341,"insel440.js"],[107621,"buddel440.js"],[107980,"party450.js"],[108388,"tiere450.js"],[108800,"malbuch460a.js"],[109123,"malbuch460b.js"],[109382,"malbuch460c.js"],[109487,"malkunst590.js"],[110029,"airhockey470.js"],[110306,"zwei480.js"],[110340,"minigolf480.js"],[110617,"schneeball480.js"],[110915,"billard480.js"],[111140,"kissen490.js"],[111486,"gleiter490.js"],[111860,"koch490.js"],[112294,"pxzwei501.js"],[112317,"belohnung311.js"],[112478,"belohnung480.js"],[112561,"einst502.js"],[112602,"pixmal510_bilder.js"],[112914,"pixmal530_bilder.js"],[113036,"pixmal510.js"],[113638,"druck311.js"],[113820,"zwei580.js"],[114007,"gym550.js"],[114330,"gym550_mathe5.js"],[114598,"gym550_deutsch5.js"],[114800,"gym550_englisch5.js"],[114910,"gym550_nawi5.js"],[115173,"gym550_gesell5.js"],[115407,"gym550_mehr5.js"],[115561,"gym600_mathe6.js"],[115807,"gym600_deutsch6.js"],[115969,"gym600_englisch6.js"],[116122,"gym600_nawi6.js"],[116410,"gym600_gesell6.js"],[116615,"gym630_mathe7.js"],[116891,"gym630_mathe8.js"],[117107,"gym630_deutsch.js"],[117379,"gym630_englisch.js"],[117599,"gym630_nawi7.js"],[117847,"gym630_nawi8.js"],[118087,"gym630_gesell.js"],[118463,"gym630_mehr.js"],[118831,"gym700_5.js"],[119366,"gym700_6a.js"],[119757,"gym700_6b.js"],[120117,"gym720_7a.js"],[120422,"gym720_7b.js"],[120811,"gym720_8a.js"],[121094,"gym720_8b.js"],[121609,"gym730_56.js"],[121826,"k2_610.js"],[121903,"k2_sach610a.js"],[122152,"k2_sach610b.js"],[122647,"k2_deutsch610.js"],[122981,"k2_englisch610.js"],[123146,"k34_650.js"],[123423,"k34_sach650b.js"],[123732,"k34_sach650c.js"],[124161,"k34_deutsch650.js"],[124540,"k34_mehr650.js"],[125212,"lern670.js"],[125288,"werte680.js"],[125710,"kunst680.js"],[126116,"englisch680.js"],[126336,"kunst690.js"],[126430,"hoeren690.js"],[126572,"werte700.js"],[126842,"kunst700.js"],[127174,"es710.js"],[127629,"mehr710.js"],[127986,"es720.js"],[128498,"mehr730.js"],[128765,"mehr730d.js"],[128869,"pixel611.js"],[128905,"px620.js"],[129092,"px_arena.js"],[129485,"px_billard.js"],[129746,"px_koch.js"],[130145,"px_kart.js"],[130505,"px640.js"],[130528,"px_kissen.js"],[130909,"px_autoball.js"],[131204,"px_buddel.js"],[131436,"px_inselab.js"],[131668,"px720.js"],[131787,"px_tennis.js"],[132180,"px_natur.js"],[132737,"px_zweiweg.js"],[133115,"px_takt.js"],[133459,"px_buch.js"],[133833,"px_dorf.js"],[134243,"freunde.js"],[134380,"start.js"],[134390,null],[134400,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -10302,7 +10318,7 @@ function fromError(typ, err, fallback, line, col, file) {
 var msg = err && err.message ? (err.name && err.name !== 'Error' ? err.name + ': ' : '') + err.message : (fallback || String(err));
 var loc = '';
 if (line) {
-var own = !file || String(file).split(/[?#]/)[0] === String(location.href).split(/[?#]/)[0];
+var own = !file || String(file).indexOf('blob:') === 0 || String(file).split(/[?#]/)[0] === String(location.href).split(/[?#]/)[0];
 loc = own ? where(line, col) : String(file).split('/').pop().slice(0, 60) + ':' + line;
 }
 var st = stack(err && err.stack);
@@ -10385,7 +10401,8 @@ document.addEventListener('visibilitychange', function () { if (document.hidden 
 
 
 window.addEventListener('load', function () {
-setTimeout(function () {
+setTimeout(function warte() {
+if (window.LWZ && !window.LWZ.fertig && !window.LWZ.fehler && (window.LWZ.w = (window.LWZ.w || 0) + 1) < 20) { setTimeout(warte, 1000); return; }
 var a = document.getElementById('app'); if (!a || a.firstElementChild) { plan(8000); return; }
 add('start', 'Die App ist nicht gestartet (leere Seite)');
 try { var ts = document.querySelectorAll('.toast'); for (var i = 0; i < ts.length; i++) ts[i].remove(); } catch (e) { }
@@ -26422,9 +26439,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.2.3';
+const APP_VERSION = '7.3.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.3.0", d: "28.11.2026", t: ["Pixel-Abenteuer: neue Welt 21 Winterdorf mit sechs Leveln. Auf Glatteis rutscht Lumi, Schneebälle rollen heran, Eiszapfen fallen von der Decke, und statt Sternen gibt es Geschenke zu sammeln. Die Welt öffnet sich nach dem Jahrmarkt", "Neu in Mathe: Einmaleins-Meister. Alle zehn Reihen mit Sternen und Fortschritt, zuerst die Kernaufgaben 2, 5 und 10. Jede Runde mischt Malaufgaben, Lücken, Tauschaufgaben, Rechengeschichten, Weiterzählen, Punktefelder und Ableiten, ab zwei Sternen auch Geteilt. Wer alle Reihen hat, spielt die Meister-Runde", "Deutsch Klasse 2: Verlängern, Ableiten und Doppelte Mitlaute haben je 12 neue Aufgaben in neuen Formen (Sortieren, Zuordnen, Lückentext, Richtig oder Falsch). Lesen & Verstehen hat zehn neue Lesetexte mit Fragen zum Mitdenken"] },
 { v: "7.2.3", d: "25.11.2026", t: ["Die App-Datei ist rund 0,9 MB kleiner und lädt dadurch etwas schneller", "Kleine Korrekturen: Sehr lange Zahlwörter im Gymnasium brechen auf dem Handy jetzt um, eine Deutsch-Aufgabe in Klasse 8 hat kürzere Antworten, und zwei Rechenaufgaben in Physik und Chemie nehmen die Kommazahl wie alle anderen"] },
 { v: "7.2.2", d: "25.11.2026", t: ["Pixel-Spiele: In den kleinen Sprechblasen haben Ä, Ö und Ü wieder ihre Punkte, zum Beispiel bei Zwei Pinguine, ein Weg, Lumis Naturretter, Pinguin-Tennis und im Pinguin-Dorf"] },
 { v: "7.2.1", d: "25.11.2026", t: ["Kleine Korrekturen: Bei Zwei Pinguine, ein Weg steht immer nur ein Hinweisschild im Bild, damit sich keine Schilder überlappen. Im Pinguin-Dorf verdeckt der Zettel das Schild der Bäckerei nicht mehr"] },
@@ -39058,7 +39076,7 @@ const [st, g] = pxCanvas(w * PXA_T, h * PXA_T), cave = D.th === 'hoehle';
 for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
 const c = grid[y][x], X = x * PXA_T, Y = y * PXA_T, up = y > 0 ? grid[y - 1][x] : ' ';
 const W2 = PXA_W2[D.th];
-if (W2 && (c === '#' || c === 'I')) {
+if (W2 && (c === '#' || (c === 'I' && !W2.glatt))) {
 if (D.th === 'lava' && y <= 2) { pxDraw(g, 'k2_fels_' + (x % 2), X, Y); if (y + 1 < h && grid[y + 1][x] !== '#') pxDraw(g, 'glutdecke_a_0', X, Y + 16); }
 else if (W2.ceil && y <= 2) pxDraw(g, 'k2_' + W2.ceil + '_' + (x % 2), X, Y);
 else pxDraw(g, 'k2_' + W2.gr + (up === '#' || up === 'I' ? '_' : 'o_') + ((x * 7 + y) % 3), X, Y);
@@ -39067,7 +39085,7 @@ else if (W2 && c === 'W') pxDraw(g, 'k2_' + (W2.jet || 'duese') + '_0', X, Y);
 else if (c === '#') {
 if (cave && y <= 2) { pxDraw(g, 'kachel_schnee_' + (x % 3), X, Y); if (y + 1 < h && grid[y + 1][x] !== '#') pxDraw(g, 'zapfdecke_a_0', X, Y + 16); }
 else pxDraw(g, (up === '#' || up === 'I' ? 'kachel_schnee_' : 'kachel_schneeo_') + ((x * 7 + y) % 3), X, Y);
-} else if (c === 'I') pxDraw(g, 'kachel_eis_0', X, Y);
+} else if (c === 'I') pxDraw(g, W2 && W2.glatt ? 'k2_' + W2.glatt + '_0' : 'kachel_eis_0', X, Y);
 else if (c === '=') pxDraw(g, (W2 && W2.eq) || 'kachel_holz_0', X, Y);
 else if (c === '^') pxDraw(g, 'kachel_zapfen_0', X, Y);
 }
@@ -39187,7 +39205,7 @@ pxALianen(run, A, dt);
 pxAWackel(run, A, dt);
 
 if (!P.vine) {
-const ice = P.on && P.ground === 'I' && !W2, locked = P.lock > 0 || A.phase !== 'play';
+const ice = P.on && P.ground === 'I' && (!W2 || W2.glatt), locked = P.lock > 0 || A.phase !== 'play';
 const ax = locked ? (A.phase === 'ende' ? 1 : 0) : P.zwang || ((run.keys.r || run.joy.x > .3) ? 1 : 0) - ((run.keys.l || run.joy.x < -.3) ? 1 : 0);
 const acc = P.on ? (ice ? 300 : 900) : 620, fr = P.on ? (ice ? 70 : 1100) : 140, maxv = A.phase === 'ende' ? 40 : P.maxv ? P.maxv : ice ? 112 : P.fling > 0 ? 140 : PXA_MAXV; if (P.fling > 0) P.fling -= dt;
 if (ax) { P.vx += ax * acc * dt; P.dir = ax; } else { const sg = Math.sign(P.vx); P.vx -= sg * Math.min(Math.abs(P.vx), fr * dt); }
@@ -39243,7 +39261,7 @@ if (e.pop > 0) { e.pop -= dt; e.vy += 500 * dt; e.y += e.vy * dt; if (e.pop <= .
 if (Math.abs(dx) < 12 && Math.abs(P.y - 8 - e.y) < 14) {
 e.gone = true;
 if (e.k === 'fisch') { A.fish++; pxSfx.coin(); pxBurst(run, e.x, e.y, ['#8fd0ff', '#ffffff'], 6, { life: .4 }); }
-else if (e.k === 'stern') { A.stars.add(e.id); pxSfx.win(); pxBurst(run, e.x, e.y, ['#ffd84a', '#fff3c4', '#ffffff'], 24, { v: 90 }); A.msg = `Stern ${A.stars.size} von 3!`; A.msgT = 1.5; }
+else if (e.k === 'stern') { A.stars.add(e.id); pxSfx.win(); pxBurst(run, e.x, e.y, ['#ffd84a', '#fff3c4', '#ffffff'], 24, { v: 90 }); A.msg = `${(W2 && W2.sternWort) || 'Stern'} ${A.stars.size} von 3!`; A.msgT = 1.5; }
 else { if (A.hearts < 3) A.hearts++; else { A.fish += 3; A.fishMax += 3; } pxSfx.ok(); pxBurst(run, e.x, e.y, ['#ef4b4b', '#ff8fc2'], 12); }
 }
 } else if (e.k === 'krabbe') {
@@ -39350,7 +39368,7 @@ A.ents.forEach(e => {
 if (e.gone || e.deco) return;
 const ex = (e.x != null ? e.x : e.tx * PXA_T) - cam; if (ex < -60 || ex > W + 60) return;
 if (e.k === 'fisch') pxDraw(g, 'fisch', ex - 5, e.y - 4 + Math.round(Math.sin(A.t * 3 + e.ph) * 1.5));
-else if (e.k === 'stern') { pxDraw(g, 'stern', ex - 5, e.y - 5 + Math.round(Math.sin(A.t * 2.5) * 2)); if (Math.floor(A.t * 4) % 4 === 0) pxDraw(g, 'funkel_a_' + (Math.floor(A.t * 8) % 4), ex + 3, e.y - 9); }
+else if (e.k === 'stern') { pxDraw(g, (W2 && W2.stern) || 'stern', ex - 5, e.y - 5 + Math.round(Math.sin(A.t * 2.5) * 2)); if (Math.floor(A.t * 4) % 4 === 0) pxDraw(g, 'funkel_a_' + (Math.floor(A.t * 8) % 4), ex + 3, e.y - 9); }
 else if (e.k === 'herz') pxDraw(g, 'herz', ex - 4, e.y - 4 + Math.round(Math.sin(A.t * 3) * 1.5));
 else if (e.k === 'krabbe') { const sp = e.sp || 'krabbe', S2 = pxSpr(sp + '_a_0'); if (e.dead) { g.save(); g.translate(Math.round(ex), Math.round(e.y)); g.scale(1, -1); pxDraw(g, sp + '_a_0', -Math.floor(S2.width / 2), 0); g.restore(); } else pxDraw(g, sp + '_a_' + (Math.floor(A.t * 6) % 2), ex - Math.floor(S2.width / 2), e.y - S2.height, e.dir > 0); }
 else if (e.k === 'kugel') pxDraw(g, (e.sp || 'kugel') + '_a_' + (Math.floor(e.rot) % 4), ex - 5, e.y - 10);
@@ -39361,7 +39379,7 @@ else if (e.k === 'wackel') { if (e.st < 2 || e.fy < 140) { const sh = e.st === 1
 else if (e.k === 'duese') { const x = e.tx * PXA_T - cam, top = e.ty * PXA_T; if (e.on) { const hh = 80; g.globalAlpha = .55; for (let k = 0; k < hh; k += 6) { const w = 8 + (k / hh) * 10 + Math.sin(A.t * 20 + k) * 2; pxRect(g, x + 8 - w / 2, top - k - 6, w, 6, k % 12 ? '#ffffff' : '#dfe9f5'); } g.globalAlpha = 1; } pxDraw(g, 'k2_' + ((W2 && W2.jet) || 'duese') + '_' + (e.on || e.warn ? 1 : 0), x, top); }
 else if (e.k === 'fahne') pxDraw(g, 'fahne_a_' + (e.up ? 1 : 0), ex - 4, e.y - 32);
 else if (e.k === 'iglu') { if (W2 && W2.end) { const S2 = pxSpr(W2.end); pxDraw(g, W2.end, ex - Math.floor(S2.width / 2), e.y - S2.height); } else if (W2) pxDraw(g, 'huette', ex - 22, e.y - 34); else pxDraw(g, 'iglu', ex - 20, e.y - 28); }
-else if (e.k === 'truhe') { if (W2 && W2.truhe === 'pokalgross') pxDraw(g, 'pokalgross_a_' + (e.open ? Math.floor(A.t * 4) % 2 : 0), ex - 11, e.y - 26 - (e.open ? 4 : 0)); else pxDraw(g, 'truhe_a_' + (e.open ? 1 : 0), ex - 10, e.y - 16); }
+else if (e.k === 'truhe') { if (W2 && W2.truhe === 'pokalgross') pxDraw(g, 'pokalgross_a_' + (e.open ? Math.floor(A.t * 4) % 2 : 0), ex - 11, e.y - 26 - (e.open ? 4 : 0)); else if (W2 && W2.truhe === 'geschenkkiste') pxDraw(g, 'geschenkkiste_a_' + (e.open ? 1 : 0), ex - 10, e.y - 18); else pxDraw(g, 'truhe_a_' + (e.open ? 1 : 0), ex - 10, e.y - 16); }
 else if (e.k === 'feder') pxDraw(g, 'kachel_feder_' + (e.sq > 0 ? 1 : 0), e.tx * PXA_T - cam, e.ty * PXA_T);
 else if (e.k === 'kiste') pxDraw(g, e.used ? 'kachel_kisteleer_0' : 'kachel_kiste_' + (Math.floor(A.t * 2) % 2), e.tx * PXA_T - cam, e.ty * PXA_T - (e.bump > 0 ? Math.round(Math.sin(e.bump * 15) * 3) : 0));
 else if (e.k === 'steg') { if (e.mal) e.mal(g, e, ex, A); else { const ps = (W2 && W2.plat) || 'kachel_holz_0'; pxDraw(g, ps, ex, e.y); pxDraw(g, ps, ex + 16, e.y); pxDraw(g, ps, ex + 32, e.y); } }
@@ -44530,6 +44548,244 @@ PXA_LEVELS.push(
 ] }
 );
 
+/*@@src px_abenteuer10.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+const PXA10_K = () => PXC.k;
+
+
+Object.assign(PXA_K3, {
+
+winterweg: (g, v, top, r) => { pxRect(g, 0, 0, 16, 16, '#6e6a78'); for (let y = 1; y < 16; y += 5) for (let x = (y % 2) * 3 - 3; x < 16; x += 6) { pxRect(g, x + 1, y, 5, 4, '#8a8696'); pxRect(g, x + 1, y, 5, 1, '#a09cac'); }
+if (top) { pxRect(g, 0, 0, 16, 5, '#ffffff'); pxRect(g, 0, 5, 16, 1, '#dfe9f5'); for (let x = 0; x < 16; x += 4) pxRect(g, x + (v % 2) * 2, 5, 2, 1 + ((x + v) % 3 === 0 ? 1 : 0), '#ffffff'); if (v === 1) { pxRect(g, 4, 1, 1, 1, '#c8fbf6'); pxRect(g, 11, 2, 1, 1, '#c8fbf6'); } } },
+
+lebkuchen: (g, v, top, r) => { pxRect(g, 0, 0, 16, 16, '#a8642e'); pxRect(g, 0, 7, 16, 1, '#7a4420'); pxRect(g, 0, 15, 16, 1, '#7a4420'); pxRect(g, v % 2 ? 5 : 10, 0, 1, 7, '#7a4420'); pxRect(g, v % 2 ? 12 : 3, 8, 1, 7, '#7a4420');
+pxRect(g, 1, 1, 3, 1, '#c47e44'); pxRect(g, 9, 9, 3, 1, '#c47e44'); if (v === 2) { pxRect(g, 6, 3, 2, 2, '#ef4b4b'); pxRect(g, 6, 3, 1, 1, '#ff9a9a'); }
+if (top) { pxRect(g, 0, 0, 16, 3, '#ffffff'); for (let x = 1; x < 16; x += 5) pxRect(g, x + (v % 2), 3, 2, 2 + (x % 2), '#ffffff'); } },
+
+glatteis: (g, v) => { pxRect(g, 0, 0, 16, 16, '#9fd8f6'); pxRect(g, 0, 0, 16, 2, '#e4f6ff'); pxRect(g, 0, 15, 16, 1, '#5aa0dc'); pxRect(g, 0, 2, 16, 1, '#c8ecfc');
+pxLine(g, 3, 5, 8, 10, '#e4f6ff'); pxLine(g, 4, 5, 9, 10, '#ffffff'); pxLine(g, 10, 4, 13, 7, '#e4f6ff'); pxRect(g, 12, 11, 2, 1, '#c8ecfc'); }
+});
+
+
+Object.assign(PXGEN, {
+lebkuchenmann: (v, fr) => { const [c, g] = pxCanvas(18, 19), K = PXA10_K();
+pxEll(g, 4, 0, 10, 9, K); pxEll(g, 5, 1, 8, 7, '#b86e34'); pxRect(g, 6, 3, 2, 2, K); pxRect(g, 10, 3, 2, 2, K); pxRect(g, 7, 6, 4, 1, '#ffffff');
+pxRect(g, 3, 8, 12, 8, K); pxRect(g, 4, 9, 10, 6, '#b86e34'); pxRect(g, 8, 10, 2, 1, '#ef4b4b'); pxRect(g, 8, 12, 2, 1, '#5cc85c');
+pxRect(g, 0, 9 + (fr ? 0 : 1), 4, 3, K); pxRect(g, 14, 9 + (fr ? 1 : 0), 4, 3, K); pxRect(g, 1, 10, 2, 1, '#ffffff'); pxRect(g, 15, 10, 2, 1, '#ffffff');
+pxRect(g, fr ? 3 : 4, 15, 4, 4, K); pxRect(g, fr ? 11 : 10, 15, 4, 4, K); pxRect(g, fr ? 4 : 5, 16, 2, 2, '#b86e34'); pxRect(g, fr ? 12 : 11, 16, 2, 2, '#b86e34'); return c; },
+rotkehlchen: (v, fr) => { const [c, g] = pxCanvas(22, 14), K = PXA10_K(), y = fr ? 0 : 3;
+pxTri(g, 1, y + 2, 9, 5, 8, 10, K); pxTri(g, 21, y + 2, 13, 5, 14, 10, K); pxTri(g, 2, y + 3, 9, 6, 8, 9, '#8a5a30'); pxTri(g, 20, y + 3, 13, 6, 14, 9, '#8a5a30');
+pxEll(g, 6, 3, 11, 10, K); pxEll(g, 7, 4, 9, 8, '#8a5a30'); pxEll(g, 8, 7, 6, 5, '#ff7a3a'); pxRect(g, 13, 5, 2, 2, K); pxRect(g, 13, 5, 1, 1, '#ffffff'); pxTri(g, 16, 7, 19, 8, 16, 9, '#3a2a1a'); return c; },
+nussknacker: (v, fr) => { const [c, g] = pxCanvas(22, 26), K = PXA10_K();
+pxRect(g, 6, 0, 10, 6, K); pxRect(g, 7, 1, 8, 5, '#2a3a8a'); pxRect(g, 7, 4, 8, 1, '#ffd84a'); pxRect(g, 10, 0, 2, 2, '#ffd84a');
+pxRect(g, 6, 6, 10, 8, K); pxRect(g, 7, 6, 8, 7, '#f4d8a8'); pxRect(g, 8, 8, 2, 2, K); pxRect(g, 12, 8, 2, 2, K); pxRect(g, 8, 11 + (fr ? 1 : 0), 6, 2, '#ffffff'); pxRect(g, 9, 11 + (fr ? 1 : 0), 4, 1, K);
+pxRect(g, 4, 14, 14, 8, K); pxRect(g, 5, 15, 12, 6, '#ef4b4b'); pxRect(g, 10, 15, 2, 6, '#ffd84a'); pxRect(g, 5, 18, 12, 1, '#ffd84a');
+pxRect(g, 1, 14 + (fr ? 1 : 0), 4, 7, K); pxRect(g, 17, 14 + (fr ? 0 : 1), 4, 7, K); pxRect(g, 2, 15, 2, 5, '#ef4b4b'); pxRect(g, 18, 15, 2, 5, '#ef4b4b');
+pxRect(g, fr ? 5 : 6, 21, 5, 5, K); pxRect(g, fr ? 12 : 11, 21, 5, 5, K); pxRect(g, fr ? 6 : 7, 22, 3, 2, '#2a3a8a'); pxRect(g, fr ? 13 : 12, 22, 3, 2, '#2a3a8a'); return c; },
+lebkuchenhaus: () => { const [c, g] = pxCanvas(48, 46), K = PXA10_K();
+pxTri(g, 0, 20, 24, 0, 48, 20, K); pxTri(g, 3, 19, 24, 3, 45, 19, '#ffffff'); pxTri(g, 7, 19, 24, 8, 41, 19, '#a8642e');
+for (let k = 0; k < 4; k++) pxRect(g, 11 + k * 7, 14 - (k % 2) * 2, 3, 3, ['#ef4b4b', '#5cc85c', '#ffd84a', '#3b7cf0'][k]);
+pxRect(g, 4, 19, 40, 27, K); pxRect(g, 5, 20, 38, 26, '#b86e34'); for (let x = 5; x < 43; x += 4) pxRect(g, x, 20, 2, 3, '#ffffff');
+pxRect(g, 19, 30, 10, 16, K); pxRect(g, 20, 31, 8, 15, '#6b3a1a'); pxRect(g, 26, 38, 1, 2, '#ffd84a');
+[[8, 25], [33, 25]].forEach(([x, y]) => { pxRect(g, x, y, 8, 8, K); pxRect(g, x + 1, y + 1, 6, 6, '#ffd84a'); pxRect(g, x + 3, y + 1, 1, 6, K); pxRect(g, x + 1, y + 3, 6, 1, K); });
+pxRect(g, 34, 2, 6, 12, K); pxRect(g, 35, 3, 4, 11, '#a8642e'); pxRect(g, 34, 2, 6, 2, '#ffffff'); return c; },
+geschenkkiste: (v, fr) => { const [c, g] = pxCanvas(20, 18), K = PXA10_K();
+if (fr) { pxRect(g, 3, 0, 14, 4, K); pxRect(g, 4, 1, 12, 2, '#3b7cf0'); pxRect(g, 9, 0, 2, 4, '#ffd84a'); pxRect(g, 5, 4, 2, 2, '#ffd84a'); pxRect(g, 13, 4, 2, 2, '#ffd84a'); }
+else { pxRect(g, 1, 5, 18, 4, K); pxRect(g, 2, 6, 16, 2, '#3b7cf0'); pxRect(g, 9, 5, 2, 4, '#ffd84a'); pxEll(g, 5, 1, 5, 5, K); pxEll(g, 10, 1, 5, 5, K); pxEll(g, 6, 2, 3, 3, '#ffd84a'); pxEll(g, 11, 2, 3, 3, '#ffd84a'); }
+pxRect(g, 2, 8, 16, 10, K); pxRect(g, 3, 9, 14, 8, '#ef4b4b'); pxRect(g, 9, 9, 2, 8, '#ffd84a'); pxRect(g, 3, 12, 14, 1, '#ffd84a'); pxRect(g, 4, 10, 2, 1, '#ff9a9a'); return c; },
+geschenk: () => { const [c, g] = pxCanvas(12, 12), K = PXA10_K();
+pxRect(g, 1, 4, 10, 8, K); pxRect(g, 2, 5, 8, 6, '#ef4b4b'); pxRect(g, 5, 5, 2, 6, '#ffd84a'); pxRect(g, 2, 7, 8, 1, '#ffd84a'); pxRect(g, 0, 3, 12, 2, K); pxRect(g, 1, 3, 10, 1, '#ff6a6a');
+pxEll(g, 2, 0, 4, 4, K); pxEll(g, 6, 0, 4, 4, K); pxRect(g, 3, 1, 2, 2, '#ffd84a'); pxRect(g, 7, 1, 2, 2, '#ffd84a'); pxRect(g, 3, 6, 1, 1, '#ffb0b0'); return c; },
+lichtertanne: () => { const [c, g] = pxCanvas(24, 40), K = PXA10_K(); pxRect(g, 10, 32, 4, 8, K); pxRect(g, 11, 33, 2, 7, '#6b4425');
+[[0, 32, 24], [3, 22, 18], [6, 12, 12]].forEach(([x, y, w]) => { pxTri(g, x, y, x + w / 2, y - 14, x + w, y, K); pxTri(g, x + 1, y - 1, x + w / 2, y - 13, x + w - 1, y - 1, '#2f7f4a'); pxTri(g, x + 3, y - 3, x + w / 2, y - 12, x + w - 3, y - 3, '#3f9a5a'); pxRect(g, x + 2, y - 2, w - 4, 2, '#ffffff'); });
+[[6, 27, '#ffd84a'], [16, 26, '#ef4b4b'], [11, 18, '#3b7cf0'], [8, 15, '#ffd84a'], [14, 13, '#ef4b4b'], [11, 8, '#ff8fc2'], [18, 30, '#3b7cf0']].forEach(([x, y, f]) => { pxRect(g, x, y, 2, 2, K); pxRect(g, x, y, 1, 1, f); pxRect(g, x + 1, y + 1, 1, 1, f); });
+pxTri(g, 9, 3, 12, -1, 15, 3, '#ffd84a'); pxTri(g, 9, 1, 12, 5, 15, 1, '#ffd84a'); return c; },
+laterne: () => { const [c, g] = pxCanvas(12, 36), K = PXA10_K(); pxRect(g, 5, 10, 2, 26, K); pxRect(g, 3, 34, 6, 2, K);
+pxRect(g, 1, 2, 10, 10, K); pxRect(g, 2, 3, 8, 8, '#ffd84a'); pxRect(g, 3, 4, 6, 6, '#fff3c4'); pxTri(g, 0, 2, 6, -2, 12, 2, K); pxRect(g, 0, 0, 12, 2, '#ffffff'); return c; }
+});
+
+
+function pxA10Hut(g, x, y, flip, style) {
+if (style !== 'zipfelmuetze') return false;
+const K = PXA10_K(), sx = flip ? 1 : -1;
+pxTri(g, x, y + 3, x + 6 + sx * 7, y - 8, x + 13, y + 3, K); pxTri(g, x + 1, y + 2, x + 6 + sx * 6, y - 6, x + 12, y + 2, '#ef4b4b');
+pxRect(g, x - 1, y + 2, 15, 4, K); pxRect(g, x, y + 3, 13, 2, '#ffffff'); pxEll(g, x + 3 + sx * 8, y - 11, 6, 6, K); pxEll(g, x + 4 + sx * 8, y - 10, 4, 4, '#ffffff');
+return true;
+}
+
+
+PXA_WX[21] = { walker: 'lebkuchenmann', flyer: 'rotkehlchen', small: 'eiskaefer', ball: 'kugel', end: 'lebkuchenhaus', plat: 'k2_lebkucheno_0', eq: 'k2_lebkucheno_1', jet: 'duese', hat: 'zipfelmuetze',
+truhe: 'geschenkkiste', stampf: 'a', funke: 'b', fall: 'Brrr, ins Eiswasser! Zurück zur Fahne.', schatz: 'Ein ganzer Geschenkeberg! +10 Fische',
+glatt: 'glatteis', stern: 'geschenk', sternWort: 'Geschenk' };
+const PXA10_THEMES = {
+winterdorf: [21, { gr: 'winterweg', haz: 'eisspitzen', wat: 'eiswasser', t: 'lichtertanne', s: 'schneemann' }, ['#3f6fd0', '#5a86dc', '#7ea2e8', '#a8c2f2', '#dce8fc']],
+eissee: [21, { gr: 'winterweg', haz: 'eisspitzen', wat: 'eiswasser', t: 'laterne', s: 'lichtertanne' }, ['#5a8ad8', '#74a0e2', '#94b8ec', '#b8d0f4', '#e4eefc']],
+backstube: [21, { gr: 'lebkuchen', haz: 'eisspitzen', wat: 'eiswasser', t: 'laterne', s: 'lichtertanne', ceil: 'lebkuchen' }, ['#3a1a0a', '#4a2410', '#5a2e16', '#6a381c', '#7a4222']],
+lebkuchenschloss: [21, { gr: 'lebkuchen', haz: 'eisspitzen', wat: 'eiswasser', t: 'laterne', s: 'lichtertanne', ceil: 'lebkuchen' }, ['#2a1410', '#381c16', '#46241c', '#542c22', '#623428']],
+lichternacht: [21, { gr: 'winterweg', haz: 'eisspitzen', wat: 'eiswasser', t: 'laterne', s: 'lichtertanne' }, ['#070b1f', '#0c1430', '#121d44', '#18275a', '#1f3270']],
+weihnachtsmarkt: [21, { gr: 'winterweg', haz: 'eisspitzen', wat: 'eiswasser', t: 'lichtertanne', s: 'laterne' }, ['#1a1a4a', '#2a2a66', '#4a3a80', '#7a4a8a', '#c06a7a']]
+};
+Object.keys(PXA10_THEMES).forEach(th => { const [wd, cfg, sky] = PXA10_THEMES[th]; PXA_W2[th] = Object.assign({ wd }, PXA_WX[wd], cfg); PXA_THEME[th] = { sky, name: th }; });
+PXA_BOSS[21] = 'DER RIESEN-LEBKUCHENMANN';
+
+
+function pxABg21(g, run, A, cam) {
+const W = run.W, H = run.H, th = A.D.th, t = A.t, drinnen = !!PXA_W2[th].ceil, nacht = th === 'lichternacht' || th === 'weihnachtsmarkt';
+const flocken = (n, f) => { for (let i = 0; i < n; i++) { const x = pxA9Wied(i * 61 - cam * f - t * (8 + i % 5), W), y = pxA9Wied(i * 43 + t * (14 + i % 7), H); pxRect(g, x, y, i % 4 ? 1 : 2, i % 4 ? 1 : 2, '#ffffff'); } };
+if (drinnen) {
+const schloss = th === 'lebkuchenschloss';
+pxRect(g, 0, 0, W, H, schloss ? '#4a2416' : '#5a2e16');
+for (let i = 0; i < 6; i++) { const x = pxA9Wied(i * 120 - cam * .3, W + 120) - 60; pxRect(g, x, 30, 70, 56, schloss ? '#3a1a10' : '#6a381c'); }
+if (schloss) {
+for (let i = 0; i < 5; i++) { const x = pxA9Wied(i * 150 - cam * .3, W + 150) - 70; pxRect(g, x + 10, 36, 34, 42, '#2a1410'); pxRect(g, x + 13, 39, 28, 36, '#8a4a7a'); pxRect(g, x + 26, 39, 2, 36, '#2a1410'); pxRect(g, x + 13, 55, 28, 2, '#2a1410');
+g.globalAlpha = .35 + .2 * Math.sin(t * 1.5 + i); pxRect(g, x + 14, 40, 12, 14, '#ff8fc2'); g.globalAlpha = 1; }
+} else {
+for (let i = 0; i < 5; i++) { const x = pxA9Wied(i * 140 - cam * .3, W + 140) - 70; pxRect(g, x, 50, 64, 3, '#3a1a0a');
+for (let k = 0; k < 4; k++) pxEll(g, x + 4 + k * 15, 41, 11, 9, ['#c47e44', '#ffffff', '#ef4b4b', '#c47e44'][k]); }
+for (let i = 0; i < 3; i++) { const x = pxA9Wied(i * 260 - cam * .22, W + 260) - 120; pxRect(g, x, H - 110, 70, 60, '#2a1408'); pxRect(g, x + 12, H - 92, 46, 30, '#1a0a04');
+g.globalAlpha = .55 + .25 * Math.sin(t * 3 + i * 2); pxRect(g, x + 14, H - 90, 42, 26, '#ff9d2e'); g.globalAlpha = .4; pxRect(g, x + 20, H - 84, 30, 16, '#ffd84a'); g.globalAlpha = 1; }
+}
+return;
+}
+
+if (nacht) { pxEll(g, W * .78 - cam * .01, 20, 26, 26, '#fff3c4'); for (let i = 0; i < 30; i++) { if (Math.floor(t * 2 + i) % 7 === 0) continue; pxRect(g, (i * 97) % W, (i * 37) % (H * .45), 1, 1, '#ffffff'); } }
+else { pxEll(g, 34 - cam * .01, 16, 26, 26, '#fff3c4'); pxPara(g, run, 'wolken', cam + t * 5, .08, 6, 60); }
+const huegel = (f, base, amp, col, seed) => { for (let x = 0; x < W; x += 3) { const wx = x + cam * f, h = base + Math.abs(Math.sin(wx * .009 + seed)) * amp; pxRect(g, x, H - h, 3, h, col); } };
+huegel(.06, 60, 40, nacht ? '#3a4a78' : '#dfe9f5', 1);
+huegel(.12, 40, 26, nacht ? '#4a5a8a' : '#f4f8ff', 3);
+
+for (let i = 0; i < 7; i++) {
+const hb = 30 + (i * 13) % 18, hh = 26 + (i * 17) % 20, x = pxA9Wied(i * 96 - cam * .22, W + 96) - 48, y = H - 34 - hh;
+const wand = nacht ? ['#2a2a4a', '#32304e', '#3a2a44'][i % 3] : ['#c47e44', '#8a5a7a', '#5a7aa8'][i % 3];
+pxRect(g, x, y, hb, hh + 34, wand); pxTri(g, x - 4, y + 1, x + hb / 2, y - 14, x + hb + 4, y + 1, nacht ? '#1a1a30' : '#7a3a2a'); pxTri(g, x - 2, y - 1, x + hb / 2, y - 13, x + hb + 2, y - 1, '#ffffff');
+const licht = nacht ? '#ffd84a' : '#fff3c4';
+for (let k = 0; k < 2; k++) { const fx = x + 5 + k * (hb - 16); pxRect(g, fx, y + 8, 7, 7, '#1a1a30'); g.globalAlpha = nacht ? .75 + .2 * Math.sin(t * 2 + i + k) : .6; pxRect(g, fx + 1, y + 9, 5, 5, licht); g.globalAlpha = 1; }
+pxRect(g, x + hb - 9, y - 12, 5, 9, nacht ? '#1a1a30' : '#6a3a2a');
+}
+
+const ly = 22, farben = ['#ef4b4b', '#ffd84a', '#5cc85c', '#3b7cf0', '#ff8fc2'];
+for (let x = -((cam * .5) % 24); x < W; x += 24) { for (let k = 0; k < 24; k += 3) pxRect(g, x + k, ly + Math.round(Math.sin((k / 24) * Math.PI) * 6), 2, 1, nacht ? '#4a4a6a' : '#6a6a7a');
+const n = Math.floor((x + cam * .5) / 24), f = farben[((n % 5) + 5) % 5]; if (Math.floor(t * 3 + n) % 4) { pxRect(g, x + 11, ly + 6, 3, 4, f); g.globalAlpha = .3; pxRect(g, x + 9, ly + 4, 7, 8, f); g.globalAlpha = 1; } }
+flocken(nacht ? 34 : 26, .4);
+}
+
+
+function pxAMapArt21(g, W, o, wd, t) {
+pxEll(g, o + 4, 64, 250, 128, PXC.k); pxEll(g, o + 6, 66, 246, 122, '#dfe9f5'); pxEll(g, o + 16, 72, 226, 104, '#ffffff');
+[[150, 92, '#c47e44'], [182, 84, '#5a7aa8'], [212, 96, '#8a5a7a']].forEach(([x, y, f], i) => { pxRect(g, o + x, y, 24, 22, PXC.k); pxRect(g, o + x + 1, y + 1, 22, 21, f); pxTri(g, o + x - 3, y + 1, o + x + 12, y - 12, o + x + 27, y + 1, PXC.k); pxTri(g, o + x - 1, y, o + x + 12, y - 10, o + x + 25, y, '#ffffff');
+pxRect(g, o + x + 8, y + 7, 7, 7, PXC.k); pxRect(g, o + x + 9, y + 8, 5, 5, Math.floor(t * 2 + i) % 3 ? '#ffd84a' : '#fff3c4'); });
+pxDraw(g, 'lichtertanne', o + 100, 74); pxDraw(g, 'schneemann', o + 40, 120); pxDraw(g, 'lebkuchenhaus', o + 20, 54);
+for (let i = 0; i < 26; i++) pxRect(g, (i * 67 + t * 8) % W, (i * 31 + t * 16) % 192, 1, 1, '#ffffff');
+}
+
+PXA_WELTEN.push({ n: 'WINTERDORF', d: 'das Winterdorf', e: '🎄', see: '#2a5fa8', welle: '#5a8ad8', nodes: [[40, 156], [78, 132], [114, 156], [150, 134], [184, 152], [206, 110]] });
+
+
+{
+const hut0 = pxAHat4; pxAHat4 = function (g, x, y, flip, style) { return pxA10Hut(g, x, y, flip, style) || hut0(g, x, y, flip, style); };
+const bg0 = pxABg3; pxABg3 = function (g, run, A, cam) { const w = PXA_W2[A.D.th] && PXA_W2[A.D.th].wd; if (w === 21) return pxABg21(g, run, A, cam); return bg0(g, run, A, cam); };
+const map0 = pxAMapArt; pxAMapArt = function (g, W, o, wd, t) { if (wd === 21) return pxAMapArt21(g, W, o, wd, t); return map0(g, W, o, wd, t); };
+}
+
+/*@@src px_level730.js@@*/
+
+PXA_LEVELS.push(
+{ n: "Im Winterdorf", th: "winterdorf", wd: 21, lang: 1, m: [
+"          #############                                                                                                                              #############                                                                                                                                                                            #############                            #",
+"          #############                                     *                                                                                        #############                                                                                                                                         *                           *      #############                            #",
+"            i  i  i                                                                                                                                    i  i  i                                                                                                  ooooH                                                                           i  i  i                                #",
+"                                                           o                                                                                                                                                                                                    rrrrr                                    oooo                         o                                                #",
+"                                                           ##                                                                                                                                                                                                                                            ####                         ##                                               #",
+"                                                         oo##                      oo                                   Q                                                  oo       Q                                                                         rr                                         ####      oo               oo##                        oo                     #",
+"                                  oo                     ####            oo        ==   ==                                                oo                                                                     x                                                              oo                       ####                       ####                                               #",
+"                                                         ####                                                                                                            M                                           o  o  o        x                       rr                                           ####    M                  ####                      M                        #",
+"  Poozs      o o o o        ooo   ^^           T oo    ######     K      ^^                  R    H       oo E       oo       K     ooo   ^^            o o o o                  oo       K     H      T oo    ####           o  o              T oo  K    oo             ooo   ^^          H     t      ####            K        ######         o o o o                          F    #",
+"##########################IIIIIIIIIIIIIIII########################################################################################IIIIIIIIIIIIIIII######################        ###################################                #####################################IIIIIIIIIIIIIIII##############J#########        #####################################        ###################",
+"########################################################################################################################################################################~~~~~~~~###################################~~~~~~~~~~~~~~~~#############################################################################~~~~~~~~#####################################~~~~~~~~###################",
+"########################################################################################################################################################################~~~~~~~~###################################~~~~~~~~~~~~~~~~#############################################################################~~~~~~~~#####################################~~~~~~~~###################"
+] },
+{ n: "Der zugefrorene See", th: "eissee", wd: 21, lang: 1, m: [
+"                                                                                                                                                                                                                                                                                                                                                                                                                           #",
+"               *                                                                                                                                                                                                                                                                                           *                                                               *                                               #",
+"                                                                                                   ooooH                                                                                                                                                                                                                                                                                                                   #",
+"             oooo                                                                                  rrrrr                                                                                                                                                                                                 oooo                                                                                                              #",
+"             ####                                                                                                                                                                                                                                                                                        ####                                     o o                     o o                                              #",
+"             ####                             Q                                                  rr                                                                      Q                                                                                          Q                                    ####                                                                                                              #",
+"             ####                   oo                                                                           x                                          oo                        ooo                                                     oo                                     ooo                 ####                 ooo                                oo                            oo                          #",
+"             ####                                       o o o o                                rr                    o  o  o        x                                                                                                                                                                    ####                                                                                                              #",
+"  Pooz       ####          T oo     ^^     oo       K                       oo E   C     H    oo             s ####           o  o           K        ooo   ^^        oo                    oo        T oo  K     H    oo C   C         ooo   ^^           T oo  oo       K                oo            ####      H                oo                    K      ^^                 s    ooo   ^^          t          F    #",
+"##########J############################################ ZZZ ZZZ ###################################################                #################IIIIIIIIIIIIIIII###########IIIIIII   IIIIIIII#####################################IIIIIIIIIIIIIIII########################IIIIIII   IIIIIIII######J################IIIIIII   IIIIIIII##########J#######################J###########IIIIIIIIIIIIIIII#####################",
+"#######################################################~~~~~~~~~###################################################~~~~~~~~~~~~~~~~###################################################~~~############################################################################################~~~######################################~~~###########################################################################################",
+"#######################################################~~~~~~~~~###################################################~~~~~~~~~~~~~~~~###################################################~~~############################################################################################~~~######################################~~~###########################################################################################"
+] },
+{ n: "Die Lebkuchen-Backstube", th: "backstube", wd: 21, lang: 1, m: [
+"########################################################################################################################################################################################################################################################################################################################################################################################",
+"########################################################################################################################################################################################################################################################################################################################################################################################",
+"               *                         *                m    m                                                                      ooooH                                                                                                         i  i  i  i              *                                                                          i  i  i  i                      #",
+"             oooo          o            o                                                                                             rrrrr                                                                                                                                                                                                                                            #",
+"             ####          ##           ##                                                                                                                                 o o                                                                                             o o                                                           B                                             #",
+"             ####        oo##         oo##                                                                                Q         rr                                                Q                                         oo         oo                                              oo                                                                                          #",
+"             ####        ####         ####                                        ooo                  oo                                            ooo                                                      oo                                                                                                      ooo                                                              #",
+"             ####        ####         ####                                                                                        rr                                                                                           IIII      M                                                IIII                                                                                         #",
+"  Poozt      ####      ######       ######        T oo    oo   oo      K                oo       ooo   ^^          H   oo        oo           K      ^^^           T oo            oo       K     H     ooo   ^^           IIII#### ooo              o o o o      K                   IIII#### ooo    H      T oo     ^^^    K        ooo               o o o o        s          F    #",
+"##########J################################################################IIIIIII   IIIIIIII##IIIIIIIIIIIIIIII#############################################################J#########################IIIIIIIIIIIIIIII##################        ############################J###################################################   #####################################################",
+"##################################################################################~~~###################################################################################################################################################~~~~~~~~################################################################################~~~#####################################################",
+"##################################################################################~~~###################################################################################################################################################~~~~~~~~################################################################################~~~#####################################################"
+] },
+{ n: "Burg: Das Lebkuchenschloss", th: "lebkuchenschloss", wd: 21, lang: 1, burg: "DER RIESEN-NUSSKNACKER", bossSp: "nussknacker", m: [
+"###################################################################################################################################################################################################################################################################################################################################################################################################################################",
+"###################################################################################################################################################################################################################################################################################################################################################################################################################################",
+"                                                    i  i  i  i                *                                                                                    ooooH      i  i  i  i                                                                                                             *             *                                                                                                              #",
+"                                                                             o                                                                                     rrrrr                                                                                                                                          o                                                                                                               #",
+"           o o                                                               ##                                                                                                                                                                                                                     o o           ##                                                       B                                                      #",
+"                                                                           oo##                                                                    Q             rr                                                Q                  Q                                                 Q                       oo##                                                                             oo                               #",
+"                                  o   o   o                                ####                 ooo          ooo                      ooo                                                          ooo                                                x                                                         ####                                                                 ooo                                          #",
+"                                      ##                                   ####                                                                                rr                                                                                         o  o  o        x                                      ####           o o o o                                                         M                                  #",
+"  Poozt                  T oo     ##  ##  ##         o o o o        s    ######     K     ooo   ^^^          ^^^      H         ooo   ^^^       oo       K    oo               o o o o                   oo     oo       K     H   oo          T oo ####           o  o              oo       K               ######       H                    T oo  K    oo C   C     ooo          ^^^                 X                   F    #",
+"############J###################  ##  ##  ##  ##########################################IIIIIIIIIIIIIIII######################IIIIIIIIIIIIIIII##############################################IIIIIII   IIIIIIII##########################################                #############################J######################## ZZZ ZZZ #######################################################        #############################",
+"################################~~##~~##~~##~~#####################################################################################################################################################~~~##################################################~~~~~~~~~~~~~~~~######################################################~~~~~~~~~#######################################################~~~~~~~~#############################",
+"################################~~##~~##~~##~~#####################################################################################################################################################~~~##################################################~~~~~~~~~~~~~~~~######################################################~~~~~~~~~#######################################################~~~~~~~~#############################"
+] },
+{ n: "Lichternacht im Dorf", th: "lichternacht", wd: 21, lang: 1, dunkel: 1, m: [
+"                                                                                                                                       #############                                                                                                                                                                                                                                               #",
+"                                                                                                   *                       *           #############                                                                    *                                                                                                                                                                          #",
+"                                                                                                                                         i  i  i  i                   ooooH                                                                                                                                                                                                                        #",
+"                  l                      l                                 l               l               l                     l    l                    l         lrrrrr               l                  l        oooo  l                         l                 l            l                  l                     l            l                   l                 l                 #",
+"                                                   B                                              o o                     o o                                                                                         ####         o o                                                               o o                                                                                           #",
+"                                   Q                                               oo                             oo                                      Q         rr                oo                              ####                    oo              Q                                                oo                                                                                  #",
+"            ooo                                                   ooo              ==   ==                                                                                                                            ####                    ==   ==                                                                       ooo        ooo             ooo                  ooo                    #",
+"                                                                                                                M                                                 rr                 IIII                             ####                                                                                   M                         #####                                                       #",
+"  PooztA    ^^^           T oo  oo         t    ooo         ooo   ^^^       K                R              H                     K       o o o o      oo        oo              IIII#### ooo     T oo  K     H       ####                              R  oo       K     t     T oo           H                     K      ^^^        #####                 oo       ooo   ^^^               F    #",
+"##########################################################IIIIIIIIIIIIIIII#########################J###########        ####J#######################################################################################J################J####################################################   ##########J#####        ############################IIIIIII   IIIIIIII##IIIIIIIIIIIIIIII################",
+"###############################################################################################################~~~~~~~~##################################################################################################################################################################~~~################~~~~~~~~###################################~~~##########################################",
+"###############################################################################################################~~~~~~~~##################################################################################################################################################################~~~################~~~~~~~~###################################~~~##########################################"
+] },
+{ n: "Der Weihnachtsmarkt", th: "weihnachtsmarkt", wd: 21, lang: 1, m: [
+"                                                                                                                                                                                                                 #############                                                                                                                                                         #############                                                                                                        #",
+"                                                                                                                     *            *                                                                              #############               *                                                                                                                                         #############                                                                                                        #",
+"                                                                                                                                                                                                                   i  i  i  i                                                                                                                                                            i  i  i  i                                                                                                         #",
+"                                                                                                                    o            o                               o                                       o                                                                                                                                                                                                                                                                                                  #",
+"                                                                                                                    ##           ##                              ##                                      ##                                 o o                                                                B                                                               B                                                                                         o o                                #",
+"                                                                                                                  oo##         oo##              Q             oo##                                    oo##                                                                                                              Q                             oo                                                                                                     oo                                            #",
+"          x                                               ooo                o   o   o                            ####         ####                            ####                ooo                 ####                                                              ooo              ooo                                                          ==   ==                                                          ooo              ooo                                                                #",
+"              o  o  o        x                                                   ##         o o o o               ####         ####                            ####                                    ####                                                                                                                                                                                                                                                  IIII                                           #",
+"  Pooz  ####           o  o                  T oo               oo           ##  ##  ##                   K     ######       ######       H   oo             ######     K                oo          ######         o o o o         T oo            K     H        ooo   ^^^                    oo          ooo       oo       K          T oo                   R    H     ooo           o o o o      K     t    ooo   ^^^                    oo        IIII#### ooo              X                   F    #",
+"############                #######################IIIIIII   IIIIIIII######  ##  ##  ##  ## ZZZ ZZZ ########################################################################IIIIIII   IIIIIIII###############################################J###################IIIIIIIIIIIIIIII##IIIIIII   IIIIIIII###########################################################################################################IIIIIIIIIIIIIIII##IIIIIII   IIIIIIII######################J##################################",
+"############~~~~~~~~~~~~~~~~##############################~~~##############~~##~~##~~##~~##~~~~~~~~~###############################################################################~~~####################################################################################################~~~############################################################################################################################################~~~#################################################################",
+"############~~~~~~~~~~~~~~~~##############################~~~##############~~##~~##~~##~~##~~~~~~~~~###############################################################################~~~####################################################################################################~~~############################################################################################################################################~~~#################################################################"
+] }
+);
+
 /*@@src lumicheckt300.js@@*/
 
 
@@ -45055,6 +45311,183 @@ Object.assign(GAMES, {
 rechenkarte: { id: 'rechenkarte', w: 'mathe', g: 'm-rechnen', t: 'Meine Rechen-Karte', d: 'Welche Plus- und Malaufgaben sitzen schon?', i: '🧮', type: 'tool', open: () => showRechenkarte() },
 emplus: { id: 'emplus', w: 'mathe', g: 'm-rechnen', t: 'Blitzrechnen bis 20', d: 'Plus und Minus bis 20 sicher und schnell', i: '⚡', gen: genEmPlus, max: 2, start: [1, 2, 2, 2], klv: [1, 1] },
 emmal: { id: 'emmal', w: 'mathe', g: 'm-rechnen', t: 'Einmaleins-Training', d: 'Übt genau die Malaufgaben, die noch wackeln', i: '✖️', gen: genEmMal, max: 1, start: [1, 1, 1, 1], klv: [2] }
+});
+
+/*@@src einmaleins730.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+const EMM_FOLGE = [2, 5, 10, 4, 3, 6, 8, 9, 7, 1];
+const EMM_KERN = [1, 2, 5, 10];
+let EMM_NEXT = null;
+function emmS() { if (!isObj(S.emm)) S.emm = {}; return S.emm; }
+function emmSterne(r) { const x = emmS()[r]; return x && x.s ? Math.max(0, Math.min(3, x.s | 0)) : 0; }
+function emmSitzt(r) {
+if (typeof emS !== 'function' || typeof emStatus !== 'function') return 0;
+const E = emS().m; let n = 0;
+for (let a = 1; a <= 10; a++) if (emStatus(E[a + ',' + r]) === 'sitzt' || emStatus(E[r + ',' + a]) === 'sitzt') n++;
+return n;
+}
+function emmVorschlag() { return EMM_FOLGE.find(r => emmSterne(r) === 0) || EMM_FOLGE.find(r => emmSterne(r) < 3) || 0; }
+const emmMixOffen = () => EMM_FOLGE.every(r => emmSterne(r) >= 1);
+const emmName = r => r + 'er-Reihe';
+const emmStr = n => '★'.repeat(n) + '☆'.repeat(3 - n);
+
+
+function emmPlan(r) {
+const st = r ? emmSterne(r) : 3;
+if (!r) return R.shuffle(['mal', 'mal', 'mal', 'luecke', 'tausch', 'geschichte', 'teilgeschichte', 'geteilt', 'ableiten', 'weiter']);
+const rest = ['luecke', 'tausch', r >= 2 ? 'geschichte' : 'mal', 'weiter', 'punkte', 'ordnen', 'mal', EMM_KERN.includes(r) ? 'mal' : 'ableiten'];
+if (st >= 2) { rest[6] = 'geteilt'; if (r >= 2 && R.chance(.5)) rest[2] = 'teilgeschichte'; }
+return ['mal', 'mal'].concat(R.shuffle(rest));
+}
+
+
+const EMM_GESCH = [
+['📦', (a, r) => `${a} Packungen mit je ${r} Stiften. Wie viele Stifte sind das?`],
+['🍪', (a, r) => `Auf ${a} Tellern liegen je ${r} Kekse. Wie viele Kekse sind das zusammen?`],
+['🪑', (a, r) => `In ${a} Reihen stehen je ${r} Stühle. Wie viele Stühle sind das?`],
+['🍬', (a, r) => `${a} Kinder bekommen je ${r} Bonbons. Wie viele Bonbons sind das zusammen?`],
+['🥚', (a, r) => `In einer Schachtel sind ${r} Eier. Wie viele Eier sind in ${a} Schachteln?`],
+['⚽', (a, r) => `Jede Mannschaft hat ${r} Kinder. Wie viele Kinder sind in ${a} Mannschaften?`]
+];
+const EMM_TEIL = [
+['🍪', (p, r) => `${p} Kekse werden gerecht auf ${r} Teller verteilt. Wie viele Kekse liegen auf jedem Teller?`],
+['👧', (p, r) => `${p} Kinder bilden Gruppen mit je ${r} Kindern. Wie viele Gruppen gibt es?`],
+['🖍️', (p, r) => `${p} Stifte kommen in Dosen, in jede Dose ${r} Stifte. Wie viele Dosen braucht man?`]
+];
+function emmFaktor(G0, art, min = 1) {
+const u = G0.emm.used || (G0.emm.used = {}), s = u[art] || (u[art] = []);
+let frei = []; for (let a = min; a <= 10; a++) if (!s.includes(a)) frei.push(a);
+if (!frei.length) { u[art] = []; frei = []; for (let a = min; a <= 10; a++) frei.push(a); }
+const a = R.pick(frei); u[art].push(a); return a;
+}
+function emmAufgabe(art, r, G0) {
+const big = t => `<div class="q-word big">${t}</div>`;
+if (art === 'tausch') {
+const a = emmFaktor(G0, 'tausch', 2); if (a === r) return emmAufgabe('mal', r, G0);
+return mkChoice({ prompt: `Welche Aufgabe hat das gleiche Ergebnis wie ${a} · ${r}?`, visual: big(`${a} · ${r}`), answer: `${r} · ${a}`,
+wrong: [`${a} + ${r}`, `${r} · ${a + 1}`, `${r + 1} · ${a}`], layout: 'grid2',
+explain: `Tauschaufgaben haben das gleiche Ergebnis: ${a} · ${r} = ${r} · ${a} = ${a * r}.`, key: `emmT${a}x${r}` });
+}
+if (art === 'luecke') {
+const a = emmFaktor(G0, 'luecke'), p = a * r;
+return mkNumber({ prompt: 'Welche Zahl fehlt?', visual: mathLine(['?', '·', String(r), '=', String(p)]), answer: a, explain: `${a} · ${r} = ${p}, also fehlt die ${a}.`, key: `emmL${a}x${r}` });
+}
+if (art === 'geschichte' && r >= 2) {
+const a = emmFaktor(G0, 'gesch', 2), [e, f] = R.pick(EMM_GESCH);
+return mkNumber({ prompt: f(a, r), visual: bigEmoji(e), answer: a * r, explain: `${a} mal ${r}: ${a} · ${r} = ${a * r}.`, key: `emmG${a}x${r}${e}` });
+}
+if (art === 'teilgeschichte' && r >= 2) {
+const a = emmFaktor(G0, 'teil', 2), p = a * r, [e, f] = R.pick(EMM_TEIL);
+return mkNumber({ prompt: f(p, r), visual: bigEmoji(e), answer: a, explain: `${p} : ${r} = ${a}, denn ${a} · ${r} = ${p}.`, key: `emmV${p}:${r}${e}` });
+}
+if (art === 'geteilt') {
+const a = emmFaktor(G0, 'teil'), p = a * r;
+return mkNumber({ prompt: 'Geteilt: Wie viel ist das?', visual: big(`${p} : ${r} = ?`), answer: a, explain: `${p} : ${r} = ${a}, denn ${a} · ${r} = ${p}. Teilen ist die Umkehraufgabe vom Malnehmen.`, key: `emmD${p}:${r}` });
+}
+if (art === 'weiter') {
+const k = R.int(1, 6), z = [k * r, (k + 1) * r, (k + 2) * r];
+return mkNumber({ prompt: `Zähle in der ${emmName(r)} weiter.`, visual: big(z.join(', ') + ', ?'), answer: (k + 3) * r, explain: `Immer ${r} mehr: ${(k + 2) * r} + ${r} = ${(k + 3) * r}.`, key: `emmW${k}x${r}` });
+}
+if (art === 'punkte') {
+const a = R.int(2, 5), ans = `${a} · ${r}`;
+const wrong = [`${a} + ${r}`, `${a} · ${r + 1}`, `${a + 1} · ${r}`, `${a - 1} · ${r}`].filter(x => x !== ans && x !== `${r} · ${a}`);
+return mkChoice({ prompt: 'Welche Malaufgabe passt zum Punktefeld? (Reihen · Punkte in jeder Reihe)', visual: dotGrid(a, r), answer: ans, wrong: R.sample(wrong, 3), layout: 'grid2',
+explain: `${a} Reihen mit je ${r} Punkten: ${a} · ${r} = ${a * r}.`, key: `emmP${a}x${r}` });
+}
+if (art === 'ordnen') {
+const k = R.int(1, 7), items = [0, 1, 2, 3].map(i => String((k + i) * r));
+return mkOrder({ prompt: `Ordne die Zahlen der ${emmName(r)}, die kleinste zuerst.`, items, inline: true, big: true, explain: `Immer ${r} mehr: ${items.join(', ')}.`, key: `emmO${k}x${r}` });
+}
+if (art === 'ableiten' && !EMM_KERN.includes(r)) {
+const a = R.pick([3, 4, 6, 7, 8, 9]), b = { 3: 2, 4: 5, 6: 5, 7: 5, 8: 10, 9: 10 }[a], d = a - b;
+const weg = d > 0 ? `${b} · ${r} + ${d} · ${r} = ${b * r} + ${d * r}` : `${b} · ${r} − ${-d} · ${r} = ${b * r} − ${-d * r}`;
+return mkNumber({ prompt: `Du weißt: ${b} · ${r} = ${b * r}. Wie viel ist ${a} · ${r}?`, visual: `<div class="q-word">${b} · ${r} = ${b * r}</div>` + big(`${a} · ${r} = ?`), answer: a * r,
+explain: `${a} · ${r} = ${weg} = ${a * r}.`, key: `emmA${a}x${r}` });
+}
+
+const a = emmFaktor(G0, 'mal'), [x, y] = R.chance(.5) ? [a, r] : [r, a];
+return mkNumber({ prompt: 'Wie viel ist das?', visual: big(`${x} · ${y} = ?`), answer: x * y, explain: typeof emErklMal === 'function' ? emErklMal(x, y) : `${x} · ${y} = ${x * y}`, key: `emm${x}x${y}` });
+}
+function emmGen(ctx) {
+const G0 = G, M = G0.emm, art = (M.plan && M.plan[G0.i]) || 'mal', r = M.r || R.pick(EMM_FOLGE.filter(x => x !== 1));
+return emmAufgabe(art, r, G0);
+}
+
+
+
+
+
+let EMM_G = null;
+function emmStart(r) {
+Sound.tap(); EMM_NEXT = { r, plan: emmPlan(r), t: Date.now() };
+startGame('emmal');
+}
+{
+const sg0 = startGame;
+startGame = function (id) {
+const res = sg0.apply(this, arguments);
+if (id === 'emmal' && EMM_NEXT && G && G.id === 'emmal' && G.mode === 'game' && G.i === 0) {
+const M = EMM_NEXT; EMM_NEXT = null;
+if (Date.now() - (M.t || 0) < 10 * 60000) { G.emm = { r: M.r, plan: M.plan }; EMM_G = G; G.n = 10; G.used = new Set(); G.awL = null; nextQuestion(); }
+}
+return res;
+};
+const g0 = GAMES.emmal.gen;
+GAMES.emmal.gen = function (ctx) { return EMM_G && G === EMM_G && G.emm ? emmGen(ctx) : g0(ctx); };
+const fr0 = finishRound;
+finishRound = function (extra) {
+let note = null;
+try {
+if (G && G.emm && G.mode === 'game') {
+const ratio = G.n ? (G.ok + (G.half || 0) * .5) / G.n : 0, st = ratio >= .9 ? 3 : ratio >= .6 ? 2 : 1, k = G.emm.r || 'mix', E = emmS();
+const alt = E[k] && E[k].s | 0; E[k] = { s: Math.max(alt || 0, st), n: ((E[k] && E[k].n) | 0) + 1, d: dayKey() };
+note = (G.emm.r ? 'Die ' + emmName(G.emm.r) : 'Die Meister-Runde') + ': ' + emmStr(st) + (st > (alt || 0) && alt ? ' Neuer Rekord!' : '');
+if (!E.urk && EMM_FOLGE.every(r => emmSterne(r) === 3)) { E.urk = dayKey(); G.emmUrk = true; }
+}
+} catch (e) { }
+const res = fr0.apply(this, arguments);
+if (note) { try { toast(note); } catch (e) { } }
+return res;
+};
+const again0 = ACT.again;
+ACT.again = function () { if (G && G.emm) return emmStart(G.emm.r); return again0.apply(this, arguments); };
+}
+
+
+function showEmMeister() {
+stopTimers(); G = null;
+const vor = emmVorschlag(), E = emmS(), mix = emmMixOffen(), alle3 = EMM_FOLGE.every(r => emmSterne(r) === 3);
+const kachel = r => { const st = emmSterne(r), si = emmSitzt(r);
+return `<button class="emm-k${r === vor ? ' vor' : ''}${st === 3 ? ' voll' : ''}" data-act="emmreihe" data-r="${r}" aria-label="${emmName(r)}, ${st} von 3 Sternen">
+      <b>${r}<small>er</small></b><span class="emm-st" aria-hidden="true">${emmStr(st)}</span><span class="emm-bar"><i style="width:${si * 10}%"></i></span><small>${si} von 10 sitzen</small>${r === vor ? '<em>Als Nächstes</em>' : ''}</button>`; };
+setView(`<header class="pagehead" style="--w:#f0a030;--w-deep:#c87a10"><div class="wrap"><button class="icon-btn" data-act="emmzurueck" aria-label="Zurück">‹</button><div><h1>🏅 Einmaleins-Meister</h1><p>Reihe für Reihe zum Einmaleins-Profi</p></div></div></header>
+    <main class="wrap emm-main">
+      ${alle3 ? `<section class="card emm-urk"><div class="emm-pokal" aria-hidden="true">🏆</div><div><b>Du bist jetzt Einmaleins-Profi!</b><span>Alle zehn Reihen haben drei Sterne. Halte sie mit der Meister-Runde fit.</span></div></section>`
+: `<p class="emm-tipp">Fang mit den Kernaufgaben an: erst die 2er-, 5er- und 10er-Reihe. Daraus kannst du die anderen ableiten.</p>`}
+      <div class="emm-grid">${EMM_FOLGE.map(kachel).join('')}</div>
+      <section class="card emm-mix${mix ? '' : ' zu'}"><div><b>🌟 Meister-Runde</b><span>${mix ? 'Alle Reihen gemischt, mit Geteilt und Rechengeschichten.' + (E.mix ? ' Bisher: ' + emmStr(emmSterne('mix')) : '') : 'Öffnet sich, wenn jede Reihe mindestens einen Stern hat.'}</span></div>
+        <button class="btn" data-act="emmmix"${mix ? '' : ' disabled'}>Los</button></section>
+      <p class="muted">Sterne gibt es für die Reihen-Runden: 9 oder 10 richtig sind drei Sterne, ab 6 richtig zwei. Der Balken zeigt aus der Rechen-Karte, wie viele Aufgaben der Reihe schon sicher und schnell sitzen. Ab zwei Sternen kommt in der Reihe auch Geteilt dazu.</p>
+    </main>`, 'mathe');
+}
+Object.assign(ACT, {
+emmreihe: t => { const r = +t.dataset.r; if (EMM_FOLGE.includes(r)) emmStart(r); },
+emmmix: () => { if (emmMixOffen()) emmStart(0); },
+emmzurueck: () => { Sound.tap(); showWorld('mathe', true); }
+});
+Object.assign(GAMES, {
+emmeister: { id: 'emmeister', w: 'mathe', g: 'm-rechnen', t: 'Einmaleins-Meister', d: 'Reihe für Reihe mit Sternen zum Einmaleins-Profi', i: '🏅', type: 'tool', open: () => showEmMeister(), klv: [2] }
 });
 
 /*@@src lerncheck300.js@@*/
@@ -128328,6 +128761,110 @@ kgExtra('sport', 0, [
 ]);
 
 kgEinbau();
+
+/*@@src mehr730d.js@@*/
+
+
+
+
+
+
+
+
+
+
+kgExtra('verlaengern', 0, [
+['w', 'Wie schreibt man das Wort richtig? Verlängere es!', '👗', 'Kleid', ['Kleit', 'Kleidt', 'Klaid'], 'das Kleid, die Kleider: Jetzt hörst du das d.'],
+['w', 'Wie schreibt man das Wort richtig? Verlängere es!', '🏰', 'Burg', ['Burk', 'Buag', 'Burck'], 'die Burg, die Burgen: Jetzt hörst du das g.'],
+['w', 'Wie schreibt man das Wort richtig? Verlängere es!', '👕', 'Hemd', ['Hemt', 'Hämd', 'Hempt'], 'das Hemd, die Hemden: Jetzt hörst du das d.'],
+['w', 'Wie schreibt man das Wort richtig? Verlängere es!', '🌍', 'Welt', ['Weld', 'Wält', 'Wellt'], 'die Welt, die Welten: Jetzt hörst du das t.'],
+['w', 'Das Wasser ist kal_. Welcher Buchstabe fehlt?', '🧊', 't', ['d', 'tt', 'dt'], 'kalt, kälter: Jetzt hörst du das t.'],
+['w', 'Das Pferd ist wil_. Welcher Buchstabe fehlt?', '🐎', 'd', ['t', 'tt', 'dt'], 'wild, die wilden Pferde: Jetzt hörst du das d.'],
+['w', 'Mit welchem Wort prüfst du, ob „Land“ mit d geschrieben wird?', '🗺️', 'die Länder', ['die Lampe', 'lang', 'die Laterne'], 'Land, die Länder: Beim Verlängern hörst du das d.'],
+['s', 'Mit d oder t am Ende? Verlängere!', ['d', 't'], [['🌙 Mon_', 0], ['🐴 Pfer_', 0], ['🌾 Fel_', 0], ['💬 Wor_', 1], ['🔊 lau_', 1], ['⛵ Boo_', 1]], 'Monde, Pferde, Felder, aber Wörter, laute, Boote.'],
+['z', 'Welches verlängerte Wort gehört dazu?', [['Rad', 'Räder'], ['Sieb', 'Siebe'], ['Flug', 'Flüge'], ['Zweig', 'Zweige'], ['Kleid', 'Kleider']], 'Mit dem verlängerten Wort hörst du den letzten Laut deutlich.'],
+['l', 'Ergänze die richtig geschriebenen Wörter.', 'Am Abend scheint der ⟪Mond⟫ über das ⟪Feld⟫.', ['Mont', 'Felt'], 'Monde, Felder: Beim Verlängern hörst du das d.'],
+['rf', 'Bei „Zweig“ hörst du am Ende ein k, man schreibt aber g.', true, 'Verlängere: die Zweige. Jetzt hörst du das g.', '🌿'],
+['rf', '„Pfert“ ist richtig geschrieben.', false, 'Verlängere: die Pferde. Pferd schreibt man mit d.', '🐴']
+]);
+
+
+kgExtra('ableiten', 0, [
+['w', 'Wie schreibt man das Wort richtig? Denk an ein verwandtes Wort!', '🥛', 'Gläser', ['Gleser', 'Glässer', 'Gleeser'], 'Gläser kommt von Glas, darum ä.'],
+['w', 'Wie schreibt man das Wort richtig? Denk an ein verwandtes Wort!', '💭', 'Träume', ['Treume', 'Troime', 'Treime'], 'Träume kommt von Traum, darum äu.'],
+['w', 'Wie schreibt man das Wort richtig? Denk an ein verwandtes Wort!', '🌳', 'Äste', ['Este', 'Ästte', 'Ehste'], 'Äste kommt von Ast, darum ä.'],
+['w', 'Wie schreibt man das Wort richtig? Denk an ein verwandtes Wort!', '🧥', 'Mäntel', ['Mentel', 'Mäntell', 'Mäntl'], 'Mäntel kommt von Mantel, darum ä.'],
+['w', 'Wie schreibt man das Wort richtig? Denk an ein verwandtes Wort!', '🧃', 'Säfte', ['Sefte', 'Säffte', 'Säfde'], 'Säfte kommt von Saft, darum ä.'],
+['w', 'Wie schreibt man das Wort richtig? Denk an ein verwandtes Wort!', '🪮', 'kämmen', ['kemmen', 'kämen', 'kemen'], 'kämmen kommt von Kamm, darum ä.'],
+['z', 'Welches verwandte Wort steckt darin?', [['Gärten', 'Garten'], ['Nächte', 'Nacht'], ['Räder', 'Rad'], ['Bäcker', 'backen'], ['Läufer', 'laufen']], 'Gibt es ein verwandtes Wort mit a oder au, schreibt man ä oder äu.'],
+['s', 'ä oder e? Suche ein verwandtes Wort!', ['ä', 'e'], [['🌾 Gr?ser', 0], ['🏟️ Pl?tze', 0], ['🎒 S?cke', 0], ['🪟 F?nster', 1], ['🐴 Pf?rd', 1], ['⛰️ B?rg', 1]], 'Gras, Platz, Sack haben ein a. Zu Fenster, Pferd und Berg gibt es kein Wort mit a.'],
+['s', 'äu oder eu? Suche ein verwandtes Wort!', ['äu', 'eu'], [['🌳 Str?cher', 0], ['🏃 L?fer', 0], ['🐭 M?se', 0], ['📅 h?te', 1], ['🤝 Fr?nd', 1], ['👥 L?te', 1]], 'Strauch, laufen, Maus: darum äu. Zu heute, Freund und Leute gibt es kein Wort mit au, darum eu.'],
+['l', 'Ergänze die richtig geschriebenen Wörter.', 'Im Herbst fallen die ⟪Blätter⟫ von den ⟪Ästen⟫.', ['Bletter', 'Esten'], 'Blätter kommt von Blatt, Äste von Ast.'],
+['rf', '„Leufer“ schreibt man mit eu, weil es von „laufen“ kommt.', false, 'Weil es von laufen kommt, schreibt man äu: Läufer.', '🏃'],
+['rf', 'Für „Zähne“ hilft das Wort „Zahn“.', true, 'Zahn hat ein a, darum schreibt man Zähne mit ä.', '🦷']
+]);
+
+
+kgExtra('doppelt', 0, [
+['w', 'Welches Wort ist richtig geschrieben?', '🛁', 'Wanne', ['Wane', 'Wahne', 'Waane'], 'Wan-ne: Das a klingt kurz, darum nn.'],
+['w', 'Welches Wort ist richtig geschrieben?', '🐔', 'Henne', ['Hene', 'Hehne', 'Hänne'], 'Hen-ne: Das e klingt kurz, darum nn.'],
+['w', 'Welches Wort ist richtig geschrieben?', '🐟', 'Flosse', ['Flose', 'Floße', 'Flohse'], 'Flos-se: Das o klingt kurz, darum ss.'],
+['w', 'Welches Wort ist richtig geschrieben?', '🥄', 'Löffel', ['Löfel', 'Löffl', 'Lövel'], 'Löf-fel: Das ö klingt kurz, darum ff.'],
+['w', 'Welches Wort ist richtig geschrieben?', '📁', 'Mappe', ['Mape', 'Mabbe', 'Mappä'], 'Map-pe: Das a klingt kurz, darum pp.'],
+['w', 'Welches Wort ist richtig geschrieben?', '⛈️', 'Gewitter', ['Gewiter', 'Gewitta', 'Gewieter'], 'Ge-wit-ter: Das i klingt kurz, darum tt.'],
+['w', 'Welches Wort ist richtig geschrieben?', '🌕', 'Mond', ['Monnd', 'Mont', 'Mohnd'], 'Nach dem o kommen schon zwei Mitlaute, n und d. Dann wird nichts verdoppelt.'],
+['s', 'Klingt der Selbstlaut kurz oder lang? Sprich langsam!', ['kurz', 'lang'], [['🪮 Kamm', 0], ['☀️ Sonne', 0], ['🍽️ Teller', 0], ['📛 Name', 1], ['👖 Hose', 1], ['🌹 Rose', 1]], 'Kurz: Kamm, Sonne, Teller, dann kommt ein doppelter Mitlaut. Lang: Name, Hose, Rose.'],
+['z', 'Welcher doppelte Mitlaut fehlt?', [['👩 Mu?er', 'tt'], ['👓 Bri?e', 'll'], ['☕ Ta?e', 'ss'], ['🚢 Schi?', 'ff'], ['🍲 Su?e', 'pp']], 'Mutter, Brille, Tasse, Schiff, Suppe: Vor dem doppelten Mitlaut klingt der Selbstlaut kurz.'],
+['l', 'Ergänze die richtig geschriebenen Wörter.', 'In der ⟪Klasse⟫ liegt ein ⟪Kissen⟫ auf dem Stuhl.', ['Klase', 'Kisen'], 'Klas-se, Kis-sen: Der Selbstlaut klingt kurz, darum ss.'],
+['rf', 'Nach einem langen Selbstlaut kommt meistens ein doppelter Mitlaut.', false, 'Nach einem kurzen Selbstlaut! Kamm, Sonne. Nach einem langen nicht: Name, Hose.', '🔤'],
+['rf', 'In „Teller“ klingt das e kurz.', true, 'Tel-ler: Das e ist kurz, darum ll.', '🍽️']
+]);
+
+kgEinbau();
+
+
+[
+['Im Dezember backt Familie Yilmaz Plätzchen. Aylin sticht Sterne und Herzen aus. Ihr kleiner Bruder darf die Plätzchen mit Zuckerguss bemalen. Zum Schluss duftet die ganze Küche.', [
+['Was sticht Aylin aus?', 'Sterne und Herzen', ['Tannen und Monde', 'Kreise und Blumen']],
+['Wer bemalt die Plätzchen?', 'ihr kleiner Bruder', ['Aylin selbst', 'die Nachbarin']],
+['In welchem Monat spielt die Geschichte?', 'im Dezember', ['im Juli', 'im März']]]],
+['Jonas hat ein neues Fahrrad. Es ist blau und hat eine laute Klingel. Bevor er losfährt, setzt er immer seinen Helm auf. Heute fährt er mit seiner Mutter zum See.', [
+['Welche Farbe hat das Fahrrad?', 'blau', ['rot', 'grün']],
+['Was macht Jonas immer, bevor er losfährt?', 'Er setzt den Helm auf.', ['Er putzt das Fahrrad.', 'Er isst ein Brot.']],
+['Wohin fährt Jonas heute?', 'zum See', ['zur Schule', 'zum Bahnhof']]]],
+['Der Igel schläft im Winter. Im Herbst frisst er sich ein dickes Fettpolster an. Dann baut er sich ein Nest aus Laub. Erst im Frühling wacht er wieder auf.', [
+['Wann schläft der Igel?', 'im Winter', ['im Sommer', 'am Mittag']],
+['Woraus baut er sein Nest?', 'aus Laub', ['aus Steinen', 'aus Sand']],
+['Warum frisst der Igel im Herbst so viel?', 'Er braucht Fett für den Winter.', ['Er will schneller laufen.', 'Er wird sonst zu groß.']]]],
+['Lina und Ole spielen Verstecken. Ole zählt bis zwanzig. Lina versteckt sich hinter dem großen Busch im Garten. Doch ihre rote Mütze schaut heraus, und Ole findet sie sofort.', [
+['Bis wie viel zählt Ole?', 'bis zwanzig', ['bis zehn', 'bis hundert']],
+['Wo versteckt sich Lina?', 'hinter dem Busch', ['unter dem Tisch', 'im Keller']],
+['Warum findet Ole Lina so schnell?', 'Ihre Mütze schaut heraus.', ['Sie lacht ganz laut.', 'Sie steht mitten im Garten.']]]],
+['In der Pause regnet es. Die Kinder bleiben im Klassenraum. Mats holt ein Brettspiel aus dem Schrank. Vier Kinder spielen mit, die anderen malen.', [
+['Warum bleiben die Kinder drinnen?', 'Es regnet.', ['Es ist zu heiß.', 'Die Pause fällt aus.']],
+['Was holt Mats aus dem Schrank?', 'ein Brettspiel', ['einen Ball', 'ein Buch']],
+['Was machen die anderen Kinder?', 'Sie malen.', ['Sie schlafen.', 'Sie rennen auf den Hof.']]]],
+['Am Wochenende geht Hanna mit ihrer Tante in den Zoo. Am längsten schauen sie den Pinguinen zu. Die Pinguine watscheln über die Felsen und springen ins Wasser. Unter Wasser sind sie ganz schnell.', [
+['Mit wem geht Hanna in den Zoo?', 'mit ihrer Tante', ['mit ihrer Lehrerin', 'ganz allein']],
+['Welche Tiere schauen sie am längsten an?', 'die Pinguine', ['die Affen', 'die Löwen']],
+['Wo sind die Pinguine ganz schnell?', 'unter Wasser', ['auf den Felsen', 'auf der Wiese']]]],
+['Ein Gewitter zieht auf. Es blitzt und donnert. Kira zählt die Sekunden zwischen Blitz und Donner. Je weniger Sekunden es sind, desto näher ist das Gewitter.', [
+['Was zählt Kira?', 'die Sekunden zwischen Blitz und Donner', ['die Tropfen auf dem Fensterbrett', 'die Wolken am dunklen Himmel']],
+['Was bedeutet es, wenn es nur wenige Sekunden sind?', 'Das Gewitter ist nah.', ['Das Gewitter ist weit weg.', 'Das Gewitter ist vorbei.']],
+['Woran merkt man, dass ein Gewitter da ist?', 'Es blitzt und donnert.', ['Die Sonne scheint.', 'Es schneit leise.']]]],
+['Emil möchte eine eigene Pflanze haben. Er sät Kressesamen auf feuchte Watte. Jeden Tag gießt er ein wenig. Nach drei Tagen sind kleine grüne Blättchen da.', [
+['Worauf sät Emil die Kresse?', 'auf feuchte Watte', ['in trockenen Sand', 'auf ein Blatt Papier']],
+['Wie oft gießt Emil?', 'jeden Tag ein wenig', ['einmal im Monat', 'gar nicht']],
+['Wann sind die Blättchen da?', 'nach drei Tagen', ['nach einem Jahr', 'sofort']]]],
+['Die Klasse 2b macht einen Ausflug in den Wald. Die Försterin zeigt den Kindern Spuren im Schnee. Eine Spur ist vom Reh, eine andere vom Fuchs. Am Ende bekommt jedes Kind einen warmen Tee.', [
+['Wer zeigt den Kindern die Spuren?', 'die Försterin', ['der Busfahrer', 'die Bäckerin']],
+['Von welchen Tieren sind die Spuren?', 'vom Reh und vom Fuchs', ['vom Bären und vom Wolf', 'vom Hasen und vom Igel']],
+['Was bekommt jedes Kind am Ende?', 'einen warmen Tee', ['ein Eis', 'einen Apfel']]]],
+['Malte lernt schwimmen. Am Anfang hat er Angst vor dem tiefen Wasser. Seine Schwimmlehrerin übt mit ihm jede Woche. Heute schwimmt er zum ersten Mal ganz allein eine Bahn.', [
+['Wovor hatte Malte am Anfang Angst?', 'vor dem tiefen Wasser', ['vor dem Bademeister', 'vor der langen Rutsche']],
+['Wie oft übt die Lehrerin mit ihm?', 'jede Woche', ['jeden Tag', 'einmal im Jahr']],
+['Was schafft Malte heute zum ersten Mal?', 'allein eine Bahn schwimmen', ['vom Turm springen', 'bis zum Boden tauchen']]]]
+].forEach(([t, qs]) => qs.forEach(q => LESEN_DE_FLAT.push([t, ...q])));
 
 /*@@src pixel611.js@@*/
 
