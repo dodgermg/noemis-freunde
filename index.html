@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-4AVaEdzgLTo5SDuNw3ux6iMbVEw+Sq8tr2+J0gsTUn0=' 'sha256-TfTwsX3emoGh9BlHjdiTRKuTbUE6W+e/EdyTh2RMs/s=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-4AVaEdzgLTo5SDuNw3ux6iMbVEw+Sq8tr2+J0gsTUn0=' 'sha256-OKjoYvD/Labo1OAa9RNLNgrO6seb6oY/mu3CH8CKxLU=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -129903,9 +129903,9 @@ return w;
 
 const M7_TUN = [['Das Fußballtraining', '⚽'], ['Der Schwimmkurs', '🏊'], ['Der Film', '🎬'], ['Die Bastelstunde', '✂️'], ['Das Puppentheater', '🎭'], ['Der Ausflug', '🚌'], ['Die Musikstunde', '🎵'], ['Das Turnier', '🏆']];
 function m7UhrSpanne() {
-const [t, e] = R.pick(M7_TUN), h = R.int(1, 10), m = R.pick([0, 15, 30, 45]), d = R.pick([15, 30, 45, 60, 60, 90]), [h2, m2] = m7Plus(h, m, d);
+const [t] = R.pick(M7_TUN), h = R.int(1, 10), m = R.pick([0, 15, 30, 45]), d = R.pick([15, 30, 45, 60, 60, 90]), [h2, m2] = m7Plus(h, m, d);
 return mkNumber({ prompt: `${t} beginnt und endet zu diesen Zeiten. Wie viele Minuten dauert es?`, unit: 'min',
-visual: `<div class="m7-uhren"><figure>${clockSVG(h, m)}<figcaption>Beginn</figcaption></figure><span class="m7-pf" aria-hidden="true">${e}</span><figure>${clockSVG(h2, m2)}<figcaption>Ende</figcaption></figure></div>`,
+visual: `<div class="m7-uhren"><figure>${clockSVG(h, m)}<figcaption>Beginn</figcaption></figure><span class="m7-pf" aria-hidden="true">➜</span><figure>${clockSVG(h2, m2)}<figcaption>Ende</figcaption></figure></div>`,
 answer: d, explain: `Von ${m7Dig(h, m)} bis ${m7Dig(h2, m2)} sind es ${d} Minuten${d >= 60 ? ` (${m7Min(d)})` : ''}.`, key: `m7us${h}:${m}+${d}` });
 }
 function m7UhrSpaeter() {
