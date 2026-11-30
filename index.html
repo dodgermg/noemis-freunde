@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-oxZ7d7wCAJPVBNEXexaMx3Sm4RFiA5jetkVbMYEWbFg=' 'sha256-PHNCbcO4F4P2PRpzqkcPAsXw+S3Mx58vU+ImLb2AgEI=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-VKESd+J4rVkMYfGAV2YvtJ5QT4FWgVRgpvwerfedR+Y=' 'sha256-fTKxue4Ho5owkbfgqty3yJS4POrknhZgtCjkxuKZFCg=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -10313,8 +10313,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.9.0';
-var MAP = {"probe":0,"files":[[10303,"fehler_kern.js"],[10592,null],[10594,"data.js"],[11371,"data_more.js"],[11743,"data_su2.js"],[11970,"data_es.js"],[12343,"data_wissen.js"],[12545,"data_v21.js"],[13230,"data_v24.js"],[13718,"data_v25.js"],[14207,"data_v26.js"],[14306,"data_v29.js"],[14618,"data_v30.js"],[14952,"data_v31.js"],[15258,"data_kunst.js"],[15455,"data_v214.js"],[15558,"data_v216.js"],[15851,"schrift.js"],[16155,"eingabe.js"],[16366,"data_k34m.js"],[16884,"data_k34d.js"],[17238,"data_k34s.js"],[17692,"data_v224.js"],[18565,"data_v225w.js"],[18934,"data_v225k.js"],[19378,"data_herz.js"],[19732,"data_fb226.js"],[19875,"data_tf226.js"],[20082,"data_v227a.js"],[21184,"data_v227b.js"],[22138,"data_h28b.js"],[22178,"data_l28a.js"],[23044,"data_l28b.js"],[24224,"data_schaetz.js"],[24706,"data_party8.js"],[24756,"data_alce.js"],[25430,"data_alce2.js"],[25679,"data_alce3.js"],[26094,"registry.js"],[26608,"app.js"],[27913,"fun.js"],[28501,"fun2.js"],[28817,"atelier.js"],[29191,"kunst225.js"],[29381,"herz.js"],[29745,"reise.js"],[30047,"iglu.js"],[30213,"offline.js"],[30323,"party.js"],[30807,"meine.js"],[31163,"loeffel.js"],[31334,"trend.js"],[31876,"fun228a.js"],[32737,"fun228b.js"],[33414,"kueche.js"],[34453,"stimme.js"],[34508,"klassen.js"],[34661,"freunde_vorab.js"],[34682,"mut.js"],[35104,"schule.js"],[35593,"fussball226.js"],[35915,"schaetzen.js"],[36346,"party8.js"],[36965,"tiere.js"],[37424,"fussball232.js"],[37639,"party8b.js"],[37941,"weg.js"],[38162,"px.js"],[38587,"px_fein.js"],[38664,"px_data.js"],[38921,"pxwelt.js"],[39005,"px_abenteuer.js"],[39838,"px_abenteuer2.js"],[40593,"px_abenteuer3.js"],[40984,"px_abenteuer4.js"],[41194,"px_baukasten.js"],[41321,"px_abenteuer_fein.js"],[41550,"px_abenteuer_fein2.js"],[41902,"px_abenteuer5.js"],[42309,"px_abenteuer6.js"],[42586,"px_abenteuer7.js"],[42942,"px_level300.js"],[43493,"px_schwach300.js"],[43567,"px_zwei300.js"],[43681,"px_abenteuer8.js"],[44038,"px_abenteuer9.js"],[44392,"px_level660.js"],[44733,"px_abenteuer10.js"],[44882,"px_level730.js"],[44971,"px_abenteuer11.js"],[45125,"px_level740.js"],[45214,"px_geist740.js"],[45310,"px_abenteuer12.js"],[45456,"px_level760.js"],[45545,"px_abenteuer13.js"],[45681,"px_level770.js"],[45770,"lumicheckt300.js"],[45963,"schreiben300.js"],[46177,"rechenkarte300.js"],[46297,"einmaleins730.js"],[46474,"lerncheck300.js"],[46697,"material300.js"],[47027,"lernweg300.js"],[47551,"px_ski.js"],[48193,"px_wurf.js"],[48722,"px_insel.js"],[49923,"px_kicker.js"],[50858,"px_eis.js"],[51844,"px_run.js"],[53059,"px_brk.js"],[54021,"px_pol.js"],[55372,"px_frog.js"],[56632,"px_angel.js"],[57947,"px_golf.js"],[58981,"px_tauch.js"],[60246,"px_hockey.js"],[61202,"px_lab.js"],[62537,"px_plopp.js"],[63743,"px_stadion.js"],[65254,"px_stadion2.js"],[65306,"px_training.js"],[65675,"cm.js"],[66165,"cmwelt.js"],[66221,"cm_baeck.js"],[67014,"cm_bahn.js"],[67778,"cm_detek.js"],[68495,"cm_markt.js"],[69208,"ff.js"],[69365,"ff_mathe.js"],[71355,"ff_deutsch.js"],[72943,"ff_sach_a.js"],[75192,"ff_sach_b.js"],[77421,"ff_sprachen.js"],[79829,"zm.js"],[80742,"tt.js"],[80955,"data_tagebuch.js"],[80998,"data_hoerspiel.js"],[81157,"leseecke.js"],[81484,"kt.js"],[81787,"comicbuch.js"],[82065,"alce.js"],[82228,"alce_aufg.js"],[82419,"formen.js"],[82870,"data_formen.js"],[83111,"data_formen2.js"],[83333,"spielzeit.js"],[83555,"data_faktmeinung.js"],[83674,"data_es248.js"],[83938,"data_en249.js"],[84177,"data_wissen249.js"],[84608,"data_kunst249.js"],[84891,"data_fussball250.js"],[85015,"data_werte252.js"],[85268,"data_lesen252.js"],[85329,"data_k34_252.js"],[85415,"art254.js"],[85533,"data_werte255.js"],[85671,"data_lesen255.js"],[85807,"forscher255.js"],[85955,"zufall250.js"],[86001,"stufe259.js"],[86011,"advent.js"],[86274,"wdh.js"],[86372,"eswarm288.js"],[86423,"abwechslung294.js"],[86498,"bilder293a.js"],[86588,"bilder293b.js"],[86718,"bilder293c.js"],[86816,"bilder293d.js"],[86938,"bilder293e.js"],[87102,"bilder293f.js"],[87183,"bilder292.js"],[87629,"denk.js"],[87666,"data_viaje265.js"],[87809,"klassenarbeit.js"],[87942,"quizduell.js"],[88065,"neu267.js"],[88330,"prog.js"],[88435,"lernstand.js"],[88502,"blatt.js"],[88604,"uebung295.js"],[88926,"schuh296.js"],[89134,"uebung297.js"],[89521,"minus298.js"],[89762,"schrift299.js"],[89890,"data_es271.js"],[90004,"plus269.js"],[90098,"schach.js"],[90330,"schachtaktik.js"],[90582,"schachreise740.js"],[90667,"fun270.js"],[90830,"data_neu274.js"],[91039,"plus272.js"],[91093,"spiele274.js"],[91216,"kasten.js"],[91320,"erklaer.js"],[91433,"apa.js"],[91514,"neu276.js"],[91655,"spiele276.js"],[91705,"neu277.js"],[91883,"spiele277.js"],[92138,"lernen278.js"],[92398,"spiele278.js"],[92741,"lernen279.js"],[93066,"lernen279b.js"],[93464,"spanisch280.js"],[93756,"spanisch283.js"],[93989,"mehr281.js"],[94135,"grafik280.js"],[94514,"tiefsee280.js"],[94792,"abenteuer280.js"],[95004,"abenteuer281.js"],[95116,"design281.js"],[95248,"party281.js"],[95379,"grafik281.js"],[95596,"traumtor292.js"],[95803,"kart293.js"],[96080,"lumi_live.js"],[96196,"sicher.js"],[96380,"stil.js"],[96434,"zurueck287.js"],[96477,"nfbilder300.js"],[96640,"formen300.js"],[97247,"musik300.js"],[97459,"lernweg300b.js"],[97582,"lernweg300c.js"],[97742,"espanol300.js"],[97848,"fabel310_bild.js"],[98099,"fabel310.js"],[98490,"eisbude310.js"],[98716,"turbo310.js"],[98921,"sumo310.js"],[99056,"beifahrer310.js"],[99131,"dreier310.js"],[99247,"ring310.js"],[99356,"loch330.js"],[99706,"reise340.js"],[99776,"fisch340.js"],[100332,"rutsche340.js"],[100743,"knobel340.js"],[100981,"frucht350.js"],[101286,"vulkan350.js"],[101529,"delfin350.js"],[101724,"musik350.js"],[101894,"arcade360.js"],[102010,"strasse360.js"],[102306,"blasen360.js"],[102514,"meer360.js"],[102683,"spirale360.js"],[102847,"sterne360.js"],[103054,"alt360a.js"],[103324,"alt360b.js"],[103517,"alt360c.js"],[103771,"alt360d.js"],[103934,"alt370a.js"],[104131,"alt370b.js"],[104335,"alt370c.js"],[104473,"gl390.js"],[104716,"lauf390.js"],[105225,"ab3_level.js"],[105570,"abenteuer400.js"],[106064,"figuren410.js"],[106159,"kart410.js"],[106512,"show410.js"],[106827,"ball410.js"],[107140,"fussball420.js"],[107565,"farbe420.js"],[107846,"flug430.js"],[108036,"sport430.js"],[108407,"insel440.js"],[108687,"buddel440.js"],[109046,"party450.js"],[109454,"tiere450.js"],[109866,"malbuch460a.js"],[110189,"malbuch460b.js"],[110448,"malbuch460c.js"],[110553,"malkunst590.js"],[111095,"airhockey470.js"],[111372,"zwei480.js"],[111406,"minigolf480.js"],[111683,"schneeball480.js"],[111981,"billard480.js"],[112206,"kissen490.js"],[112552,"gleiter490.js"],[112926,"koch490.js"],[113360,"pxzwei501.js"],[113383,"belohnung311.js"],[113544,"belohnung480.js"],[113627,"einst502.js"],[113668,"pixmal510_bilder.js"],[113980,"pixmal530_bilder.js"],[114102,"pixmal510.js"],[114704,"druck311.js"],[114886,"zwei580.js"],[115073,"gym550.js"],[115396,"gym550_mathe5.js"],[115664,"gym550_deutsch5.js"],[115866,"gym550_englisch5.js"],[115977,"gym550_nawi5.js"],[116240,"gym550_gesell5.js"],[116474,"gym550_mehr5.js"],[116628,"gym600_mathe6.js"],[116874,"gym600_deutsch6.js"],[117036,"gym600_englisch6.js"],[117189,"gym600_nawi6.js"],[117477,"gym600_gesell6.js"],[117682,"gym630_mathe7.js"],[117958,"gym630_mathe8.js"],[118174,"gym630_deutsch.js"],[118446,"gym630_englisch.js"],[118666,"gym630_nawi7.js"],[118914,"gym630_nawi8.js"],[119154,"gym630_gesell.js"],[119530,"gym630_mehr.js"],[119898,"gym700_5.js"],[120433,"gym700_6a.js"],[120824,"gym700_6b.js"],[121184,"gym720_7a.js"],[121489,"gym720_7b.js"],[121878,"gym720_8a.js"],[122161,"gym720_8b.js"],[122676,"gym730_56.js"],[122893,"gym740_mehr.js"],[123062,"gym740_9.js"],[123448,"gym750_d5.js"],[123577,"gym750_e5.js"],[123783,"gym750_e67.js"],[123878,"gym750_nawi.js"],[124023,"gym750_gesell.js"],[124176,"gym750_mathe.js"],[124447,"gym790_9m.js"],[124759,"gym790_9de.js"],[125198,"gym790_9n.js"],[125611,"gym790_9g.js"],[125998,"gym790_tief.js"],[126292,"k2_610.js"],[126369,"k2_sach610a.js"],[126618,"k2_sach610b.js"],[127113,"k2_deutsch610.js"],[127447,"k2_englisch610.js"],[127612,"k34_650.js"],[127889,"k34_sach650b.js"],[128198,"k34_sach650c.js"],[128627,"k34_deutsch650.js"],[129006,"k34_mehr650.js"],[129678,"lern670.js"],[129754,"werte680.js"],[130176,"kunst680.js"],[130582,"englisch680.js"],[130802,"englisch750.js"],[131000,"kunst690.js"],[131094,"hoeren690.js"],[131236,"werte700.js"],[131506,"kunst700.js"],[131838,"es710.js"],[132293,"mehr710.js"],[132650,"es720.js"],[133162,"mehr730.js"],[133429,"mehr730d.js"],[133533,"mathe740.js"],[133814,"es740.js"],[133898,"es750.js"],[134046,"deutsch740.js"],[134217,"deutsch750.js"],[134433,"spiele760.js"],[134663,"lernen770.js"],[134890,"ratebremse770.js"],[134946,"pixel611.js"],[134982,"px620.js"],[135169,"px_arena.js"],[135562,"px_billard.js"],[135823,"px_koch.js"],[136222,"px_kart.js"],[136582,"px640.js"],[136605,"px_kissen.js"],[136986,"px_autoball.js"],[137281,"px_buddel.js"],[137513,"px_inselab.js"],[137745,"px720.js"],[137864,"px_tennis.js"],[138257,"px_natur.js"],[138814,"px_zweiweg.js"],[139192,"px_takt.js"],[139536,"px_buch.js"],[139910,"px_dorf.js"],[140320,"px_turm770.js"],[140610,"px_schlange770.js"],[140805,"px_bloecke770.js"],[141023,"freunde.js"],[141160,"start.js"],[141170,null],[141180,null]]};
+var VER = '7.10.0';
+var MAP = {"probe":0,"files":[[10303,"fehler_kern.js"],[10592,null],[10594,"data.js"],[11371,"data_more.js"],[11743,"data_su2.js"],[11970,"data_es.js"],[12343,"data_wissen.js"],[12545,"data_v21.js"],[13230,"data_v24.js"],[13718,"data_v25.js"],[14207,"data_v26.js"],[14306,"data_v29.js"],[14618,"data_v30.js"],[14952,"data_v31.js"],[15258,"data_kunst.js"],[15455,"data_v214.js"],[15558,"data_v216.js"],[15851,"schrift.js"],[16155,"eingabe.js"],[16366,"data_k34m.js"],[16884,"data_k34d.js"],[17238,"data_k34s.js"],[17692,"data_v224.js"],[18565,"data_v225w.js"],[18934,"data_v225k.js"],[19378,"data_herz.js"],[19732,"data_fb226.js"],[19875,"data_tf226.js"],[20082,"data_v227a.js"],[21184,"data_v227b.js"],[22138,"data_h28b.js"],[22178,"data_l28a.js"],[23044,"data_l28b.js"],[24224,"data_schaetz.js"],[24706,"data_party8.js"],[24756,"data_alce.js"],[25430,"data_alce2.js"],[25679,"data_alce3.js"],[26094,"registry.js"],[26608,"app.js"],[27914,"fun.js"],[28502,"fun2.js"],[28818,"atelier.js"],[29192,"kunst225.js"],[29382,"herz.js"],[29746,"reise.js"],[30048,"iglu.js"],[30214,"offline.js"],[30324,"party.js"],[30808,"meine.js"],[31164,"loeffel.js"],[31335,"trend.js"],[31877,"fun228a.js"],[32738,"fun228b.js"],[33415,"kueche.js"],[34454,"stimme.js"],[34509,"klassen.js"],[34662,"freunde_vorab.js"],[34683,"mut.js"],[35105,"schule.js"],[35594,"fussball226.js"],[35916,"schaetzen.js"],[36347,"party8.js"],[36966,"tiere.js"],[37425,"fussball232.js"],[37640,"party8b.js"],[37942,"weg.js"],[38163,"px.js"],[38588,"px_fein.js"],[38665,"px_data.js"],[38922,"pxwelt.js"],[39006,"px_abenteuer.js"],[39839,"px_abenteuer2.js"],[40594,"px_abenteuer3.js"],[40985,"px_abenteuer4.js"],[41195,"px_baukasten.js"],[41322,"px_abenteuer_fein.js"],[41551,"px_abenteuer_fein2.js"],[41903,"px_abenteuer5.js"],[42310,"px_abenteuer6.js"],[42587,"px_abenteuer7.js"],[42943,"px_level300.js"],[43494,"px_schwach300.js"],[43568,"px_zwei300.js"],[43682,"px_abenteuer8.js"],[44039,"px_abenteuer9.js"],[44393,"px_level660.js"],[44734,"px_abenteuer10.js"],[44883,"px_level730.js"],[44972,"px_abenteuer11.js"],[45126,"px_level740.js"],[45215,"px_geist740.js"],[45311,"px_abenteuer12.js"],[45457,"px_level760.js"],[45546,"px_abenteuer13.js"],[45682,"px_level770.js"],[45771,"lumicheckt300.js"],[45964,"schreiben300.js"],[46178,"rechenkarte300.js"],[46298,"einmaleins730.js"],[46475,"lerncheck300.js"],[46698,"material300.js"],[47028,"lernweg300.js"],[47552,"px_ski.js"],[48194,"px_wurf.js"],[48723,"px_insel.js"],[49924,"px_kicker.js"],[50859,"px_eis.js"],[51845,"px_run.js"],[53060,"px_brk.js"],[54022,"px_pol.js"],[55373,"px_frog.js"],[56633,"px_angel.js"],[57948,"px_golf.js"],[58982,"px_tauch.js"],[60247,"px_hockey.js"],[61203,"px_lab.js"],[62538,"px_plopp.js"],[63744,"px_stadion.js"],[65255,"px_stadion2.js"],[65307,"px_training.js"],[65676,"cm.js"],[66166,"cmwelt.js"],[66222,"cm_baeck.js"],[67015,"cm_bahn.js"],[67779,"cm_detek.js"],[68496,"cm_markt.js"],[69209,"ff.js"],[69366,"ff_mathe.js"],[71356,"ff_deutsch.js"],[72944,"ff_sach_a.js"],[75193,"ff_sach_b.js"],[77422,"ff_sprachen.js"],[79830,"zm.js"],[80743,"tt.js"],[80956,"data_tagebuch.js"],[80999,"data_hoerspiel.js"],[81158,"leseecke.js"],[81485,"kt.js"],[81788,"comicbuch.js"],[82066,"alce.js"],[82229,"alce_aufg.js"],[82420,"formen.js"],[82871,"data_formen.js"],[83112,"data_formen2.js"],[83334,"spielzeit.js"],[83556,"data_faktmeinung.js"],[83675,"data_es248.js"],[83939,"data_en249.js"],[84178,"data_wissen249.js"],[84609,"data_kunst249.js"],[84892,"data_fussball250.js"],[85016,"data_werte252.js"],[85269,"data_lesen252.js"],[85330,"data_k34_252.js"],[85416,"art254.js"],[85534,"data_werte255.js"],[85672,"data_lesen255.js"],[85808,"forscher255.js"],[85956,"zufall250.js"],[86002,"stufe259.js"],[86012,"advent.js"],[86275,"wdh.js"],[86373,"eswarm288.js"],[86424,"abwechslung294.js"],[86499,"bilder293a.js"],[86589,"bilder293b.js"],[86719,"bilder293c.js"],[86817,"bilder293d.js"],[86939,"bilder293e.js"],[87103,"bilder293f.js"],[87184,"bilder292.js"],[87630,"denk.js"],[87667,"data_viaje265.js"],[87810,"klassenarbeit.js"],[87943,"quizduell.js"],[88066,"neu267.js"],[88331,"prog.js"],[88436,"lernstand.js"],[88503,"blatt.js"],[88605,"uebung295.js"],[88927,"schuh296.js"],[89135,"uebung297.js"],[89522,"minus298.js"],[89763,"schrift299.js"],[89891,"data_es271.js"],[90005,"plus269.js"],[90099,"schach.js"],[90331,"schachtaktik.js"],[90583,"schachreise740.js"],[90668,"fun270.js"],[90831,"data_neu274.js"],[91040,"plus272.js"],[91094,"spiele274.js"],[91217,"kasten.js"],[91321,"erklaer.js"],[91434,"apa.js"],[91515,"neu276.js"],[91656,"spiele276.js"],[91706,"neu277.js"],[91884,"spiele277.js"],[92139,"lernen278.js"],[92399,"spiele278.js"],[92742,"lernen279.js"],[93067,"lernen279b.js"],[93465,"spanisch280.js"],[93757,"spanisch283.js"],[93990,"mehr281.js"],[94136,"grafik280.js"],[94515,"tiefsee280.js"],[94793,"abenteuer280.js"],[95005,"abenteuer281.js"],[95117,"design281.js"],[95249,"party281.js"],[95380,"grafik281.js"],[95597,"traumtor292.js"],[95804,"kart293.js"],[96081,"lumi_live.js"],[96197,"sicher.js"],[96381,"stil.js"],[96435,"zurueck287.js"],[96478,"nfbilder300.js"],[96641,"formen300.js"],[97248,"musik300.js"],[97460,"lernweg300b.js"],[97583,"lernweg300c.js"],[97743,"espanol300.js"],[97849,"fabel310_bild.js"],[98100,"fabel310.js"],[98491,"eisbude310.js"],[98717,"turbo310.js"],[98922,"sumo310.js"],[99057,"beifahrer310.js"],[99132,"dreier310.js"],[99248,"ring310.js"],[99357,"loch330.js"],[99707,"reise340.js"],[99777,"fisch340.js"],[100333,"rutsche340.js"],[100744,"knobel340.js"],[100982,"frucht350.js"],[101287,"vulkan350.js"],[101530,"delfin350.js"],[101725,"musik350.js"],[101895,"arcade360.js"],[102011,"strasse360.js"],[102307,"blasen360.js"],[102515,"meer360.js"],[102684,"spirale360.js"],[102848,"sterne360.js"],[103055,"alt360a.js"],[103325,"alt360b.js"],[103518,"alt360c.js"],[103772,"alt360d.js"],[103935,"alt370a.js"],[104132,"alt370b.js"],[104336,"alt370c.js"],[104474,"gl390.js"],[104717,"lauf390.js"],[105226,"ab3_level.js"],[105571,"abenteuer400.js"],[106065,"figuren410.js"],[106160,"kart410.js"],[106513,"show410.js"],[106828,"ball410.js"],[107141,"fussball420.js"],[107566,"farbe420.js"],[107847,"flug430.js"],[108037,"sport430.js"],[108408,"insel440.js"],[108688,"buddel440.js"],[109047,"party450.js"],[109455,"tiere450.js"],[109867,"malbuch460a.js"],[110190,"malbuch460b.js"],[110449,"malbuch460c.js"],[110554,"malkunst590.js"],[111096,"airhockey470.js"],[111373,"zwei480.js"],[111407,"minigolf480.js"],[111684,"schneeball480.js"],[111982,"billard480.js"],[112207,"kissen490.js"],[112553,"gleiter490.js"],[112927,"koch490.js"],[113361,"pxzwei501.js"],[113384,"belohnung311.js"],[113545,"belohnung480.js"],[113628,"einst502.js"],[113669,"pixmal510_bilder.js"],[113981,"pixmal530_bilder.js"],[114103,"pixmal510.js"],[114705,"druck311.js"],[114887,"zwei580.js"],[115074,"gym550.js"],[115397,"gym550_mathe5.js"],[115665,"gym550_deutsch5.js"],[115867,"gym550_englisch5.js"],[115978,"gym550_nawi5.js"],[116241,"gym550_gesell5.js"],[116475,"gym550_mehr5.js"],[116629,"gym600_mathe6.js"],[116875,"gym600_deutsch6.js"],[117037,"gym600_englisch6.js"],[117190,"gym600_nawi6.js"],[117478,"gym600_gesell6.js"],[117683,"gym630_mathe7.js"],[117959,"gym630_mathe8.js"],[118175,"gym630_deutsch.js"],[118447,"gym630_englisch.js"],[118667,"gym630_nawi7.js"],[118915,"gym630_nawi8.js"],[119155,"gym630_gesell.js"],[119531,"gym630_mehr.js"],[119899,"gym700_5.js"],[120434,"gym700_6a.js"],[120825,"gym700_6b.js"],[121185,"gym720_7a.js"],[121490,"gym720_7b.js"],[121879,"gym720_8a.js"],[122162,"gym720_8b.js"],[122677,"gym730_56.js"],[122894,"gym740_mehr.js"],[123063,"gym740_9.js"],[123449,"gym750_d5.js"],[123578,"gym750_e5.js"],[123784,"gym750_e67.js"],[123879,"gym750_nawi.js"],[124024,"gym750_gesell.js"],[124177,"gym750_mathe.js"],[124448,"gym790_9m.js"],[124760,"gym790_9de.js"],[125199,"gym790_9n.js"],[125612,"gym790_9g.js"],[125999,"gym790_tief.js"],[126293,"gym7100_9.js"],[126471,"k2_610.js"],[126548,"k2_sach610a.js"],[126797,"k2_sach610b.js"],[127292,"k2_deutsch610.js"],[127626,"k2_englisch610.js"],[127791,"k34_650.js"],[128068,"k34_sach650b.js"],[128377,"k34_sach650c.js"],[128806,"k34_deutsch650.js"],[129185,"k34_mehr650.js"],[129857,"lern670.js"],[129933,"werte680.js"],[130355,"kunst680.js"],[130761,"englisch680.js"],[130981,"englisch750.js"],[131179,"kunst690.js"],[131273,"hoeren690.js"],[131415,"werte700.js"],[131685,"kunst700.js"],[132017,"es710.js"],[132472,"mehr710.js"],[132829,"es720.js"],[133341,"mehr730.js"],[133608,"mehr730d.js"],[133712,"mathe740.js"],[133993,"es740.js"],[134077,"es750.js"],[134225,"deutsch740.js"],[134396,"deutsch750.js"],[134612,"spiele760.js"],[134842,"lernen770.js"],[135069,"m4_7100.js"],[135316,"k4_7100.js"],[135679,"ratebremse770.js"],[135735,"pixel611.js"],[135771,"px620.js"],[135958,"px_arena.js"],[136351,"px_billard.js"],[136612,"px_koch.js"],[137011,"px_kart.js"],[137371,"px640.js"],[137394,"px_kissen.js"],[137775,"px_autoball.js"],[138070,"px_buddel.js"],[138302,"px_inselab.js"],[138534,"px720.js"],[138653,"px_tennis.js"],[139046,"px_natur.js"],[139603,"px_zweiweg.js"],[139981,"px_takt.js"],[140325,"px_buch.js"],[140699,"px_dorf.js"],[141109,"px_turm770.js"],[141399,"px_schlange770.js"],[141594,"px_bloecke770.js"],[141812,"freunde.js"],[141949,"start.js"],[141959,null],[141969,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -26609,9 +26609,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.9.0';
+const APP_VERSION = '7.10.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.10.0", d: "30.11.2026", t: ["Mathe Klasse 4: sieben neue Spiele mit immer neuen Aufgaben, zum Beispiel Zeit-Profi, Geschickt rechnen, Würfel und Rauminhalt, Kombinieren Profi und Rest im Alltag", "Deutsch und Sachunterricht Klasse 4: sechs neue Spiele und eine neue Profi-Stufe für Klasse 4 in 22 Spielen, zum Beispiel Die vier Fälle, Unser Niedersachsen, Erde und Weltall und Mein Körper innen", "Gymnasium Klasse 9: Aufgaben-Erzeuger in Deutsch, Englisch, Biologie, Chemie, Erdkunde, Geschichte und Politik, zum Beispiel Epochen, if-Sätze, pH-Wert, Klimadiagramme, Zeitleisten und EU-Länder"] },
 { v: "7.9.0", d: "30.11.2026", t: ["Gymnasium Klasse 9 aufgefüllt: 57 Themen statt 21 in allen neun Fächern, zusammen 1 177 feste Aufgaben statt 210, zum Beispiel Parabeln, Sinus und Kosinus, Novelle, Participle clauses, Mendel, Newton, Stoffmenge, Weimarer Republik und Vereinte Nationen", "Klasse 5 bis 8 vertieft: 51 Themen haben neue Aufgaben-Erzeuger, die in jeder Runde frische Aufgaben bauen, zum Beispiel Zeitformen, Stilmittel, unregelmäßige Verben, Periodensystem, Reaktionsgleichungen, Ortszeit und Zeitleisten. Statt 80 haben jetzt 128 Themen solche Erzeuger", "Alle neuen Auswahlaufgaben nach den Rate-Regeln geprüft, alle erzeugten Rechenaufgaben unabhängig nachgerechnet"] },
 { v: "7.8.0", d: "30.11.2026", t: ["Kleine Pflege, keine neuen Inhalte in dieser Version"] },
 { v: "7.7.0", d: "29.11.2026", t: ["Aufgaben noch weniger erratbar: In rund 240 Auswahlaufgaben stand ein Wort aus der Frage nur in der richtigen Antwort. Jetzt kommt es auch in falschen Antworten vor. Bei ähnlichen Vokabeln wie Banane und banana gibt es Schreibfallen", "Fakten geprüft: rund 13 700 Wissensfragen verglichen, rund 700 Fragen mit Zahlen und Rekorden einzeln nachgeprüft, 15 800 Rechenaufgaben nachgerechnet. Dazu die Rate-Bremse: Wer schneller falsch tippt, als man lesen kann, bekommt einen Hinweis, und die Aufgabe kommt noch einmal", "Neue Lernspiele zum Selbstbauen: Wort-Raten mit Farb-Hinweisen, Zahlen-Detektiv mit Zahlenrätseln zum Eintippen und neue Tipp-Aufgaben für Gymnasium Klasse 5", "Neue Pixel-Spiele: Iglu-Verteidigung, Seeschlangen-Arena und Eisblock-Regen, dazu Welt 24 Savanne im Pixel-Abenteuer"] },
@@ -126289,6 +126290,184 @@ const vorher = (t.gen || []).length; t.gen = (t.gen || []).concat(fns);
 if (!vorher && t.anteil == null) t.anteil = 0.7;
 });
 
+/*@@src gym7100_9.js@@*/
+
+
+
+
+
+
+
+const g10Opt = (ok, kand, n = 3) => [...new Set(kand.map(String))].filter(x => x !== String(ok)).slice(0, n);
+const g10Label = (bank, labels, frage, erkl) => () => { const [x, ok] = R.pick(bank); return ['w', frage(x), ok, g10Opt(ok, R.shuffle(labels), 4), erkl(x, ok)]; };
+const g10Sort = (frage, gruppen, je, erkl) => () => ['k', frage, gruppen.map(([g, L]) => [g, R.sample(L, je)]), erkl];
+
+
+const G10_REDE = [
+['„Ich komme gleich“, sagte Lisa.', 'direkte Rede'], ['„Wo warst du so lange?“, fragte die Mutter.', 'direkte Rede'], ['Er rief: „Pass auf, die Treppe!“', 'direkte Rede'],
+['Lisa sagte, sie komme gleich.', 'indirekte Rede'], ['Die Mutter fragte, wo er so lange gewesen sei.', 'indirekte Rede'], ['Der Trainer erklärte, das Spiel finde morgen statt.', 'indirekte Rede'],
+['Würde sie es noch rechtzeitig schaffen? Lisa sah auf die Uhr.', 'erlebte Rede'], ['Warum hatte er nur nichts gesagt? Tom starrte aus dem Fenster.', 'erlebte Rede'], ['Morgen würde alles anders sein. Sie lächelte.', 'erlebte Rede'],
+['Ich muss mich beeilen, schon wieder zu spät, warum klingelt dieser Wecker nie?', 'innerer Monolog'], ['Nur noch zwei Runden, ich schaffe das, nicht nachlassen, gleich ist es vorbei.', 'innerer Monolog'], ['Was soll ich bloß sagen, sie schaut schon her, ich werde rot, ich weiß es.', 'innerer Monolog']];
+const G10_FILM = [
+['Man sieht eine weite Landschaft, die Menschen darin sind winzig.', 'Weit'], ['Man sieht den ganzen Schulhof mit allen Kindern.', 'Totale'], ['Eine Figur ist von Kopf bis Fuß zu sehen.', 'Halbtotale'],
+['Man sieht Kopf und Oberkörper einer Figur.', 'Nah'], ['Das Gesicht füllt fast das ganze Bild.', 'Groß'], ['Nur ein Auge ist zu sehen und füllt das ganze Bild.', 'Detail'], ['Nur eine Hand am Türgriff ist zu sehen.', 'Detail']];
+const G10_PERSP = [['Die Kamera schaut von oben auf ein Kind herab.', 'Vogelperspektive'], ['Die Kamera filmt einen Riesen von unten.', 'Froschperspektive'], ['Die Kamera ist auf Augenhöhe der Figuren.', 'Normalsicht'],
+['Ein Hochhaus wird vom Boden aus nach oben gefilmt.', 'Froschperspektive'], ['Man blickt von einem Turm hinab auf den Marktplatz.', 'Vogelperspektive'], ['Zwei Freunde unterhalten sich, die Kamera ist auf ihrer Höhe.', 'Normalsicht']];
+const G10_WERK = [
+['„Nathan der Weise“ von Lessing', 'Aufklärung'], ['„Emilia Galotti“ von Lessing', 'Aufklärung'], ['die „Fabeln und Erzählungen“ von Gellert', 'Aufklärung'],
+['„Die Leiden des jungen Werthers“ von Goethe', 'Sturm und Drang'], ['„Die Räuber“ von Schiller', 'Sturm und Drang'], ['das Gedicht „Prometheus“ von Goethe', 'Sturm und Drang'], ['„Kabale und Liebe“ von Schiller', 'Sturm und Drang'],
+['„Iphigenie auf Tauris“ von Goethe', 'Klassik'], ['„Wilhelm Tell“ von Schiller', 'Klassik'], ['die Ballade „Die Bürgschaft“ von Schiller', 'Klassik'],
+['„Aus dem Leben eines Taugenichts“ von Eichendorff', 'Romantik'], ['„Der Sandmann“ von E. T. A. Hoffmann', 'Romantik'], ['„Heinrich von Ofterdingen“ von Novalis', 'Romantik'], ['die „Kinder- und Hausmärchen“ der Brüder Grimm', 'Romantik']];
+const G10_EPOCHE_WAS = { 'Aufklärung': 'Vernunft und Toleranz stehen im Mittelpunkt.', 'Sturm und Drang': 'Gefühl, Freiheit und das Genie zählen.', 'Klassik': 'Harmonie, Maß und das Ideal des guten Menschen.', 'Romantik': 'Sehnsucht, Natur, Träume und das Geheimnisvolle.' };
+const G10_DE = {
+'d9-erzaehlen': [g10Label(G10_REDE, ['direkte Rede', 'indirekte Rede', 'erlebte Rede', 'innerer Monolog'], x => `Welche Form der Figurenrede liegt vor? ${x}`,
+(x, ok) => ({ 'direkte Rede': 'Die Figur spricht selbst, mit Anführungszeichen.', 'indirekte Rede': 'Die Rede wird wiedergegeben, oft im Konjunktiv I.', 'erlebte Rede': 'Gedanken in der Er- oder Sie-Form und im Präteritum, ohne Begleitsatz.', 'innerer Monolog': 'Gedanken in der Ich-Form und im Präsens, ohne Anführungszeichen.' })[ok])],
+'d9-film': [g10Label(G10_FILM, ['Weit', 'Totale', 'Halbtotale', 'Nah', 'Groß', 'Detail'], x => `Welche Einstellungsgröße ist das? ${x}`, (x, ok) => `${ok}: ${x}`),
+g10Label(G10_PERSP, ['Vogelperspektive', 'Froschperspektive', 'Normalsicht'], x => `Welche Kameraperspektive ist das? ${x}`, (x, ok) => ok === 'Froschperspektive' ? 'Von unten gefilmt wirkt etwas groß und mächtig.' : ok === 'Vogelperspektive' ? 'Von oben gefilmt wirkt etwas klein oder verloren.' : 'Auf Augenhöhe wirkt das Bild neutral.')],
+'d9-epochen': [g10Label(G10_WERK, ['Aufklärung', 'Sturm und Drang', 'Klassik', 'Romantik'], x => `Zu welcher Epoche gehört ${x}?`, (x, ok) => `${ok}: ${G10_EPOCHE_WAS[ok]}`),
+() => { const E = ['Aufklärung', 'Sturm und Drang', 'Klassik', 'Romantik'], P = R.sample(E.map((e, i) => [e, i]), 3).sort((a, b) => a[1] - b[1]); return ['o', 'Ordne die Epochen zeitlich, die früheste zuerst.', P.map(p => p[0]), 'Aufklärung (etwa 1720 bis 1800), Sturm und Drang (etwa 1765 bis 1785), Klassik (etwa 1786 bis 1805), Romantik (etwa 1795 bis 1840).']; }],
+'d9-rede': GT_STIL_GEN,
+'d9-analyse': GT_STIL_GEN.concat(GT_K1_GEN)
+};
+
+
+
+const G10_IF3 = [['we', 'leave', 'left', 'left', 'earlier', 'we would', 'catch', 'caught', 'the train'], ['I', 'know', 'knew', 'known', 'about the party', 'I would', 'come', 'come', 'too'],
+['you', 'ask', 'asked', 'asked', 'me', 'I would', 'help', 'helped', 'you'], ['they', 'take', 'took', 'taken', 'a map', 'they would not', 'get', 'got', 'lost'],
+['she', 'study', 'studied', 'studied', 'harder', 'she would', 'pass', 'passed', 'the test'], ['we', 'bring', 'brought', 'brought', 'umbrellas', 'we would not', 'get', 'got', 'wet'],
+['Tom', 'set', 'set', 'set', 'his alarm', 'he would not', 'miss', 'missed', 'the bus'], ['I', 'have', 'had', 'had', 'more time', 'I would', 'finish', 'finished', 'the project'],
+['you', 'tell', 'told', 'told', 'me the truth', 'I would not', 'be', 'been', 'so angry'], ['he', 'see', 'saw', 'seen', 'the sign', 'he would', 'stop', 'stopped', 'in time']];
+const g10If = () => {
+const [s, v, past, pp, rest, hs, v2, pp2, rest2] = R.pick(G10_IF3), er = /^(she|he|Tom)$/.test(s), neg = / not$/.test(hs), anf = hs.split(' ')[0];
+if (R.chance(.5)) { const ok = `had ${pp}`; return ['w', `If ${s} ___ (${v}) ${rest}, ${hs} have ${pp2} ${rest2}.`, ok, g10Opt(ok, [`would have ${pp}`, `${er ? 'has' : 'have'} ${pp}`, past, `would ${v}`]), 'Third conditional: im if-Satz steht das past perfect (had + past participle).']; }
+const ok = `${hs.split(' ').slice(1).join(' ')} have ${pp2}`;
+return ['w', `If ${s} had ${pp} ${rest}, ${anf} ___ (${neg ? 'not ' : ''}${v2}) ${rest2}.`, ok, g10Opt(ok, [`${neg ? 'would not' : 'would'} ${v2}`, `${neg ? 'had not' : 'had'} ${pp2}`, `${neg ? 'will not' : 'will'} have ${pp2}`]), 'Third conditional: im Hauptsatz steht would (not) have + past participle.'];
+};
+const G10_MODAL = [['should', 'Es wäre richtig gewesen.'], ['could', 'Es wäre möglich gewesen.'], ['must', 'Ich bin mir fast sicher, dass es so war.'], ['might', 'Vielleicht war es so.'], ['can’t', 'Ich bin mir sicher, dass es nicht so war.']];
+const g10Modal = () => {
+const [v, p, pp, , erg] = R.pick(G9_VERB), [m, bed] = R.pick(G10_MODAL), S = R.pick(['Tom', 'She', 'They', 'You', 'We']), ok = `have ${pp}`;
+return ['w', `${S} ${m} ___ (${v}) ${erg}.`, ok, g10Opt(ok, [`had ${pp}`, `have ${v}`, pp === p ? `${pp}` : `have ${p}`, `${pp}`]), `Modal perfect: ${m} + have + past participle. ${m} have ${pp}: ${bed}`];
+};
+const G10_PART = [['The girl ___ (sit) next to me is my cousin.', 'sitting', 'sat'], ['The man ___ (wait) at the door wants to see you.', 'waiting', 'waited'], ['Children ___ (live) near the school can walk there.', 'living', 'lived'],
+['The dog ___ (bark) outside belongs to our neighbours.', 'barking', 'barked'], ['People ___ (work) at night often sleep during the day.', 'working', 'worked'], ['The boy ___ (play) the guitar is in my class.', 'playing', 'played'],
+['Students ___ (want) to join the club should talk to Mr Brown.', 'wanting', 'wanted'], ['The bike ___ (steal) last week was found yesterday.', 'stolen', 'stealing'], ['The pictures ___ (paint) by the students are on the wall.', 'painted', 'painting'],
+['The letter ___ (write) in 1900 is very old.', 'written', 'writing'], ['Cars ___ (make) in Germany are popular all over the world.', 'made', 'making'], ['The windows ___ (break) in the storm were replaced.', 'broken', 'breaking'],
+['The book ___ (give) to me by my aunt is great.', 'given', 'giving'], ['Most of the food ___ (sell) at the market is local.', 'sold', 'selling']];
+const g10Part = () => { const [s, ok, falsch] = R.pick(G10_PART), v = s.match(/\((\w+)\)/)[1], aktiv = /ing$/.test(ok);
+return ['w', `Complete with a participle: ${s}`, ok, g10Opt(ok, [falsch, `to ${v}`, /s$/.test(v) ? v + 'es' : v + 's']), aktiv ? 'Aktive Bedeutung: present participle (-ing).' : 'Passive Bedeutung: past participle.']; };
+const G10_LINK = [['however', 'contrast'], ['although', 'contrast'], ['nevertheless', 'contrast'], ['on the other hand', 'contrast'], ['whereas', 'contrast'],
+['moreover', 'addition'], ['furthermore', 'addition'], ['in addition', 'addition'], ['what is more', 'addition'],
+['therefore', 'result'], ['as a result', 'result'], ['consequently', 'result'], ['that is why', 'result'],
+['for example', 'example'], ['for instance', 'example'], ['such as', 'example']];
+const G10_EN = {
+'e9-if3': [g10If],
+'e9-modal': [g10Modal],
+'e9-participle': [g10Part],
+'e9-writing': [g10Label(G10_LINK, ['contrast', 'addition', 'result', 'example'], x => `What does the linking word „${x}“ show?`, (x, ok) => ({ contrast: 'Gegensatz (aber, jedoch).', addition: 'Ergänzung (außerdem).', result: 'Folge (deshalb).', example: 'Beispiel (zum Beispiel).' })[ok])]
+};
+
+
+const G10_PAAR = { A: 'T', T: 'A', G: 'C', C: 'G' };
+const g10Basen = () => {
+const s = Array.from({ length: 6 }, () => R.pick(['A', 'T', 'G', 'C'])).join(''), ok = [...s].map(b => G10_PAAR[b]).join('');
+if (ok === s) return null;
+const falsch1 = [...s].map(b => ({ A: 'G', G: 'A', T: 'C', C: 'T' })[b]).join(''), falsch2 = ok.split('').reverse().join('');
+return ['w', `Ein DNA-Strang hat die Basenfolge ${s}. Welche Folge hat der Gegenstrang?`, ok, g10Opt(ok, [s, falsch1, falsch2, [...s].map(b => ({ A: 'C', C: 'A', G: 'T', T: 'G' })[b]).join('')]), 'Basenpaarung: A paart mit T, G paart mit C.'];
+};
+const G10_STAMM = [['Fische', 'vor etwa 500 Millionen Jahren'], ['Amphibien', 'vor etwa 370 Millionen Jahren'], ['Reptilien', 'vor etwa 310 Millionen Jahren'], ['Säugetiere', 'vor etwa 200 Millionen Jahren'], ['Vögel', 'vor etwa 150 Millionen Jahren']];
+const G10_HOMOLOG = [['homolog: gleicher Bauplan', ['Vogelflügel und Menschenarm', 'Walflosse und Pferdebein', 'Fledermausflügel und Katzenbein', 'Maulwurfshand und Menschenhand']],
+['analog: gleiche Funktion, anderer Bauplan', ['Vogelflügel und Insektenflügel', 'Haiflosse und Pinguinflügel', 'Grabhand des Maulwurfs und Grabbein der Maulwurfsgrille', 'Auge des Tintenfischs und Auge des Menschen']]];
+const G10_HEIMISCH = [['heimisch', ['Rotfuchs', 'Igel', 'Feldhase', 'Rotkehlchen', 'Stieleiche', 'Kornblume']], ['eingeschleppt', ['Waschbär', 'Nutria', 'Signalkrebs', 'Drüsiges Springkraut', 'Riesen-Bärenklau', 'Nilgans']]];
+const G10_BIO = {
+'b9-genetik': [g10Basen],
+'b9-evolution': [
+() => { const P = R.sample(G10_STAMM.map((x, i) => [x, i]), 4).sort((a, b) => a[1] - b[1]); return ['o', 'Ordne die Tiergruppen nach ihrem ersten Auftreten in der Erdgeschichte, die älteste zuerst.', P.map(p => p[0][0]), P.map(p => `${p[0][0]}: ${p[0][1]}`).join('. ') + '.']; },
+() => { const P = R.sample(G10_STAMM.map((x, i) => [x, i]), 3).sort((a, b) => a[1] - b[1]), ok = P[0][0][0]; return ['w', `Welche dieser Tiergruppen gab es zuerst: ${R.shuffle(P.map(p => p[0][0])).join(', ')}?`, ok, P.slice(1).map(p => p[0][0]), P.map(p => `${p[0][0]}: ${p[0][1]}`).join('. ') + '.']; },
+g10Sort('Homologe oder analoge Organe?', G10_HOMOLOG, 2, 'Homologe Organe haben den gleichen Grundbauplan durch gemeinsame Abstammung. Analoge Organe haben nur die gleiche Aufgabe.')],
+'b9-vielfalt': [g10Sort('Heimisch oder eingeschleppt (Neobiota)?', G10_HEIMISCH, 3, 'Neobiota kamen erst durch den Menschen zu uns, oft nach 1492.')]
+};
+
+
+const G10_PH = [['Zitronensaft', 'sauer'], ['Essig', 'sauer'], ['Cola', 'sauer'], ['Magensaft', 'sauer'], ['reines Wasser', 'neutral'], ['Kochsalzlösung', 'neutral'], ['Seifenlauge', 'alkalisch'], ['Natronlauge', 'alkalisch'], ['Kalkwasser', 'alkalisch']];
+const G10_SALZ = [['Salzsäure', 'Natronlauge', 'Natriumchlorid'], ['Schwefelsäure', 'Natronlauge', 'Natriumsulfat'], ['Salpetersäure', 'Kalilauge', 'Kaliumnitrat'], ['Salzsäure', 'Kalilauge', 'Kaliumchlorid'], ['Salpetersäure', 'Natronlauge', 'Natriumnitrat'], ['Schwefelsäure', 'Kalilauge', 'Kaliumsulfat']];
+const G10_ALKAN = ['Methan', 'Ethan', 'Propan', 'Butan', 'Pentan', 'Hexan', 'Heptan', 'Octan', 'Nonan', 'Decan'];
+const g10Tief = n => String(n).split('').map(c => '₀₁₂₃₄₅₆₇₈₉'[+c]).join('');
+const g10Formel = n => `C${n > 1 ? g10Tief(n) : ''}H${g10Tief(2 * n + 2)}`;
+const G10_POLAR = [['polar', ['Wasser', 'Ammoniak', 'Chlorwasserstoff', 'Ethanol']], ['unpolar', ['Methan', 'Sauerstoff', 'Stickstoff', 'Hexan']]];
+const G10_CH = {
+'c9-saeuren': [
+() => { if (R.chance(.5)) { const [s, ok] = R.pick(G10_PH); return ['w', `Wie reagiert ${s}?`, ok, g10Opt(ok, ['sauer', 'neutral', 'alkalisch']), 'pH unter 7: sauer, pH 7: neutral, pH über 7: alkalisch.']; }
+const p = R.int(0, 14), ok = p < 7 ? 'sauer' : p === 7 ? 'neutral' : 'alkalisch'; return ['w', `Eine Lösung hat den pH-Wert ${p}. Wie reagiert sie?`, ok, g10Opt(ok, ['sauer', 'neutral', 'alkalisch']), 'pH unter 7: sauer, pH 7: neutral, pH über 7: alkalisch.']; },
+() => { const [s, l, ok] = R.pick(G10_SALZ); return ['w', `Welches Salz entsteht, wenn ${s} mit ${l} neutralisiert wird?`, ok, g10Opt(ok, R.shuffle(G10_SALZ.map(x => x[2]))), `${s} + ${l} → ${ok} + Wasser.`]; },
+g10Sort('Säure oder Lauge?', [['Säure', ['Salzsäure', 'Essigsäure', 'Schwefelsäure', 'Zitronensäure']], ['Lauge', ['Natronlauge', 'Kalilauge', 'Kalkwasser', 'Seifenlauge']]], 2, 'Säuren färben Universalindikator rot, Laugen blau.')],
+'c9-alkane': [
+() => { const n = R.int(1, 10), ok = g10Formel(n); return ['w', `Welche Summenformel hat ${G10_ALKAN[n - 1]}?`, ok, g10Opt(ok, [`C${n > 1 ? g10Tief(n) : ''}H${g10Tief(2 * n)}`, n > 1 ? g10Formel(n - 1) : g10Formel(3), n < 10 ? g10Formel(n + 1) : g10Formel(8), `C${n > 1 ? g10Tief(n) : ''}H${g10Tief(2 * n + 1)}`]), `Alkane: CₙH₂ₙ₊₂. Bei n = ${n} sind es ${2 * n + 2} Wasserstoffatome.`]; },
+() => { const n = R.int(1, 10), ok = G10_ALKAN[n - 1]; return ['w', `Welches Alkan hat die Formel ${g10Formel(n)}?`, ok, g10Opt(ok, R.shuffle(G10_ALKAN.filter((_, i) => Math.abs(i + 1 - n) <= 3))), `${ok} hat ${n} Kohlenstoffatom${n > 1 ? 'e' : ''}.`]; },
+() => { const n = R.int(2, 10); return ['e', `Wie viele Wasserstoffatome hat ein Molekül ${G10_ALKAN[n - 1]}?`, String(2 * n + 2), `CₙH₂ₙ₊₂ mit n = ${n}: 2 · ${n} + 2 = ${2 * n + 2}.`]; },
+() => { const P = R.sample(G10_ALKAN.map((x, i) => [x, i]), 4).sort((a, b) => a[1] - b[1]); return ['o', 'Ordne nach der Siedetemperatur, die niedrigste zuerst.', P.map(p => p[0]), 'Je länger die Kette, desto stärker die Anziehung zwischen den Molekülen und desto höher die Siedetemperatur.']; }],
+'c9-wasser': [g10Sort('Polares oder unpolares Molekül?', G10_POLAR, 2, 'Polare Moleküle haben eine ungleiche Ladungsverteilung, unpolare nicht.')]
+};
+
+
+const G10_MON = ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'];
+const g10Klima = () => {
+const mitte = R.int(2, 18), amp = R.int(6, 22), T = G10_MON.map((_, i) => Math.round(mitte - amp / 2 * Math.cos((i - 0.5) / 12 * 2 * Math.PI))), N = G10_MON.map(() => R.int(2, 12) * 10);
+if (R.chance(.5)) { const mx = Math.max(...T), mn = Math.min(...T); return ['e', `Klimadiagramm, Monatsmittel in °C: ${T.map((t, i) => G10_MON[i] + ' ' + g7z(t)).join(', ')}. Wie groß ist die Jahresschwankung der Temperatur?`, String(mx - mn), `Wärmster Monat ${g7z(mx)} °C, kältester ${g7z(mn)} °C: ${g7z(mx)} − ${mn < 0 ? '(' + g7z(mn) + ')' : g7z(mn)} = ${mx - mn} °C.`, { einheit: '°C' }]; }
+const s = N.reduce((a, b) => a + b, 0); return ['e', `Niederschlag in mm: ${N.map((n, i) => G10_MON[i] + ' ' + n).join(', ')}. Wie hoch ist der Jahresniederschlag?`, String(s), `Alle zwölf Monatswerte zusammenzählen: ${s} mm.`, { einheit: 'mm' }];
+};
+const g10Dichte = () => { const d = R.pick([5, 8, 12, 25, 40, 60, 85, 120, 150, 230, 300, 420]), f = R.int(2, 90) * 1000, e = d * f;
+return ['e', `Ein Land hat ${gymN(e)} Einwohner und eine Fläche von ${gymN(f)} km². Wie groß ist die Bevölkerungsdichte?`, String(d), `${gymN(e)} : ${gymN(f)} = ${d} Einwohner je km².`, { einheit: 'Einwohner je km²' }]; };
+const G10_SEKTOR = [['primärer Sektor', ['Landwirtin', 'Forstwirt', 'Fischer', 'Bergmann']], ['sekundärer Sektor', ['Industriemechanikerin', 'Maurer', 'Bäcker', 'Elektronikerin']], ['tertiärer Sektor', ['Bankkauffrau', 'Pflegefachmann', 'Verkäuferin', 'Lehrer']]];
+const g10Wasser = () => { const p = R.int(2, 5), l = R.pick([110, 120, 125, 130]), t = R.pick([7, 30]);
+return ['e', `In einem Haushalt leben ${p} Personen. Jede verbraucht am Tag etwa ${l} Liter Trinkwasser. Wie viele Liter sind das zusammen in ${t} Tagen?`, String(p * l * t), `${p} · ${l} · ${t} = ${gymN(p * l * t)} Liter.`, { einheit: 'Liter' }]; };
+const G10_EK = { 'ek9-klimawandel': [g10Klima], 'ek9-entwicklung': [g10Dichte], 'ek9-strukturwandel': [g10Sort('Welcher Wirtschaftssektor?', G10_SEKTOR, 2, 'Primär: Rohstoffe gewinnen. Sekundär: verarbeiten und herstellen. Tertiär: Dienstleistungen.')], 'ek9-wasser': [g10Wasser] };
+
+
+GT_ZT.push([1764, 'Erfindung der Spinnmaschine (um 1764)', 'ind'], [1769, 'Watt verbessert die Dampfmaschine', 'ind'], [1825, 'erste öffentliche Eisenbahn in England', 'ind'], [1835, 'erste deutsche Eisenbahn', 'ind'],
+[1848, 'Revolution in Deutschland', 'ind'], [1863, 'erste Arbeiterpartei wird gegründet', 'ind'],
+[1871, 'Gründung des Deutschen Kaiserreichs', 'kr'], [1878, 'Bismarcks Sozialistengesetz', 'kr'], [1883, 'Einführung der Krankenversicherung', 'kr'], [1884, 'Berliner Kongokonferenz beginnt', 'kr'],
+[1888, 'Wilhelm II. wird Kaiser', 'kr'], [1890, 'Bismarck wird entlassen', 'kr'], [1898, 'erstes Gesetz zum Flottenbau', 'kr'],
+[1914, 'Beginn des Ersten Weltkriegs', 'wk'], [1917, 'Kriegseintritt der USA', 'wk'], [1918, 'Waffenstillstand von Compiègne', 'wk'], [1920, 'Gründung des Völkerbunds', 'wk'],
+[1919, 'Weimarer Verfassung tritt in Kraft', 'wm'], [1923, 'Höhepunkt der Inflation', 'wm'], [1925, 'Verträge von Locarno', 'wm'], [1926, 'Deutschland tritt dem Völkerbund bei', 'wm'],
+[1929, 'Beginn der Weltwirtschaftskrise', 'wm'], [1933, 'Hitler wird Reichskanzler', 'wm']);
+const G10_G = { 'g9-industrialisierung': gtZeitGen(['ind', 'kr']), 'g9-kaiserreich': gtZeitGen(['kr', 'ind']), 'g9-imperialismus': gtZeitGen(['kr', 'wk']), 'g9-weltkrieg': gtZeitGen(['wk', 'kr', 'wm']), 'g9-weimar': gtZeitGen(['wm', 'wk']) };
+
+
+
+const G10_LAND = [['Baden-Württemberg', 'Stuttgart', 6], ['Bayern', 'München', 6], ['Berlin', 'Berlin', 4], ['Brandenburg', 'Potsdam', 4], ['Bremen', 'Bremen', 3], ['Hamburg', 'Hamburg', 3], ['Hessen', 'Wiesbaden', 5], ['Mecklenburg-Vorpommern', 'Schwerin', 3],
+['Niedersachsen', 'Hannover', 6], ['Nordrhein-Westfalen', 'Düsseldorf', 6], ['Rheinland-Pfalz', 'Mainz', 4], ['Saarland', 'Saarbrücken', 3], ['Sachsen', 'Dresden', 4], ['Sachsen-Anhalt', 'Magdeburg', 4], ['Schleswig-Holstein', 'Kiel', 4], ['Thüringen', 'Erfurt', 4]];
+const G10_FLAECHE = G10_LAND.filter(x => x[0] !== x[1]);
+
+const G10_EU = [['Belgien', 'Brüssel', 1958, 1], ['Bulgarien', 'Sofia', 2007, 1], ['Dänemark', 'Kopenhagen', 1973, 0], ['Deutschland', 'Berlin', 1958, 1], ['Estland', 'Tallinn', 2004, 1], ['Finnland', 'Helsinki', 1995, 1], ['Frankreich', 'Paris', 1958, 1],
+['Griechenland', 'Athen', 1981, 1], ['Irland', 'Dublin', 1973, 1], ['Italien', 'Rom', 1958, 1], ['Kroatien', 'Zagreb', 2013, 1], ['Lettland', 'Riga', 2004, 1], ['Litauen', 'Vilnius', 2004, 1], ['Luxemburg', 'Luxemburg', 1958, 1],
+['Malta', 'Valletta', 2004, 1], ['Niederlande', 'Amsterdam', 1958, 1], ['Österreich', 'Wien', 1995, 1], ['Polen', 'Warschau', 2004, 0], ['Portugal', 'Lissabon', 1986, 1], ['Rumänien', 'Bukarest', 2007, 0], ['Schweden', 'Stockholm', 1995, 0],
+['Slowakei', 'Bratislava', 2004, 1], ['Slowenien', 'Ljubljana', 2004, 1], ['Spanien', 'Madrid', 1986, 1], ['Tschechien', 'Prag', 2004, 0], ['Ungarn', 'Budapest', 2004, 0], ['Zypern', 'Nikosia', 2004, 1]];
+const G10_EU_HS = G10_EU.filter(x => x[0] !== x[1]);
+const G10_SV = [['Krankenversicherung', 1883, 'bezahlt Arztbesuche und Krankenhaus'], ['Unfallversicherung', 1884, 'hilft nach Unfällen bei der Arbeit und auf dem Schulweg'], ['Rentenversicherung', 1889, 'zahlt Geld im Alter'], ['Arbeitslosenversicherung', 1927, 'zahlt Geld bei Arbeitslosigkeit'], ['Pflegeversicherung', 1995, 'hilft, wenn jemand dauerhaft Pflege braucht']];
+const G10_UN = [['UNICEF', 'Kinderhilfswerk'], ['UNHCR', 'Flüchtlingshilfswerk'], ['WHO', 'Weltgesundheitsorganisation'], ['UNESCO', 'Bildung, Wissenschaft und Kultur'], ['WFP', 'Welternährungsprogramm'], ['FAO', 'Ernährung und Landwirtschaft']];
+const G10_PW = {
+'pw9-gesetze': [
+() => { const [l, ok] = R.pick(G10_FLAECHE); return ['w', `Welche Stadt ist die Landeshauptstadt von ${l}?`, ok, g10Opt(ok, R.shuffle(G10_FLAECHE.map(x => x[1]))), `${l}: ${ok}.`]; },
+() => { const [l, , n] = R.pick(G10_LAND); return ['e', `Wie viele Stimmen hat ${l} im Bundesrat?`, String(n), `Jedes Land hat mindestens 3 Stimmen, ab 2 Millionen Einwohnern 4, ab 6 Millionen 5 und ab 7 Millionen 6. ${l}: ${n}.`]; }],
+'pw9-eu': [
+() => { const [l, ok] = R.pick(G10_EU_HS); return ['w', `Welche Stadt ist die Hauptstadt von ${l}?`, ok, g10Opt(ok, R.shuffle(G10_EU_HS.map(x => x[1]))), `${l}: ${ok}.`]; },
+() => { const P = R.sample(G10_EU, 3); if (new Set(P.map(x => x[2])).size < 3) return null; const f = P.slice().sort((a, b) => a[2] - b[2])[0], ok = f[0];
+return ['w', `Welches dieser Länder gehört am längsten zur EU (oder ihren Vorläufern): ${R.shuffle(P.map(x => x[0])).join(', ')}?`, ok, P.filter(x => x !== f).map(x => x[0]), P.map(x => `${x[0]}: ${x[2]}`).join(', ') + '.']; },
+g10Sort('Bezahlt man dort mit dem Euro? (Stand 2026)', [['Euro', G10_EU.filter(x => x[3]).map(x => x[0])], ['eigene Währung', G10_EU.filter(x => !x[3]).map(x => x[0])]], 3, 'Seit 2026 haben 21 der 27 EU-Länder den Euro, zuletzt kam Bulgarien dazu.')],
+'pw9-sozialstaat': [
+() => { const P = R.sample(G10_SV, 4).sort((a, b) => a[1] - b[1]); return ['o', 'Ordne die Sozialversicherungen nach ihrer Einführung in Deutschland, die älteste zuerst.', P.map(p => p[0]), P.map(p => `${p[0]}: ${p[1]}`).join(', ') + '.']; },
+() => ['z', 'Welche Sozialversicherung hilft wobei?', R.sample(G10_SV, 4).map(x => [x[0], x[2]]), 'Die fünf Säulen der Sozialversicherung.']],
+'pw9-arbeit': [g10Sort('Zu welchem Wirtschaftssektor gehört der Beruf?', G10_SEKTOR, 2, 'Primär: Rohstoffe gewinnen. Sekundär: verarbeiten und herstellen. Tertiär: Dienstleistungen.')],
+'pw9-welt': [() => ['z', 'Organisation der Vereinten Nationen und Aufgabe', R.sample(G10_UN, 4), 'Alle diese Organisationen gehören zur Familie der Vereinten Nationen.']]
+};
+
+
+[G10_DE, G10_EN, G10_BIO, G10_CH, G10_EK, G10_G, G10_PW].forEach(Z => Object.entries(Z).forEach(([id, fns]) => {
+const t = GYM_TIDX.get(id); if (!t) return;
+const vorher = (t.gen || []).length; t.gen = (t.gen || []).concat(fns);
+if (!vorher && t.anteil == null) t.anteil = 0.7;
+}));
+
 /*@@src k2_610.js@@*/
 
 
@@ -134883,6 +135062,616 @@ if (typeof GYM_TIDX !== 'undefined') for (const [id, fns] of Object.entries(G77_
 const t = GYM_TIDX.get(id); if (!t) continue;
 const vorher = (t.gen || []).length; t.gen = (t.gen || []).concat(fns);
 if (!vorher && t.anteil == null) t.anteil = 0.7;
+}
+} catch (e) { }
+})();
+
+/*@@src m4_7100.js@@*/
+
+
+
+
+
+
+
+const m4nZ = n => dotN(n);
+const m4nOpt = (ok, kand) => [...new Set(kand.map(String))].filter(x => x !== String(ok)).slice(0, 3);
+const m4nZeit = m => `${Math.floor(m / 60) % 24}:${String(m % 60).padStart(2, '0')} Uhr`;
+const M4N_MONATE = [['Januar', 31], ['Februar', 28], ['März', 31], ['April', 30], ['Mai', 31], ['Juni', 30], ['Juli', 31], ['August', 31], ['September', 30], ['Oktober', 31], ['November', 30], ['Dezember', 31]];
+
+
+function genM4Zeit(ctx) {
+const lv = ctx && ctx.lv || 1, t = R.int(0, 6);
+if (t === 0) {
+const [von, nach, f, n] = R.pick([['Minuten', 'Sekunden', 60, R.int(2, lv > 1 ? 15 : 8)], ['Stunden', 'Minuten', 60, R.int(2, lv > 1 ? 12 : 6)], ['Tage', 'Stunden', 24, R.int(2, lv > 1 ? 7 : 4)], ['Wochen', 'Tage', 7, R.int(2, lv > 1 ? 12 : 6)], ['Jahre', 'Monate', 12, R.int(2, lv > 1 ? 10 : 5)]]);
+const eins = { Minuten: 'Eine Minute', Stunden: 'Eine Stunde', Tage: 'Ein Tag', Wochen: 'Eine Woche', Jahre: 'Ein Jahr' }[von];
+return mkNumber({ prompt: `Wie viele ${nach} sind ${n} ${von}?`, visual: bigEmoji('⏱️'), answer: n * f, unit: nach, explain: `${eins} hat ${f} ${nach}. ${n} · ${f} = ${n * f}.` });
+}
+if (t === 1) {
+const m = R.int(1, lv > 1 ? 9 : 4), s = R.int(1, 5) * 10;
+return mkNumber({ prompt: `Wie viele Sekunden sind ${m} Minuten und ${s} Sekunden?`, visual: bigEmoji('⏲️'), answer: m * 60 + s, unit: 'Sekunden', explain: `${m} Minuten sind ${m * 60} Sekunden. ${m * 60} + ${s} = ${m * 60 + s}.` });
+}
+if (t === 2) {
+const a = R.int(7, 17) * 60 + R.pick([0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55]), d = lv > 1 ? R.int(65, 200) : R.pick([15, 20, 25, 30, 35, 40, 45, 50]);
+const b = a + d, h = Math.floor(d / 60), m = d % 60;
+return mkNumber({ prompt: `Die Fahrt beginnt um ${m4nZeit(a)} und endet um ${m4nZeit(b)}. Wie viele Minuten dauert sie?`, visual: bigEmoji('🚆'), answer: d, unit: 'Minuten',
+explain: h ? `Von ${m4nZeit(a)} bis ${m4nZeit(b)} sind es ${h} Stunde${h > 1 ? 'n' : ''} und ${m} Minuten, also ${h * 60} + ${m} = ${d} Minuten.` : `Von ${m4nZeit(a)} bis ${m4nZeit(b)} sind es ${d} Minuten.` });
+}
+if (t === 3) {
+const a = R.int(8, 15) * 60 + R.pick([0, 10, 15, 20, 30, 40, 45, 50]), d = lv > 1 ? R.pick([75, 85, 95, 105, 125, 135, 150]) : R.pick([20, 25, 35, 40, 45, 50]), ok = m4nZeit(a + d);
+const kand = [m4nZeit(a + d + 10), m4nZeit(a + d - 10), m4nZeit(a + d + 60), m4nZeit(a + d - 60), m4nZeit(a + (d % 60) + 100)];
+return mkChoice({ prompt: `Ein Film beginnt um ${m4nZeit(a)} und dauert ${d} Minuten. Wann ist er zu Ende?`, visual: bigEmoji('🎬'), answer: ok, wrong: m4nOpt(ok, R.shuffle(kand)),
+explain: `${d} Minuten sind ${Math.floor(d / 60) ? Math.floor(d / 60) + ' Stunde und ' : ''}${d % 60} Minuten. ${m4nZeit(a)} plus ${d} Minuten ist ${ok}.`, key: 'm4zf' + a + d });
+}
+if (t === 4) {
+const [mo, n] = R.pick(M4N_MONATE.filter(x => x[0] !== 'Februar'));
+return mkNumber({ prompt: `Wie viele Tage hat der Monat ${mo}?`, visual: bigEmoji('📅'), answer: n, unit: 'Tage', explain: `Der ${mo} hat ${n} Tage. Faustregel: Die Fingerknöchel haben 31 Tage, die Lücken dazwischen 30 Tage, nur der Februar hat 28 oder 29.` });
+}
+if (t === 5) {
+const mi = R.int(0, 10), [mo, n] = M4N_MONATE[mi], tag = R.int(n - 8, n), plus = R.int(lv > 1 ? 8 : 3, lv > 1 ? 20 : 10), ziel = tag + plus - n, ok = `${ziel}. ${M4N_MONATE[mi + 1][0]}`;
+if (mo === 'Februar' || ziel < 1) return genM4Zeit(ctx);
+const kand = [`${ziel + 1}. ${M4N_MONATE[mi + 1][0]}`, `${ziel - 1 || ziel + 2}. ${M4N_MONATE[mi + 1][0]}`, `${tag + plus <= 31 ? tag + plus : ziel + 3}. ${mo}`, `${ziel}. ${mo}`];
+return mkChoice({ prompt: `Heute ist der ${tag}. ${mo}. Welches Datum ist in ${plus} Tagen?`, visual: bigEmoji('🗓️'), answer: ok, wrong: m4nOpt(ok, R.shuffle(kand)),
+explain: `Der ${mo} hat ${n} Tage. Bis zum ${n}. ${mo} sind es ${n - tag} Tage, dann noch ${plus - (n - tag)} Tage in den ${M4N_MONATE[mi + 1][0]}: der ${ok}.`, key: 'm4zd' + mi + tag + plus });
+}
+const h = R.int(2, 5), m = R.pick([10, 15, 20, 30, 40, 45]), ges = h * 60 + m, st = (a, b) => `${a} ${a === 1 ? 'Stunde' : 'Stunden'} und ${b} Minuten`, ok = st(h, m);
+return mkChoice({ prompt: `Wie viel sind ${ges} Minuten?`, visual: bigEmoji('⌛'), answer: ok, wrong: m4nOpt(ok, [st(h - 1, m), st(h + 1, m), st(h, (m + 20) % 60 || 50), st(Math.floor(ges / 100), ges % 100)]),
+explain: `${h} Stunden sind ${h * 60} Minuten. ${ges} − ${h * 60} = ${m}. Also ${ok}.`, key: 'm4zh' + ges });
+}
+
+
+function genM4Geschickt(ctx) {
+const lv = ctx && ctx.lv || 1, t = R.int(0, 5);
+if (t === 0) {
+const a = R.int(11, 89), c = (lv > 1 ? 200 : 100) - a, b = R.int(12, 98);
+if (b === a || b === c) return genM4Geschickt(ctx);
+return mkNumber({ prompt: 'Rechne geschickt: Welche zwei Zahlen passen gut zusammen?', visual: mathLine([`${a}`, '+', `${b}`, '+', `${c}`, '=', '?']), answer: a + b + c,
+explain: `Erst ${a} + ${c} = ${a + c}, dann + ${b} = ${a + b + c}. Beim Plusrechnen darf man tauschen.` });
+}
+if (t === 1) {
+const [p, q, e] = R.pick([[25, 4, 100], [5, 2, 10], [20, 5, 100], [50, 2, 100], [125, 8, 1000], [250, 4, 1000]]), x = R.int(3, lv > 1 ? 99 : 19);
+return mkNumber({ prompt: 'Rechne geschickt.', visual: mathLine([`${p}`, '·', `${x}`, '·', `${q}`, '=', '?']), answer: p * q * x, explain: `Erst ${p} · ${q} = ${e}, dann ${e} · ${x} = ${m4nZ(e * x)}.` });
+}
+if (t === 2) {
+const [f, d] = R.pick([[99, -1], [101, 1], [19, -1], [21, 1], [49, -1], [51, 1]]), x = R.int(3, lv > 1 ? 25 : 9), r = f - d;
+return mkNumber({ prompt: 'Rechne geschickt mit einer Nachbarzahl.', visual: mathLine([`${f}`, '·', `${x}`, '=', '?']), answer: f * x,
+explain: `${f} ist ${r} ${d < 0 ? '− 1' : '+ 1'}. Also ${r} · ${x} = ${m4nZ(r * x)}, dann ${d < 0 ? '−' : '+'} ${x} = ${m4nZ(f * x)}.` });
+}
+if (t === 3) {
+const a = R.int(3, 9), z = R.pick([20, 30, 40, 50, 60, 70, 80, 90]), b = R.int(1, 9), c = z - b;
+return mkNumber({ prompt: 'Beide Teile haben denselben Faktor. Fasse zusammen.', visual: mathLine([`${a}`, '·', `${c}`, '+', `${a}`, '·', `${b}`, '=', '?']), answer: a * z,
+explain: `${a} · ${c} + ${a} · ${b} = ${a} · (${c} + ${b}) = ${a} · ${z} = ${a * z}.` });
+}
+if (t === 4) {
+const a = R.int(3, 9), z = R.int(2, lv > 1 ? 9 : 5) * 10, e = R.int(1, 9), n = z + e;
+return mkNumber({ prompt: 'Zerlege die große Zahl und rechne in zwei Schritten.', visual: mathLine([`${a}`, '·', `${n}`, '=', '?']), answer: a * n,
+explain: `${a} · ${z} = ${a * z} und ${a} · ${e} = ${a * e}. Zusammen ${a * z} + ${a * e} = ${a * n}.` });
+}
+const x = R.int(12, 39), ok = `4 · 25 = 100, dann 100 · ${x}`;
+return mkChoice({ prompt: `Welcher Rechenweg ist für 4 · ${x} · 25 am geschicktesten?`, visual: bigEmoji('🧠'), answer: ok,
+wrong: [`4 · ${x} = ${4 * x}, dann ${4 * x} · 25`, `${x} · 25 = ${x * 25}, dann ${x * 25} · 4`, `4 + 25 = 29, dann 29 · ${x}`], layout: 'col',
+explain: `4 · 25 ergibt genau 100. Mit 100 malzunehmen ist leicht: ${m4nZ(100 * x)}.`, key: 'm4gw' + x });
+}
+
+
+const M4N_KOERPER = [['Würfel', 8, 12, 6], ['Quader', 8, 12, 6], ['quadratische Pyramide', 5, 8, 5], ['dreiseitiges Prisma', 6, 9, 5]];
+function genM4Wuerfel(ctx) {
+const lv = ctx && ctx.lv || 1, t = R.int(0, 4);
+if (t === 0) {
+const l = R.int(2, lv > 1 ? 6 : 4), b = R.int(2, lv > 1 ? 5 : 3), h = R.int(lv > 1 ? 2 : 1, lv > 1 ? 4 : 2);
+return mkNumber({ prompt: `Ein Quader ist ${l} Würfel lang, ${b} Würfel breit und ${h} Würfel hoch. Aus wie vielen kleinen Würfeln besteht er?`, visual: bigEmoji('🧊'), answer: l * b * h, unit: 'Würfel',
+explain: `Eine Schicht hat ${l} · ${b} = ${l * b} Würfel. ${h} Schicht${h > 1 ? 'en' : ''}: ${l * b} · ${h} = ${l * b * h}.` });
+}
+if (t === 1) {
+const [k, e, ka, f] = R.pick(M4N_KOERPER), was = R.pick([['Ecken', e], ['Kanten', ka], ['Flächen', f]]);
+return mkNumber({ prompt: `Wie viele ${was[0]} hat ein${k === 'quadratische Pyramide' ? 'e' : ''} ${k}?`, visual: bigEmoji(k === 'quadratische Pyramide' ? '🔺' : '📦'), answer: was[1], unit: was[0],
+explain: `${k.charAt(0).toUpperCase() + k.slice(1)}: ${e} Ecken, ${ka} Kanten, ${f} Flächen.` });
+}
+if (t === 2) {
+const l = R.int(1, lv > 1 ? 9 : 5), ml = R.pick([0, 250, 500, 750]);
+return mkNumber({ prompt: `Wie viele Milliliter sind ${l} Liter${ml ? ` und ${ml} Milliliter` : ''}?`, visual: bigEmoji('🧃'), answer: l * 1000 + ml, unit: 'ml',
+explain: `1 Liter sind 1000 Milliliter. ${l} Liter sind ${m4nZ(l * 1000)} ml${ml ? `, dazu ${ml} ml: ${m4nZ(l * 1000 + ml)} ml` : ''}.` });
+}
+if (t === 3) {
+const [g, n] = R.pick([[100, 10], [200, 5], [250, 4], [500, 2]]), l = R.int(1, lv > 1 ? 6 : 3);
+return mkNumber({ prompt: `Wie viele Gläser zu je ${g} ml kann man mit ${l} Liter Saft füllen?`, visual: bigEmoji('🥤'), answer: n * l, unit: 'Gläser',
+explain: `In 1 Liter passen ${n} Gläser zu ${g} ml. ${l} · ${n} = ${n * l}.` });
+}
+const l = R.int(2, 5), b = R.int(2, 4), h = R.int(2, 3), schon = l * b * (h - 1);
+return mkNumber({ prompt: `Ein Quader soll ${l} lang, ${b} breit und ${h} hoch werden. ${schon} Würfel liegen schon. Wie viele fehlen noch?`, visual: bigEmoji('🧱'), answer: l * b * h - schon, unit: 'Würfel',
+explain: `Ganz fertig braucht der Quader ${l} · ${b} · ${h} = ${l * b * h} Würfel. ${l * b * h} − ${schon} = ${l * b * h - schon}.` });
+}
+
+
+function genM4Muster(ctx) {
+const lv = ctx && ctx.lv || 1, t = R.int(0, 3);
+if (t === 0) {
+const d = R.pick(lv > 1 ? [250, 1500, 2500, 12500, 25000] : [50, 100, 250, 500, 1000]), plus = R.chance(.6), a = R.int(2, Math.min(40, Math.floor(1000000 / d) - 10)) * d + (plus ? 0 : 5 * d);
+const F = [0, 1, 2, 3].map(i => a + (plus ? 1 : -1) * i * d), ok = a + (plus ? 1 : -1) * 4 * d;
+return mkNumber({ prompt: 'Setze die Zahlenfolge fort. Welche Zahl kommt als Nächstes?', visual: `<div class="q-math long">${F.map(m4nZ).join(', ')}, ?</div>`, answer: ok,
+explain: `Die Regel: immer ${plus ? 'plus' : 'minus'} ${m4nZ(d)}. ${m4nZ(F[3])} ${plus ? '+' : '−'} ${m4nZ(d)} = ${m4nZ(ok)}.` });
+}
+if (t === 1) {
+const a = R.int(2, 9), b = R.int(lv > 1 ? 3 : 1, lv > 1 ? 12 : 5), F = [a];
+for (let i = 1; i < 5; i++) F.push(i % 2 ? F[i - 1] * 2 : F[i - 1] + b);
+const ok = F[4] * 2;
+return mkNumber({ prompt: 'Diese Folge hat zwei Regeln, die sich abwechseln. Welche Zahl kommt als Nächstes?', visual: `<div class="q-math long">${F.join(', ')}, ?</div>`, answer: ok,
+explain: `Abwechselnd mal 2 und plus ${b}. Als Nächstes kommt mal 2: ${F[4]} · 2 = ${ok}.` });
+}
+if (t === 2) {
+const x = R.int(2, lv > 1 ? 15 : 9), a = R.int(3, 9), b = R.int(1, 30), op = R.chance(.5), r = op ? a * x + b : a * x - b;
+if (r <= 0) return genM4Muster(ctx);
+return mkNumber({ prompt: 'Welche Zahl gehört in das Kästchen?', visual: mathLine([`${a}`, '·', '□', op ? '+' : '−', `${b}`, '=', `${r}`]), answer: x,
+explain: `Rechne rückwärts: ${r} ${op ? '−' : '+'} ${b} = ${a * x}, dann ${a * x} : ${a} = ${x}. Probe: ${a} · ${x} ${op ? '+' : '−'} ${b} = ${r}.` });
+}
+const x = R.int(2, 12), q = R.int(3, lv > 1 ? 25 : 12), a = x * q;
+return mkNumber({ prompt: 'Welche Zahl gehört in das Kästchen?', visual: mathLine([`${a}`, ':', '□', '=', `${q}`]), answer: x,
+explain: `Gesucht ist die Zahl, mit der ${q} malgenommen ${a} ergibt: ${q} · ${x} = ${a}.` });
+}
+
+
+function genM4Kombi(ctx) {
+const lv = ctx && ctx.lv || 1, t = R.int(0, 5);
+if (t === 0) {
+const h = R.int(2, 5), s = R.int(2, lv > 1 ? 6 : 4);
+return mkNumber({ prompt: `Mia hat ${h} Hosen und ${s} T-Shirts. Wie viele verschiedene Kombinationen aus einer Hose und einem T-Shirt kann sie anziehen?`, visual: bigEmoji('👕'), answer: h * s, unit: 'Kombinationen',
+explain: `Zu jeder der ${h} Hosen passen ${s} T-Shirts: ${h} · ${s} = ${h * s}. Ein Baumdiagramm zeigt alle Möglichkeiten.` });
+}
+if (t === 1) {
+const n = R.int(3, lv > 1 ? 5 : 4), f = [1, 1, 2, 6, 24, 120][n];
+return mkNumber({ prompt: `${n} Kinder stellen sich in einer Reihe auf. Wie viele verschiedene Reihenfolgen gibt es?`, visual: bigEmoji('🧍'), answer: f, unit: 'Reihenfolgen',
+explain: `Für den ersten Platz gibt es ${n} Möglichkeiten, dann ${n - 1}, dann ${n - 2}${n > 3 ? ' und so weiter' : ''}: ${Array.from({ length: n }, (_, i) => n - i).join(' · ')} = ${f}.` });
+}
+if (t === 2) {
+const n = R.int(3, lv > 1 ? 10 : 6), k = n * (n - 1) / 2;
+return mkNumber({ prompt: `${n} Kinder geben sich zur Begrüßung gegenseitig die Hand. Jedes Paar nur einmal. Wie oft wird eine Hand geschüttelt?`, visual: bigEmoji('🤝'), answer: k,
+explain: `Jedes Kind gibt ${n - 1} anderen die Hand: ${n} · ${n - 1} = ${n * (n - 1)}. Dabei ist jedes Paar doppelt gezählt, also ${n * (n - 1)} : 2 = ${k}.` });
+}
+if (t === 3) {
+const Z = R.sample([1, 2, 3, 4, 5, 6, 7, 8, 9], lv > 1 ? 4 : 3), n = Z.length;
+return mkNumber({ prompt: `Aus den Ziffernkarten ${Z.join(', ')} legst du zweistellige Zahlen. Jede Karte gibt es nur einmal. Wie viele verschiedene Zahlen sind möglich?`, visual: bigEmoji('🔢'), answer: n * (n - 1),
+explain: `Für die Zehnerstelle gibt es ${n} Karten, für die Einerstelle bleiben ${n - 1}: ${n} · ${n - 1} = ${n * (n - 1)}.` });
+}
+if (t === 4) {
+const n = R.int(3, lv > 1 ? 8 : 5), k = n * (n - 1) / 2;
+return mkNumber({ prompt: `Die Eisdiele hat ${n} Sorten. Du nimmst zwei verschiedene Kugeln, die Reihenfolge ist egal. Wie viele Möglichkeiten gibt es?`, visual: bigEmoji('🍨'), answer: k,
+explain: `Wie beim Händeschütteln: ${n} · ${n - 1} = ${n * (n - 1)} Paare mit Reihenfolge, ohne Reihenfolge die Hälfte: ${k}.` });
+}
+const v = R.int(2, 3), h = R.int(2, 4), d = R.int(2, 3);
+return mkNumber({ prompt: `Im Menü gibt es ${v} Vorspeisen, ${h} Hauptgerichte und ${d} Nachtische. Wie viele verschiedene Menüs aus je einem Gang gibt es?`, visual: bigEmoji('🍽️'), answer: v * h * d, unit: 'Menüs',
+explain: `${v} · ${h} · ${d} = ${v * h * d}.` });
+}
+
+
+function genM4Probe(ctx) {
+const lv = ctx && ctx.lv || 1, t = R.int(0, 3);
+if (t === 0) {
+const a = R.int(lv > 1 ? 1200 : 120, lv > 1 ? 8800 : 880), b = R.int(lv > 1 ? 1200 : 120, lv > 1 ? 8800 : 880), st = lv > 1 ? 1000 : 100, ra = Math.round(a / st) * st, rb = Math.round(b / st) * st, ok = m4nZ(ra + rb);
+return mkChoice({ prompt: `Überschlage: ${m4nZ(a)} + ${m4nZ(b)}. Welcher Überschlag passt?`, visual: bigEmoji('🔎'), answer: ok, wrong: m4nOpt(ok, [m4nZ(ra + rb + st), m4nZ(Math.max(st, ra + rb - st)), m4nZ((ra + rb) * 10), m4nZ(ra + rb + 2 * st)]),
+explain: `Runde auf ${st === 100 ? 'Hunderter' : 'Tausender'}: ${m4nZ(ra)} + ${m4nZ(rb)} = ${ok}.`, key: 'm4pu' + a + b });
+}
+if (t === 1) {
+const a = R.int(lv > 1 ? 120 : 21, lv > 1 ? 980 : 98), b = R.int(lv > 1 ? 12 : 3, lv > 1 ? 48 : 9), p = a * b, ok = m4nZ(p);
+const kand = [m4nZ(p * 10), m4nZ(Math.round(p / 10)), m4nZ(p + 100 * R.int(2, 5)), m4nZ(Math.abs(p - 100 * R.int(2, 5)))];
+return mkChoice({ prompt: `Nur ein Ergebnis kann für ${a} · ${b} stimmen. Welches? Überschlage zuerst.`, visual: bigEmoji('🤔'), answer: ok, wrong: m4nOpt(ok, R.shuffle(kand)),
+explain: `Überschlag: etwa ${Math.round(a / (a >= 100 ? 100 : 10)) * (a >= 100 ? 100 : 10)} · ${b >= 10 ? Math.round(b / 10) * 10 : b}. Genau gerechnet: ${a} · ${b} = ${ok}.`, key: 'm4pm' + a + b });
+}
+if (t === 2) {
+const d = R.int(2, 9), q = R.int(lv > 1 ? 112 : 12, lv > 1 ? 999 : 99);
+return mkNumber({ prompt: `Mache die Probe zu ${m4nZ(q * d)} : ${d} = ${q}. Rechne die Umkehraufgabe aus.`, visual: mathLine([`${q}`, '·', `${d}`, '=', '?']), answer: q * d,
+explain: `Die Umkehraufgabe vom Teilen ist das Malnehmen: ${q} · ${d} = ${m4nZ(q * d)}. Das passt, also stimmt die Rechnung.` });
+}
+const a = R.int(lv > 1 ? 2000 : 300, lv > 1 ? 9000 : 900), b = R.int(lv > 1 ? 500 : 50, a - 100);
+return mkNumber({ prompt: `Mache die Probe zu ${m4nZ(a)} − ${m4nZ(b)} = ${m4nZ(a - b)}. Rechne die Umkehraufgabe aus.`, visual: mathLine([m4nZ(a - b), '+', m4nZ(b), '=', '?']), answer: a,
+explain: `Die Umkehraufgabe vom Minusrechnen ist das Plusrechnen: ${m4nZ(a - b)} + ${m4nZ(b)} = ${m4nZ(a)}.` });
+}
+
+
+function genM4Rest(ctx) {
+const lv = ctx && ctx.lv || 1, t = R.int(0, 4);
+const teil = (min, max, g) => { let n; do { n = R.int(min, max); } while (n % g === 0); return n; };
+if (t === 0) {
+const p = R.pick([20, 25, 30, 40, 50]), n = teil(lv > 1 ? 70 : 31, lv > 1 ? 240 : 120, p), k = Math.ceil(n / p);
+return mkNumber({ prompt: `${n} Kinder fahren ins Museum. In einen Bus passen ${p} Kinder. Wie viele Busse braucht man?`, visual: bigEmoji('🚌'), answer: k, unit: 'Busse',
+explain: `${n} : ${p} = ${Math.floor(n / p)} Rest ${n % p}. Für die übrigen ${n % p} Kinder braucht man noch einen Bus: ${k} Busse.` });
+}
+if (t === 1) {
+const s = R.pick([6, 10, 12]), n = teil(lv > 1 ? 50 : 20, lv > 1 ? 150 : 70, s), k = Math.floor(n / s);
+return mkNumber({ prompt: `${n} Eier werden in Schachteln zu je ${s} Stück gepackt. Wie viele Schachteln werden ganz voll?`, visual: bigEmoji('🥚'), answer: k, unit: 'Schachteln',
+explain: `${n} : ${s} = ${k} Rest ${n % s}. Die ${n % s} übrigen Eier füllen keine Schachtel mehr.` });
+}
+if (t === 2) {
+const preis = R.int(3, 9), geld = teil(lv > 1 ? 40 : 15, lv > 1 ? 100 : 50, preis), k = Math.floor(geld / preis);
+return mkNumber({ prompt: `Eine Eintrittskarte kostet ${preis} €. Du hast ${geld} €. Wie viele Karten kannst du kaufen?`, visual: bigEmoji('🎟️'), answer: k, unit: 'Karten',
+explain: `${geld} : ${preis} = ${k} Rest ${geld % preis}. Für eine weitere Karte reichen die ${geld % preis} € nicht.` });
+}
+if (t === 3) {
+const g = R.int(3, 8), n = teil(lv > 1 ? 40 : 15, lv > 1 ? 99 : 50, g);
+return mkNumber({ prompt: `${n} Bonbons werden gerecht an ${g} Kinder verteilt. Wie viele Bonbons bleiben übrig?`, visual: bigEmoji('🍬'), answer: n % g, unit: 'Bonbons',
+explain: `${n} : ${g} = ${Math.floor(n / g)} Rest ${n % g}. Jedes Kind bekommt ${Math.floor(n / g)}, ${n % g} bleiben übrig.` });
+}
+const p = R.pick([4, 6, 8]), n = teil(lv > 1 ? 50 : 20, lv > 1 ? 130 : 60, p), k = Math.ceil(n / p);
+return mkNumber({ prompt: `${n} Gäste kommen zum Fest. An einen Tisch passen ${p} Personen. Wie viele Tische braucht man mindestens?`, visual: bigEmoji('🪑'), answer: k, unit: 'Tische',
+explain: `${n} : ${p} = ${Math.floor(n / p)} Rest ${n % p}. Die übrigen ${n % p} Gäste brauchen auch einen Platz: ${k} Tische.` });
+}
+
+
+(function () {
+if (typeof GAMES === 'undefined') return;
+const neu = (id, o) => { if (!GAMES[id]) GAMES[id] = Object.assign({ id, w: 'mathe', max: 2, klv: [4, 4], start: [1, 1, 1, 1] }, o); };
+neu('zeitprofi4', { g: 'm-groessen', t: 'Zeit-Profi', d: 'Sekunden, Minuten, Stunden, Tage und Datum', i: '⏱️', gen: genM4Zeit });
+neu('geschickt4', { g: 'm-rechnen', t: 'Geschickt rechnen', d: 'Tauschen, zusammenfassen, zerlegen', i: '🧠', gen: genM4Geschickt });
+neu('wuerfel4', { g: 'm-geo', t: 'Würfel und Rauminhalt', d: 'Würfel zählen, Ecken und Kanten, Liter und Milliliter', i: '🧊', gen: genM4Wuerfel });
+neu('muster4', { g: 'm-zahlen', t: 'Muster und Gleichungen', d: 'Zahlenfolgen und Kästchen-Aufgaben', i: '🔁', gen: genM4Muster });
+neu('kombi4', { g: 'm-daten', t: 'Kombinieren Profi', d: 'Wie viele Möglichkeiten gibt es?', i: '🌳', gen: genM4Kombi });
+neu('probe4', { g: 'm-rechnen', t: 'Überschlag und Probe', d: 'Erst schätzen, dann prüfen', i: '🔎', gen: genM4Probe });
+neu('rest4', { g: 'm-sach', t: 'Rest im Alltag', d: 'Busse, Schachteln, Tische: Was passiert mit dem Rest?', i: '🚌', gen: genM4Rest });
+try {
+const dazu = (id, refs) => { const K = ((KP_KAP.mathe || {})[4] || []).find(x => x.id === id); if (K) K.sp = (K.sp || []).concat(refs.filter(r => !(K.sp || []).includes(r))); };
+dazu('m4groessen', ['zeitprofi4', 'wuerfel4']); dazu('m4kopf', ['geschickt4']); dazu('m4runden', ['probe4']); dazu('m4daten', ['kombi4']);
+dazu('m4schriftdiv', ['rest4']); dazu('m4million', ['muster4']); dazu('m4punkt', ['muster4:2']);
+} catch (e) { }
+})();
+
+/*@@src k4_7100.js@@*/
+
+
+
+
+
+
+
+
+
+
+const K4P_STUFE = {};
+function k4Profi(id, neue) {
+const g = typeof GAMES !== 'undefined' && GAMES[id]; if (!g || !g.gen || K4P_STUFE[id]) return;
+const alt = g.max || 1, vorher = Array.from({ length: alt }, (_, i) => klOf(id, i + 1)), gen0 = g.gen, L = neue.slice();
+g.max = alt + 1; g.klv = vorher.concat([4]);
+g.start = Array.isArray(g.start) ? g.start.slice(0, 3).concat([alt + 1]) : [1, 1, 1, alt + 1];
+g.gen = ctx => {
+const lv = (ctx && ctx.lv) || 1;
+if (lv <= alt) return gen0(ctx);
+if (R.chance(.65)) {
+try { const q = k2Aufgabe(ctx && ctx.draw ? ctx.draw(L) : R.pick(L)); if (q) return q; }
+catch (e) { if (typeof reportProblem === 'function') reportProblem(e, 'k4p-' + id); }
+}
+return gen0(Object.assign({}, ctx, { lv: alt }));
+};
+K4P_STUFE[id] = alt + 1;
+}
+const k4Gen = L => ctx => k2Aufgabe(ctx && ctx.draw ? ctx.draw(L) : R.pick(L));
+
+
+k4Profi('faelle', [
+['w', 'In welchem Fall steht „dem Hund“ im Satz „Ich gebe dem Hund einen Knochen.“?', '🐕', 'Dativ', ['Akkusativ', 'Genitiv', 'Nominativ'], 'Wem gebe ich einen Knochen? Dem Hund: Dativ.'],
+['w', 'Mit welcher Frage findest du den Genitiv?', '❓', 'Wessen?', ['Wem?', 'Wen?', 'Wer?'], 'Wessen Fahrrad? Das Fahrrad des Lehrers.'],
+['w', 'In welchem Satz steht ein Genitiv?', '📘', 'Das ist die Tasche meiner Schwester.', ['Ich helfe meiner kleinen Schwester.', 'Meine Schwester lacht sehr laut.', 'Ich sehe meine Schwester im Garten.'], 'Wessen Tasche? Die Tasche meiner Schwester.'],
+['l', 'Setze die richtigen Wörter ein.', 'Ich schenke ⟪meinem⟫ Freund ⟪ein⟫ Buch.', ['meinen', 'einem'], 'Wem schenke ich etwas? Meinem Freund (Dativ). Was schenke ich? Ein Buch (Akkusativ).'],
+['s', 'Dativ oder Akkusativ?', ['Dativ (Wem?)', 'Akkusativ (Wen?)'], [['Ich helfe dem Kind.', 0], ['Sie dankt der Ärztin.', 0], ['Er gratuliert dem Opa.', 0], ['Ich rufe den Hund.', 1], ['Wir besuchen die Tante.', 1], ['Sie fragt den Lehrer.', 1]], 'Nach helfen, danken und gratulieren steht der Dativ.'],
+['rf', 'Nach dem Wort „mit“ steht immer der Dativ.', true, 'mit dem Ball, mit der Hand, mit den Kindern.', '🤝'],
+['w', 'Welches Wort passt? „Wir warten auf ___ Bus.“', '🚏', 'den', ['dem', 'des', 'der'], 'warten auf: Wen oder was? Den Bus (Akkusativ).']
+]);
+k4Profi('adjsteigern', [
+['w', 'Wie heißt die Höchststufe von „gut“?', '🏅', 'am besten', ['am gutesten', 'am bessersten', 'am guten'], 'gut, besser, am besten: Diese Steigerung ist unregelmäßig.'],
+['w', 'Wie heißt die Vergleichsstufe von „viel“?', '➕', 'mehr', ['vieler', 'meister', 'vielmehr'], 'viel, mehr, am meisten.'],
+['z', 'Was gehört zusammen?', [['Grundstufe', 'groß'], ['Vergleichsstufe', 'größer'], ['Höchststufe', 'am größten']], 'groß, größer, am größten.'],
+['w', 'Welcher Satz ist richtig?', '⚖️', 'Mein Bruder ist größer als ich.', ['Mein Bruder ist größer wie ich.', 'Mein Bruder ist mehr groß als ich.', 'Mein Bruder ist am größer als ich.'], 'Nach der Vergleichsstufe steht als. Bei gleicher Größe sagt man so groß wie.'],
+['rf', '„dreieckig“ und „hölzern“ kann man nicht sinnvoll steigern.', true, 'Etwas ist dreieckig oder nicht. Dreieckiger gibt es nicht.', '🔺'],
+['l', 'Steigere richtig.', 'hoch, ⟪höher⟫, am ⟪höchsten⟫', ['hocher', 'hochsten'], 'Bei hoch fällt das c in der Vergleichsstufe weg.'],
+['w', 'Welche Form ist richtig?', '🏔️', 'am nächsten', ['am nahesten', 'am nähersten', 'am nahsten'], 'nah, näher, am nächsten.']
+]);
+k4Profi('satzarten', [
+['w', 'Welches Satzzeichen passt ans Ende? „Bitte schließ die Tür“', '🚪', 'ein Ausrufezeichen', ['ein Fragezeichen', 'ein Komma', 'ein Doppelpunkt'], 'Eine Bitte oder Aufforderung endet mit einem Ausrufezeichen.'],
+['s', 'Frage mit Fragewort oder Ja-Nein-Frage?', ['mit Fragewort', 'Ja-Nein-Frage'], [['Wann kommst du?', 0], ['Warum lachst du?', 0], ['Wo wohnt sie?', 0], ['Kommst du mit?', 1], ['Hast du Hunger?', 1], ['Ist das dein Rad?', 1]], 'Bei Ja-Nein-Fragen steht das Verb ganz vorne.'],
+['w', 'Wo steht das Verb in einer Ja-Nein-Frage?', '❓', 'ganz am Anfang', ['ganz am Ende', 'immer in der Mitte', 'nach dem Komma'], 'Kommst du mit? Das Verb steht vorne.'],
+['o', 'Bilde einen Fragesatz.', ['Wann', 'beginnt', 'das', 'Fußballspiel?'], 'Fragewort, dann das Verb.'],
+['rf', '„Was für ein schöner Tag!“ ist ein Ausrufesatz.', true, 'Er drückt ein starkes Gefühl aus und endet mit einem Ausrufezeichen.', '☀️'],
+['w', 'Welcher Satz ist ein Aufforderungssatz?', '📢', 'Räum bitte dein Zimmer auf!', ['Hast du dein Zimmer aufgeräumt?', 'Ich räume mein Zimmer auf.', 'Was für ein tolles Zimmer!'], 'Ein Aufforderungssatz will, dass jemand etwas tut.'],
+['w', 'Welche Satzart ist „Die Sonne geht im Osten auf.“?', '🌅', 'Aussagesatz', ['Fragesatz', 'Ausrufesatz', 'Aufforderungssatz'], 'Er sagt etwas aus und endet mit einem Punkt.']
+]);
+k4Profi('nachsilben', [
+['w', 'Welches Nomen entsteht aus „frei“?', '🕊️', 'die Freiheit', ['die Freiung', 'die Freikeit', 'das Freinis'], 'Mit -heit wird aus frei ein Nomen.'],
+['w', 'Welches Nomen entsteht aus „ehrlich“?', '🤝', 'die Ehrlichkeit', ['die Ehrlichheit', 'die Ehrlichung', 'das Ehrlichnis'], 'Nach -lich und -ig folgt meist -keit.'],
+['s', 'Welche Nachsilbe passt?', ['-ung', '-heit oder -keit'], [['warnen', 0], ['planen', 0], ['ordnen', 0], ['krank', 1], ['sauber', 1], ['dunkel', 1]], 'Warnung, Planung, Ordnung. Krankheit, Sauberkeit, Dunkelheit.'],
+['rf', 'Wörter mit -ung, -heit, -keit und -nis schreibt man groß.', true, 'Diese Nachsilben machen Nomen.', '🔠'],
+['w', 'Wie heißt die Mehrzahl von „das Ergebnis“?', '📋', 'die Ergebnisse', ['die Ergebnise', 'die Ergebnissen', 'die Ergebnisen'], 'Aus -nis wird in der Mehrzahl -nisse.'],
+['l', 'Bilde Nomen.', 'Die ⟪Heizung⟫ ist warm. Die ⟪Dunkelheit⟫ kommt früh.', ['Heizheit', 'Dunkelung'], 'heizen: die Heizung. dunkel: die Dunkelheit.'],
+['w', 'Welches Wort ist kein Nomen?', '🔍', 'zeichnen', ['die Zeichnung', 'das Zeugnis', 'die Gesundheit'], 'zeichnen ist ein Verb. Die anderen haben eine Nachsilbe für Nomen.']
+]);
+k4Profi('woerterbuch', [
+['o', 'Ordne nach dem ABC.', ['Schaf', 'Schal', 'Schatz', 'Schaufel'], 'Die ersten vier Buchstaben sind gleich, dann entscheidet der fünfte: f, l, t, u.'],
+['w', 'Unter welchem Stichwort findest du „lief“ im Wörterbuch?', '📖', 'laufen', ['liefen', 'Lauf', 'lief'], 'Verben stehen in der Grundform im Wörterbuch.'],
+['w', 'Unter welchem Stichwort findest du „Häuser“?', '🏘️', 'Haus', ['Häuser', 'Häus', 'hausen'], 'Nomen stehen in der Einzahl im Wörterbuch.'],
+['w', 'Unter welchem Stichwort findest du „größte“?', '📏', 'groß', ['größte', 'Größe', 'großen'], 'Adjektive stehen in der Grundstufe im Wörterbuch.'],
+['w', 'Welches Wort steht im Wörterbuch zuerst?', '🔤', 'Bach', ['Bahn', 'Ball', 'Band'], 'Bach, Bahn, Ball, Band: Beim dritten Buchstaben kommt c vor h, l und n.'],
+['rf', 'Im Wörterbuch stehen Wörter mit ä wie Wörter mit a.', true, 'Ärger findest du deshalb bei den Wörtern mit Ar.', '📚'],
+['w', 'Unter welchem Stichwort findest du „gefahren“?', '🚗', 'fahren', ['gefahren', 'Fahrer', 'fuhr'], 'Die Form gefahren gehört zum Verb fahren.']
+]);
+k4Profi('fehlerwort', [
+['w', 'Welches Wort ist richtig geschrieben?', '🔍', 'der Fahrradständer', ['der Fahradständer', 'der Fahrradstender', 'der Farradständer'], 'Fahr + Rad + Ständer: Zerlegen hilft.'],
+['w', 'Welches Wort ist richtig geschrieben?', '🧐', 'die Erklärung', ['die Erklerung', 'die Erklärrung', 'die Erklährung'], 'erklären kommt von klar, darum ä.'],
+['w', 'Welches Wort ist richtig geschrieben?', '✏️', 'gefährlich', ['gefärlich', 'gefehrlich', 'gefährtlich'], 'gefährlich kommt von Gefahr: ä und h.'],
+['w', 'Welches Wort ist richtig geschrieben?', '📝', 'täglich', ['teglich', 'tägglich', 'tächlich'], 'täglich kommt von Tag: ä und g.'],
+['s', 'Richtig oder falsch geschrieben?', ['richtig', 'falsch'], [['die Straße', 0], ['der Fluss', 0], ['das Gras', 0], ['die Strasse', 1], ['der Fluß', 1], ['das Grass', 1]], 'Nach langem Selbstlaut ß, nach kurzem ss. Gras verlängert: Gräser.'],
+['rf', '„wiederholen“ schreibt man mit ie, weil es „noch einmal“ bedeutet.', true, 'wieder heißt noch einmal, wider heißt gegen.', '🔁'],
+['w', 'Welches Wort ist richtig geschrieben?', '🌧️', 'nämlich', ['nähmlich', 'nemlich', 'nämmlich'], 'nämlich ist ein Merkwort ohne h.']
+]);
+k4Profi('redewendungen', [
+['w', 'Was bedeutet „Tomaten auf den Augen haben“?', '🍅', 'etwas Offensichtliches nicht sehen', ['sehr gerne rotes Gemüse essen', 'vor Müdigkeit rote Augen haben', 'beim Kochen in der Küche helfen'], 'Man übersieht etwas, das direkt vor einem liegt.'],
+['w', 'Was bedeutet „jemandem einen Bären aufbinden“?', '🐻', 'jemandem eine Lüge erzählen', ['jemandem ein Stofftier schenken', 'jemandem beim Tragen helfen', 'jemanden im Zoo herumführen'], 'Man erzählt etwas Erfundenes, das der andere glauben soll.'],
+['w', 'Was bedeutet „ins Fettnäpfchen treten“?', '🥾', 'aus Versehen etwas Peinliches sagen oder tun', ['beim Kochen in der Küche ausrutschen', 'mit Absicht in eine tiefe Pfütze treten', 'zum Frühstück zu viel Butter essen'], 'Man sagt etwas, das jemanden unangenehm berührt.'],
+['z', 'Was bedeutet das?', [['die Daumen drücken', 'Glück wünschen'], ['Hals über Kopf', 'sehr schnell und ohne nachzudenken'], ['auf dem Holzweg sein', 'sich irren'], ['etwas ausbaden müssen', 'die Folgen tragen']], ''],
+['rf', '„Ich verstehe nur Bahnhof“ bedeutet, dass man gar nichts versteht.', true, 'Mit einem echten Bahnhof hat das nichts zu tun.', '🚉'],
+['w', 'Was bedeutet „etwas auf die lange Bank schieben“?', '🪑', 'etwas lange nicht erledigen', ['etwas sehr ordentlich aufräumen', 'Möbel im Zimmer umstellen', 'einen langen Ausflug planen'], 'Wer etwas auf die lange Bank schiebt, macht es lieber später.'],
+['w', 'Was bedeutet „jemandem den Rücken stärken“?', '💪', 'jemanden unterstützen', ['jemandem den Rücken massieren', 'mit jemandem Sport treiben', 'jemanden hochheben'], 'Man hält zu jemandem und hilft ihm.']
+]);
+k4Profi('pronomen', [
+['w', 'Welches Wort ersetzt „die Kinder“? „Die Kinder spielen. ___ lachen laut.“', '👧', 'Sie', ['Er', 'Es', 'Ihr'], 'Für mehrere Personen steht sie.'],
+['w', 'Die Jacke gehört Lisa. Welches Fürwort passt? „Lisa holt ___ Jacke.“', '🧥', 'ihre', ['seine', 'ihren', 'ihrem'], 'Die Jacke gehört Lisa: ihre Jacke.'],
+['s', 'Persönliches oder besitzanzeigendes Fürwort?', ['persönlich', 'besitzanzeigend'], [['ich', 0], ['wir', 0], ['du', 0], ['mein', 1], ['unser', 1], ['dein', 1]], 'mein, dein, unser zeigen, wem etwas gehört.'],
+['rf', '„Sie“ schreibt man groß, wenn man jemanden höflich anredet.', true, 'Können Sie mir helfen? Die höfliche Anrede schreibt man groß.', '🎩'],
+['l', 'Setze die Fürwörter ein.', 'Tim und ich gehen ins Kino. ⟪Wir⟫ freuen ⟪uns⟫ schon.', ['Ihr', 'euch'], 'Tim und ich sind wir.'],
+['w', 'Welches Fürwort passt? „Ich wasche ___ die Hände.“', '🧼', 'mir', ['mich', 'mein', 'meine'], 'Wem wasche ich die Hände? Mir.'],
+['w', 'Welches Wort ist ein Fürwort?', '🔍', 'unser', ['Unterricht', 'unten', 'umher'], 'unser zeigt, wem etwas gehört.']
+]);
+k4Profi('perfekt', [
+['w', 'Ergänze: „Wir ___ gestern nach Hamburg gefahren.“', '🚆', 'sind', ['haben', 'hat', 'hatten'], 'Bei einer Bewegung von einem Ort zum anderen steht meist sein.'],
+['w', 'Ergänze: „Der Schnee ___ geschmolzen.“', '⛄', 'ist', ['hat', 'habe', 'sind'], 'Bei einer Veränderung steht sein.'],
+['s', 'Perfekt mit haben oder sein?', ['haben', 'sein'], [['lesen', 0], ['malen', 0], ['spielen', 0], ['laufen', 1], ['wachsen', 1], ['einschlafen', 1]], 'ich habe gelesen, ich bin gelaufen, ich bin gewachsen, ich bin eingeschlafen.'],
+['w', 'Wie heißt das Perfekt von „sie bringt“?', '🎁', 'sie hat gebracht', ['sie hat gebringt', 'sie ist gebracht', 'sie hat bringen'], 'bringen ist unregelmäßig: brachte, gebracht.'],
+['rf', 'Das Perfekt von „bleiben“ bildet man mit „sein“.', true, 'Ich bin zu Hause geblieben.', '🏠'],
+['l', 'Setze ein.', 'Gestern ⟪bin⟫ ich früh aufgestanden und ⟪habe⟫ gefrühstückt.', ['hat', 'ist'], 'aufstehen mit sein, frühstücken mit haben.'],
+['w', 'Welcher Satz steht im Perfekt?', '⏪', 'Ich habe ein Bild gemalt.', ['Ich malte ein Bild.', 'Ich male ein Bild.', 'Ich werde ein Bild malen.'], 'Perfekt: haben oder sein und das Partizip gemalt.']
+]);
+
+
+k4Profi('niedersachsen', [
+['w', 'Welcher Fluss fließt durch Hannover?', '🏞️', 'die Leine', ['die Weser', 'die Elbe', 'die Ems'], 'Hannover liegt an der Leine. Sie mündet in die Aller.'],
+['w', 'Welches Mittelgebirge liegt im Süden von Niedersachsen?', '⛰️', 'der Harz', ['der Schwarzwald', 'das Erzgebirge', 'die Rhön'], 'Der höchste Berg im niedersächsischen Harz ist der Wurmberg.'],
+['w', 'Welches Tier ist im Wappen von Niedersachsen?', '🐎', 'ein weißes Pferd', ['ein schwarzer Adler', 'ein roter Löwe', 'ein blauer Bär'], 'Das Sachsenross springt auf rotem Grund.'],
+['z', 'Was gehört zusammen?', [['Lüneburger Heide', 'Heideflächen und Schafe'], ['Ostfriesische Inseln', 'Inseln im Wattenmeer'], ['Harz', 'Mittelgebirge mit Wäldern'], ['Wolfsburg', 'großes Autowerk']], ''],
+['o', 'Ordne die Ostfriesischen Inseln von West nach Ost.', ['Borkum', 'Norderney', 'Langeoog', 'Wangerooge'], 'Borkum liegt ganz im Westen, Wangerooge ganz im Osten.'],
+['rf', 'Niedersachsen ist nach der Fläche das zweitgrößte Bundesland Deutschlands.', true, 'Nur Bayern ist größer.', '🗺️'],
+['w', 'Welche Stadt ist die größte Stadt in Niedersachsen?', '🏙️', 'Hannover', ['Braunschweig', 'Oldenburg', 'Osnabrück'], 'In Hannover leben mehr als 500 000 Menschen.']
+]);
+k4Profi('weltall', [
+['w', 'Warum sieht der Mond mal rund und mal wie eine Sichel aus?', '🌙', 'Wir sehen nur einen Teil seiner von der Sonne beleuchteten Seite.', ['Der Mond wird jeden Monat kleiner und wieder größer.', 'Wolken verdecken jeden Abend einen Teil des Mondes.', 'Der Erdschatten fällt jede Nacht auf den Mond.'], 'Je nachdem, wo der Mond auf seiner Bahn steht, sehen wir mehr oder weniger von der hellen Seite.'],
+['o', 'Ordne die Planeten von der Sonne aus.', ['Merkur', 'Venus', 'Erde', 'Mars'], 'Merkur ist der Sonne am nächsten.'],
+['w', 'Welcher Planet ist der größte in unserem Sonnensystem?', '🪐', 'Jupiter', ['Saturn', 'Erde', 'Neptun'], 'In den Jupiter würde die Erde weit über tausendmal passen.'],
+['w', 'Warum ist es im Sommer bei uns wärmer als im Winter?', '☀️', 'Die Sonne steht höher und scheint länger.', ['Die Erde ist im Sommer näher an der Sonne.', 'Im Sommer gibt es mehr Wolken am Himmel.', 'Der Mond wärmt im Sommer zusätzlich mit.'], 'Die Erdachse ist geneigt. Im Sommer ist unsere Hälfte der Erde zur Sonne geneigt.'],
+['rf', 'Der Mond leuchtet nicht selbst, er wird von der Sonne angestrahlt.', true, 'Er wirft das Sonnenlicht zurück wie ein Spiegel.', '🌕'],
+['w', 'Wie lange braucht der Mond ungefähr, um einmal um die Erde zu kreisen?', '🌘', 'etwa einen Monat', ['etwa einen Tag', 'etwa eine Woche', 'etwa ein Jahr'], 'Es sind gut 27 Tage. Daher kommt das Wort Monat.'],
+['z', 'Was gehört zusammen?', [['ein Tag', 'Die Erde dreht sich einmal um sich selbst.'], ['ein Jahr', 'Die Erde kreist einmal um die Sonne.'], ['ein Monat', 'Der Mond kreist etwa einmal um die Erde.']], '']
+]);
+k4Profi('organe', [
+['w', 'Was pumpt das Blut durch den Körper?', '❤️', 'das Herz', ['die Lunge', 'der Magen', 'die Leber'], 'Das Herz ist ein starker Muskel, der Tag und Nacht arbeitet.'],
+['w', 'Was nimmt das Blut in der Lunge auf?', '🫁', 'Sauerstoff', ['Zucker', 'Wasser', 'Salz'], 'Beim Ausatmen geben wir Kohlenstoffdioxid ab.'],
+['o', 'Ordne den Weg der Nahrung.', ['Mund', 'Speiseröhre', 'Magen', 'Dünndarm', 'Dickdarm'], 'Im Dünndarm gelangen die Nährstoffe ins Blut.'],
+['z', 'Welches Organ hat welche Aufgabe?', [['Gehirn', 'steuert den Körper'], ['Nieren', 'reinigen das Blut'], ['Lunge', 'nimmt Sauerstoff auf'], ['Magen', 'verdaut mit Magensaft']], ''],
+['rf', 'Das Herz schlägt beim Rennen schneller als beim Schlafen.', true, 'Die Muskeln brauchen beim Rennen mehr Sauerstoff.', '🏃'],
+['w', 'Wie heißen die feinen Leitungen, die Befehle vom Gehirn zu den Muskeln bringen?', '🧠', 'Nerven', ['Adern', 'Sehnen', 'Knochen'], 'Adern transportieren Blut, Sehnen verbinden Muskeln und Knochen.'],
+['w', 'Wo wird die Nahrung in winzige Bausteine zerlegt und ins Blut aufgenommen?', '🍽️', 'im Dünndarm', ['in der Speiseröhre', 'im Mund', 'in der Lunge'], 'Der Dünndarm ist mehrere Meter lang.']
+]);
+k4Profi('magnet', [
+['w', 'Was passiert, wenn du zwei Nordpole von Magneten zusammenhältst?', '🧲', 'Sie stoßen sich ab.', ['Sie ziehen sich an.', 'Sie werden heiß.', 'Sie verlieren ihre Kraft.'], 'Gleiche Pole stoßen sich ab, verschiedene ziehen sich an.'],
+['w', 'Warum zeigt die Kompassnadel nach Norden?', '🧭', 'Die Erde ist selbst wie ein großer Magnet.', ['Im Norden ist es besonders kalt.', 'Der Wind weht meistens aus Norden.', 'Die Nadel ist im Norden schwerer.'], 'Die magnetische Nadel richtet sich nach dem Magnetfeld der Erde aus.'],
+['s', 'Wird es vom Magneten angezogen?', ['ja', 'nein'], [['Büroklammer aus Eisen', 0], ['Nagel', 0], ['Schraube aus Stahl', 0], ['Alufolie', 1], ['Gummiband', 1], ['Holzlöffel', 1]], 'Magnete ziehen Eisen, Nickel und Kobalt an, aber kein Aluminium.'],
+['rf', 'Ein Magnet wirkt auch durch Papier und Wasser hindurch.', true, 'Probiere es mit einer Büroklammer unter einem Blatt Papier.', '📄'],
+['w', 'Wo ist die Kraft eines Stabmagneten am stärksten?', '🔴', 'an den beiden Enden', ['genau in der Mitte', 'überall gleich stark', 'nur an der Unterseite'], 'Die Enden heißen Pole.'],
+['w', 'Wie kannst du eine Nähnadel zu einem kleinen Magneten machen?', '🪡', 'mit einem Magneten in eine Richtung darüberstreichen', ['sie eine Stunde lang ins Gefrierfach legen', 'sie neben einen Magneten in die Sonne legen', 'sie kräftig an einem Wollpullover reiben'], 'Mehrmals in dieselbe Richtung streichen, dann zieht die Nadel selbst Eisen an.'],
+['w', 'Wie nennt man die Stellen eines Magneten, an denen er am stärksten zieht?', '🧲', 'Pole', ['Kerne', 'Spitzen', 'Felder'], 'Jeder Magnet hat einen Nordpol und einen Südpol.']
+]);
+k4Profi('medien', [
+['w', 'Was ist ein sicheres Passwort?', '🔐', 'eine lange Mischung aus Buchstaben, Zahlen und Zeichen', ['dein Vorname zusammen mit deinem Geburtsjahr', 'das Wort Passwort mit einem Ausrufezeichen', 'der Name deines Haustiers in kleinen Buchstaben'], 'Ein gutes Passwort kann man nicht erraten. Man verrät es niemandem.'],
+['rf', 'Im Internet darf man Fotos von anderen Kindern einfach ohne Frage veröffentlichen.', false, 'Jeder hat das Recht am eigenen Bild. Man muss vorher fragen.', '📷'],
+['w', 'Woran erkennst du bezahlte Inhalte in einem Video oft?', '📺', 'am Hinweis „Werbung“ oder „Anzeige“', ['an besonders vielen Tieren im Bild', 'an einer sehr leisen Stimme', 'an einem schwarzen Hintergrund'], 'Bezahlte Werbung muss gekennzeichnet sein.'],
+['w', 'Was machst du, wenn dir jemand im Chat gemeine Nachrichten schickt?', '💬', 'Einem Erwachsenen Bescheid sagen und nicht zurückschreiben.', ['Sofort genauso gemein zurückschreiben.', 'Das Gerät ausschalten und es niemandem erzählen.', 'Die Nachrichten an alle aus der Klasse weiterleiten.'], 'Bildschirmfotos können helfen, die Nachrichten später zu zeigen.'],
+['s', 'Darf das ins Internet?', ['in Ordnung', 'lieber nicht'], [['ein Bild von deinem Lieblingsbuch', 0], ['eine selbst gemalte Blume', 0], ['deine Adresse', 1], ['deine Telefonnummer', 1], ['ein Foto vor deiner Schule', 1]], 'Persönliche Daten verraten, wer du bist und wo du zu finden bist.'],
+['w', 'Wie kannst du prüfen, ob eine Nachricht im Internet stimmt?', '🔎', 'in mehreren verlässlichen Quellen nachsehen', ['die Nachricht schnell an alle weiterleiten', 'nachsehen, wie viele Likes sie hat', 'einfach dem ersten Satz glauben'], 'Viele Likes bedeuten nicht, dass etwas wahr ist.'],
+['rf', 'Ein Influencer zeigt ein Spielzeug, weil eine Firma ihn dafür bezahlt. Das ist Werbung.', true, 'Bezahlte Werbung muss als Werbung gekennzeichnet sein.', '📱']
+]);
+k4Profi('kreislauf', [
+['o', 'Ordne den Weg des Wassers in der Kläranlage.', ['Rechen hält groben Schmutz zurück', 'Sand setzt sich ab', 'Bakterien fressen Schmutz', 'sauberes Wasser fließt in den Fluss'], 'Erst wird grob gereinigt, dann helfen winzige Lebewesen.'],
+['w', 'Woher kommt in Deutschland der größte Teil des Trinkwassers?', '🚰', 'aus dem Grundwasser', ['aus dem Meer', 'aus Regentonnen', 'aus Schwimmbädern'], 'Brunnen pumpen das Grundwasser nach oben, ins Wasserwerk.'],
+['w', 'Was passiert, wenn Wasserdampf in der Luft abkühlt?', '☁️', 'Er wird wieder zu winzigen Wassertropfen.', ['Er wird zu warmem Wasser im Boden.', 'Er steigt immer schneller nach oben.', 'Er verwandelt sich in kleine Salzkörner.'], 'So entstehen Wolken und Nebel.'],
+['z', 'Was gehört zusammen?', [['verdunsten', 'Wasser wird zu Dampf'], ['kondensieren', 'Dampf wird zu Tropfen'], ['versickern', 'Wasser dringt in den Boden'], ['gefrieren', 'Wasser wird zu Eis']], ''],
+['rf', 'Das Wasser auf der Erde wird immer wieder neu benutzt, es verschwindet nicht.', true, 'Es ist immer im Kreislauf unterwegs.', '🔄'],
+['w', 'Was ist Grundwasser?', '💧', 'Wasser, das sich unter der Erde sammelt', ['Wasser, das in einem tiefen Brunnen gekocht wird', 'Wasser, das am Grund eines Sees liegt', 'Wasser, das in Flaschen verkauft wird'], 'Regen versickert und sammelt sich zwischen Sand und Gestein.'],
+['w', 'Warum soll man kein Öl in den Ausguss kippen?', '🛢️', 'Es verschmutzt das Wasser und ist schwer zu entfernen.', ['Es macht die Rohre innen viel zu sauber und glatt.', 'Es lässt das Wasser in den Rohren schneller fließen.', 'Es färbt das Wasser in der Kläranlage bunt.'], 'Öl gehört in den Restmüll oder zum Wertstoffhof.']
+]);
+k4Profi('nahrungskette', [
+['o', 'Ordne die Nahrungskette.', ['Blatt', 'Raupe', 'Meise', 'Habicht'], 'Die Raupe frisst das Blatt, die Meise die Raupe, der Habicht die Meise.'],
+['w', 'Wie nennt man Lebewesen, die ihre Nahrung mit Sonnenlicht selbst herstellen?', '🌿', 'Erzeuger', ['Verbraucher', 'Zersetzer', 'Jäger'], 'Pflanzen sind die Erzeuger. Am Anfang jeder Nahrungskette steht eine Pflanze.'],
+['s', 'Erzeuger oder Verbraucher?', ['Erzeuger', 'Verbraucher'], [['Eiche', 0], ['Gras', 0], ['Löwenzahn', 0], ['Reh', 1], ['Specht', 1], ['Fuchs', 1]], 'Pflanzen erzeugen Nahrung, Tiere verbrauchen sie.'],
+['w', 'Was passiert, wenn aus einem Wald alle Füchse verschwinden?', '🦊', 'Es gibt bald mehr Mäuse und Kaninchen.', ['Es wachsen sofort mehr Bäume.', 'Die Vögel bekommen weniger Futter.', 'Die Regenwürmer verschwinden auch.'], 'Füchse fressen Mäuse. Ohne sie vermehren sich die Mäuse stark.'],
+['rf', 'Pilze und Regenwürmer zersetzen herabgefallenes Laub zu Erde.', true, 'Sie heißen Zersetzer.', '🍂'],
+['w', 'Was ist ein Nahrungsnetz?', '🕸️', 'mehrere verbundene Nahrungsketten', ['ein Netz, mit dem man Fische fängt', 'eine Liste mit Nahrung für Haustiere', 'ein Spinnennetz voller Insekten'], 'Viele Tiere fressen mehrere Arten und werden von mehreren gefressen.'],
+['w', 'In der Kette „Gras, Heuschrecke, Frosch, Storch“: Was frisst der Frosch?', '🐸', 'die Heuschrecke', ['das Gras', 'den Storch', 'die Seerose'], 'Der Frosch frisst die Heuschrecke und wird vom Storch gefressen.']
+]);
+k4Profi('gewitter', [
+['w', 'Wie weit ist ein Gewitter ungefähr entfernt, wenn zwischen Blitz und Donner 6 Sekunden vergehen?', '⚡', 'etwa 2 Kilometer', ['etwa 6 Kilometer', 'etwa 20 Kilometer', 'etwa 200 Meter'], 'Der Schall braucht für einen Kilometer etwa 3 Sekunden. 6 : 3 = 2.'],
+['w', 'Warum hört man den Donner später, als man den Blitz sieht?', '🔊', 'Licht ist viel schneller als Schall.', ['Der Donner entsteht erst später.', 'Der Wind hält den Schall auf.', 'Die Wolken schlucken den Donner.'], 'Blitz und Donner entstehen gleichzeitig.'],
+['rf', 'Bei Gewitter ist man in einem Auto recht sicher.', true, 'Die Metallhülle leitet den Strom außen herum.', '🚗'],
+['s', 'Bei Gewitter: eher sicher oder gefährlich?', ['eher sicher', 'gefährlich'], [['im Haus', 0], ['im Auto', 0], ['unter einem einzelnen Baum', 1], ['im Freibad', 1], ['auf einem Hügel', 1]], 'Im Freien sind hohe und einzelne Punkte gefährlich.'],
+['w', 'Was ist ein Blitzableiter?', '🏠', 'ein Metallstab, der Blitze in die Erde leitet', ['ein Gerät, das Gewitter vorhersagt', 'eine Lampe, die bei jedem Blitz aufleuchtet', 'ein Schirm gegen Hagelkörner'], 'So schlägt der Blitz nicht ins Haus selbst ein.'],
+['w', 'Wie nennt man Niederschlag, der als Eiskörner vom Himmel fällt?', '🧊', 'Hagel', ['Nebel', 'Tau', 'Reif'], 'Hagel entsteht in hohen, kalten Gewitterwolken.'],
+['rf', 'Ein Orkan ist ein besonders starker Sturm.', true, 'Ab Windstärke 12 spricht man von Orkan.', '🌪️']
+]);
+k4Profi('gemeinde', [
+['w', 'Wie oft wird in Niedersachsen der Gemeinderat gewählt?', '🗳️', 'alle fünf Jahre', ['jedes Jahr', 'alle zwei Jahre', 'alle zehn Jahre'], 'Bei der Kommunalwahl werden Gemeinderat und Kreistag gewählt.'],
+['w', 'Ab welchem Alter darf man in Niedersachsen bei der Kommunalwahl wählen?', '✋', 'ab 16 Jahren', ['ab 12 Jahren', 'ab 21 Jahren', 'ab 25 Jahren'], 'Für Gemeinden und Landkreise darf man in Niedersachsen schon mit 16 wählen.'],
+['z', 'Was gehört zusammen?', [['Rathaus', 'Sitz der Gemeindeverwaltung'], ['Gemeinderat', 'beschließt über Spielplätze und Straßen'], ['Steuern', 'Geld für die Aufgaben der Gemeinde'], ['Bürgerbüro', 'stellt Ausweise aus']], ''],
+['rf', 'Die Gemeinde kümmert sich zum Beispiel um Spielplätze, Büchereien und Schulgebäude.', true, 'Was im Unterricht gelernt wird, bestimmt dagegen das Land.', '🏫'],
+['w', 'Woher bekommt eine Gemeinde Geld für ihre Aufgaben?', '💶', 'aus Steuern und Gebühren', ['aus dem Verkauf von Schulbüchern', 'aus Spenden der Kinder', 'aus der Lotterie'], 'Zum Beispiel Gebühren für Müllabfuhr und Wasser.'],
+['w', 'Was ist eine Bürgerversammlung?', '👥', 'ein Treffen, bei dem Einwohner ihre Meinung sagen können', ['ein Treffen aller Bürgermeister Deutschlands', 'ein großes Sportfest im Stadtpark mit Siegerehrung', 'eine Feier am Geburtstag der Stadt'], 'Dort werden Pläne der Gemeinde vorgestellt und besprochen.'],
+['w', 'Was kann ein Kinder- und Jugendparlament in der Gemeinde tun?', '🧒', 'Wünsche von Kindern in den Gemeinderat bringen', ['Gesetze für ganz Deutschland beschließen', 'den Bürgermeister einfach aus dem Amt werfen', 'die Noten in den Schulen der Gemeinde festlegen'], 'So können Kinder mitreden, zum Beispiel bei einem neuen Spielplatz.']
+]);
+k4Profi('kartenprofi', [
+['w', 'Eine Karte hat den Maßstab 1 : 100 000. Wie weit ist es in Wirklichkeit, wenn auf der Karte 3 cm sind?', '🗺️', '3 Kilometer', ['300 Meter', '30 Kilometer', '3 Meter'], '1 cm auf der Karte sind 100 000 cm, also 1 km. 3 cm sind 3 km.'],
+['w', 'Was zeigen Höhenlinien auf einer Karte?', '⛰️', 'Punkte mit gleicher Höhe über dem Meer', ['Straßen mit gleicher Länge', 'Flüsse mit gleich viel Wasser', 'Orte mit gleich vielen Einwohnern'], 'Alle Punkte auf einer Höhenlinie liegen gleich hoch.'],
+['w', 'Was bedeutet es, wenn Höhenlinien sehr dicht beieinanderliegen?', '🧗', 'Dort ist es steil.', ['Dort ist es flach.', 'Dort ist ein See.', 'Dort ist eine Stadt.'], 'Auf kurzer Strecke geht es weit nach oben.'],
+['z', 'Was bedeuten die Farben auf einer physischen Karte?', [['grün', 'Tiefland'], ['braun', 'Gebirge'], ['blau', 'Gewässer'], ['gelb', 'Hügelland']], 'Je höher das Land, desto bräunlicher die Farbe.'],
+['rf', 'Die Legende erklärt die Zeichen und Farben auf einer Karte.', true, 'Sie steht meist am Rand der Karte.', '🗺️'],
+['w', 'Was ist ein Atlas?', '📘', 'ein Buch mit vielen Karten', ['ein Buch mit vielen Rezepten', 'ein Gerät zum Messen von Wind', 'ein Stadtplan aus Holz'], 'Im Atlas findest du Karten von Deutschland, Europa und der Welt.'],
+['w', 'Auf einer Karte liegt ein Dorf direkt rechts von der Stadt. In welcher Richtung liegt es?', '🏘️', 'im Osten', ['im Westen', 'im Norden', 'im Süden'], 'Oben ist Norden, rechts ist Osten.']
+]);
+k4Profi('skelett', [
+['w', 'Wie viele Knochen hat ein erwachsener Mensch ungefähr?', '🦴', 'etwa 200', ['etwa 20', 'etwa 2000', 'etwa 50'], 'Meist sind es 206 Knochen.'],
+['w', 'Was schützt das Gehirn?', '🧠', 'der Schädel', ['die Wirbelsäule', 'das Becken', 'der Brustkorb'], 'Der Schädel ist wie ein Helm aus Knochen.'],
+['w', 'Was schützt Herz und Lunge?', '❤️', 'der Brustkorb', ['der Schädel', 'das Becken', 'die Kniescheibe'], 'Die Rippen bilden einen Korb um Herz und Lunge.'],
+['rf', 'Muskeln können nur ziehen, nicht drücken.', true, 'Darum arbeiten sie paarweise, zum Beispiel Beuger und Strecker.', '💪'],
+['o', 'Ordne von oben nach unten.', ['Schädel', 'Schlüsselbein', 'Becken', 'Oberschenkelknochen', 'Schienbein'], 'Der Oberschenkelknochen ist der längste Knochen.'],
+['w', 'Was verbindet Muskeln mit den Knochen?', '🔗', 'Sehnen', ['Nerven', 'Adern', 'Haare'], 'Die Achillessehne an der Ferse ist besonders kräftig.'],
+['w', 'Wenn du den Arm beugst, welcher Muskel zieht sich zusammen?', '💪', 'der Bizeps', ['der Trizeps', 'der Wadenmuskel', 'der Bauchmuskel'], 'Der Trizeps streckt den Arm wieder.']
+]);
+k4Profi('schall', [
+['w', 'Wodurch breitet sich Schall nicht aus?', '🚀', 'durch den leeren Weltraum', ['durch das Wasser im See', 'durch eine Holztür', 'durch die Luft im Raum'], 'Schall braucht Teilchen, die schwingen. Im Weltraum gibt es fast keine.'],
+['w', 'Warum klingt eine kurze Gitarrensaite höher als eine lange?', '🎸', 'Sie schwingt schneller.', ['Sie ist viel lauter.', 'Sie ist aus dickerem Draht.', 'Sie schwingt langsamer.'], 'Schnelle Schwingungen hören wir als hohe Töne.'],
+['rf', 'Ein Echo entsteht, wenn Schall von einer Wand zurückgeworfen wird.', true, 'In den Bergen kann man sein Echo gut hören.', '⛰️'],
+['w', 'Wie heißt das Maß für die Lautstärke?', '📏', 'Dezibel', ['Kilogramm', 'Grad', 'Liter'], 'Sehr laute Musik kann über 100 Dezibel haben.'],
+['s', 'Schützt es vor Lärm?', ['schützt', 'schützt nicht'], [['Ohrstöpsel', 0], ['dicke Fenster', 0], ['Lärmschutzwand', 0], ['sehr laute Kopfhörer', 1], ['offene Fenster an der Straße', 1]], 'Zu viel Lärm kann die Ohren schädigen.'],
+['w', 'Wie schnell ist Schall in der Luft ungefähr?', '💨', 'etwa 340 Meter pro Sekunde', ['etwa 3 Meter pro Sekunde', 'etwa 300 000 Kilometer pro Sekunde', 'etwa 34 Meter pro Stunde'], 'Licht ist viel schneller: etwa 300 000 Kilometer pro Sekunde.'],
+['w', 'Welches Tier orientiert sich mit Ultraschall?', '🦇', 'die Fledermaus', ['der Igel', 'die Taube', 'der Maulwurf'], 'Sie stößt hohe Töne aus und hört das Echo.']
+]);
+k4Profi('aggregat', [
+['w', 'Bei wie viel Grad Celsius siedet Wasser?', '♨️', 'bei 100 Grad', ['bei 50 Grad', 'bei 0 Grad', 'bei 1000 Grad'], 'Bei 0 Grad gefriert Wasser, bei 100 Grad siedet es.'],
+['w', 'Warum beschlägt eine kalte Flasche aus dem Kühlschrank?', '🍾', 'Wasserdampf aus der Luft kondensiert an ihr.', ['Wasser läuft aus der Flasche heraus.', 'Die Flasche schwitzt wie ein Mensch.', 'Das Glas wird in der Wärme weich.'], 'An der kalten Flasche wird der unsichtbare Wasserdampf zu Tropfen.'],
+['s', 'Fest, flüssig oder gasförmig?', ['fest', 'flüssig', 'gasförmig'], [['Stein', 0], ['Butter aus dem Kühlschrank', 0], ['Milch', 1], ['Saft', 1], ['Wasserdampf', 2], ['Luft', 2]], ''],
+['rf', 'Eis nimmt mehr Platz ein als das Wasser, aus dem es entstanden ist.', true, 'Darum kann eine volle Glasflasche im Gefrierfach platzen.', '🧊'],
+['w', 'Was passiert mit Schokolade in der heißen Sonne?', '🍫', 'Sie schmilzt und wird flüssig.', ['Sie verdunstet und wird zu Gas.', 'Sie wird in der Wärme immer härter.', 'Sie gefriert zu einem festen Block.'], 'Wärme lässt feste Stoffe schmelzen.'],
+['o', 'Ordne von fest nach gasförmig.', ['Eis', 'Wasser', 'Wasserdampf'], 'Wird Eis erwärmt, schmilzt es. Wird Wasser weiter erhitzt, verdampft es.'],
+['w', 'Wie nennt man es, wenn sich Wasserdampf an einer kalten Scheibe zu Tropfen sammelt?', '🪟', 'Kondensation', ['Verdunstung', 'Schmelzen', 'Erstarren'], 'Aus Gas wird wieder Flüssigkeit.']
+]);
+
+
+const K4P_SATZGLIED = [
+['w', 'Welche Frage passt zu „am Montag“ im Satz „Am Montag schreiben wir einen Test.“?', '📅', 'Wann?', ['Wo?', 'Wie?', 'Warum?'], 'am Montag ist eine Zeitangabe: adverbiale Bestimmung der Zeit.'],
+['w', 'Welche Frage passt zu „im Garten“ im Satz „Opa arbeitet im Garten.“?', '🌻', 'Wo?', ['Wann?', 'Wie?', 'Wen?'], 'im Garten ist eine Ortsangabe.'],
+['w', 'Welche Frage passt zu „wegen des Regens“?', '☔', 'Warum?', ['Wo?', 'Wann?', 'Wie?'], 'Ein Grund: adverbiale Bestimmung des Grundes.'],
+['w', 'Welche Frage passt zu „mit großer Freude“?', '😊', 'Wie?', ['Wo?', 'Wann?', 'Wohin?'], 'Art und Weise: Wie tut jemand etwas?'],
+['s', 'Zeit oder Ort?', ['Zeit (Wann?)', 'Ort (Wo?)'], [['heute Abend', 0], ['nach der Schule', 0], ['im Sommer', 0], ['auf dem Dach', 1], ['in der Küche', 1], ['hinter dem Haus', 1]], 'Zeitangaben antworten auf wann, Ortsangaben auf wo.'],
+['s', 'Art und Weise oder Grund?', ['Wie?', 'Warum?'], [['sehr leise', 0], ['mit dem Fahrrad', 0], ['ganz vorsichtig', 0], ['vor Freude', 1], ['wegen der Hitze', 1], ['aus Angst', 1]], 'Gründe antworten auf warum.'],
+['w', 'Wie viele Satzglieder hat der Satz „Am Abend liest Mia im Bett ein Buch.“?', '🛏️', 'fünf', ['vier', 'sechs', 'sieben'], 'Am Abend | liest | Mia | im Bett | ein Buch. Die Umstellprobe zeigt fünf Satzglieder.'],
+['rf', '„im Zoo“ ist eine adverbiale Bestimmung des Ortes.', true, 'Wo? Im Zoo.', '🦁'],
+['rf', '„gestern“ antwortet auf die Frage „Wo?“.', false, 'gestern antwortet auf die Frage „Wann?“.', '🕰️'],
+['l', 'Ergänze zuerst die Zeit, dann den Ort.', 'Wir treffen uns ⟪um drei Uhr⟫ ⟪am Spielplatz⟫.', ['mit Freude', 'wegen Regen'], 'Wann? Um drei Uhr. Wo? Am Spielplatz.'],
+['o', 'Stelle den Satz um. Das Verb bleibt an zweiter Stelle.', ['Nach dem Essen', 'putzen', 'wir', 'die Zähne.'], 'Nach der Zeitangabe folgt sofort das Verb.'],
+['w', 'Welcher Satz beginnt mit einer Zeitangabe?', '⏰', 'Nach dem Frühstück gehen wir los.', ['Im Wald gehen wir spazieren.', 'Mit dem Hund gehen wir raus.', 'Wegen der Kälte bleiben wir drin.'], 'Nach dem Frühstück antwortet auf wann.'],
+['w', 'Wozu helfen adverbiale Bestimmungen in einem Text?', '✍️', 'Sie sagen genauer, wann, wo, wie oder warum.', ['Sie ersetzen alle Nomen durch Fürwörter.', 'Sie zeigen, wer etwas tut.', 'Sie machen jeden Satz zu einer Frage.'], 'Wer etwas tut, zeigt das Subjekt.'],
+['z', 'Was gehört zusammen?', [['im Schwimmbad', 'Ort'], ['am Wochenende', 'Zeit'], ['aus Neugier', 'Grund'], ['ganz schnell', 'Art und Weise']], ''],
+['w', 'Welche Frage passt zu „in den Keller“ im Satz „Der Vater trägt die Kisten in den Keller.“?', '📦', 'Wohin?', ['Wo?', 'Wann?', 'Wie?'], 'Bei einer Richtung fragt man wohin.'],
+['rf', 'Ein Satz kann mehrere adverbiale Bestimmungen haben.', true, 'Morgen (wann) fahren wir mit dem Zug (wie) nach Berlin (wohin).', '🚆']
+];
+const K4P_NOMEN = [
+['w', 'Welche Wörter muss man großschreiben? „beim schwimmen hatten wir viel spaß.“', '🏊', 'beim, schwimmen und spaß', ['beim, hatten und viel', 'beim, wir und viel', 'beim, schwimmen und hatten'], 'Satzanfang groß. Nach beim wird schwimmen zum Nomen: das Schwimmen. Spaß ist ein Nomen.'],
+['s', 'Muss das Wort in Klammern großgeschrieben werden?', ['groß', 'klein'], [['Das (laufen) macht Spaß.', 0], ['Beim (malen) bin ich ruhig.', 0], ['Zum (lesen) brauche ich Licht.', 0], ['Wir (laufen) zur Schule.', 1], ['Ich will (malen).', 1], ['Sie kann gut (lesen).', 1]], 'Mit einem Begleiter wie das, beim oder zum wird ein Verb zum Nomen.'],
+['w', 'Woran erkennst du, dass „Lachen“ in „Das Lachen war laut.“ ein Nomen ist?', '😄', 'am Begleiter „das“ davor', ['an der Endung -en', 'am Punkt am Satzende', 'an dem Wort „laut“'], 'Ein Begleiter zeigt: Hier steht ein Nomen.'],
+['rf', 'Nach „etwas“ und „viel“ werden Adjektive oft zu Nomen: etwas Schönes, viel Neues.', true, 'Man schreibt sie dann groß.', '✨'],
+['w', 'Welche Schreibweise ist richtig?', '🎁', 'etwas Besonderes', ['etwas besonderes', 'Etwas besonderes', 'etwas Besonders'], 'Nach etwas wird das Adjektiv zum Nomen.'],
+['l', 'Schreibe richtig.', 'Beim ⟪Turnen⟫ ist ⟪Vorsicht⟫ wichtig.', ['turnen', 'vorsicht'], 'beim Turnen: Verb als Nomen. Vorsicht ist ein Nomen.'],
+['z', 'Welches Nomen gehört zu welchem Wort?', [['frei', 'die Freiheit'], ['heizen', 'die Heizung'], ['ehrlich', 'die Ehrlichkeit'], ['erleben', 'das Erlebnis']], ''],
+['w', 'In welchem Satz ist „Essen“ ein Nomen?', '🍝', 'Das Essen steht auf dem Tisch.', ['Wir essen um zwölf Uhr.', 'Ich möchte jetzt essen.', 'Sie essen gern Nudeln.'], 'Der Begleiter das zeigt das Nomen.'],
+['rf', 'Im Satz „Ich höre gern Musik.“ ist „gern“ ein Nomen.', false, 'gern ist kein Nomen. Musik ist das Nomen.', '🎵'],
+['s', 'Nomen oder kein Nomen?', ['Nomen', 'kein Nomen'], [['die Schönheit', 0], ['das Rennen', 0], ['beim Warten', 0], ['schön', 1], ['rennen', 1], ['warten', 1]], 'Begleiter und Nachsilben zeigen Nomen.'],
+['w', 'Welches Wort ist in „Wir hatten beim Wandern viel Spaß.“ aus einem Verb entstanden?', '🥾', 'Wandern', ['Spaß', 'hatten', 'viel'], 'wandern ist ein Verb. Mit beim davor wird es zum Nomen.'],
+['w', 'Welche Endung zeigt sicher ein Nomen?', '🔚', '-ung', ['-lich', '-ig', '-en'], '-ung, -heit, -keit und -nis zeigen Nomen. -lich und -ig zeigen Adjektive.'],
+['l', 'Setze ein.', 'Mir gefällt das ⟪Neue⟫ an der Schule. Wir wünschen dir alles ⟪Gute⟫.', ['neue', 'gute'], 'das Neue, alles Gute: Adjektive als Nomen.'],
+['rf', 'Nach „zum“ und „beim“ schreibt man ein Verb groß.', true, 'zum Lesen, beim Spielen: Die Verben sind dann Nomen.', '🔠'],
+['o', 'Bilde den Satz.', ['Beim', 'Basteln', 'brauchen', 'wir', 'Kleber.'], 'Basteln wird nach beim großgeschrieben.']
+];
+const K4P_TREFFEND = [
+['w', 'Welches Verb passt am besten? „Psst, das Baby schläft“, ___ die Frau leise.', '🤫', 'flüstert', ['brüllt', 'jubelt', 'schimpft'], 'Leise sprechen heißt flüstern.'],
+['w', 'Welches Verb passt am besten? „Hilfe!“, ___ der Junge laut.', '📢', 'ruft', ['murmelt', 'flüstert', 'erklärt'], 'Laut um Hilfe bitten: rufen oder schreien.'],
+['s', 'Wortfeld „gehen“: schnell oder langsam?', ['schnell', 'langsam'], [['rennen', 0], ['sprinten', 0], ['hetzen', 0], ['schlendern', 1], ['schleichen', 1], ['bummeln', 1]], 'Treffende Verben machen Texte lebendig.'],
+['w', 'Welches Wort ist ein Oberbegriff für Hammer, Säge und Zange?', '🧰', 'Werkzeug', ['Spielzeug', 'Möbel', 'Fahrzeug'], 'Ein Oberbegriff fasst mehrere Wörter zusammen.'],
+['w', 'Welches Wort hat eine ähnliche Bedeutung wie „mutig“?', '🦁', 'tapfer', ['ängstlich', 'müde', 'freundlich'], 'ängstlich ist das Gegenteil.'],
+['w', 'Welches Wort ist das Gegenteil von „großzügig“?', '🎁', 'geizig', ['freundlich', 'reich', 'fröhlich'], 'Wer geizig ist, gibt nicht gerne etwas ab.'],
+['z', 'Welche Wörter bedeuten etwas Ähnliches?', [['schnell', 'flink'], ['klug', 'schlau'], ['leise', 'still'], ['traurig', 'betrübt']], ''],
+['rf', 'Wörter mit ähnlicher Bedeutung bilden ein Wortfeld.', true, 'Zum Wortfeld sagen gehören zum Beispiel rufen, flüstern und antworten.', '🗣️'],
+['w', 'Welcher Satz ist am genauesten?', '✍️', 'Der Hund rannte bellend über die Wiese.', ['Der Hund ging über die Wiese.', 'Der Hund machte etwas auf der Wiese.', 'Da war ein Hund auf der Wiese.'], 'Treffende Verben und Ergänzungen zeigen genau, was passiert.'],
+['w', 'Wie vermeidest du, dass in deinem Text jeder Satz mit „Dann“ beginnt?', '🔁', 'andere Satzanfänge wie danach, später oder plötzlich nutzen', ['die Sätze einfach ganz weglassen und kürzer schreiben', 'jeden Satz stattdessen mit „Und“ beginnen lassen', 'statt Aussagesätzen nur noch Fragen schreiben'], 'Verschiedene Satzanfänge machen einen Text abwechslungsreich.'],
+['l', 'Setze treffende Verben ein.', 'Die Katze ⟪schleicht⟫ durch das Gras. Der Vogel ⟪zwitschert⟫ im Baum.', ['bellt', 'galoppiert'], 'Katzen schleichen, Vögel zwitschern.'],
+['w', 'Welches Wort gehört nicht zum Wortfeld „sagen“?', '🗣️', 'laufen', ['flüstern', 'rufen', 'antworten'], 'laufen gehört zum Wortfeld gehen.'],
+['rf', '„kalt“ und „eisig“ gehören zum selben Wortfeld.', true, 'Beide beschreiben eine niedrige Temperatur, eisig ist noch kälter.', '❄️'],
+['w', 'Welches Wort ist ein Unterbegriff von „Gefühl“?', '💗', 'Freude', ['Gehirn', 'Gesicht', 'Gespräch'], 'Freude, Wut und Angst sind Gefühle.'],
+['o', 'Ordne von leise nach laut.', ['flüstern', 'sprechen', 'rufen', 'schreien'], 'Mit treffenden Verben zeigst du, wie laut jemand ist.']
+];
+const K4P_STRATEGIE = [
+['w', 'Wie findest du heraus, ob „Ber_“ (ein hoher Gipfel) mit g oder k endet?', '⛰️', 'verlängern: die Berge', ['ableiten: der Bär', 'zerlegen: Be und rg', 'laut sprechen: Berk'], 'Beim Verlängern hört man das g deutlich: Berge.'],
+['s', 'Welche Strategie hilft?', ['verlängern', 'ableiten'], [['Hund (d oder t?)', 0], ['Zwerg (g oder k?)', 0], ['lieb (b oder p?)', 0], ['Bäume (ä oder e?)', 1], ['läuft (äu oder eu?)', 1], ['Hände (ä oder e?)', 1]], 'Am Wortende hilft verlängern. Bei ä und äu hilft ein verwandtes Wort mit a oder au.'],
+['w', 'Warum schreibt man „Kälte“ mit ä?', '🥶', 'weil es von „kalt“ kommt', ['weil man es so spricht', 'weil es ein Nomen ist', 'weil es kurz klingt'], 'Ableiten: Kälte kommt von kalt.'],
+['w', 'Wie zerlegst du „Fahrradhelm“, um es richtig zu schreiben?', '🪖', 'Fahr + Rad + Helm', ['Fa + hrrad + helm', 'Fahrr + ad + helm', 'Fah + rrad + helm'], 'Zerlegen in Wortbausteine: Fahr, Rad, Helm.'],
+['rf', '„Rad“ schreibt man mit d, weil man „Räder“ sagt.', true, 'Verlängern: Räder, da hört man das d.', '🚲'],
+['rf', '„Stadt“ und „Staat“ klingen ähnlich, sind aber verschiedene Wörter.', true, 'Stadt: Ort mit vielen Häusern. Staat: Land mit eigener Regierung.', '🏙️'],
+['w', 'Welches Wort ist ein Merkwort, das man sich einprägen muss?', '🧠', 'Vogel', ['Hund', 'Bäume', 'Fahrrad'], 'Das V in Vogel kann man nicht herleiten. Hund verlängert man, Bäume leitet man ab, Fahrrad zerlegt man.'],
+['l', 'Setze ein. Verlängere zuerst.', 'Der ⟪Zwerg⟫ hat einen ⟪Korb⟫ voller Pilze.', ['Zwerk', 'Korp'], 'die Zwerge, die Körbe.'],
+['w', 'Wie schreibt man „Wal_“ (viele Bäume)?', '🌲', 'd: der Wald, die Wälder', ['t: der Walt, die Wälter', 'dt: der Waldt, die Wäldter', 'tt: der Waltt, die Wältter'], 'Verlängern: die Wälder.'],
+['s', 'e oder ä?', ['ä', 'e'], [['H_nde (Hand)', 0], ['K_lte (kalt)', 0], ['f_hrt (fahren)', 0], ['B_tt', 1], ['H_mden', 1], ['F_ld', 1]], 'Gibt es ein verwandtes Wort mit a, schreibt man ä.'],
+['w', 'Was hilft dir bei „Mäuse“?', '🐭', 'ableiten von „die Maus“', ['verlängern zu „Mäuserich“', 'zerlegen in „Mä“ und „use“', 'reimen auf „Häuser“'], 'Maus mit au, darum Mäuse mit äu.'],
+['rf', 'Bei Verben kann man verlängern, indem man die Wir-Form bildet: er gibt, wir geben.', true, 'So hört man, ob am Ende b oder p steht.', '🤲'],
+['w', 'Welche Strategie hilft bei „Handtuch“ zuerst?', '🧺', 'zerlegen in Hand und Tuch', ['ableiten von Hände', 'als Merkwort lernen', 'verlängern zu Handtücher'], 'Erst zerlegen, dann kann man Hand verlängern: Hände.'],
+['z', 'Strategie und Beispiel', [['verlängern', 'Berg, Berge'], ['ableiten', 'Räuber, rauben'], ['zerlegen', 'Schul-tasche'], ['merken', 'Vater']], ''],
+['o', 'Ordne die Schritte beim Verlängern.', ['Wort sprechen', 'Wort verlängern', 'genau hinhören', 'Buchstaben aufschreiben'], 'Erst verlängern, dann hört man den Buchstaben deutlich.']
+];
+const K4P_TEXTE = [
+['o', 'Ordne den Aufbau einer Erzählung.', ['Einleitung', 'Hauptteil mit Höhepunkt', 'Schluss'], 'In der Einleitung erfährt man wer, wann und wo.'],
+['w', 'Was gehört in die Einleitung einer Erzählung?', '📖', 'wer, wann und wo', ['der spannendste Moment', 'wie alles ausgeht', 'eine Liste aller Wörter'], 'Der spannendste Moment ist der Höhepunkt im Hauptteil.'],
+['w', 'In welcher Zeitform schreibt man meistens eine Erzählung oder einen Bericht?', '⏳', 'im Präteritum', ['im Futur', 'im Präsens', 'im Perfekt'], 'Was schon vorbei ist, erzählt man schriftlich meist im Präteritum.'],
+['s', 'Bericht oder Erzählung?', ['Bericht', 'Erzählung'], [['nur Tatsachen', 0], ['beantwortet die W-Fragen', 0], ['sachliche Sprache', 0], ['wörtliche Rede und Gefühle', 1], ['spannender Höhepunkt', 1], ['ausgedachte Ereignisse', 1]], 'Ein Bericht informiert, eine Erzählung unterhält.'],
+['w', 'Was steht in einem Brief oben rechts?', '✉️', 'der Ort und das Datum', ['die Unterschrift', 'der Gruß am Ende', 'die Briefmarke'], 'Danach folgen die Anrede, der Text und der Gruß.'],
+['w', 'Welche Anrede passt in einem Brief an deine Lehrerin?', '👩‍🏫', 'Liebe Frau Müller,', ['Hey Müller,', 'Yo, Frau Müller!', 'Sehr geehrte Müller,'], 'Nach der Anrede steht ein Komma, dann geht es klein weiter.'],
+['rf', 'Ein Bericht soll vor allem spannend und lustig sein.', false, 'Ein Bericht informiert sachlich und genau.', '📰'],
+['w', 'Welche W-Fragen beantwortet ein Bericht?', '❓', 'Wer? Was? Wann? Wo? Wie? Warum?', ['Wie alt? Wie groß? Wie schwer?', 'Was mag ich? Was nervt mich?', 'Wer gewinnt? Wer verliert?'], 'So weiß der Leser genau, was passiert ist.'],
+['w', 'Was macht die Beschreibung eines Gegenstands gut?', '🔍', 'genaue Angaben zu Form, Farbe und Größe', ['viele Ausrufe und spannende Gefühle', 'eine ausgedachte Geschichte dazu', 'möglichst wenige Adjektive'], 'Wer die Beschreibung liest, soll sich den Gegenstand genau vorstellen können.'],
+['l', 'Ergänze den Briefschluss.', '⟪Viele⟫ Grüße, ⟪deine⟫ Lena', ['Vielen', 'dein'], 'Lena ist ein Mädchen: deine Lena.'],
+['w', 'Was ist beim Überarbeiten eines Textes sinnvoll?', '✏️', 'laut vorlesen und Wiederholungen ersetzen', ['alles noch einmal genau abschreiben', 'die Überschrift weglassen', 'möglichst viele „und dann“ einbauen'], 'Beim lauten Lesen hört man, wo etwas holpert.'],
+['o', 'Ordne die Schritte beim Schreiben.', ['Ideen sammeln', 'Text planen', 'Text schreiben', 'Text überarbeiten'], 'Gute Texte entstehen in mehreren Schritten.'],
+['rf', 'Wörtliche Rede kann eine Erzählung lebendiger machen.', true, 'Die Figuren sprechen dann selbst.', '💬'],
+['w', 'Was gehört in den Schluss einer Erzählung?', '🏁', 'wie die Geschichte ausgeht', ['wer die Hauptfigur ist', 'wann alles beginnt', 'der Titel des Buches'], 'Wer die Hauptfigur ist, steht in der Einleitung.'],
+['z', 'Textsorte und Zweck', [['Einladung', 'zu einem Fest bitten'], ['Bericht', 'sachlich informieren'], ['Erzählung', 'unterhalten'], ['Rezept', 'erklären, wie man etwas kocht']], ''],
+['w', 'Welche Überschrift passt zu einem Bericht über ein Sportfest?', '🏃', 'Sportfest der Grundschule im Stadion', ['Mein schönstes Sportfest aller Zeiten!', 'Wie ich fast geflogen wäre', 'Das Geheimnis der roten Schuhe'], 'Ein Bericht hat eine sachliche Überschrift.']
+];
+const K4P_MASCHINEN = [
+['w', 'Wann kannst du auf einer Wippe ein schwereres Kind hochheben?', '⚖️', 'wenn du weiter vom Drehpunkt weg sitzt', ['wenn du näher am Drehpunkt sitzt', 'wenn du ganz leise bleibst', 'wenn ihr beide gleich weit weg sitzt'], 'Ein längerer Hebelarm gleicht das größere Gewicht aus.'],
+['w', 'Wo hält man festen Karton am besten, um ihn mit der Schere zu schneiden?', '✂️', 'nah am Drehpunkt der Schere', ['ganz vorne an der Spitze der Schere', 'möglichst weit weg vom Griff', 'zwischen den beiden Griffen'], 'Nah am Drehpunkt wirkt die Kraft am stärksten.'],
+['rf', 'Mit einem langen Hebel braucht man weniger Kraft als mit einem kurzen.', true, 'Dafür muss man ihn einen längeren Weg bewegen.', '🔧'],
+['s', 'Hebel oder nicht?', ['Hebel', 'kein Hebel'], [['Flaschenöffner', 0], ['Schubkarre', 0], ['Nussknacker', 0], ['Gummiband', 1], ['Trinkglas', 1], ['Kissen', 1]], 'Ein Hebel dreht sich um einen Drehpunkt.'],
+['w', 'Was passiert, wenn ein großes Zahnrad ein kleines antreibt?', '⚙️', 'Das kleine dreht sich schneller.', ['Das kleine dreht sich langsamer.', 'Beide drehen sich gleich schnell.', 'Das kleine bleibt stehen.'], 'Das kleine Rad muss sich öfter drehen, um mitzukommen.'],
+['w', 'In welche Richtung dreht sich ein Zahnrad, das in ein anderes greift?', '🔄', 'in die entgegengesetzte Richtung', ['in die gleiche Richtung', 'es bleibt einfach ganz stehen', 'abwechselnd mal hin und mal her'], 'Greifen zwei Zahnräder ineinander, drehen sie gegeneinander.'],
+['w', 'Wofür nutzt man eine Rolle mit Seil, zum Beispiel am Fahnenmast?', '🚩', 'Man zieht nach unten und die Last geht nach oben.', ['Man kann das Seil damit schneller aufrollen.', 'Man braucht dann gar kein Seil mehr.', 'Die Fahne wird durch die Rolle viel leichter.'], 'Die Rolle lenkt die Kraft um.'],
+['w', 'Was ist eine schiefe Ebene?', '🛝', 'eine Rampe, die das Heben von Lasten leichter macht', ['eine Treppe mit besonders hohen Stufen', 'ein Tisch mit einem kürzeren, kaputten Bein', 'ein steiler Berg ganz ohne Weg und Steg'], 'Der Weg ist länger, dafür braucht man weniger Kraft.'],
+['z', 'Was gehört zusammen?', [['Fahrradkette', 'überträgt die Kraft zum Hinterrad'], ['Flaschenzug', 'hebt Lasten mit mehreren Rollen'], ['Rampe', 'schiefe Ebene'], ['Brechstange', 'Hebel']], ''],
+['rf', 'Beim Fahrrad ist das Zahnrad vorne meist größer als hinten.', true, 'So dreht sich das Hinterrad schneller als die Pedale.', '🚲'],
+['w', 'Welches Werkzeug ist ein Hebel?', '🔨', 'die Zange', ['der Pinsel', 'das Lineal', 'der Radiergummi'], 'Die Zange hat einen Drehpunkt in der Mitte.'],
+['w', 'Ein Schraubendreher hat einen dicken Griff. Warum?', '🪛', 'Man braucht dann weniger Kraft zum Drehen.', ['Er sieht damit einfach schöner aus.', 'Er passt so in jede Schraube.', 'Er ist dann leichter zu verlieren.'], 'Ein dicker Griff wirkt wie ein Hebel.'],
+['o', 'Ordne die Kraftübertragung am Fahrrad.', ['Fuß tritt auf das Pedal', 'vorderes Zahnrad dreht sich', 'Kette läuft', 'hinteres Zahnrad dreht das Rad'], 'Die Kette verbindet die beiden Zahnräder.'],
+['w', 'Wie heißt der Punkt, um den sich ein Hebel dreht?', '📍', 'Drehpunkt', ['Mittelpunkt', 'Endpunkt', 'Haltepunkt'], 'Bei der Wippe ist der Drehpunkt in der Mitte.'],
+['rf', 'Ein Flaschenzug mit mehreren Rollen macht schwere Lasten leichter zu heben.', true, 'Dafür muss man mehr Seil ziehen.', '🏗️'],
+['w', 'Warum ist die Türklinke weit weg von den Scharnieren?', '🚪', 'So lässt sich die Tür mit wenig Kraft öffnen.', ['So sieht die Tür ordentlicher aus.', 'So kann der Wind die Tür nicht öffnen.', 'So bleibt die Tür nachts geschlossen.'], 'Die Tür ist ein Hebel, die Scharniere sind der Drehpunkt.']
+];
+
+(function () {
+if (typeof GAMES === 'undefined') return;
+const neu = (id, w, o) => { if (!GAMES[id]) GAMES[id] = Object.assign({ id, w, max: 2, klv: [4, 4], start: [1, 1, 1, 1] }, o); };
+neu('satzglied4', 'deutsch', { g: 'd-grammatik', t: 'Wann, wo, wie, warum?', d: 'Zeit, Ort, Art und Grund im Satz finden', i: '🧩', gen: k4Gen(K4P_SATZGLIED) });
+neu('nomen4', 'deutsch', { g: 'd-schreiben', t: 'Nomen erkennen Profi', d: 'Großschreibung: Begleiter, Endungen, Verben als Nomen', i: '🔠', gen: k4Gen(K4P_NOMEN) });
+neu('treffend4', 'deutsch', { g: 'd-woerter', t: 'Treffende Wörter', d: 'Wortfelder, ähnliche Wörter, Ober- und Unterbegriffe', i: '🎯', gen: k4Gen(K4P_TREFFEND) });
+neu('strategie4', 'deutsch', { g: 'd-tricks', t: 'Rechtschreib-Strategien', d: 'Verlängern, ableiten, zerlegen oder merken?', i: '🧭', gen: k4Gen(K4P_STRATEGIE) });
+neu('texte4', 'deutsch', { g: 'd-lesen', t: 'Texte schreiben', d: 'Brief, Bericht, Erzählung und Beschreibung', i: '📝', gen: k4Gen(K4P_TEXTE) });
+neu('maschinen4', 'sach', { g: 'su-technik', t: 'Hebel, Rolle und Zahnrad', d: 'Einfache Maschinen machen Arbeit leichter', i: '⚙️', gen: k4Gen(K4P_MASCHINEN) });
+try {
+const st = id => K4P_STUFE[id] ? id + ':' + K4P_STUFE[id] : null;
+const dazu = (f, id, refs) => { const K = ((KP_KAP[f] || {})[4] || []).find(x => x.id === id); refs = refs.filter(Boolean); if (K) K.sp = (K.sp || []).concat(refs.filter(r => !(K.sp || []).includes(r))); };
+dazu('deutsch', 'd4wortarten', [st('pronomen'), st('adjsteigern')]); dazu('deutsch', 'd4faelle', [st('faelle')]); dazu('deutsch', 'd4satzgl', ['satzglied4', st('satzarten')]);
+dazu('deutsch', 'd4zeit', [st('perfekt')]); dazu('deutsch', 'd4gross', ['nomen4', st('nachsilben')]); dazu('deutsch', 'd4recht', ['strategie4', st('fehlerwort'), st('woerterbuch')]);
+dazu('deutsch', 'd4lesen', [st('redewendungen')]); dazu('deutsch', 'd4texte', ['texte4', 'treffend4']);
+dazu('sach', 's4weltall', [st('weltall')]); dazu('sach', 's4technik', ['maschinen4', st('magnet'), st('schall')]); dazu('sach', 's4europa', [st('niedersachsen'), st('kartenprofi')]);
+dazu('sach', 's4demokratie', [st('gemeinde'), st('medien')]); dazu('sach', 's4energie', [st('kreislauf'), st('aggregat'), st('gewitter')]);
+const K4 = (KP_KAP.sach || {})[4];
+if (K4 && !K4.some(k => k.id === 's4koerper')) {
+K4.push({ id: 's4koerper', t: 'Körper, Natur und Nahrungsnetze', i: '🫀', e: ['Das *Herz* pumpt das Blut, die Lunge nimmt Sauerstoff auf.', 'Knochen geben Halt, Muskeln bewegen uns, Sehnen verbinden beide.', 'In einem *Nahrungsnetz* hängen Pflanzen und Tiere voneinander ab.'], b: 'Erzeuger, Verbraucher, Zersetzer', sp: [st('organe'), st('skelett'), st('nahrungskette')].filter(Boolean) });
 }
 } catch (e) { }
 })();
