@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-VKESd+J4rVkMYfGAV2YvtJ5QT4FWgVRgpvwerfedR+Y=' 'sha256-fTKxue4Ho5owkbfgqty3yJS4POrknhZgtCjkxuKZFCg=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-D/5Ul/4Rr0y0t2xJY7J6KOaWAnWBN+DuPhzjOHQuNLU=' 'sha256-vaSH9tibH1C2UEcGwDPEUl07MgpOUHxb9vOOdsMuLU4=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -2760,6 +2760,49 @@ body.calm .mu-parade, body.calm .mu-jar2, body.calm .mu-fly, body.calm .mu-moon 
 .off-flug summary { font-weight: 800; cursor: pointer; }
 .off-flug ol { margin: 8px 0; padding-left: 22px; display: grid; gap: 6px; }
 .off-flug p { margin: 4px 0 0; }
+:root { --musik: #C98200; --musik-deep: #8A5800; --musik-soft: #FFEFC7; --sport: #E0522B; --sport-deep: #A33515; --sport-soft: #FDE2D8; }
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) { --musik: #EBAA2E; --musik-deep: #8A5E00; --musik-soft: #3A2F14; --sport: #F26A45; --sport-deep: #A33818; --sport-soft: #3D221A; }
+}
+:root[data-theme="dark"] { --musik: #EBAA2E; --musik-deep: #8A5E00; --musik-soft: #3A2F14; --sport: #F26A45; --sport-deep: #A33818; --sport-soft: #3D221A; }
+[data-world="musik"] { --w: var(--musik); --w-deep: var(--musik-deep); --w-soft: var(--musik-soft); }
+[data-world="sport"] { --w: var(--sport); --w-deep: var(--sport-deep); --w-soft: var(--sport-soft); }
+.mu-reihe { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px; font-size: 42px; line-height: 1.15; margin: 6px auto 4px; max-width: 560px; }
+.mu-reihe .mu-q { display: inline-grid; place-items: center; min-width: 1.15em; border: 3px dashed var(--w, currentColor); border-radius: 14px; font: 800 30px var(--f-display, system-ui); color: var(--w-deep, currentColor); }
+.mu-leg { text-align: center; font-size: 14px; color: var(--ink-soft); margin-top: 2px; }
+@media (max-width: 600px) { .mu-reihe { font-size: 32px; gap: 4px 6px; } }
+.spw-karte { text-align: center; padding: 22px 16px; }
+.spw-e { font-size: 88px; line-height: 1.1; }
+.spw-t { font: 800 clamp(20px, 3.4vw, 28px) / 1.3 var(--f-display, system-ui); margin: 10px auto 16px; max-width: 30ch; }
+.spw-karte .acts { justify-content: center; }
+.spw-note { margin-top: 12px; }
+.fo-card { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; padding: 10px 16px 10px 10px; cursor: pointer; font: inherit; color: inherit; }
+.fo-ci { width: 92px; height: 92px; object-fit: cover; border-radius: 16px; flex: none; background: var(--surface-2); }
+.fo-ct { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.fo-ct small { font-weight: 800; color: var(--lwf-deep); font-size: 13px; }
+.fo-ct b { font-family: var(--f-display); font-size: 18px; line-height: 1.25; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.fo-ct span { color: var(--ink-soft); font-size: 14px; }
+.fo-cn { flex: none; font-weight: 800; color: var(--lwf-deep); }
+.fo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 10px 0 28px; }
+.fo-kachel { position: relative; padding: 0; border: 0; border-radius: 18px; overflow: hidden; background: var(--surface); box-shadow: var(--shadow); cursor: pointer; text-align: left; font: inherit; color: inherit; display: flex; flex-direction: column; }
+.fo-kachel img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; background: var(--surface-2); }
+.fo-kachel.neu { outline: 3px solid var(--meine); outline-offset: -3px; }
+.fo-kt { padding: 8px 10px 10px; font-weight: 700; font-size: 14px; line-height: 1.3; display: grid; gap: 2px; overflow-wrap: anywhere; }
+.fo-kt small { font-weight: 600; color: var(--ink-soft); font-size: 12px; }
+.fo-neu { position: absolute; top: 8px; left: 8px; background: var(--meine); color: #FFFFFF; font-weight: 800; font-size: 12px; padding: 3px 9px; border-radius: 99px; }
+.fo-leer { text-align: center; padding: 28px 18px; }
+.fo-leer-e { font-size: 64px; line-height: 1.1; }
+.fo-view { position: fixed; inset: 0; z-index: 9000; background: rgba(6, 12, 20, .95); display: flex; flex-direction: column; color: #FFFFFF; padding: max(14px, env(safe-area-inset-top)) 12px max(14px, env(safe-area-inset-bottom)); }
+.fo-bild { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
+.fo-bild img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px; }
+.fo-unten { display: grid; grid-template-columns: 56px 1fr 56px; align-items: center; gap: 8px; padding-top: 10px; }
+.fo-txt { text-align: center; display: grid; gap: 4px; overflow-wrap: anywhere; }
+.fo-txt b { font-family: var(--f-display, system-ui); font-size: 20px; line-height: 1.3; }
+.fo-txt small { opacity: .8; }
+.fo-nav, .fo-x { width: 52px; height: 52px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .16); color: #FFFFFF; font-size: 30px; line-height: 1; cursor: pointer; display: grid; place-items: center; }
+.fo-x { position: absolute; top: max(14px, env(safe-area-inset-top)); right: 14px; font-size: 22px; z-index: 1; }
+#foBox .fp-f { display: block; width: 100%; }
+#foBox .fp-f .pp-in { width: 100%; }
 .fun-stage > .ab3-ov { position: absolute; inset: 0; z-index: 5; display: flex; align-items: center; justify-content: center; padding: 14px; background: rgba(10, 20, 45, .5); }
 .ab3-frage { width: min(520px, 100%); max-height: 100%; overflow-y: auto; background: #ffffff; color: #12324a; border-radius: 22px; padding: 16px 18px 14px; box-shadow: 0 18px 50px rgba(0, 0, 0, .35); text-align: center; }
 .ab3-fh { display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 800; font-size: 1.05rem; color: #5a3fb0; }
@@ -10313,8 +10356,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.10.0';
-var MAP = {"probe":0,"files":[[10303,"fehler_kern.js"],[10592,null],[10594,"data.js"],[11371,"data_more.js"],[11743,"data_su2.js"],[11970,"data_es.js"],[12343,"data_wissen.js"],[12545,"data_v21.js"],[13230,"data_v24.js"],[13718,"data_v25.js"],[14207,"data_v26.js"],[14306,"data_v29.js"],[14618,"data_v30.js"],[14952,"data_v31.js"],[15258,"data_kunst.js"],[15455,"data_v214.js"],[15558,"data_v216.js"],[15851,"schrift.js"],[16155,"eingabe.js"],[16366,"data_k34m.js"],[16884,"data_k34d.js"],[17238,"data_k34s.js"],[17692,"data_v224.js"],[18565,"data_v225w.js"],[18934,"data_v225k.js"],[19378,"data_herz.js"],[19732,"data_fb226.js"],[19875,"data_tf226.js"],[20082,"data_v227a.js"],[21184,"data_v227b.js"],[22138,"data_h28b.js"],[22178,"data_l28a.js"],[23044,"data_l28b.js"],[24224,"data_schaetz.js"],[24706,"data_party8.js"],[24756,"data_alce.js"],[25430,"data_alce2.js"],[25679,"data_alce3.js"],[26094,"registry.js"],[26608,"app.js"],[27914,"fun.js"],[28502,"fun2.js"],[28818,"atelier.js"],[29192,"kunst225.js"],[29382,"herz.js"],[29746,"reise.js"],[30048,"iglu.js"],[30214,"offline.js"],[30324,"party.js"],[30808,"meine.js"],[31164,"loeffel.js"],[31335,"trend.js"],[31877,"fun228a.js"],[32738,"fun228b.js"],[33415,"kueche.js"],[34454,"stimme.js"],[34509,"klassen.js"],[34662,"freunde_vorab.js"],[34683,"mut.js"],[35105,"schule.js"],[35594,"fussball226.js"],[35916,"schaetzen.js"],[36347,"party8.js"],[36966,"tiere.js"],[37425,"fussball232.js"],[37640,"party8b.js"],[37942,"weg.js"],[38163,"px.js"],[38588,"px_fein.js"],[38665,"px_data.js"],[38922,"pxwelt.js"],[39006,"px_abenteuer.js"],[39839,"px_abenteuer2.js"],[40594,"px_abenteuer3.js"],[40985,"px_abenteuer4.js"],[41195,"px_baukasten.js"],[41322,"px_abenteuer_fein.js"],[41551,"px_abenteuer_fein2.js"],[41903,"px_abenteuer5.js"],[42310,"px_abenteuer6.js"],[42587,"px_abenteuer7.js"],[42943,"px_level300.js"],[43494,"px_schwach300.js"],[43568,"px_zwei300.js"],[43682,"px_abenteuer8.js"],[44039,"px_abenteuer9.js"],[44393,"px_level660.js"],[44734,"px_abenteuer10.js"],[44883,"px_level730.js"],[44972,"px_abenteuer11.js"],[45126,"px_level740.js"],[45215,"px_geist740.js"],[45311,"px_abenteuer12.js"],[45457,"px_level760.js"],[45546,"px_abenteuer13.js"],[45682,"px_level770.js"],[45771,"lumicheckt300.js"],[45964,"schreiben300.js"],[46178,"rechenkarte300.js"],[46298,"einmaleins730.js"],[46475,"lerncheck300.js"],[46698,"material300.js"],[47028,"lernweg300.js"],[47552,"px_ski.js"],[48194,"px_wurf.js"],[48723,"px_insel.js"],[49924,"px_kicker.js"],[50859,"px_eis.js"],[51845,"px_run.js"],[53060,"px_brk.js"],[54022,"px_pol.js"],[55373,"px_frog.js"],[56633,"px_angel.js"],[57948,"px_golf.js"],[58982,"px_tauch.js"],[60247,"px_hockey.js"],[61203,"px_lab.js"],[62538,"px_plopp.js"],[63744,"px_stadion.js"],[65255,"px_stadion2.js"],[65307,"px_training.js"],[65676,"cm.js"],[66166,"cmwelt.js"],[66222,"cm_baeck.js"],[67015,"cm_bahn.js"],[67779,"cm_detek.js"],[68496,"cm_markt.js"],[69209,"ff.js"],[69366,"ff_mathe.js"],[71356,"ff_deutsch.js"],[72944,"ff_sach_a.js"],[75193,"ff_sach_b.js"],[77422,"ff_sprachen.js"],[79830,"zm.js"],[80743,"tt.js"],[80956,"data_tagebuch.js"],[80999,"data_hoerspiel.js"],[81158,"leseecke.js"],[81485,"kt.js"],[81788,"comicbuch.js"],[82066,"alce.js"],[82229,"alce_aufg.js"],[82420,"formen.js"],[82871,"data_formen.js"],[83112,"data_formen2.js"],[83334,"spielzeit.js"],[83556,"data_faktmeinung.js"],[83675,"data_es248.js"],[83939,"data_en249.js"],[84178,"data_wissen249.js"],[84609,"data_kunst249.js"],[84892,"data_fussball250.js"],[85016,"data_werte252.js"],[85269,"data_lesen252.js"],[85330,"data_k34_252.js"],[85416,"art254.js"],[85534,"data_werte255.js"],[85672,"data_lesen255.js"],[85808,"forscher255.js"],[85956,"zufall250.js"],[86002,"stufe259.js"],[86012,"advent.js"],[86275,"wdh.js"],[86373,"eswarm288.js"],[86424,"abwechslung294.js"],[86499,"bilder293a.js"],[86589,"bilder293b.js"],[86719,"bilder293c.js"],[86817,"bilder293d.js"],[86939,"bilder293e.js"],[87103,"bilder293f.js"],[87184,"bilder292.js"],[87630,"denk.js"],[87667,"data_viaje265.js"],[87810,"klassenarbeit.js"],[87943,"quizduell.js"],[88066,"neu267.js"],[88331,"prog.js"],[88436,"lernstand.js"],[88503,"blatt.js"],[88605,"uebung295.js"],[88927,"schuh296.js"],[89135,"uebung297.js"],[89522,"minus298.js"],[89763,"schrift299.js"],[89891,"data_es271.js"],[90005,"plus269.js"],[90099,"schach.js"],[90331,"schachtaktik.js"],[90583,"schachreise740.js"],[90668,"fun270.js"],[90831,"data_neu274.js"],[91040,"plus272.js"],[91094,"spiele274.js"],[91217,"kasten.js"],[91321,"erklaer.js"],[91434,"apa.js"],[91515,"neu276.js"],[91656,"spiele276.js"],[91706,"neu277.js"],[91884,"spiele277.js"],[92139,"lernen278.js"],[92399,"spiele278.js"],[92742,"lernen279.js"],[93067,"lernen279b.js"],[93465,"spanisch280.js"],[93757,"spanisch283.js"],[93990,"mehr281.js"],[94136,"grafik280.js"],[94515,"tiefsee280.js"],[94793,"abenteuer280.js"],[95005,"abenteuer281.js"],[95117,"design281.js"],[95249,"party281.js"],[95380,"grafik281.js"],[95597,"traumtor292.js"],[95804,"kart293.js"],[96081,"lumi_live.js"],[96197,"sicher.js"],[96381,"stil.js"],[96435,"zurueck287.js"],[96478,"nfbilder300.js"],[96641,"formen300.js"],[97248,"musik300.js"],[97460,"lernweg300b.js"],[97583,"lernweg300c.js"],[97743,"espanol300.js"],[97849,"fabel310_bild.js"],[98100,"fabel310.js"],[98491,"eisbude310.js"],[98717,"turbo310.js"],[98922,"sumo310.js"],[99057,"beifahrer310.js"],[99132,"dreier310.js"],[99248,"ring310.js"],[99357,"loch330.js"],[99707,"reise340.js"],[99777,"fisch340.js"],[100333,"rutsche340.js"],[100744,"knobel340.js"],[100982,"frucht350.js"],[101287,"vulkan350.js"],[101530,"delfin350.js"],[101725,"musik350.js"],[101895,"arcade360.js"],[102011,"strasse360.js"],[102307,"blasen360.js"],[102515,"meer360.js"],[102684,"spirale360.js"],[102848,"sterne360.js"],[103055,"alt360a.js"],[103325,"alt360b.js"],[103518,"alt360c.js"],[103772,"alt360d.js"],[103935,"alt370a.js"],[104132,"alt370b.js"],[104336,"alt370c.js"],[104474,"gl390.js"],[104717,"lauf390.js"],[105226,"ab3_level.js"],[105571,"abenteuer400.js"],[106065,"figuren410.js"],[106160,"kart410.js"],[106513,"show410.js"],[106828,"ball410.js"],[107141,"fussball420.js"],[107566,"farbe420.js"],[107847,"flug430.js"],[108037,"sport430.js"],[108408,"insel440.js"],[108688,"buddel440.js"],[109047,"party450.js"],[109455,"tiere450.js"],[109867,"malbuch460a.js"],[110190,"malbuch460b.js"],[110449,"malbuch460c.js"],[110554,"malkunst590.js"],[111096,"airhockey470.js"],[111373,"zwei480.js"],[111407,"minigolf480.js"],[111684,"schneeball480.js"],[111982,"billard480.js"],[112207,"kissen490.js"],[112553,"gleiter490.js"],[112927,"koch490.js"],[113361,"pxzwei501.js"],[113384,"belohnung311.js"],[113545,"belohnung480.js"],[113628,"einst502.js"],[113669,"pixmal510_bilder.js"],[113981,"pixmal530_bilder.js"],[114103,"pixmal510.js"],[114705,"druck311.js"],[114887,"zwei580.js"],[115074,"gym550.js"],[115397,"gym550_mathe5.js"],[115665,"gym550_deutsch5.js"],[115867,"gym550_englisch5.js"],[115978,"gym550_nawi5.js"],[116241,"gym550_gesell5.js"],[116475,"gym550_mehr5.js"],[116629,"gym600_mathe6.js"],[116875,"gym600_deutsch6.js"],[117037,"gym600_englisch6.js"],[117190,"gym600_nawi6.js"],[117478,"gym600_gesell6.js"],[117683,"gym630_mathe7.js"],[117959,"gym630_mathe8.js"],[118175,"gym630_deutsch.js"],[118447,"gym630_englisch.js"],[118667,"gym630_nawi7.js"],[118915,"gym630_nawi8.js"],[119155,"gym630_gesell.js"],[119531,"gym630_mehr.js"],[119899,"gym700_5.js"],[120434,"gym700_6a.js"],[120825,"gym700_6b.js"],[121185,"gym720_7a.js"],[121490,"gym720_7b.js"],[121879,"gym720_8a.js"],[122162,"gym720_8b.js"],[122677,"gym730_56.js"],[122894,"gym740_mehr.js"],[123063,"gym740_9.js"],[123449,"gym750_d5.js"],[123578,"gym750_e5.js"],[123784,"gym750_e67.js"],[123879,"gym750_nawi.js"],[124024,"gym750_gesell.js"],[124177,"gym750_mathe.js"],[124448,"gym790_9m.js"],[124760,"gym790_9de.js"],[125199,"gym790_9n.js"],[125612,"gym790_9g.js"],[125999,"gym790_tief.js"],[126293,"gym7100_9.js"],[126471,"k2_610.js"],[126548,"k2_sach610a.js"],[126797,"k2_sach610b.js"],[127292,"k2_deutsch610.js"],[127626,"k2_englisch610.js"],[127791,"k34_650.js"],[128068,"k34_sach650b.js"],[128377,"k34_sach650c.js"],[128806,"k34_deutsch650.js"],[129185,"k34_mehr650.js"],[129857,"lern670.js"],[129933,"werte680.js"],[130355,"kunst680.js"],[130761,"englisch680.js"],[130981,"englisch750.js"],[131179,"kunst690.js"],[131273,"hoeren690.js"],[131415,"werte700.js"],[131685,"kunst700.js"],[132017,"es710.js"],[132472,"mehr710.js"],[132829,"es720.js"],[133341,"mehr730.js"],[133608,"mehr730d.js"],[133712,"mathe740.js"],[133993,"es740.js"],[134077,"es750.js"],[134225,"deutsch740.js"],[134396,"deutsch750.js"],[134612,"spiele760.js"],[134842,"lernen770.js"],[135069,"m4_7100.js"],[135316,"k4_7100.js"],[135679,"ratebremse770.js"],[135735,"pixel611.js"],[135771,"px620.js"],[135958,"px_arena.js"],[136351,"px_billard.js"],[136612,"px_koch.js"],[137011,"px_kart.js"],[137371,"px640.js"],[137394,"px_kissen.js"],[137775,"px_autoball.js"],[138070,"px_buddel.js"],[138302,"px_inselab.js"],[138534,"px720.js"],[138653,"px_tennis.js"],[139046,"px_natur.js"],[139603,"px_zweiweg.js"],[139981,"px_takt.js"],[140325,"px_buch.js"],[140699,"px_dorf.js"],[141109,"px_turm770.js"],[141399,"px_schlange770.js"],[141594,"px_bloecke770.js"],[141812,"freunde.js"],[141949,"start.js"],[141959,null],[141969,null]]};
+var VER = '7.11.0';
+var MAP = {"probe":0,"files":[[10346,"fehler_kern.js"],[10635,null],[10637,"data.js"],[11414,"data_more.js"],[11786,"data_su2.js"],[12013,"data_es.js"],[12386,"data_wissen.js"],[12588,"data_v21.js"],[13273,"data_v24.js"],[13761,"data_v25.js"],[14250,"data_v26.js"],[14349,"data_v29.js"],[14661,"data_v30.js"],[14995,"data_v31.js"],[15301,"data_kunst.js"],[15498,"data_v214.js"],[15601,"data_v216.js"],[15894,"schrift.js"],[16198,"eingabe.js"],[16409,"data_k34m.js"],[16927,"data_k34d.js"],[17281,"data_k34s.js"],[17735,"data_v224.js"],[18608,"data_v225w.js"],[18977,"data_v225k.js"],[19421,"data_herz.js"],[19775,"data_fb226.js"],[19918,"data_tf226.js"],[20125,"data_v227a.js"],[21227,"data_v227b.js"],[22181,"data_h28b.js"],[22221,"data_l28a.js"],[23087,"data_l28b.js"],[24267,"data_schaetz.js"],[24749,"data_party8.js"],[24799,"data_alce.js"],[25473,"data_alce2.js"],[25722,"data_alce3.js"],[26137,"registry.js"],[26651,"app.js"],[27958,"fun.js"],[28546,"fun2.js"],[28862,"atelier.js"],[29236,"kunst225.js"],[29426,"herz.js"],[29790,"reise.js"],[30092,"iglu.js"],[30258,"offline.js"],[30368,"party.js"],[30852,"meine.js"],[31208,"loeffel.js"],[31379,"trend.js"],[31921,"fun228a.js"],[32782,"fun228b.js"],[33459,"kueche.js"],[34498,"stimme.js"],[34553,"klassen.js"],[34706,"freunde_vorab.js"],[34727,"mut.js"],[35149,"schule.js"],[35638,"fussball226.js"],[35960,"schaetzen.js"],[36391,"party8.js"],[37010,"tiere.js"],[37469,"fussball232.js"],[37684,"party8b.js"],[37986,"weg.js"],[38207,"px.js"],[38632,"px_fein.js"],[38709,"px_data.js"],[38966,"pxwelt.js"],[39050,"px_abenteuer.js"],[39883,"px_abenteuer2.js"],[40638,"px_abenteuer3.js"],[41029,"px_abenteuer4.js"],[41239,"px_baukasten.js"],[41366,"px_abenteuer_fein.js"],[41595,"px_abenteuer_fein2.js"],[41947,"px_abenteuer5.js"],[42354,"px_abenteuer6.js"],[42631,"px_abenteuer7.js"],[42987,"px_level300.js"],[43538,"px_schwach300.js"],[43612,"px_zwei300.js"],[43726,"px_abenteuer8.js"],[44083,"px_abenteuer9.js"],[44437,"px_level660.js"],[44778,"px_abenteuer10.js"],[44927,"px_level730.js"],[45016,"px_abenteuer11.js"],[45170,"px_level740.js"],[45259,"px_geist740.js"],[45355,"px_abenteuer12.js"],[45501,"px_level760.js"],[45590,"px_abenteuer13.js"],[45726,"px_level770.js"],[45815,"lumicheckt300.js"],[46008,"schreiben300.js"],[46222,"rechenkarte300.js"],[46342,"einmaleins730.js"],[46519,"lerncheck300.js"],[46742,"material300.js"],[47072,"lernweg300.js"],[47596,"px_ski.js"],[48238,"px_wurf.js"],[48767,"px_insel.js"],[49968,"px_kicker.js"],[50903,"px_eis.js"],[51889,"px_run.js"],[53104,"px_brk.js"],[54066,"px_pol.js"],[55417,"px_frog.js"],[56677,"px_angel.js"],[57992,"px_golf.js"],[59026,"px_tauch.js"],[60291,"px_hockey.js"],[61247,"px_lab.js"],[62582,"px_plopp.js"],[63788,"px_stadion.js"],[65299,"px_stadion2.js"],[65351,"px_training.js"],[65720,"cm.js"],[66210,"cmwelt.js"],[66266,"cm_baeck.js"],[67059,"cm_bahn.js"],[67823,"cm_detek.js"],[68540,"cm_markt.js"],[69253,"ff.js"],[69410,"ff_mathe.js"],[71400,"ff_deutsch.js"],[72988,"ff_sach_a.js"],[75237,"ff_sach_b.js"],[77466,"ff_sprachen.js"],[79874,"zm.js"],[80787,"tt.js"],[81000,"data_tagebuch.js"],[81043,"data_hoerspiel.js"],[81202,"leseecke.js"],[81529,"kt.js"],[81832,"comicbuch.js"],[82110,"alce.js"],[82273,"alce_aufg.js"],[82464,"formen.js"],[82915,"data_formen.js"],[83156,"data_formen2.js"],[83378,"spielzeit.js"],[83600,"data_faktmeinung.js"],[83719,"data_es248.js"],[83983,"data_en249.js"],[84222,"data_wissen249.js"],[84653,"data_kunst249.js"],[84936,"data_fussball250.js"],[85060,"data_werte252.js"],[85313,"data_lesen252.js"],[85374,"data_k34_252.js"],[85460,"art254.js"],[85578,"data_werte255.js"],[85716,"data_lesen255.js"],[85852,"forscher255.js"],[86000,"zufall250.js"],[86046,"stufe259.js"],[86056,"advent.js"],[86319,"wdh.js"],[86417,"eswarm288.js"],[86468,"abwechslung294.js"],[86543,"bilder293a.js"],[86633,"bilder293b.js"],[86763,"bilder293c.js"],[86861,"bilder293d.js"],[86983,"bilder293e.js"],[87147,"bilder293f.js"],[87228,"bilder292.js"],[87674,"denk.js"],[87711,"data_viaje265.js"],[87854,"klassenarbeit.js"],[87987,"quizduell.js"],[88110,"neu267.js"],[88375,"prog.js"],[88480,"lernstand.js"],[88547,"blatt.js"],[88649,"uebung295.js"],[88971,"schuh296.js"],[89179,"uebung297.js"],[89566,"minus298.js"],[89807,"schrift299.js"],[89935,"data_es271.js"],[90049,"plus269.js"],[90143,"schach.js"],[90375,"schachtaktik.js"],[90627,"schachreise740.js"],[90712,"fun270.js"],[90875,"data_neu274.js"],[91084,"plus272.js"],[91138,"spiele274.js"],[91261,"kasten.js"],[91365,"erklaer.js"],[91478,"apa.js"],[91559,"neu276.js"],[91700,"spiele276.js"],[91750,"neu277.js"],[91928,"spiele277.js"],[92183,"lernen278.js"],[92443,"spiele278.js"],[92786,"lernen279.js"],[93111,"lernen279b.js"],[93509,"spanisch280.js"],[93801,"spanisch283.js"],[94034,"mehr281.js"],[94180,"grafik280.js"],[94559,"tiefsee280.js"],[94837,"abenteuer280.js"],[95049,"abenteuer281.js"],[95161,"design281.js"],[95293,"party281.js"],[95424,"grafik281.js"],[95641,"traumtor292.js"],[95848,"kart293.js"],[96125,"lumi_live.js"],[96241,"sicher.js"],[96425,"stil.js"],[96479,"zurueck287.js"],[96522,"nfbilder300.js"],[96685,"formen300.js"],[97292,"musik300.js"],[97504,"lernweg300b.js"],[97627,"lernweg300c.js"],[97787,"espanol300.js"],[97893,"fabel310_bild.js"],[98144,"fabel310.js"],[98535,"eisbude310.js"],[98761,"turbo310.js"],[98966,"sumo310.js"],[99101,"beifahrer310.js"],[99176,"dreier310.js"],[99292,"ring310.js"],[99401,"loch330.js"],[99751,"reise340.js"],[99821,"fisch340.js"],[100377,"rutsche340.js"],[100788,"knobel340.js"],[101026,"frucht350.js"],[101331,"vulkan350.js"],[101574,"delfin350.js"],[101769,"musik350.js"],[101939,"arcade360.js"],[102055,"strasse360.js"],[102351,"blasen360.js"],[102559,"meer360.js"],[102728,"spirale360.js"],[102892,"sterne360.js"],[103099,"alt360a.js"],[103369,"alt360b.js"],[103562,"alt360c.js"],[103816,"alt360d.js"],[103979,"alt370a.js"],[104176,"alt370b.js"],[104380,"alt370c.js"],[104518,"gl390.js"],[104761,"lauf390.js"],[105270,"ab3_level.js"],[105615,"abenteuer400.js"],[106109,"figuren410.js"],[106204,"kart410.js"],[106557,"show410.js"],[106872,"ball410.js"],[107185,"fussball420.js"],[107610,"farbe420.js"],[107891,"flug430.js"],[108081,"sport430.js"],[108452,"insel440.js"],[108732,"buddel440.js"],[109091,"party450.js"],[109499,"tiere450.js"],[109911,"malbuch460a.js"],[110234,"malbuch460b.js"],[110493,"malbuch460c.js"],[110598,"malkunst590.js"],[111140,"airhockey470.js"],[111417,"zwei480.js"],[111451,"minigolf480.js"],[111728,"schneeball480.js"],[112026,"billard480.js"],[112251,"kissen490.js"],[112597,"gleiter490.js"],[112971,"koch490.js"],[113405,"pxzwei501.js"],[113428,"belohnung311.js"],[113589,"belohnung480.js"],[113672,"einst502.js"],[113713,"pixmal510_bilder.js"],[114025,"pixmal530_bilder.js"],[114147,"pixmal510.js"],[114749,"druck311.js"],[114931,"zwei580.js"],[115118,"gym550.js"],[115441,"gym550_mathe5.js"],[115709,"gym550_deutsch5.js"],[115911,"gym550_englisch5.js"],[116022,"gym550_nawi5.js"],[116285,"gym550_gesell5.js"],[116519,"gym550_mehr5.js"],[116673,"gym600_mathe6.js"],[116919,"gym600_deutsch6.js"],[117081,"gym600_englisch6.js"],[117234,"gym600_nawi6.js"],[117522,"gym600_gesell6.js"],[117727,"gym630_mathe7.js"],[118003,"gym630_mathe8.js"],[118219,"gym630_deutsch.js"],[118491,"gym630_englisch.js"],[118711,"gym630_nawi7.js"],[118959,"gym630_nawi8.js"],[119199,"gym630_gesell.js"],[119575,"gym630_mehr.js"],[119943,"gym700_5.js"],[120478,"gym700_6a.js"],[120869,"gym700_6b.js"],[121229,"gym720_7a.js"],[121534,"gym720_7b.js"],[121923,"gym720_8a.js"],[122206,"gym720_8b.js"],[122721,"gym730_56.js"],[122938,"gym740_mehr.js"],[123107,"gym740_9.js"],[123493,"gym750_d5.js"],[123622,"gym750_e5.js"],[123828,"gym750_e67.js"],[123923,"gym750_nawi.js"],[124068,"gym750_gesell.js"],[124221,"gym750_mathe.js"],[124492,"gym790_9m.js"],[124804,"gym790_9de.js"],[125243,"gym790_9n.js"],[125656,"gym790_9g.js"],[126043,"gym790_tief.js"],[126337,"gym7100_9.js"],[126515,"k2_610.js"],[126592,"k2_sach610a.js"],[126841,"k2_sach610b.js"],[127336,"k2_deutsch610.js"],[127670,"k2_englisch610.js"],[127835,"k34_650.js"],[128112,"k34_sach650b.js"],[128421,"k34_sach650c.js"],[128850,"k34_deutsch650.js"],[129229,"k34_mehr650.js"],[129901,"lern670.js"],[129977,"werte680.js"],[130399,"kunst680.js"],[130805,"englisch680.js"],[131025,"englisch750.js"],[131223,"kunst690.js"],[131317,"hoeren690.js"],[131459,"werte700.js"],[131729,"kunst700.js"],[132061,"es710.js"],[132516,"mehr710.js"],[132873,"es720.js"],[133385,"mehr730.js"],[133652,"mehr730d.js"],[133756,"mathe740.js"],[134037,"es740.js"],[134121,"es750.js"],[134269,"deutsch740.js"],[134440,"deutsch750.js"],[134656,"spiele760.js"],[134886,"lernen770.js"],[135113,"m4_7100.js"],[135360,"k4_7100.js"],[135723,"musport_7110.js"],[136404,"ratebremse770.js"],[136460,"pixel611.js"],[136496,"px620.js"],[136683,"px_arena.js"],[137076,"px_billard.js"],[137337,"px_koch.js"],[137736,"px_kart.js"],[138096,"px640.js"],[138119,"px_kissen.js"],[138500,"px_autoball.js"],[138795,"px_buddel.js"],[139027,"px_inselab.js"],[139259,"px720.js"],[139378,"px_tennis.js"],[139771,"px_natur.js"],[140328,"px_zweiweg.js"],[140706,"px_takt.js"],[141050,"px_buch.js"],[141424,"px_dorf.js"],[141834,"px_turm770.js"],[142124,"px_schlange770.js"],[142319,"px_bloecke770.js"],[142537,"freunde.js"],[142674,"start.js"],[142684,null],[142694,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -26609,9 +26652,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.10.0';
+const APP_VERSION = '7.11.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.11.0", d: "30.11.2026", t: ["Zwei neue Welten für Klasse 1 bis 4: Musik und Sport. Die Musik-Spiele aus der Kunst-Welt sind jetzt in der Musik-Welt, Sportwissen und Fußballwissen aus Allgemeinwissen in der Sport-Welt", "Musik: sieben neue Spiele, zum Beispiel Rhythmus-Sprache mit Ta und Ti-ti, Körper-Musik, Musik und Gefühle, Instrumente selber bauen, Musikstile und Wie ist ein Lied gebaut?", "Sport: neun neue Spiele, zum Beispiel Fair Play und Sicherheit, Laufen Springen Werfen, Turnen, Schwimmen und Baderegeln, Ballspiele, Mein Körper beim Sport und Sport rechnen. Dazu die Bewegungspause mit kleinen Übungen zum Mitmachen"] },
 { v: "7.10.0", d: "30.11.2026", t: ["Mathe Klasse 4: sieben neue Spiele mit immer neuen Aufgaben, zum Beispiel Zeit-Profi, Geschickt rechnen, Würfel und Rauminhalt, Kombinieren Profi und Rest im Alltag", "Deutsch und Sachunterricht Klasse 4: sechs neue Spiele und eine neue Profi-Stufe für Klasse 4 in 22 Spielen, zum Beispiel Die vier Fälle, Unser Niedersachsen, Erde und Weltall und Mein Körper innen", "Gymnasium Klasse 9: Aufgaben-Erzeuger in Deutsch, Englisch, Biologie, Chemie, Erdkunde, Geschichte und Politik, zum Beispiel Epochen, if-Sätze, pH-Wert, Klimadiagramme, Zeitleisten und EU-Länder"] },
 { v: "7.9.0", d: "30.11.2026", t: ["Gymnasium Klasse 9 aufgefüllt: 57 Themen statt 21 in allen neun Fächern, zusammen 1 177 feste Aufgaben statt 210, zum Beispiel Parabeln, Sinus und Kosinus, Novelle, Participle clauses, Mendel, Newton, Stoffmenge, Weimarer Republik und Vereinte Nationen", "Klasse 5 bis 8 vertieft: 51 Themen haben neue Aufgaben-Erzeuger, die in jeder Runde frische Aufgaben bauen, zum Beispiel Zeitformen, Stilmittel, unregelmäßige Verben, Periodensystem, Reaktionsgleichungen, Ortszeit und Zeitleisten. Statt 80 haben jetzt 128 Themen solche Erzeuger", "Alle neuen Auswahlaufgaben nach den Rate-Regeln geprüft, alle erzeugten Rechenaufgaben unabhängig nachgerechnet"] },
 { v: "7.8.0", d: "30.11.2026", t: ["Kleine Pflege, keine neuen Inhalte in dieser Version"] },
@@ -135675,6 +135719,687 @@ K4.push({ id: 's4koerper', t: 'Körper, Natur und Nahrungsnetze', i: '🫀', e: 
 }
 } catch (e) { }
 })();
+
+/*@@src musport_7110.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const MU_KOERPER1 = [
+['w', 'Wie heißt es, wenn deine Hände auf die Oberschenkel klatschen?', '🦵', 'patschen', ['stampfen', 'schnipsen', 'summen'], 'Beim Patschen klatschen die Hände auf die Oberschenkel.'],
+['w', 'Womit stampfst du?', '🦶', 'mit den Füßen', ['mit den Händen', 'mit dem Mund', 'mit den Fingern'], 'Beim Stampfen treten die Füße fest auf den Boden.'],
+['w', 'Was machst du mit Daumen und Mittelfinger?', '✋', 'schnipsen', ['stampfen', 'patschen', 'pfeifen'], 'Beim Schnipsen rutscht der Mittelfinger schnell am Daumen ab, und es knackt.'],
+['w', 'Welches Körper-Geräusch ist ganz leise?', '🤫', 'die Hände aneinander reiben', ['fest auf den Boden stampfen', 'laut in die Hände klatschen', 'kräftig auf die Beine patschen'], 'Reiben rauscht leise wie feiner Regen.'],
+['rf', 'Mit dem Mund kann man auch Musik machen, zum Beispiel summen oder pfeifen.', true, 'Summen, pfeifen, schnalzen und singen: Der Mund ist ein tolles Instrument.', '👄'],
+['rf', 'Für Körper-Musik braucht man ein teures Instrument.', false, 'Der eigene Körper reicht: klatschen, patschen, stampfen und schnipsen.', '👏'],
+['s', 'Womit machst du dieses Geräusch?', ['Hände', 'Füße', 'Mund'], [['klatschen', 0], ['schnipsen', 0], ['patschen', 0], ['stampfen', 1], ['trippeln', 1], ['summen', 2], ['pfeifen', 2], ['schnalzen', 2]], 'Hände: klatschen, schnipsen, patschen. Füße: stampfen, trippeln. Mund: summen, pfeifen, schnalzen.'],
+['w', 'Jemand klatscht dir einen Rhythmus vor. Was machst du beim Echo-Spiel?', '👂', 'Ich mache ihn genau nach.', ['Ich klatsche etwas ganz anderes.', 'Ich stampfe laut dazwischen.', 'Ich halte mir die Ohren zu.'], 'Erst gut zuhören, dann genau nachmachen, wie ein Echo in den Bergen.'],
+['o', 'Ein Regenschauer mit Körper-Musik. Bring die Geräusche in die Reihenfolge von leise nach laut.', ['Hände reiben', 'schnipsen', 'patschen', 'stampfen'], 'Reiben, schnipsen, patschen, stampfen: So wird aus Nieselregen ein Gewitter.'],
+['w', 'Welches Tier passt zu leisem Trippeln mit den Fingern?', '🐭', 'eine Maus', ['ein Elefant', 'ein Bär', 'ein Nashorn'], 'Kleine Tiere klingen leise und flink, große Tiere laut und schwer.'],
+['w', 'Welches Tier passt zu lautem, langsamem Stampfen?', '🐘', 'ein Elefant', ['eine Maus', 'ein Marienkäfer', 'eine Ameise'], 'Ein Elefant ist schwer, seine Schritte klingen laut und langsam.'],
+['w', 'Wie zeigt die Dirigentin oft, dass ihr leise spielen sollt?', '🤫', 'Sie macht kleine Bewegungen.', ['Sie reißt die Arme hoch.', 'Sie springt in die Luft.', 'Sie klatscht ganz laut.'], 'Kleine Bewegungen bedeuten leise, große Bewegungen bedeuten laut.'],
+['z', 'Was passt zusammen?', [['klatschen', 'Hände'], ['stampfen', 'Füße'], ['summen', 'Mund'], ['patschen', 'Oberschenkel']], 'Jedes Körper-Instrument hat seinen eigenen Klang.'],
+['l', 'Setze das passende Wort ein.', 'Beim ⟪Klatschen⟫ schlagen die Hände zusammen.', ['Stampfen', 'Summen'], 'Beim Klatschen schlagen die Hände zusammen.'],
+['rf', 'Ein Rhythmus kann schnell oder langsam gespielt werden.', true, 'Das Tempo kann sich ändern, der Rhythmus bleibt erkennbar.', '⏱️'],
+['w', 'Was hilft, damit alle zusammen im gleichen Tempo klatschen?', '👥', 'gut zuhören und mitzählen', ['schneller als alle anderen sein', 'die Augen fest zumachen', 'lauter als die anderen sein'], 'Wer zuhört und mitzählt, bleibt mit den anderen zusammen.'],
+['w', 'Welches Geräusch macht man mit der Zunge?', '👅', 'schnalzen', ['stampfen', 'patschen', 'klatschen'], 'Beim Schnalzen klackt die Zunge am Gaumen wie ein Pferdehuf.'],
+['rf', 'Mit den Fingern auf dem Tisch zu trommeln, ist auch Körper-Musik.', true, 'Finger-Trommeln klingt wie leiser Regen oder wie trabende Pferde.', '🥁']
+];
+const MU_KOERPER2 = [
+['rf', 'Bei der Körper-Musik hilft es, leise mitzuzählen: eins, zwei, drei, vier.', true, 'Mitzählen hilft, im Takt zu bleiben.', '🔢'],
+['w', 'Die Gruppe soll leiser werden. Was kann man statt Stampfen machen?', '🤫', 'schnipsen oder reiben', ['noch fester stampfen', 'laut in die Hände klatschen', 'auf den Tisch hauen'], 'Schnipsen und Reiben sind leise Körper-Klänge.'],
+['w', 'Was ist ein Stopp-Tanz?', '💃', 'Wenn die Musik aufhört, erstarren alle.', ['Alle tanzen ohne Musik im Kreis.', 'Ein einziges Kind darf mittanzen.', 'Man tanzt dabei bloß mit den Füßen.'], 'Beim Stopp-Tanz bleiben alle wie Statuen stehen, sobald die Musik stoppt.'],
+['z', 'Welches Zeichen gehört zu welchem Körper-Klang?', [['👏', 'klatschen'], ['🦶', 'stampfen'], ['🦵', 'patschen'], ['🫰', 'schnipsen']], 'So kann man Körper-Musik mit Bildern aufschreiben.'],
+['w', 'Warum kann man Körper-Musik mit Bildern aufschreiben?', '📝', 'damit man sie später wieder spielen kann', ['damit sie beim Spielen viel leiser klingt', 'damit sie von selbst immer schneller wird', 'damit am Ende niemand mehr mitmachen kann'], 'Aufgeschriebene Musik kann man nachlesen und wieder spielen, wie Noten.'],
+['rf', 'Ein Muster, das immer wiederholt wird, ist gut zum Mitmachen.', true, 'Wiederholte Muster kann man sich leicht merken.', '🔁'],
+['w', 'Die Klasse klatscht einen Kanon. Was heißt das?', '👥', 'Gruppen beginnen nacheinander mit dem gleichen Rhythmus.', ['Alle klatschen gleichzeitig einen anderen Rhythmus.', 'Nur die Lehrerin klatscht, alle anderen hören zu.', 'Jede Gruppe klatscht so schnell sie kann.'], 'Beim Kanon setzt eine Gruppe nach der anderen ein, alle mit demselben Rhythmus.'],
+['w', 'Welche Körper-Klänge sind tief und dumpf?', '🦶', 'stampfen und patschen', ['schnipsen und schnalzen', 'pfeifen und schnipsen', 'schnalzen und pfeifen'], 'Stampfen und Patschen klingen tief, Schnipsen und Schnalzen hell.'],
+['o', 'Ein Körper-Rhythmus von unten nach oben. Bring ihn in die Reihenfolge: erst die Füße, dann die Beine, dann die Hände, dann die Finger.', ['stampfen', 'patschen', 'klatschen', 'schnipsen'], 'Von unten nach oben: stampfen, patschen, klatschen, schnipsen.'],
+['rf', 'Beim Klatschen im Takt ist es wichtig, auf die anderen zu hören.', true, 'Nur wer zuhört, bleibt im gemeinsamen Takt.', '👂'],
+['l', 'Setze ein.', 'Ein Muster, das man immer wieder spielt, heißt ⟪Wiederholung⟫. Dabei hilft das ⟪Mitzählen⟫.', ['Pause', 'Flüstern'], 'Wiederholen und Mitzählen helfen beim Rhythmus.']
+];
+const MU_GEFUEHL1 = [
+['w', 'Welche Musik passt zum Einschlafen?', '😴', 'leise und langsam', ['laut und schnell', 'wild und laut', 'schnell und hüpfend'], 'Ein Schlaflied ist leise, langsam und ruhig.'],
+['w', 'Welche Musik passt, wenn alle auf einem Fest tanzen?', '🎉', 'schnell und fröhlich', ['langsam und traurig', 'leise und düster', 'tief und gruselig'], 'Bei einem Fest wird oft zu schneller, fröhlicher Musik getanzt.'],
+['w', 'Welche Musik passt zu einer dunklen Höhle?', '🦇', 'tief und geheimnisvoll', ['hell und fröhlich', 'schnell und lustig', 'leicht und hüpfend'], 'Tiefe, langsame Töne klingen dunkel und geheimnisvoll.'],
+['w', 'Ein Elefant geht spazieren. Wie klingt die Musik dazu?', '🐘', 'tief, laut und langsam', ['hoch, leise und schnell', 'hell, zart und flink', 'leise und zwitschernd'], 'Große, schwere Tiere klingen tief und langsam.'],
+['w', 'Ein Vogel fliegt durch die Luft. Wie klingt die Musik dazu?', '🐦', 'hoch, leicht und flink', ['tief, schwer und langsam', 'tief, laut und brummend', 'dumpf und stampfend'], 'Kleine Vögel klingen hoch, leicht und schnell.'],
+['w', 'Welches Instrument passt gut zu Donner?', '⛈️', 'die Pauke', ['die Triangel', 'die Blockflöte', 'die Spieluhr'], 'Die Pauke kann laut grollen wie Donner.'],
+['w', 'Welches Instrument passt zu glitzernden Schneeflocken?', '❄️', 'die Triangel', ['die Pauke', 'die Tuba', 'die große Trommel'], 'Die Triangel klingt hell, zart und glitzernd.'],
+['w', 'Wie klingt ein Marsch?', '🥁', 'gleichmäßig wie Schritte', ['ganz leise und schwebend', 'wie ein Schlaflied', 'traurig und stockend'], 'Zu einem Marsch kann man im Gleichschritt gehen: links, rechts, links, rechts.'],
+['rf', 'Musik kann uns fröhlich, traurig oder ruhig machen.', true, 'Musik und Gefühle gehören eng zusammen.', '🎶'],
+['rf', 'Bei derselben Musik fühlen alle Menschen genau das Gleiche.', false, 'Jeder hört Musik ein bisschen anders. Was dir gefällt, darf anders sein als bei anderen.', '🎧'],
+['s', 'Ruhige oder wilde Musik?', ['ruhig', 'wild'], [['Schlaflied', 0], ['Wiegenlied', 0], ['leise Flötenmusik', 0], ['Abendlied', 0], ['Tanz auf einer Party', 1], ['Trommelwirbel', 1], ['Musik zum Toben', 1], ['schnelle Hüpfmusik', 1]], 'Ruhige Musik ist leise und langsam, wilde Musik laut und schnell.'],
+['w', 'Du bist wütend. Was kann dir helfen?', '😠', 'zu Musik tanzen oder trommeln', ['die Tür ganz laut zuknallen', 'jemanden kräftig schubsen', 'mit Sachen um mich werfen'], 'Bewegung und Musik helfen, Wut loszuwerden, ohne jemandem wehzutun.'],
+['w', 'Wie nennt man ein Lied, das Babys beim Einschlafen hilft?', '👶', 'Wiegenlied', ['Wanderlied', 'Tanzlied', 'Faschingslied'], 'Beim Wiegenlied wird das Baby sanft gewiegt.'],
+['rf', 'Laute Musik ist immer fröhlich.', false, 'Laute Musik kann auch wütend, traurig oder gruselig klingen.', '🔊'],
+['w', 'Welche Musik passt, wenn im Film gleich etwas Spannendes passiert?', '🎬', 'eine Melodie, die langsam lauter wird', ['ein fröhliches, schnelles Kinderlied', 'ein ruhiges, leises Schlaflied', 'eine lustige Polka zum Hüpfen'], 'Wenn die Musik langsam anschwillt, wartet man gespannt, was passiert.'],
+['z', 'Welches Gefühl passt?', [['😊', 'fröhlich'], ['😢', 'traurig'], ['😨', 'ängstlich'], ['😌', 'ruhig']], 'Musik kann jedes dieser Gefühle zeigen.'],
+['w', 'Ein Hase hüpft über die Wiese. Welche Musik passt?', '🐇', 'kurze, hüpfende Töne', ['lange, tiefe Töne', 'ein leises Brummen', 'ein langer Trommelwirbel'], 'Kurze Töne mit kleinen Pausen klingen wie Hüpfen.'],
+['w', 'Eine Schnecke kriecht. Welche Musik passt?', '🐌', 'ganz langsame Töne', ['schnelle, hüpfende Töne', 'laute Trommelschläge', 'flinke, hohe Töne'], 'Langsame Tiere, langsame Musik.']
+];
+const MU_GEFUEHL2 = [
+['w', 'Wie nennt man, wie schnell Musik gespielt wird?', '⏱️', 'das Tempo', ['die Strophe', 'die Note', 'der Refrain'], 'Das Tempo sagt, ob Musik schnell oder langsam ist.'],
+['w', 'Wie nennt man, wie laut oder leise Musik ist?', '🔊', 'die Lautstärke', ['die Tonhöhe', 'das Tempo', 'die Strophe'], 'Musik kann laut, leise, lauter oder leiser werden.'],
+['w', 'Wie nennt man, ob ein Ton hoch oder tief ist?', '🎵', 'die Tonhöhe', ['das Tempo', 'die Lautstärke', 'die Pause'], 'Die Tonhöhe sagt, ob ein Ton hoch oder tief klingt.'],
+['w', 'Die Musik wird immer schneller und lauter. Wie wirkt das oft?', '😮', 'aufregend', ['langweilig', 'schläfrig', 'gemütlich'], 'Schneller und lauter werden macht Musik spannend.'],
+['z', 'Welche Musik passt?', [['Schlaflied', 'leise und langsam'], ['Marsch', 'gleichmäßig wie Schritte'], ['Gruselmusik', 'tief und düster'], ['Tanzmusik', 'schnell und fröhlich']], 'Jede Musik hat ihre eigene Stimmung.'],
+['w', 'In einem Trickfilm rutscht eine Figur aus. Welcher Klang passt?', '🍌', 'ein Ton, der schnell nach unten gleitet', ['ein langer, ruhiger und tiefer Ton', 'ein leises und langsames Schlaflied', 'ein feierlicher Marsch mit Trommeln'], 'Im Trickfilm macht die Musik oft genau das, was man sieht.'],
+['rf', 'Musik ohne Worte kann trotzdem eine Geschichte erzählen.', true, 'Instrumente können zum Beispiel einen Sturm, ein Tier oder einen Tanz darstellen.', '📖'],
+['w', 'Was ist die Stimmung eines Musikstücks?', '🎭', 'das Gefühl, das die Musik weckt', ['die Anzahl der Musikerinnen und Musiker', 'der Name, den das Lied bekommen hat', 'die Zeit, die das Lied dauert'], 'Musik kann fröhlich, traurig, spannend oder ruhig gestimmt sein.'],
+['w', 'Welches Instrument klingt hell und fröhlich?', '🎶', 'die Blockflöte', ['die Tuba', 'der Kontrabass', 'die Pauke'], 'Hohe Instrumente klingen oft hell und fröhlich, tiefe eher dunkel.'],
+['w', 'Welches Instrument klingt tief und brummig?', '🐻', 'die Tuba', ['die Triangel', 'die Piccoloflöte', 'das Glockenspiel'], 'Die Tuba ist das tiefste Blechblasinstrument.'],
+['rf', 'Zur gleichen Musik kann man ganz unterschiedlich tanzen.', true, 'Jeder bewegt sich so, wie er die Musik fühlt.', '💃'],
+['w', 'Die Musik wird plötzlich ganz leise. Was passiert dann oft?', '🤫', 'Man hört gespannt genauer hin.', ['Man hält sich die Ohren zu.', 'Man fängt laut an zu reden.', 'Man stampft laut mit den Füßen.'], 'Leise Stellen machen neugierig und spannend.'],
+['s', 'Hoch oder tief?', ['hoch', 'tief'], [['Vogelgezwitscher', 0], ['Triangel', 0], ['Piccoloflöte', 0], ['Glockenspiel', 0], ['Tuba', 1], ['Kontrabass', 1], ['Pauke', 1], ['Bärenbrummen', 1]], 'Kleine Instrumente klingen meist hoch, große meist tief.'],
+['w', 'Wie kannst du zeigen, dass Musik lauter wird?', '🙌', 'die Arme langsam immer weiter öffnen', ['die Hände in den Schoß legen', 'die Augen ganz fest zumachen', 'leise auf einem Bein stehen'], 'Große Bewegungen passen zu lauter Musik.'],
+['l', 'Setze ein.', 'Ein Schlaflied ist ⟪leise⟫ und ⟪langsam⟫.', ['laut', 'schnell'], 'Ein Schlaflied ist leise und langsam.'],
+['rf', 'Traurige Musik ist schlechte Musik.', false, 'Traurige Musik kann sehr schön sein und trösten.', '🎻']
+];
+const MU_BAUEN1 = [
+['w', 'Woraus kannst du eine Rassel bauen?', '🥫', 'aus einer Dose mit Reis', ['aus einem leeren Blatt Papier', 'aus einem Stück Schnur', 'aus einem Glas Wasser'], 'Die Reiskörner prallen gegen die Dose und rasseln.'],
+['w', 'Was klingt in einer Rassel lauter?', '🥫', 'getrocknete Bohnen', ['weiche Wattebäusche', 'leichte Federn', 'kleine Stoffreste'], 'Harte, schwere Körner klingen lauter als weiche Sachen.'],
+['w', 'Wie kannst du aus einem Schuhkarton eine Gitarre bauen?', '📦', 'mehrere Gummibänder darüber spannen', ['viele kleine Steine hineinlegen', 'ihn bis oben mit Wasser füllen', 'ihn von außen bunt anmalen'], 'Die gespannten Gummibänder schwingen, wenn du sie zupfst.'],
+['w', 'Woraus kannst du eine Trommel bauen?', '🥁', 'aus einem Topf mit Luftballon-Haut', ['aus einem Schwamm mit Wolle', 'aus einem Kissen mit Watte', 'aus einem Tuch mit Federn'], 'Die gespannte Haut schwingt, wenn du darauf schlägst.'],
+['rf', 'Ein Instrument klingt nur, wenn etwas schwingt.', true, 'Ohne Schwingung kein Ton: Saiten, Haut oder Luft müssen sich hin und her bewegen.', '〰️'],
+['w', 'Womit kannst du Klanghölzer ersetzen?', '🥢', 'mit zwei Kochlöffeln aus Holz', ['mit zwei Wollsocken', 'mit zwei Wattebäuschen', 'mit zwei Blättern Papier'], 'Holz auf Holz klingt hell und klar.'],
+['w', 'Was ist ein Regenmacher?', '🌧️', 'eine Röhre, in der Körner rieseln', ['eine Wolke aus Watte an einer Schnur', 'ein Eimer, aus dem Wasser tropft', 'ein Schirm mit vielen Glöckchen'], 'Dreht man die Röhre um, rieseln die Körner langsam hinab, und es klingt wie Regen.'],
+['w', 'Was brauchst du für ein Flaschen-Xylofon?', '🍾', 'mehrere Flaschen mit verschieden viel Wasser', ['eine einzige leere Flasche ohne Wasser', 'mehrere Flaschen voller Sand und Steine', 'eine Flasche mit einem Luftballon darauf'], 'Jede Flasche bekommt durch die Wassermenge einen anderen Ton.'],
+['rf', 'Bevor man mit Glasflaschen Musik macht, fragt man einen Erwachsenen.', true, 'Glas kann zerbrechen. Vorsichtig mit einem Holzlöffel anschlagen.', '⚠️'],
+['w', 'Was kannst du aus Kronkorken auf einer Schnur bauen?', '🪙', 'einen Schellenkranz', ['eine kleine Flöte', 'eine große Trommel', 'eine Gummi-Gitarre'], 'Die Kronkorken klappern aneinander wie die Schellen am Tamburin. Die Löcher macht ein Erwachsener.'],
+['s', 'Wie wird hier gespielt?', ['schütteln', 'schlagen', 'zupfen'], [['Dosen-Rassel', 0], ['Regenmacher', 0], ['Joghurtbecher-Rassel', 0], ['Topf-Trommel', 1], ['Kochlöffel-Klanghölzer', 1], ['Flaschen-Xylofon', 1], ['Gummiband-Gitarre', 2], ['Kamm-Zinken', 2]], 'Rasseln schüttelt man, Trommeln und Flaschen schlägt man an, Gummibänder zupft man.'],
+['w', 'Was ist an selbst gebauten Instrumenten besonders gut?', '♻️', 'Man nutzt Sachen, die sonst im Müll landen.', ['Sie klingen viel besser als echte Instrumente.', 'Sie kosten besonders viel Geld.', 'Man darf sie nur draußen spielen.'], 'Aus Dosen, Kartons und Bechern wird Musik statt Müll.'],
+['w', 'Wie bringst du eine Gummiband-Gitarre zum Klingen?', '🎸', 'durch Zupfen', ['durch Pusten', 'durch Schütteln', 'durch Rühren'], 'Gezupfte Gummibänder schwingen hin und her.'],
+['l', 'Setze ein.', 'Eine Trommel klingt, weil ihre Haut ⟪schwingt⟫.', ['schmilzt', 'wächst'], 'Die Haut der Trommel schwingt, und wir hören den Ton.'],
+['rf', 'Eine Rassel mit vielen Körnern klingt anders als eine mit wenigen.', true, 'Viele Körner rauschen dicht, wenige klicken einzeln.', '🥫'],
+['w', 'Was kannst du aus verschieden langen Strohhalmen bauen?', '🥤', 'eine Panflöte', ['eine Trommel', 'eine Rassel', 'eine Triangel'], 'Verschieden lange Röhren klingen verschieden hoch, wie bei einer Panflöte.']
+];
+const MU_BAUEN2 = [
+['w', 'Bei der Strohhalm-Panflöte: Welcher Halm klingt am höchsten?', '🥤', 'der kürzeste Halm', ['der längste Halm', 'der dickste Halm', 'der bunteste Halm'], 'Je kürzer die Luftsäule, desto höher der Ton.'],
+['w', 'Eine Gummiband-Gitarre: Wie wird der Ton höher?', '🎸', 'Das Gummiband fester spannen.', ['Das Gummiband locker lassen.', 'Ein dickeres Gummiband nehmen.', 'Den Karton größer machen.'], 'Straffer gespannt schwingt das Band schneller, der Ton wird höher.'],
+['w', 'Welches Gummiband klingt tiefer?', '🎸', 'ein dickes Gummiband', ['ein dünnes Gummiband', 'ein straff gespanntes Band', 'ein ganz kurzes Band'], 'Dicke Bänder schwingen langsamer und klingen tiefer.'],
+['w', 'Du schlägst Flaschen mit einem Löffel an. Welche klingt am tiefsten?', '🍾', 'die Flasche mit dem meisten Wasser', ['die Flasche ganz ohne Wasser', 'die Flasche mit wenig Wasser', 'alle Flaschen klingen ganz gleich'], 'Beim Anschlagen schwingt das Glas mit dem Wasser. Mehr Wasser macht den Ton tiefer.'],
+['w', 'Du bläst über die Öffnung von Flaschen. Welche klingt am höchsten?', '🍾', 'die Flasche mit dem meisten Wasser', ['die Flasche ganz ohne Wasser', 'die Flasche mit wenig Wasser', 'alle Flaschen klingen ganz gleich'], 'Beim Pusten schwingt die Luft. Viel Wasser lässt wenig Luft übrig, der Ton wird höher.'],
+['rf', 'Schall ist eine Schwingung, die sich durch die Luft ausbreitet.', true, 'Die Schwingung erreicht unser Ohr, und wir hören einen Ton.', '👂'],
+['w', 'Was passiert, wenn du fester auf die Trommel schlägst?', '🥁', 'Der Ton wird lauter.', ['Der Ton wird höher.', 'Der Ton wird kürzer.', 'Es klingt gar nicht mehr.'], 'Stärkere Schwingungen klingen lauter.'],
+['w', 'Wie nennt man es, wenn sich etwas schnell hin und her bewegt und dabei klingt?', '〰️', 'Schwingung', ['Spiegelung', 'Schmelzung', 'Verdunstung'], 'Schwingungen erzeugen den Klang.'],
+['w', 'Warum hat eine Gitarre einen hohlen Bauch mit einem Loch?', '🎸', 'Der Körper verstärkt den Klang der Saiten.', ['Damit sie weniger wiegt beim Tragen.', 'Damit man die Saiten dort aufbewahrt.', 'Damit Regenwasser abfließen kann.'], 'Der Klangkörper verstärkt die Schwingung der Saiten.'],
+['w', 'Wie nennt man den hohlen Teil eines Instruments, der den Klang verstärkt?', '📦', 'Resonanzkörper', ['Notenständer', 'Taktstock', 'Stimmgabel'], 'Bei Gitarre, Geige und Trommel verstärkt der Resonanzkörper den Ton.'],
+['rf', 'Eine Saite schwingt bei hohen Tönen schneller als bei tiefen Tönen.', true, 'Schnelle Schwingungen klingen hoch, langsame tief.', '〰️'],
+['w', 'Eine Stimmgabel klingt. Was passiert, wenn du sie ins Wasser hältst?', '💦', 'Das Wasser spritzt.', ['Das Wasser wird warm.', 'Das Wasser wird bunt.', 'Das Wasser gefriert.'], 'Die Stimmgabel schwingt so schnell, dass das Wasser spritzt.'],
+['o', 'Bau eine Dosen-Trommel. Bring die Schritte in die richtige Reihenfolge.', ['leere Dose sauber machen', 'Luftballon aufschneiden', 'Ballon straff über die Öffnung ziehen', 'mit Gummiband festmachen', 'mit den Fingern trommeln'], 'So entsteht eine kleine Trommel aus Müll. Achte auf scharfe Kanten an der Dose.'],
+['z', 'Wie wird der Ton höher?', [['Gummiband', 'fester spannen'], ['Strohhalm', 'kürzer schneiden'], ['Trommel', 'Haut straffer ziehen'], ['Flasche zum Pusten', 'mehr Wasser einfüllen']], 'Kürzer, straffer oder weniger Luft: Der Ton wird höher.'],
+['w', 'Warum klingt eine große Trommel tiefer als eine kleine?', '🥁', 'Ihre große Haut schwingt langsamer.', ['Ihre große Haut schwingt schneller.', 'Sie ist innen mit Wasser gefüllt.', 'Sie ist aus dunklerem Holz gebaut.'], 'Große Flächen schwingen langsamer, darum klingen sie tiefer.'],
+['rf', 'Draußen im luftleeren Weltall kann sich Schall nicht ausbreiten.', true, 'Schall braucht Luft oder einen anderen Stoff, um sich auszubreiten.', '🚀']
+];
+const MU_BERUFE = [
+['w', 'Wer leitet ein Orchester mit einem Taktstock?', '🪄', 'die Dirigentin', ['die Komponistin', 'die Tontechnikerin', 'die Geigenbauerin'], 'Die Dirigentin zeigt Tempo, Lautstärke und Einsätze.'],
+['w', 'Wer schreibt neue Musikstücke?', '✍️', 'der Komponist', ['der Dirigent', 'der Klavierstimmer', 'der Tontechniker'], 'Komponisten erfinden Musik und schreiben sie in Noten auf.'],
+['w', 'Wer stellt in einer Werkstatt Streichinstrumente aus Holz her?', '🎻', 'die Geigenbauerin', ['die Sängerin', 'die Dirigentin', 'die Musiklehrerin'], 'Geigen werden aus Holz gebaut, oft in vielen Wochen Handarbeit.'],
+['w', 'Wer kommt, wenn ein Flügel schief und falsch klingt?', '🎹', 'der Klavierstimmer', ['der Komponist', 'der Dirigent', 'der Chorleiter'], 'Mit der Zeit verstimmen sich die Saiten. Der Klavierstimmer spannt sie wieder richtig.'],
+['w', 'Wer stellt bei einem Konzert Mikrofone und Lautsprecher ein?', '🎛️', 'die Tontechnikerin', ['die Geigenbauerin', 'die Komponistin', 'die Chorleiterin'], 'Am Mischpult sorgt sie dafür, dass alles gut klingt.'],
+['w', 'Wer übt mit vielen Sängerinnen und Sängern und gibt die Einsätze?', '🎤', 'die Chorleiterin', ['die Schiedsrichterin', 'die Tontechnikerin', 'die Bäckerin'], 'Die Chorleiterin übt mit dem Chor und zeigt die Einsätze.'],
+['w', 'Wer bringt Kindern bei, wie man Flöte oder Klavier spielt?', '🏫', 'die Musiklehrerin', ['die Busfahrerin', 'die Geigenbauerin', 'die Tontechnikerin'], 'An der Musikschule lernt man Instrumente oder Singen.'],
+['w', 'Wer legt auf einer Party Musik auf und mischt Lieder?', '🎧', 'der DJ', ['der Dirigent', 'der Organist', 'der Komponist'], 'DJ ist die Abkürzung für Discjockey.'],
+['w', 'Wer spielt in der Kirche die große Orgel?', '⛪', 'die Organistin', ['die Pianistin', 'die Geigerin', 'die Harfenistin'], 'Die Orgel ist eines der größten Instrumente überhaupt.'],
+['z', 'Wer spielt welches Instrument?', [['Pianistin', 'Klavier'], ['Geiger', 'Geige'], ['Schlagzeugerin', 'Schlagzeug'], ['Harfenist', 'Harfe']], 'Pianistin: Klavier. Geiger: Geige. Schlagzeugerin: Schlagzeug. Harfenist: Harfe.'],
+['w', 'Wie heißt jemand, der Trompete spielt?', '🎺', 'Trompeter', ['Trompetist', 'Trompetler', 'Trompler'], 'Trompeter oder Trompeterin.'],
+['w', 'Wie heißt jemand, der Flöte spielt?', '🎶', 'Flötist', ['Flöter', 'Flötenmann', 'Flötler'], 'Flötist oder Flötistin.'],
+['w', 'Wo arbeiten viele Musikerinnen und Musiker zusammen?', '🎻', 'im Orchester', ['in der Bäckerei', 'in der Feuerwache', 'im Gemüseladen'], 'Ein großes Orchester hat oft mehr als 60 Musikerinnen und Musiker.'],
+['w', 'Wo kann man eine Oper sehen und hören?', '🎭', 'im Opernhaus', ['im Schwimmbad', 'in der Turnhalle', 'im Supermarkt'], 'In der Oper wird auf der Bühne gesungen und gespielt.'],
+['w', 'Wie heißt es, wenn eine Person allein spielt oder singt?', '🎤', 'ein Solo', ['ein Chor', 'ein Orchester', 'ein Duett'], 'Solo kommt aus dem Italienischen und heißt allein.'],
+['w', 'Wie heißt es, wenn zwei zusammen singen?', '👭', 'ein Duett', ['ein Solo', 'ein Trio', 'ein Quartett'], 'Duett: zwei. Trio: drei. Quartett: vier.'],
+['o', 'Ordne nach der Anzahl der Musiker, von wenig nach viel.', ['Solo', 'Duett', 'Trio', 'Quartett', 'Orchester'], 'Eins, zwei, drei, vier und ganz viele.'],
+['rf', 'Eine Sängerin trainiert ihre Stimme regelmäßig, so wie eine Sportlerin ihre Muskeln.', true, 'Auch die Stimme wird durch Üben stärker.', '🎤'],
+['w', 'Wer baut und repariert Blasinstrumente wie Trompeten?', '🔧', 'der Instrumentenbauer', ['der Klavierstimmer', 'der Tontechniker', 'der Orchesterwart'], 'Instrumentenbauer arbeiten mit Holz oder Metall, ganz genau und mit viel Gefühl für Klang.'],
+['l', 'Setze ein.', 'Im ⟪Orchester⟫ spielen viele zusammen, im ⟪Chor⟫ singen viele zusammen.', ['Turnverein', 'Zoo'], 'Orchester: spielen. Chor: singen.']
+];
+const MU_STILE1 = [
+['w', 'Welche Musik spielt ein großes Orchester mit Geigen, Flöten und Pauken oft?', '🎻', 'Klassik', ['Hip-Hop', 'Techno', 'Reggae'], 'Werke von Mozart oder Beethoven nennt man klassische Musik.'],
+['w', 'Bei welcher Musik wird gerappt, also schnell und rhythmisch gesprochen?', '🎤', 'Hip-Hop', ['Oper', 'Walzer', 'Marschmusik'], 'Beim Rap spricht man im Rhythmus zu einem Beat.'],
+['w', 'Welche Musik hat viel E-Gitarre und lautes Schlagzeug?', '🎸', 'Rockmusik', ['Kammermusik', 'Volksmusik', 'Kirchenmusik'], 'Rockbands spielen meist mit E-Gitarre, E-Bass und Schlagzeug.'],
+['w', 'Bei welcher Musik denken sich die Musiker oft beim Spielen Neues aus?', '🎷', 'Jazz', ['Marsch', 'Kanon', 'Hymne'], 'Das Erfinden beim Spielen heißt improvisieren. Es gehört zum Jazz.'],
+['w', 'Welche Musik kommt aus Brasilien und wird beim Karneval getanzt?', '🇧🇷', 'Samba', ['Walzer', 'Polka', 'Flamenco'], 'Beim Karneval in Rio tanzen Sambaschulen durch die Straßen.'],
+['w', 'Welche Musik kommt aus Spanien, mit Gitarre, Klatschen und Tanz?', '💃', 'Flamenco', ['Reggae', 'Samba', 'Blues'], 'Flamenco kommt aus Andalusien im Süden Spaniens.'],
+['w', 'Aus welchem Land kommt der Reggae?', '🏝️', 'Jamaika', ['Norwegen', 'Österreich', 'Japan'], 'Reggae entstand auf der Karibikinsel Jamaika.'],
+['w', 'Welche Musik wird fast ganz mit Computern und elektronischen Geräten gemacht?', '💻', 'Techno', ['Volksmusik', 'Gospel', 'Blasmusik'], 'Techno hat einen gleichmäßigen, schnellen Beat aus dem Computer.'],
+['w', 'Wie nennt man alte, einfache Lieder, die viele Menschen auswendig kennen?', '🎶', 'Volkslieder', ['Rocklieder', 'Opernarien', 'Raplieder'], 'Volkslieder wurden oft von Großeltern an Enkel weitergesungen.'],
+['w', 'Was ist eine Oper?', '🎭', 'ein Theaterstück, in dem gesungen wird', ['ein schneller Tanz aus Südamerika', 'ein Lied, das ganz ohne Text auskommt', 'ein großes Instrument mit vielen Tasten'], 'In der Oper singen die Darsteller, ein Orchester spielt dazu.'],
+['w', 'Was ist ein Musical?', '🎟️', 'ein Bühnenstück mit Singen, Tanzen und Sprechen', ['ein Musikstück nur für Klavier und eine Geige', 'ein Lied, das man ganz leise flüstern muss', 'ein Tanz, bei dem gar keine Musik läuft'], 'Im Musical wird gesungen, getanzt und gesprochen.'],
+['s', 'Woher kommt diese Musik ursprünglich?', ['Amerika', 'Europa'], [['Jazz', 0], ['Blues', 0], ['Samba', 0], ['Tango', 0], ['Flamenco', 1], ['Walzer', 1], ['Polka', 1], ['Oper', 1]], 'Jazz und Blues kommen aus den USA, Samba aus Brasilien, Tango aus Argentinien. Flamenco, Walzer, Polka und Oper stammen aus Europa.'],
+['rf', 'Die Musik, die einem gefällt, kann ganz unterschiedlich sein.', true, 'Geschmäcker sind verschieden, und das ist gut so.', '🎧'],
+['w', 'Welche Musik singt ein Chor in der Kirche mit viel Schwung und Klatschen, ursprünglich aus den USA?', '⛪', 'Gospel', ['Techno', 'Polka', 'Reggae'], 'Gospel entstand in Kirchen in den USA.'],
+['w', 'Welche Musik spielt eine Blaskapelle bei einem Umzug oft?', '🎺', 'Marschmusik', ['Hip-Hop', 'Technomusik', 'Opernarie'], 'Zu Marschmusik kann man gut im Gleichschritt gehen.'],
+['z', 'Was passt zusammen?', [['Rock', 'E-Gitarre'], ['Hip-Hop', 'Rap'], ['Klassik', 'Orchester'], ['Jazz', 'Saxofon']], 'Jeder Musikstil hat typische Instrumente.']
+];
+const MU_STILE2 = [
+['w', 'Welche Musik entstand bei Afroamerikanern in den USA und klingt oft traurig?', '🎸', 'der Blues', ['der Walzer', 'die Polka', 'der Flamenco'], 'Der Blues hat später Jazz und Rock stark beeinflusst.'],
+['w', 'Welcher Tanz kommt aus Argentinien und wird zu zweit eng getanzt?', '🇦🇷', 'Tango', ['Samba', 'Polka', 'Walzer'], 'Zum Tango spielt oft ein Bandoneon, eine Art Ziehharmonika.'],
+['w', 'Was macht ein DJ beim „Scratchen“?', '💿', 'Er bewegt eine Schallplatte hin und her.', ['Er kratzt mit den Nägeln Farbe von der Bühne.', 'Er stimmt mit einem Schlüssel eine Gitarre.', 'Er dirigiert mit einem Stab ein Orchester.'], 'Dadurch entstehen kratzende Klänge, typisch im Hip-Hop.'],
+['w', 'Was ist ein Beat?', '🥁', 'der durchgehende Rhythmus eines Liedes', ['die höchste Note eines Liedes', 'der Name eines Liedes', 'die letzte Strophe eines Liedes'], 'Zum Beat kann man mitnicken oder tanzen.'],
+['w', 'Was bedeutet „Pop“ bei Popmusik?', '⭐', 'populär, also bei vielen beliebt', ['besonders laut und knallend', 'nur mit Computer gemacht', 'sehr alt und traditionell'], 'Popmusik soll vielen Menschen gefallen, oft mit einem Refrain zum Mitsingen.'],
+['w', 'Woran erkennt man Countrymusik aus den USA oft?', '🤠', 'an Banjo, Gitarre und Geige', ['an Sitar und Tabla', 'an Dudelsack und Trommel', 'an Didgeridoo und Klanghölzern'], 'Country klingt oft nach Lagerfeuer und weiter Landschaft.'],
+['w', 'In welcher Stadt war der Walzer im 19. Jahrhundert besonders beliebt?', '💃', 'Wien', ['Rom', 'Madrid', 'Oslo'], 'In Wien wurde auf großen Bällen Walzer getanzt.'],
+['w', 'Was ist eine „Band“?', '🎸', 'eine kleine Gruppe, die zusammen Musik macht', ['ein Band zum Haarebinden im Orchester', 'eine einzelne Sängerin ganz allein auf der Bühne', 'ein großes Konzerthaus in einer großen Stadt'], 'Eine Band hat oft Gesang, Gitarre, Bass und Schlagzeug.'],
+['w', 'Was bedeutet „a cappella“ singen?', '🗣️', 'Singen ohne Instrumente', ['Singen mit großem Orchester', 'Musik nur aus dem Computer', 'Trommeln ohne Gesang'], 'Alle Klänge kommen nur aus den Stimmen.'],
+['w', 'Was ist ein Remix?', '🔀', 'eine neue Fassung eines Liedes', ['ein ganz neues Instrument', 'ein Lied ganz ohne festen Rhythmus', 'eine Pause mitten im großen Konzert'], 'Beim Remix wird ein Lied neu gemischt, zum Beispiel mit anderem Beat.'],
+['rf', 'Viele Musikstile mischen sich mit der Zeit, und es entsteht etwas Neues.', true, 'So entstand zum Beispiel der Rock ’n’ Roll aus Blues und Country.', '🔀'],
+['w', 'Welches Instrument hört man in der Volksmusik der Alpen oft?', '🏔️', 'das Akkordeon', ['die E-Gitarre', 'das Saxofon', 'die Sitar'], 'Dazu kommt manchmal Jodeln, ein Singen mit schnellem Wechsel zwischen hoher und tiefer Stimme.'],
+['s', 'Ordne die Instrumente zu.', ['Rockband', 'Sinfonieorchester'], [['E-Gitarre', 0], ['Schlagzeug', 0], ['E-Bass', 0], ['Keyboard', 0], ['Oboe', 1], ['Harfe', 1], ['Pauke', 1], ['Bratsche', 1]], 'Rockbands spielen elektrisch verstärkt, das Sinfonieorchester mit Streichern, Bläsern und Pauken.'],
+['w', 'Woher kommen Hip-Hop und Rap ursprünglich?', '🗽', 'aus New York in den USA', ['aus Paris in Frankreich', 'aus Wien in Österreich', 'aus Rio in Brasilien'], 'Hip-Hop entstand in den 1970er-Jahren in New York.'],
+['z', 'Welches Land passt zu welcher Musik?', [['Samba', 'Brasilien'], ['Flamenco', 'Spanien'], ['Reggae', 'Jamaika'], ['Tango', 'Argentinien'], ['Polka', 'Tschechien']], 'Viele Musikstile sind mit einem Land verbunden.']
+];
+const MU_FORM1 = [
+['w', 'Wie heißt der Teil eines Liedes, der immer gleich wiederkommt?', '🔁', 'der Refrain', ['die Strophe', 'das Vorspiel', 'die Pause'], 'Der Refrain kommt nach jeder Strophe gleich wieder.'],
+['w', 'Was ändert sich von Strophe zu Strophe meistens?', '📄', 'der Text', ['die ganze Melodie', 'das Instrument', 'die Sprache'], 'Die Melodie bleibt meist gleich, der Text erzählt weiter.'],
+['w', 'Wie heißt die Musik vor dem Gesang am Anfang eines Liedes?', '▶️', 'das Vorspiel', ['das Nachspiel', 'der Refrain', 'die Zugabe'], 'Am Anfang das Vorspiel, am Ende das Nachspiel.'],
+['w', 'Wie heißt ein Lied, bei dem Gruppen nacheinander mit derselben Melodie anfangen?', '👥', 'ein Kanon', ['ein Solo', 'ein Marsch', 'ein Duett'], 'Beim Kanon singen alle dieselbe Melodie, nur versetzt.'],
+['w', 'Was ist die Melodie?', '🎵', 'die Folge der Töne, die man singen kann', ['die Anzahl der Instrumente, die mitspielen', 'die Lautstärke, mit der ein Lied klingt', 'die Zeit, die ein ganzes Lied dauert'], 'Die Melodie ist das, was man nachsummt.'],
+['w', 'Was ist die Begleitung?', '🎹', 'die Musik, die die Melodie unterstützt', ['der allererste Ton eines ganzen Liedes', 'ein Lied ganz ohne Instrumente und Gesang', 'eine Pause zwischen den Strophen'], 'Gitarre oder Klavier spielen oft die Begleitung zum Gesang.'],
+['rf', 'Ein Lied kann mehrere Strophen haben, der Refrain bleibt dabei gleich.', true, 'Der Refrain wird mehrmals gesungen, die Strophen erzählen weiter.', '📄'],
+['o', 'So ist ein Lied oft gebaut. Bring es in die Reihenfolge.', ['Vorspiel', '1. Strophe', 'Refrain', '2. Strophe', 'Nachspiel'], 'Vorspiel, Strophe, Refrain, Strophe, Nachspiel.'],
+['w', 'Wie nennt man es, wenn alle zusammen spielen?', '👥', 'tutti', ['solo', 'piano', 'forte'], 'Tutti ist Italienisch und heißt „alle“.'],
+['w', 'Ein Lied hat die Form A B A. Was bedeutet das?', '🅰️', 'Der erste Teil kommt am Ende wieder.', ['Es gibt nur einen einzigen Teil.', 'Alle Teile sind verschieden.', 'Der zweite Teil kommt zweimal.'], 'A, dann etwas Neues B, dann wieder A.'],
+['w', 'Wie heißt eine kurze Tonfolge, die man wiedererkennt?', '🧩', 'ein Motiv', ['ein Taktstrich', 'ein Notenschlüssel', 'eine Fermate'], 'Ein bekanntes Motiv sind die vier Töne am Anfang von Beethovens fünfter Sinfonie.'],
+['z', 'Was passt zusammen?', [['Strophe', 'der Text erzählt weiter'], ['Refrain', 'kehrt gleich wieder'], ['Vorspiel', 'Musik vor dem Gesang'], ['Nachspiel', 'Musik am Schluss']], 'So sind viele Lieder aufgebaut.'],
+['l', 'Setze ein.', 'Nach jeder ⟪Strophe⟫ singen alle den ⟪Refrain⟫.', ['Pause', 'Note'], 'Nach jeder Strophe singen alle den Refrain.'],
+['rf', 'Bei einem Kanon beginnen alle Gruppen gleichzeitig.', false, 'Die Gruppen beginnen nacheinander, versetzt.', '👥'],
+['w', 'Wie viele Gruppen braucht ein Kanon mindestens?', '👥', 'zwei', ['eine', 'zehn', 'zwanzig'], 'Schon mit zwei Gruppen klingt ein Kanon.'],
+['w', 'Wie heißt es, wenn das Publikum nach dem Konzert noch ein Stück hören möchte?', '👏', 'eine Zugabe', ['eine Ouvertüre', 'ein Vorspiel', 'eine Probe'], 'Bei viel Applaus spielen die Musiker oft eine Zugabe.']
+];
+const MU_FORM2 = [
+['w', 'Was ist ein Rondo?', '🔄', 'Ein Teil A kehrt zwischen anderen Teilen immer wieder.', ['Ein Lied, das man nur ein einziges Mal singen darf.', 'Ein Tanz, bei dem alle die ganze Zeit im Kreis laufen.', 'Ein Stück, das nur für zwei große Trommeln geschrieben ist.'], 'Rondo-Form: A B A C A.'],
+['w', 'Welche Form hat ein Rondo?', '🔄', 'A B A C A', ['A B C D E', 'A A A A A', 'A B B B B'], 'Der Teil A kommt immer wieder, dazwischen neue Teile.'],
+['w', 'Was ist ein Ostinato?', '🔁', 'ein kurzes Muster, das ständig wiederholt wird', ['ein einzelner Ton, der ganz am Ende eines Liedes kommt', 'ein langes Solo ganz ohne Begleitung durch andere', 'ein Lied, das keinen festen Rhythmus haben darf'], 'Ein Ostinato läuft oft als Begleitung immer weiter, zum Beispiel ein Trommelmuster.'],
+['w', 'Wie nennt man ein großes Musikstück für Orchester mit mehreren Sätzen?', '🎻', 'eine Sinfonie', ['ein Kinderlied', 'ein Kanon', 'ein Jingle'], 'Beethoven schrieb neun Sinfonien.'],
+['w', 'Wie heißen die einzelnen Teile einer Sinfonie?', '📚', 'Sätze', ['Strophen', 'Kapitel', 'Runden'], 'Eine Sinfonie hat meist vier Sätze.'],
+['w', 'Was ist eine Ouvertüre?', '🎭', 'das Eröffnungsstück vor einer Oper', ['das letzte Lied nach der Oper', 'die lange Pause in der Mitte der Oper', 'der laute Applaus ganz am Ende'], 'Die Ouvertüre spielt das Orchester, bevor der Vorhang aufgeht.'],
+['w', 'Was ist eine Variation?', '🎨', 'Eine Melodie wird verändert, bleibt aber erkennbar.', ['Eine Melodie wird ganz gestrichen und durch Stille ersetzt.', 'Eine Melodie wird leise geflüstert statt gesungen.', 'Eine Melodie wird Ton für Ton rückwärts gesungen.'], 'Mozart schrieb zum Beispiel Variationen über ein bekanntes Kinderlied.'],
+['w', 'Was ist ein Auftakt?', '🎼', 'ein unvollständiger Takt am Anfang', ['der letzte Takt eines Stücks', 'eine Pause von vier Schlägen', 'ein besonders lauter Takt'], 'Viele Lieder beginnen mit einem Auftakt vor der ersten Eins.'],
+['rf', 'Eine Sinfonie wird von einem Orchester gespielt.', true, 'Sinfonien sind für großes Orchester geschrieben.', '🎻'],
+['w', 'Wie nennt man die Noten für alle Instrumente eines Orchesters in einem Buch?', '📖', 'die Partitur', ['das Notenheft für Flöte', 'das Liederbuch', 'der Taktstock'], 'In der Partitur steht untereinander, was jedes Instrument spielt.'],
+['z', 'Was passt zusammen?', [['Rondo', 'A B A C A'], ['Kanon', 'versetzt einsetzen'], ['Ostinato', 'Muster wiederholen'], ['Variation', 'Melodie verändern']], 'Das sind wichtige Formen in der Musik.'],
+['o', 'Ordne von kurz nach lang.', ['Motiv', 'Melodie', 'Satz', 'Sinfonie'], 'Ein Motiv sind ein paar Töne, eine Sinfonie dauert oft über eine halbe Stunde.'],
+['rf', 'Bei einem Rap-Lied kann der Refrain gesungen und die Strophe gesprochen sein.', true, 'Viele Rap-Lieder wechseln zwischen Sprechgesang und gesungenem Refrain.', '🎤'],
+['w', 'Ein Lied hat die Form A A B A. Wie oft kommt Teil A vor?', '🅰️', 'dreimal', ['zweimal', 'viermal', 'einmal'], 'A, A, B, A: Teil A kommt dreimal vor.']
+];
+
+
+const MU_SIL = { q: ['Ta', ['q'], 1], e: ['Ti-ti', ['e', 'e'], 1], h: ['Ta-a', ['h'], 2] };
+function muMuster(lv, schlaege) {
+const arten = lv >= 2 ? ['q', 'q', 'e', 'e', 'h'] : ['q', 'q', 'e'];
+let r = schlaege || 4; const out = [];
+while (r > 0) { const k = R.pick(arten.filter(a => MU_SIL[a][2] <= r)); out.push(k); r -= MU_SIL[k][2]; }
+return out;
+}
+const muSilben = m => m.map(k => MU_SIL[k][0]).join(' ');
+const muNoten = m => [].concat(...m.map(k => MU_SIL[k][1]));
+const muRow = m => notesRow(muNoten(m)).replace('height="80"', 'height="70" style="max-width:100%"');
+const muErkl = lv => 'Viertelnote: Ta. Zwei Achtelnoten: Ti-ti.' + (lv >= 2 ? ' Halbe Note: Ta-a.' : '');
+function genMuRhythmus(ctx) {
+const lv = (ctx && ctx.lv) || 1, art = R.pick(lv >= 2 ? ['lesen', 'lesen', 'bild', 'bild', 'zahl', 'schlag'] : ['lesen', 'lesen', 'bild', 'bild', 'zahl']);
+const m = muMuster(lv), s = muSilben(m);
+const andere = () => { const seen = new Set([s]), L = []; for (let v = 0; v < 80 && L.length < 3; v++) { const x = muMuster(lv), t = muSilben(x); if (!seen.has(t)) { seen.add(t); L.push(x); } } return L; };
+if (art === 'lesen' || art === 'bild') {
+const W = andere();
+if (W.length === 3) {
+if (art === 'lesen') return mkChoice({ prompt: 'Wie sprichst du diesen Rhythmus?', visual: muRow(m), answer: s, wrong: W.map(muSilben), layout: 'col', explain: muErkl(lv), key: 'murl' + s });
+return mkChoice({ prompt: `Welche Noten passen zu „${s}“?`, visual: bigEmoji('🥁', 'sm'), answer: { html: muRow(m), label: s }, wrong: W.map(x => ({ html: muRow(x), label: muSilben(x) })), layout: 'col', explain: muErkl(lv), key: 'murb' + s });
+}
+}
+if (art === 'schlag') {
+const teil = m.slice(0, Math.max(1, m.length - 1)); let sum = teil.reduce((a, k) => a + MU_SIL[k][2], 0);
+if (sum >= 4) { teil.pop(); sum = teil.reduce((a, k) => a + MU_SIL[k][2], 0); }
+if (teil.length && sum < 4) {
+const f = 4 - sum;
+return mkChoice({ prompt: `Ein Takt hat 4 Schläge. Hier steht schon „${muSilben(teil)}“. Wie viele Schläge fehlen noch?`, visual: muRow(teil), answer: String(f), wrong: ['1', '2', '3'].filter(x => x !== String(f)), fixed: true, order: ['1', '2', '3'], layout: 'row3',
+explain: `Ta und Ti-ti dauern je 1 Schlag, Ta-a dauert 2 Schläge. Schon da: ${sum}. Es fehlen ${f === 1 ? 'noch 1 Schlag' : 'noch ' + f + ' Schläge'}.`, key: 'murs' + muSilben(teil) });
+}
+}
+const n = muNoten(m).length, wrong = [...new Set([n - 1, n + 1, n + 2, n - 2].filter(x => x > 0 && x !== n))].slice(0, 3);
+return mkChoice({ prompt: `Wie viele Noten brauchst du für „${s}“?`, visual: bigEmoji('🎵', 'sm'), answer: String(n), wrong: wrong.map(String), layout: 'row3',
+explain: 'Ti-ti sind zwei Achtelnoten, Ta und Ta-a sind je eine Note.', key: 'murz' + s });
+}
+
+
+const MU_KP = [['👏', 'klatschen'], ['🦶', 'stampfen'], ['🦵', 'patschen'], ['🫰', 'schnipsen']];
+const muLeg = '<div class="mu-leg">👏 klatschen · 🦶 stampfen · 🦵 patschen · 🫰 schnipsen</div>';
+function genMuKoerperMuster() {
+const k = R.int(2, 4), syms = R.sample(MU_KP, k === 2 ? 2 : R.int(2, 3));
+let unit; do { unit = Array.from({ length: k }, () => R.pick(syms)); } while (new Set(unit).size < 2);
+const seq = [].concat(unit, unit, unit);
+if (R.chance(.5)) {
+const sym = R.pick([...new Set(unit)]), n = seq.filter(x => x === sym).length, wrong = [...new Set([n - 1, n + 1, n + 2, n - 2].filter(x => x > 0 && x !== n))].slice(0, 3);
+return mkChoice({ prompt: `Lies den Körper-Rhythmus. Wie oft musst du ${sym[1]}?`, visual: `<div class="mu-reihe" aria-hidden="true">${seq.map(x => `<span>${x[0]}</span>`).join('')}</div>${muLeg}`,
+answer: String(n), wrong: wrong.map(String), layout: 'row3', explain: `Das Muster ${unit.map(x => x[1]).join(', ')} kommt dreimal vor. ${sym[1][0].toUpperCase() + sym[1].slice(1)}: ${n} Mal.`, key: 'mukz' + unit.map(x => x[1]).join('') + sym[1] });
+}
+const j = R.int(0, k - 1), zeig = seq.slice(0, 2 * k + j), next = unit[j];
+return mkChoice({ prompt: 'Das Muster wiederholt sich. Was kommt als Nächstes?', visual: `<div class="mu-reihe" aria-hidden="true">${zeig.map(x => `<span>${x[0]}</span>`).join('')}<span class="mu-q">?</span></div>${muLeg}`,
+answer: next[1], wrong: MU_KP.filter(x => x !== next).map(x => x[1]), fixed: true, order: MU_KP.map(x => x[1]), layout: 'grid2',
+explain: `Das Muster heißt: ${unit.map(x => x[1]).join(', ')}. Danach geht es von vorne los.`, key: 'mukn' + unit.map(x => x[1]).join('') + j });
+}
+
+
+const SP_BILD = [['⚽', 'Fußball'], ['🏀', 'Basketball'], ['🏐', 'Volleyball'], ['🎾', 'Tennis'], ['🏓', 'Tischtennis'], ['🏸', 'Badminton'], ['🏊', 'Schwimmen'], ['🚴', 'Radfahren'], ['⛷️', 'Skifahren'], ['⛸️', 'Eislaufen'],
+['🤸', 'Turnen'], ['🏇', 'Reiten'], ['🥋', 'Judo'], ['🧗', 'Klettern'], ['🛹', 'Skateboard fahren'], ['🤾', 'Handball'], ['🏒', 'Eishockey'], ['🏑', 'Hockey'], ['🚣', 'Rudern'], ['🏄', 'Surfen'], ['🛷', 'Rodeln'], ['🤿', 'Tauchen']];
+function genSpBild(ctx) {
+const it = ctx && ctx.draw ? ctx.draw(SP_BILD) : R.pick(SP_BILD);
+return mkChoice({ prompt: 'Welche Sportart zeigt das Bild?', visual: bigEmoji(it[0]), answer: it[1], wrong: R.sample(SP_BILD.filter(x => x !== it).map(x => x[1]), 3), layout: 'grid2', explain: `Das Bild zeigt ${it[1]}.`, key: 'spbild' + it[1] });
+}
+const SP_SPARTEN1 = [
+['w', 'Was brauchst du zum Schwimmen?', '🏊', 'Badesachen', ['Schlittschuhe', 'Fußballschuhe', 'Skistöcke'], 'Badehose oder Badeanzug, dazu ein Handtuch.'],
+['w', 'Womit fährt man auf dem Eis?', '⛸️', 'mit Schlittschuhen', ['mit Flossen', 'mit Turnschuhen', 'mit Gummistiefeln'], 'Die scharfen Kufen gleiten über das Eis.'],
+['w', 'Was setzt du beim Radfahren auf?', '🚴', 'einen Helm', ['eine Mütze', 'eine Taucherbrille', 'einen Hut'], 'Der Helm schützt deinen Kopf, wenn du stürzt.'],
+['w', 'Bei welcher Sportart schlägt man einen Federball über ein Netz?', '🏸', 'Badminton', ['Fußball', 'Schwimmen', 'Judo'], 'Beim Badminton fliegt ein Federball hin und her.'],
+['w', 'Bei welcher Sportart wirft man den Ball in einen Korb?', '🏀', 'Basketball', ['Tennis', 'Golf', 'Hockey'], 'Basket heißt auf Englisch Korb.'],
+['w', 'Bei welcher Sportart sitzt man auf einem Pferd?', '🏇', 'Reiten', ['Rudern', 'Turnen', 'Klettern'], 'Reiterin und Pferd sind ein Team.'],
+['w', 'Bei welcher Sportart spielt man mit kleinen Schlägern an einer Platte mit Netz?', '🏓', 'Tischtennis', ['Basketball', 'Schwimmen', 'Reiten'], 'Der kleine, leichte Ball springt auf der Platte hin und her.'],
+['s', 'Mit Ball oder ohne Ball?', ['mit Ball', 'ohne Ball'], [['Fußball', 0], ['Handball', 0], ['Volleyball', 0], ['Tennis', 0], ['Schwimmen', 1], ['Turnen', 1], ['Reiten', 1], ['Laufen', 1]], 'Bei Ballsportarten dreht sich alles um den Ball.'],
+['s', 'Wo macht man diesen Sport?', ['im Wasser', 'auf Schnee oder Eis'], [['Schwimmen', 0], ['Tauchen', 0], ['Rudern', 0], ['Surfen', 0], ['Skifahren', 1], ['Rodeln', 1], ['Eislaufen', 1], ['Eishockey', 1]], 'Wassersport im Sommer, Wintersport auf Schnee und Eis.'],
+['w', 'Was machst du beim Seilspringen?', '🪢', 'über ein schwingendes Seil hüpfen', ['an einem Seil hochklettern', 'ein Seil zu einem Knoten binden', 'mit einem Seil Tauziehen spielen'], 'Das Seil schwingt unter den Füßen durch, und du hüpfst darüber.'],
+['z', 'Was gehört zusammen?', [['Tennis', 'Schläger'], ['Fußball', 'Tor'], ['Basketball', 'Korb'], ['Schwimmen', 'Becken']], 'Jede Sportart hat ihre eigenen Sachen.'],
+['rf', 'Sport macht Spaß und hält den Körper gesund.', true, 'Bewegung stärkt Herz, Muskeln und Knochen.', '😊'],
+['w', 'Welche Sportart kann man fast ohne Ausrüstung machen?', '🏃', 'Laufen', ['Radfahren', 'Skifahren', 'Rudern'], 'Zum Laufen braucht man nur gute Schuhe.'],
+['w', 'Wo turnt ihr in der Schule?', '🏟️', 'in der Turnhalle', ['im Schwimmbad', 'auf der Eisbahn', 'im Klassenzimmer'], 'In der Turnhalle stehen die Turngeräte.'],
+['w', 'Wie viele Räder hat ein Fahrrad?', '🚲', 'zwei', ['eins', 'drei', 'vier'], 'Fahrrad mit zwei Rädern, Dreirad mit drei.'],
+['rf', 'Beim Fußball darf die Torhüterin den Ball im Strafraum mit den Händen fangen.', true, 'Alle anderen spielen den Ball mit dem Fuß, dem Kopf oder dem Körper.', '🧤']
+];
+const SP_SPARTEN2 = [
+['s', 'Mannschaft oder jeder für sich?', ['Mannschaft', 'jeder für sich'], [['Fußball', 0], ['Handball', 0], ['Volleyball', 0], ['Hockey', 0], ['Turnen', 1], ['Bogenschießen', 1], ['Skispringen', 1], ['Golf', 1]], 'In einer Mannschaft spielt man zusammen, bei Einzelsportarten tritt jeder für sich an.'],
+['w', 'Wo springen Skispringer ab?', '🎿', 'von einer Schanze', ['von einem Sprungbrett im Bad', 'von einer Kletterwand', 'von einem Trampolin'], 'Die Schanze ist eine steile Bahn mit einem Absprung am Ende.'],
+['w', 'Wie heißt die Spur im Schnee für Langläufer?', '⛷️', 'Loipe', ['Piste', 'Schanze', 'Bahn'], 'Abfahrt auf der Piste, Langlauf in der Loipe.'],
+['w', 'Womit fährt man beim Rodeln den Berg hinunter?', '🛷', 'mit einem Schlitten', ['mit einem Surfbrett', 'mit Rollschuhen', 'mit einem Kanu'], 'Rodeln heißt Schlittenfahren.'],
+['z', 'Wo macht man diesen Sport?', [['Schwimmen', 'Schwimmbad'], ['Skifahren', 'Piste'], ['Eislaufen', 'Eisbahn'], ['Klettern', 'Kletterwand'], ['Turnen', 'Turnhalle']], 'Jede Sportart hat ihren Ort.'],
+['z', 'Wie heißen die Sportler?', [['Schwimmen', 'Schwimmerin'], ['Laufen', 'Läufer'], ['Reiten', 'Reiterin'], ['Turnen', 'Turner'], ['Radfahren', 'Radfahrerin']], 'Aus der Sportart wird der Name der Sportlerin oder des Sportlers.'],
+['w', 'Was ist ein Trikot?', '👕', 'ein Sporthemd in den Farben der Mannschaft', ['eine Badehose aus Gummi zum Schwimmen', 'ein Schuh mit Stollen für den Rasen', 'eine Tasche für alle Sportsachen'], 'Am Trikot erkennt man, wer zu welcher Mannschaft gehört.'],
+['w', 'Was sind Stollen an Fußballschuhen?', '👟', 'kleine Noppen unter der Sohle für Halt', ['lange Schnürsenkel zum festen Zubinden', 'kleine Löcher oben für frische Luft', 'weiche Polster innen für die Zehen'], 'Stollen greifen in den Rasen, so rutscht man nicht weg.'],
+['rf', 'Bei den Paralympics treten Sportlerinnen und Sportler mit Behinderung an.', true, 'Es gibt zum Beispiel Rollstuhlbasketball, Sitzvolleyball und Schwimmen.', '♿'],
+['w', 'Bei welcher Sportart hängt man an einer Wand mit bunten Griffen und Seil?', '🧗', 'Klettern', ['Rudern', 'Fechten', 'Rodeln'], 'In der Kletterhalle ist man mit einem Seil gesichert.'],
+['w', 'Welche Sportart macht man auf einem Brett auf den Wellen?', '🏄', 'Surfen', ['Rodeln', 'Reiten', 'Kegeln'], 'Beim Surfen reitet man auf den Wellen.'],
+['w', 'Welche Sportart besteht aus Laufen, Springen und Werfen?', '🏃', 'Leichtathletik', ['Schwimmen', 'Reiten', 'Eishockey'], 'Zur Leichtathletik gehören zum Beispiel Sprint, Weitsprung und Ballwurf.'],
+['w', 'Was ist ein Turnier?', '🏆', 'ein Wettkampf mit mehreren Spielen und Teams', ['ein Trainingsplan für eine ganze Woche', 'eine Turnhalle mit vielen bunten Geräten', 'ein Pokal aus glänzendem Gold'], 'Bei einem Turnier spielen mehrere Teams nacheinander gegeneinander.'],
+['w', 'Was bekommt bei einem großen Wettkampf oft die Siegerin?', '🥇', 'eine Goldmedaille', ['eine Rote Karte', 'eine Strafrunde', 'einen Freistoß'], 'Gold für Platz 1, Silber für Platz 2, Bronze für Platz 3.'],
+['o', 'Ordne die Medaillen vom ersten zum dritten Platz.', ['Gold', 'Silber', 'Bronze'], 'Gold, Silber, Bronze.'],
+['w', 'Was ist Rollstuhlbasketball?', '♿', 'Basketball, bei dem alle im Rollstuhl sitzen', ['Basketball auf einem Rollfeld am Flughafen', 'Basketball mit einem Ball, der Rollen hat', 'Basketball, bei dem man Rollschuhe trägt'], 'Rollstuhlbasketball ist eine Sportart bei den Paralympics.']
+];
+const SP_FAIR1 = [
+['w', 'Warum ziehst du in der Sporthalle Hallenschuhe an?', '👟', 'damit ich nicht ausrutsche', ['damit ich schneller bin als alle', 'damit die Schuhe schön aussehen', 'damit ich größer wirke'], 'Hallenschuhe haben eine Sohle, die gut auf dem Hallenboden hält.'],
+['w', 'Was machst du vor dem Sport mit Ohrringen und Ketten?', '📿', 'ablegen', ['anbehalten', 'putzen', 'tauschen'], 'Schmuck kann hängen bleiben und dich verletzen.'],
+['w', 'Was machst du mit langen Haaren beim Sport?', '🎀', 'zusammenbinden', ['offen lassen', 'nass machen', 'abschneiden'], 'Zusammengebundene Haare fallen nicht ins Gesicht.'],
+['w', 'Ein Kind aus dem anderen Team fällt hin. Was ist fair?', '🤝', 'Ich helfe ihm wieder auf.', ['Ich lache es aus.', 'Ich laufe einfach weiter.', 'Ich rufe: „Selber schuld!“'], 'Fair Play heißt: Auch die Gegner sind Mitspieler.'],
+['w', 'Dein Team hat verloren. Was ist fair?', '🏅', 'Ich gratuliere dem anderen Team.', ['Ich werfe den Ball wütend in die Ecke.', 'Ich sage, die anderen haben geschummelt.', 'Ich gehe ohne ein Wort einfach weg.'], 'Verlieren ist doof, aber gratulieren zeigt Größe.'],
+['w', 'Was macht man nach einem Spiel mit dem anderen Team?', '🙌', 'abklatschen oder Hände geben', ['sie auslachen und necken', 'schnell nach Hause rennen', 'sich laut über sie ärgern'], 'So bedankt man sich für das Spiel.'],
+['rf', 'Beim Spielen sind Regeln wichtig, damit alle Spaß haben.', true, 'Regeln machen ein Spiel gerecht.', '📋'],
+['rf', 'Wer verliert, darf andere beschimpfen.', false, 'Verlieren ist ärgerlich, aber Schimpfen macht es für alle schlimmer.', '🙅'],
+['w', 'Wann darfst du an ein Turngerät?', '🧗', 'wenn die Lehrerin es erlaubt', ['wann immer ich will', 'wenn niemand hinschaut', 'gleich vor dem Umziehen'], 'An den Geräten turnt man nur, wenn eine Lehrkraft aufpasst.'],
+['w', 'Was gehört vor dem Sport dazu, damit du dich nicht verletzt?', '🔥', 'Aufwärmen', ['Eis essen', 'Schlafen', 'Hausaufgaben'], 'Beim Aufwärmen werden die Muskeln warm und locker.'],
+['w', 'Wie trägt man eine Turnmatte richtig?', '🟦', 'gemeinsam an den Griffen', ['allein auf dem Kopf', 'über den Boden gezogen', 'mit dem Fuß geschoben'], 'Matten werden getragen, nicht geschleift. So gehen sie nicht kaputt und keiner stolpert.'],
+['w', 'Was ist fair, wenn Mannschaften gewählt werden?', '🎲', 'abzählen oder auslosen', ['zuerst die Schnellsten wählen', 'die Kleinsten zuletzt wählen', 'bloß die besten Freunde wählen'], 'So hat jedes Kind die gleiche Chance, und keiner bleibt übrig.'],
+['s', 'Fair oder unfair?', ['fair', 'unfair'], [['helfen', 0], ['gratulieren', 0], ['Regeln einhalten', 0], ['Mitspieler loben', 0], ['schubsen', 1], ['schummeln', 1], ['auslachen', 1], ['meckern', 1]], 'Fair spielen heißt: Regeln einhalten und andere gut behandeln.'],
+['rf', 'Fair Play heißt auch, zuzugeben, wenn man ein Foul gemacht hat.', true, 'Ehrlich sein gehört zum Fair Play.', '🤝'],
+['w', 'Wer passt bei einem Spiel auf, dass alle die Regeln einhalten?', '🟨', 'die Schiedsrichterin', ['die Zuschauerin', 'der Hausmeister', 'die Torhüterin'], 'Die Schiedsrichterin pfeift, wenn jemand gegen die Regeln verstößt.'],
+['w', 'Was trinkst du beim Sport am besten?', '💧', 'Wasser', ['Limonade', 'Kakao', 'Eistee'], 'Wasser löscht den Durst am besten und hat keinen Zucker.']
+];
+const SP_FAIR2 = [
+['w', 'Was bedeutet „Fair Play“?', '🤝', 'faires und anständiges Spielen', ['möglichst schnelles Spielen', 'Spielen ganz ohne einen Ball', 'Spielen bloß zum Gewinnen'], 'Fair Play heißt: Regeln einhalten, Gegner achten, ehrlich sein.'],
+['w', 'Aus welcher Sprache kommt der Ausdruck „Fair Play“?', '🇬🇧', 'aus dem Englischen', ['aus dem Spanischen', 'aus dem Französischen', 'aus dem Italienischen'], 'Fair heißt gerecht, play heißt spielen.'],
+['w', 'Ein Mitspieler macht einen Fehler. Was hilft dem Team?', '💬', 'ihn aufmuntern: „Nächstes Mal klappt’s!“', ['ihn vor allen anderen laut ausschimpfen', 'ihn ab jetzt einfach nicht mehr anspielen', 'ihn mit den anderen auslachen'], 'Jeder macht Fehler. Aufmuntern macht das Team stark.'],
+['w', 'Warum wärmt man sich vor dem Sport auf?', '🔥', 'Damit die Muskeln warm und bereit sind.', ['Damit man danach müde und schlapp ist.', 'Damit die ganze Halle wärmer wird.', 'Damit man vor dem Spiel schon schwitzt.'], 'Warme Muskeln verletzen sich nicht so leicht.'],
+['o', 'Bring die Sportstunde in eine sinnvolle Reihenfolge.', ['umziehen', 'aufwärmen', 'spielen und üben', 'Geräte aufräumen'], 'Erst umziehen und aufwärmen, am Ende gemeinsam aufräumen.'],
+['rf', 'Wer einen Ball an den Kopf bekommen hat, sagt der Lehrkraft Bescheid.', true, 'Bei Verletzungen Bescheid sagen, auch wenn es nicht so schlimm wirkt.', '🤕'],
+['w', 'Ein Kind im Team kann nicht so schnell laufen. Was ist fair?', '🐢', 'Es spielt trotzdem ganz normal mit.', ['Es muss die ganze Zeit auf der Bank sitzen.', 'Es darf dann bloß zuschauen.', 'Es wird von allen ausgelacht.'], 'Jedes Kind kann etwas, und alle gehören zum Team.'],
+['w', 'Was macht die Schiedsrichterin bei einem Foul?', '🟨', 'Sie pfeift und unterbricht das Spiel.', ['Sie schießt dann selbst den Ball aufs Tor.', 'Sie spielt ab jetzt im anderen Team mit.', 'Sie geht in die Kabine und macht Pause.'], 'Danach gibt es zum Beispiel einen Freistoß für das andere Team.'],
+['w', 'Wie verhältst du dich als Zuschauer fair?', '📣', 'Ich feuere an, ohne jemanden zu beleidigen.', ['Ich pfeife die Gegner bei jedem Fehler aus.', 'Ich werfe Sachen von der Tribüne aufs Feld.', 'Ich rufe den Spielern gemeine Wörter zu.'], 'Anfeuern ja, beleidigen nein.'],
+['s', 'Sicher oder gefährlich in der Halle?', ['sicher', 'gefährlich'], [['Hallenschuhe tragen', 0], ['Haare zusammenbinden', 0], ['Schmuck ablegen', 0], ['Matten richtig hinlegen', 0], ['in Socken rennen', 1], ['mit Kaugummi turnen', 1], ['unter Geräten durchkriechen', 1], ['allein an Geräte gehen', 1]], 'So bleibt die Sportstunde sicher für alle.'],
+['rf', 'Mit Kaugummi im Mund kann man sich beim Sport verschlucken.', true, 'Darum: Kaugummi vor dem Sport in den Müll.', '🚫'],
+['w', 'Was heißt „Hilfestellung geben“ beim Turnen?', '🙌', 'Jemanden sichern, damit er nicht stürzt.', ['Jemandem die Antwort vorsagen.', 'Jemandem das Pausenbrot geben.', 'Jemanden laut anfeuern.'], 'Bei der Hilfestellung greift man fest zu und passt auf.'],
+['w', 'Was ist ein Foul?', '⚠️', 'ein Verstoß gegen die Regeln', ['ein besonders schönes Tor', 'ein Wechsel der Spieler', 'die Pause zur Halbzeit'], 'Zum Beispiel Schubsen, Festhalten oder ein Beinchen stellen.'],
+['l', 'Setze ein.', 'Nach dem Spiel ⟪gratuliere⟫ ich dem Gewinner, auch wenn ich ⟪verloren⟫ habe.', ['schimpfe', 'gewonnen'], 'Fair verlieren heißt gratulieren.'],
+['rf', 'Wer gewinnt, darf die Verlierer auslachen.', false, 'Auch Gewinnen geht fair: freuen ja, auslachen nein.', '🏆'],
+['w', 'Was sagt man, wenn man aus Versehen jemanden angerempelt hat?', '🙏', '„Entschuldigung!“', ['„Selber schuld!“', '„Pech gehabt!“', '„Geh doch weg!“'], 'Eine Entschuldigung zeigt, dass es keine Absicht war.']
+];
+const SP_LEICHT1 = [
+['w', 'Was ruft man vor einem Wettlauf?', '🏁', '„Auf die Plätze, fertig, los!“', ['„Ene, mene, muh und raus bist du!“', '„Halt, stopp, alle zurück auf Platz!“', '„Tor, Tor, Tor, Tor!“'], 'Bei „los“ oder beim Startschuss rennen alle gleichzeitig los.'],
+['w', 'Was gibt man bei einem Lauf mit Wechseln an das nächste Kind im Team weiter?', '🏃', 'den Staffelstab', ['den Fußball', 'die Stoppuhr', 'den Turnschuh'], 'Der Stab wandert von Läuferin zu Läufer bis ins Ziel.'],
+['w', 'Wo landet man beim Weitsprung?', '🏖️', 'in der Sandgrube', ['im Wasserbecken', 'auf einer Matte aus Gummi', 'auf dem Rasen'], 'Der weiche Sand fängt die Landung ab und zeigt die Spur.'],
+['w', 'Womit misst man, wie weit jemand gesprungen ist?', '📏', 'mit einem Maßband', ['mit einer Waage', 'mit einem Thermometer', 'mit einer Uhr'], 'Das Maßband zeigt Meter und Zentimeter.'],
+['w', 'Womit misst man, wie schnell jemand gelaufen ist?', '⏱️', 'mit einer Stoppuhr', ['mit einem Maßband', 'mit einer Waage', 'mit einem Lineal'], 'Die Stoppuhr misst die Zeit vom Start bis ins Ziel.'],
+['w', 'Was ist beim Hürdenlauf besonders?', '🏃', 'Man springt im Laufen über Hindernisse.', ['Man läuft rückwärts im Kreis.', 'Man läuft mit einem Ball in der Hand.', 'Man läuft auf allen vieren.'], 'Die Hindernisse heißen Hürden.'],
+['s', 'Laufen, Springen oder Werfen?', ['laufen', 'springen', 'werfen'], [['Sprint', 0], ['Staffellauf', 0], ['Dauerlauf', 0], ['Weitsprung', 1], ['Hochsprung', 1], ['Ballwurf', 2], ['Kugelstoßen', 2], ['Speerwurf', 2]], 'Die Kugel wird gestoßen, gehört aber zu den Würfen.'],
+['w', 'Wie heißt der Wettkampf mit Laufen, Springen und Werfen an vielen Schulen?', '📜', 'Bundesjugendspiele', ['Bundesliga-Spieltag', 'Olympische Spiele', 'Tour de France'], 'Dort gibt es Urkunden, zum Beispiel eine Siegerurkunde oder eine Ehrenurkunde.'],
+['w', 'Welche Urkunde ist bei den Bundesjugendspielen die beste?', '🏅', 'die Ehrenurkunde', ['die Siegerurkunde', 'die Teilnahmeurkunde', 'die Mitmachurkunde'], 'Es gibt Teilnahme-, Sieger- und Ehrenurkunde. Die Ehrenurkunde ist die höchste.'],
+['rf', 'Beim Weitsprung zählt die Spur im Sand, die am nächsten am Absprung ist.', true, 'Gemessen wird bis zum Abdruck, der dem Absprung am nächsten liegt, auch wenn das die Hand ist.', '📏'],
+['w', 'Warum läuft man bei einem langen Lauf nicht von Anfang an ganz schnell?', '🐢', 'damit die Kraft bis zum Ziel reicht', ['damit man als Letzter ankommt', 'damit man nicht schwitzt', 'damit der Lauf länger dauert'], 'Wer sich die Kraft einteilt, hält länger durch.'],
+['w', 'Was macht man beim Hochsprung?', '⬆️', 'über eine Latte springen', ['in einen Sandkasten springen', 'ins Wasser springen', 'über einen Kasten rollen'], 'Gelandet wird auf einer dicken, weichen Matte.'],
+['o', 'Wie läuft ein Weitsprung ab? Bring die Schritte in die richtige Reihenfolge.', ['Anlauf nehmen', 'abspringen', 'durch die Luft fliegen', 'im Sand landen'], 'Anlauf, Absprung, Flug, Landung.'],
+['rf', 'Beim Staffellauf läuft jedes Kind die ganze Strecke allein.', false, 'Jeder läuft ein Stück und gibt dann den Stab weiter.', '🏃'],
+['w', 'Wie heißt ein ganz schneller, kurzer Lauf?', '⚡', 'Sprint', ['Marathon', 'Spaziergang', 'Wanderung'], 'Ein Sprint geht zum Beispiel über 50 Meter.'],
+['l', 'Setze ein.', 'Beim Weitsprung nimmt man ⟪Anlauf⟫ und landet in der ⟪Sandgrube⟫.', ['Pause', 'Turnhalle'], 'Anlauf nehmen, abspringen, in der Sandgrube landen.']
+];
+const SP_LEICHT2 = [
+['w', 'Wie lang ist ein Marathon ungefähr?', '🏃', 'gut 42 Kilometer', ['genau 100 Meter', 'etwa 400 Meter', 'etwa 5 Kilometer'], 'Genau sind es 42 Kilometer und 195 Meter.'],
+['w', 'Wie lang ist eine Runde auf einer normalen Laufbahn im Stadion?', '🏟️', '400 Meter', ['100 Meter', '1000 Meter', '50 Meter'], 'Zweieinhalb Runden sind also 1000 Meter.'],
+['w', 'Wie heißt der Start, bei dem Sprinter in einem Startblock hocken?', '🏁', 'Tiefstart', ['Hochstart', 'Fehlstart', 'Kaltstart'], 'Bei längeren Läufen startet man meist im Stehen, das heißt Hochstart.'],
+['w', 'Was ist ein Fehlstart?', '⚠️', 'Jemand läuft vor dem Startsignal los.', ['Jemand kommt als Letzter ins Ziel.', 'Jemand verliert seinen Schuh.', 'Jemand läuft in die falsche Richtung.'], 'Dann wird der Start wiederholt.'],
+['w', 'Was wird beim Kugelstoßen gemacht?', '⚫', 'Eine schwere Kugel wird von der Schulter weggestoßen.', ['Eine Kugel wird mit dem Fuß ins Feld geschossen.', 'Eine Kugel wird langsam über den Boden gerollt.', 'Eine Kugel wird mit einem Schläger geschlagen.'], 'Die Kugel ist so schwer, dass man sie stößt statt wirft.'],
+['w', 'Welches Wurfgerät ist lang wie ein Stab und hat eine Spitze?', '🎯', 'der Speer', ['der Diskus', 'die Kugel', 'der Hammer'], 'Der Diskus ist eine Scheibe, die Kugel rund und schwer.'],
+['w', 'Welches Wurfgerät ist eine flache, runde Scheibe?', '🥏', 'der Diskus', ['der Speer', 'die Kugel', 'der Staffelstab'], 'Den Diskus wirft man mit einer Drehung.'],
+['w', 'Was ist beim Staffelwechsel wichtig?', '🤝', 'Der Stab wird in der Wechselzone übergeben.', ['Der Stab wird über die Bahn geworfen.', 'Beide Kinder bleiben stehen und reden.', 'Der Stab wird auf den Boden gelegt.'], 'Wer den Stab außerhalb der Zone übergibt, wird disqualifiziert.'],
+['rf', 'Beim Hochsprung landet man auf einer dicken, weichen Matte.', true, 'Die Matte fängt den Sprung sicher ab.', '⬆️'],
+['w', 'Was bedeutet „Ausdauer“ beim Laufen?', '🔋', 'lange durchhalten, ohne aufzugeben', ['ganz schnell vom Startblock starten', 'besonders hoch über die Latte springen', 'einen Ball möglichst weit werfen'], 'Ausdauer trainiert man mit langen, ruhigen Läufen.'],
+['w', 'Was wird bei einem Lauf gemessen?', '⏱️', 'die Zeit', ['das Gewicht', 'die Höhe', 'die Temperatur'], 'Je kürzer die Zeit, desto schneller war man.'],
+['w', 'Was wird beim Weitsprung gemessen?', '📏', 'die Weite in Metern und Zentimetern', ['die Zeit in Minuten und Sekunden', 'das Gewicht in Kilogramm und Gramm', 'die Temperatur in Grad Celsius'], 'Zum Beispiel 2 Meter und 45 Zentimeter.'],
+['z', 'Was passt zusammen?', [['Sprint', 'Stoppuhr'], ['Weitsprung', 'Sandgrube'], ['Hochsprung', 'Latte'], ['Staffellauf', 'Staffelstab'], ['Kugelstoßen', 'Kugel']], 'Jede Disziplin hat ihr eigenes Gerät.'],
+['w', 'Wer kommt bei einem Lauf auf den ersten Platz?', '🥇', 'wer die kürzeste Zeit braucht', ['wer die längste Zeit braucht', 'wer am größten von allen Läufern ist', 'wer als Allererstes losläuft'], 'Die kürzeste Zeit heißt: am schnellsten.'],
+['w', 'Was ist ein Zehnkampf?', '🔟', 'ein Wettkampf aus zehn Disziplinen', ['ein Spiel mit zehn Bällen gleichzeitig', 'ein Lauf über genau zehn Meter', 'ein Wettkampf, der zehn Tage dauert'], 'Laufen, Springen und Werfen an zwei Tagen.'],
+['o', 'Ordne die Laufstrecken von kurz nach lang.', ['50 Meter', '400 Meter', '1 Kilometer', 'Marathon'], '1 Kilometer sind 1000 Meter, ein Marathon ist über 42 Kilometer lang.']
+];
+const SP_TURNEN1 = [
+['w', 'Was machst du bei der Rolle vorwärts mit dem Kinn?', '🤸', 'Ich drücke es auf die Brust.', ['Ich strecke es nach oben.', 'Ich lege es auf die Matte.', 'Ich drehe es zur Seite.'], 'Rund machen wie ein Igel, dann rollt es sich gut.'],
+['w', 'Wie heißt das Gerät mit zwei langen Holmen nebeneinander?', '🤸', 'der Barren', ['das Reck', 'der Kasten', 'die Sprossenwand'], 'An den Holmen stützt und schwingt man sich.'],
+['w', 'Wie heißt das Gerät mit einer einzelnen Stange, an der man schwingt?', '🤸', 'das Reck', ['der Barren', 'der Bock', 'die Langbank'], 'Am Reck macht man zum Beispiel einen Felgaufschwung.'],
+['w', 'Wie heißt die dicke, weiche Matte zum Landen?', '🟦', 'die Weichbodenmatte', ['die Gymnastikmatte', 'die Badezimmermatte', 'die Fußabtretermatte'], 'Sie ist dick und weich und fängt Sprünge ab.'],
+['w', 'Welches Turngerät besteht aus mehreren Teilen, die man stapeln kann?', '📦', 'der Kasten', ['das Reck', 'der Ring', 'das Seil'], 'Je mehr Teile, desto höher der Kasten.'],
+['w', 'Woran kann man in der Halle hochklettern wie an einer Leiter?', '🪜', 'an der Sprossenwand', ['am Basketballkorb', 'an der Weichbodenmatte', 'an der Langbank'], 'Die Sprossenwand hängt an der Hallenwand.'],
+['w', 'Auf welchem schmalen Gerät übt man das Gleichgewicht?', '🧘', 'der Schwebebalken', ['der Stufenbarren', 'die Sprossenwand', 'der Kastendeckel'], 'Auf dem Schwebebalken übt man das Gleichgewicht.'],
+['s', 'Bodenturnen oder Gerät?', ['Boden', 'Gerät'], [['Rolle vorwärts', 0], ['Handstand', 0], ['Radschlag', 0], ['Kerze', 0], ['Felgaufschwung am Reck', 1], ['Sprung über den Bock', 1], ['Balancieren auf dem Balken', 1], ['Klettern am Tau', 1]], 'Bodenturnen geht auf der Matte, für andere Übungen braucht man ein Gerät.'],
+['rf', 'Unter einem Turngerät liegen Matten, damit man weich fällt.', true, 'Matten schützen bei Stürzen.', '🟦'],
+['w', 'Was ist ein Rad beim Turnen?', '🤸', 'seitlich über die Hände drehen', ['auf einem Fahrrad fahren', 'vorwärts auf dem Rücken rollen', 'im Kreis um die Halle laufen'], 'Beim Rad drehen sich Arme und Beine wie die Speichen eines Rades.'],
+['w', 'Wie heißt die Übung, bei der du auf den Schultern stehst und die Beine nach oben streckst?', '🕯️', 'die Kerze', ['die Brücke', 'der Spagat', 'der Handstand'], 'Die Beine zeigen gerade nach oben wie eine Kerze.'],
+['w', 'Wie heißt die Übung, bei der der Bauch nach oben zeigt und Hände und Füße den Boden berühren?', '🌉', 'die Brücke', ['die Kerze', 'die Rolle', 'der Hampelmann'], 'Der Körper bildet einen Bogen wie eine Brücke.'],
+['w', 'Wovon springt man ab, um über einen Kasten zu kommen?', '🦘', 'vom Sprungbrett', ['vom Barren', 'von der Sprossenwand', 'von der Langbank'], 'Das Sprungbrett federt und gibt Schwung.'],
+['o', 'Rolle vorwärts. Bring die Schritte in die Reihenfolge.', ['in die Hocke gehen', 'Hände auf die Matte', 'Kinn auf die Brust', 'rund abrollen', 'aufstehen'], 'Hocke, Hände auf, Kinn auf die Brust, rollen, aufstehen.'],
+['rf', 'Geräte baut man gemeinsam und mit der Lehrkraft auf.', true, 'Allein wäre es zu schwer und zu gefährlich.', '👥'],
+['w', 'Was macht ein Trampolin?', '🦘', 'Es lässt dich hoch federn.', ['Es hält dich am Boden fest.', 'Es macht laute Musik.', 'Es misst deine Größe.'], 'Das Sprungtuch federt dich nach oben.']
+];
+const SP_TURNEN2 = [
+['w', 'Welches Gerät turnen bei Olympia nur die Frauen?', '🤸‍♀️', 'den Schwebebalken', ['das Seitpferd', 'die Turnringe', 'das Hochreck'], 'Frauen turnen Sprung, Stufenbarren, Schwebebalken und Boden.'],
+['w', 'An welchem Gerät turnen bei Olympia nur die Männer?', '🤸‍♂️', 'an den Ringen', ['am Schwebebalken', 'am Stufenbarren', 'am Boden'], 'Männer turnen Boden, Seitpferd, Ringe, Sprung, Barren und Reck.'],
+['w', 'Was ist bei der Rhythmischen Sportgymnastik besonders?', '🎀', 'Man turnt mit Band, Reifen oder Ball zu Musik.', ['Man turnt an hohen Ringen ohne Musik.', 'Man springt über einen großen Kasten.', 'Man läuft auf einer Bahn im Kreis.'], 'Die Handgeräte fliegen durch die Luft und werden wieder gefangen.'],
+['w', 'Wie nennt man es, wenn ein Kind ein anderes beim Turnen festhält und sichert?', '🙌', 'Hilfestellung', ['Aufwärmen', 'Wettkampf', 'Abklatschen'], 'Bei der Hilfestellung greift man fest zu und passt auf.'],
+['w', 'Was ist ein Handstand?', '🤸', 'Man steht kopfüber auf den Händen.', ['Man steht ganz still auf einem Bein.', 'Man sitzt im Kreis auf den Händen.', 'Man liegt flach auf dem Rücken.'], 'Für den Handstand braucht man Kraft und viel Körperspannung.'],
+['w', 'Was macht man bei der Hocke über den Kasten?', '📦', 'Man zieht die Knie an und springt darüber.', ['Man kriecht unten durch den Kasten.', 'Man setzt sich oben auf den Kasten.', 'Man läuft um den Kasten herum.'], 'Die Hände stützen auf dem Kasten, die Knie kommen zur Brust.'],
+['rf', 'Beim Turnen nutzt man Magnesia, damit die Hände nicht abrutschen.', true, 'Magnesia ist ein weißes Pulver, es macht die Hände trocken.', '🤍'],
+['w', 'Was ist ein Spagat?', '🤸', 'Die Beine sind weit gespreizt bis auf den Boden.', ['Man rollt sich rückwärts über die Matte ab.', 'Man springt mit beiden Beinen hoch in die Luft.', 'Man steht kopfüber an der Wand der Halle.'], 'Für den Spagat braucht man viel Beweglichkeit.'],
+['w', 'Wie unterscheidet sich der Bock vom Kasten?', '🐐', 'Er ist kleiner und steht auf Beinen.', ['Er ist aus Glas und ganz durchsichtig.', 'Er hängt an Seilen von der Decke.', 'Er ist weich wie eine Matte.'], 'Der Bock hat vier Beine und ein gepolstertes Oberteil.'],
+['z', 'Was passt zusammen?', [['Reck', 'eine Stange'], ['Barren', 'zwei Holme'], ['Ringe', 'hängen an Seilen'], ['Schwebebalken', 'balancieren'], ['Kasten', 'darüber springen']], 'Jedes Gerät hat seine eigenen Übungen.'],
+['w', 'Was bedeutet „Körperspannung“ beim Turnen?', '💪', 'den ganzen Körper fest machen wie ein Brett', ['den ganzen Körper locker und schlapp lassen', 'beim Turnen besonders laut ein und aus atmen', 'die Augen ganz fest zukneifen und warten'], 'Mit Körperspannung gelingen Handstand und Rolle viel besser.'],
+['w', 'Wie lernt man eine neue schwierige Übung am besten?', '📈', 'in kleinen Schritten, mit Hilfe und Training', ['gleich allein und ohne jede Matte', 'bloß durch Zuschauen am Rand der Halle', 'ganz ohne Aufwärmen mit vollem Schwung'], 'Schritt für Schritt wird jede Übung leichter.'],
+['rf', 'Eine Rolle rückwärts ist meist schwieriger als eine Rolle vorwärts.', true, 'Man sieht nicht, wohin man rollt, und braucht mehr Kraft in den Armen.', '🔄'],
+['l', 'Setze ein.', 'Beim Turnen gibt mir ein Kind ⟪Hilfestellung⟫, und unter dem Gerät liegt eine ⟪Matte⟫.', ['Hausaufgaben', 'Decke'], 'Hilfestellung und Matten machen das Turnen sicher.'],
+['w', 'Wie heißt der Barren, bei dem ein Holm höher ist als der andere?', '🤸‍♀️', 'Stufenbarren', ['Treppenbarren', 'Doppelreck', 'Schrägbalken'], 'Die beiden Holme stehen wie Stufen.'],
+['rf', 'Beim Turnen werden Kraft, Beweglichkeit und Gleichgewicht trainiert.', true, 'Turnen ist ein Training für den ganzen Körper.', '💪']
+];
+const SP_SCHWIMM1 = [
+['w', 'Was machst du, bevor du ins Schwimmbecken gehst?', '🚿', 'duschen', ['essen', 'schlafen', 'rennen'], 'Duschen macht sauber und gewöhnt den Körper an das Wasser.'],
+['w', 'Wie bewegst du dich am Beckenrand?', '🚶', 'langsam gehen', ['schnell rennen', 'die anderen schubsen', 'auf einem Bein hüpfen'], 'Der Boden ist nass und rutschig.'],
+['w', 'Ein Gewitter kommt, und du badest draußen. Was tust du?', '⛈️', 'sofort aus dem Wasser gehen', ['schnell ganz tief untertauchen', 'einfach weiter schwimmen gehen', 'mich auf die Luftmatratze legen'], 'Bei Gewitter ist Wasser gefährlich. Raus und ins Haus!'],
+['rf', 'Mit einer Luftmatratze ist man im Wasser sicher, auch wenn man nicht schwimmen kann.', false, 'Luftmatratzen und Schwimmtiere können abtreiben oder umkippen. Sie sind Spielzeug, keine Rettung.', '🛟'],
+['rf', 'Man springt nur ins Wasser, wenn es tief genug und frei ist.', true, 'Erst schauen, dann springen.', '👀'],
+['w', 'Wohin dürfen Kinder gehen, die noch nicht schwimmen können?', '🧒', 'nur ins flache Wasser', ['ins tiefe Becken', 'auf den Sprungturm', 'weit hinaus ins Meer'], 'Nichtschwimmer gehen höchstens bis zum Bauch ins Wasser.'],
+['w', 'Was macht man im Schwimmbad nicht?', '🚫', 'andere untertauchen', ['am Rand langsam gehen', 'vorher gründlich duschen', 'zwischendurch Pausen machen'], 'Untertauchen ist gefährlich, auch im Spaß.'],
+['w', 'Was ist das Seepferdchen?', '🏅', 'das erste Schwimmabzeichen', ['ein Tier, das im Freibad lebt', 'eine besondere Art Badehose', 'ein Sprungturm im Hallenbad'], 'Mit dem Seepferdchen zeigt man: Ich kann die ersten Meter schwimmen.'],
+['w', 'Wie weit muss man für das Seepferdchen schwimmen?', '🏊', '25 Meter', ['5 Meter', '200 Meter', '1 Kilometer'], 'Dazu kommen ein Sprung vom Beckenrand, einen Gegenstand aus schultertiefem Wasser holen und die Baderegeln kennen.'],
+['w', 'Bei welcher Schwimmart bewegen sich die Beine wie bei einem Frosch?', '🐸', 'Brustschwimmen', ['Schmetterling', 'Kraulen', 'Rückenschwimmen'], 'Beim Brustschwimmen schieben die Beine wie bei einem Frosch.'],
+['s', 'Erlaubt oder verboten?', ['erlaubt', 'verboten'], [['vor dem Baden duschen', 0], ['am Rand langsam gehen', 0], ['Pausen machen', 0], ['die Bademeisterin fragen', 0], ['vom Beckenrand schubsen', 1], ['andere untertauchen', 1], ['am Becken rennen', 1], ['in unbekannte Gewässer springen', 1]], 'Die Baderegeln schützen alle.'],
+['w', 'Wer passt im Schwimmbad auf, dass alle sicher baden?', '🛟', 'die Bademeisterin', ['die Kassiererin', 'die Köchin', 'die Briefträgerin'], 'Die Bademeisterin hat alle im Blick und kann retten.'],
+['rf', 'Mit ganz vollem Bauch sollte man nicht schwimmen gehen.', true, 'Nach einem großen Essen lieber etwas warten.', '🍝'],
+['w', 'Warum trägt man im Freibad Sonnencreme?', '☀️', 'Sie schützt die Haut vor zu viel UV-Licht.', ['Sie macht beim Schwimmen viel schneller.', 'Sie hält im kalten Wasser schön warm.', 'Sie riecht so schön nach Ferien.'], 'Nach dem Baden neu eincremen.'],
+['l', 'Setze ein.', 'Vor dem Baden ⟪dusche⟫ ich, und am Beckenrand ⟪gehe⟫ ich langsam.', ['renne', 'schlafe'], 'Duschen und langsam gehen gehört zu den Baderegeln.'],
+['w', 'Was hilft Kindern beim Schwimmenlernen?', '🦺', 'eine Poolnudel', ['ein Gummistiefel', 'ein Regenschirm', 'eine Wolldecke'], 'Schwimmhilfen tragen im Wasser. Ein Erwachsener passt trotzdem auf.'],
+['w', 'Was bedeutet eine rote Flagge am Strand?', '🚩', 'Baden verboten', ['Baden erlaubt', 'Eis gibt es hier', 'Hunde erlaubt'], 'Eine rote Flagge zeigt: Hier ist es gerade zu gefährlich.']
+];
+const SP_SCHWIMM2 = [
+['w', 'Welche Schwimmart ist am schnellsten?', '🏊', 'Kraulen', ['Brustschwimmen', 'Rückenschwimmen', 'Hundepaddeln'], 'Darum schwimmen die meisten beim Freistil Kraul.'],
+['w', 'Wie heißt die Schwimmart, die auch Delfin genannt wird?', '🦋', 'Schmetterling', ['Brustschwimmen', 'Kraulen', 'Rückenschwimmen'], 'Beide Arme schwingen gleichzeitig nach vorne, die Beine schlagen wie eine Delfinflosse.'],
+['w', 'Wie lange muss man für das Bronze-Abzeichen mindestens schwimmen?', '🥉', '15 Minuten', ['1 Minute', '3 Minuten', '2 Stunden'], 'Dabei schwimmt man mindestens 200 Meter.'],
+['w', 'Was gehört auch zum Bronze-Abzeichen?', '🤿', 'einen Gegenstand aus etwa 2 Meter Tiefe holen', ['einen Kopfsprung vom 10-Meter-Turm', 'einen ganzen Kilometer lang tauchen', 'eine Stunde auf dem Rücken treiben'], 'Dazu kommen ein Sprung vom Startblock oder Brett und die Baderegeln.'],
+['w', 'Was bedeutet die rot-gelbe Flagge am Strand?', '🏖️', 'Hier passen Rettungsschwimmer auf.', ['Hier ist das Baden heute ganz verboten.', 'Hier gibt es einen Kiosk mit Eis.', 'Hier dürfen nur Hunde ins Wasser.'], 'Am besten badet man nur in bewachten Bereichen.'],
+['w', 'Du siehst, dass jemand im Wasser Hilfe braucht. Was tust du?', '🆘', 'Laut um Hilfe rufen und einen Erwachsenen holen.', ['Sofort selbst ins tiefe Wasser hinterherspringen.', 'Leise weggehen und niemandem etwas sagen.', 'Erst einmal ein Foto mit dem Handy machen.'], 'Hol Hilfe, ruf 112 oder wirf etwas zu, das schwimmt. Spring nicht selbst hinterher.'],
+['w', 'Welche Nummer ruft den Rettungsdienst?', '📞', '112', ['110', '116', '911'], 'Die 112 holt Rettungsdienst und Feuerwehr. Die 110 ist die Polizei.'],
+['rf', 'In Flüssen und Seen kann man oft nicht sehen, wie tief das Wasser ist.', true, 'Darum nie in unbekanntes Wasser springen.', '🏞️'],
+['w', 'Warum ist das Watt am Meer bei Flut gefährlich?', '🌊', 'Das Wasser kommt schnell zurück.', ['Das Wasser wird plötzlich heiß.', 'Die Muscheln am Boden fangen an zu beißen.', 'Der Sand wird plötzlich hart wie Eis.'], 'Ins Watt nur mit Führung und mit Blick auf die Gezeiten.'],
+['w', 'Was ist ein Startblock?', '🏊', 'der Block am Beckenrand für den Sprung ins Wasser', ['ein Kasten, in dem man die Badesachen lässt', 'ein Spielzeug aus Schaumstoff für das Wasser', 'eine Bank am Rand zum Ausruhen'], 'Vom Startblock springen Schwimmer bei Wettkämpfen ins Wasser.'],
+['w', 'Wie lang ist ein Becken bei großen Schwimmwettkämpfen wie Olympia?', '🏟️', '50 Meter', ['10 Meter', '100 Meter', '500 Meter'], 'Viele Hallenbäder haben dagegen 25-Meter-Becken.'],
+['z', 'Was passt zusammen?', [['Kraulen', 'Arme abwechselnd'], ['Brustschwimmen', 'Froschbeine'], ['Rückenschwimmen', 'Gesicht nach oben'], ['Schmetterling', 'beide Arme zugleich']], 'Jede Schwimmart hat ihre eigene Bewegung.'],
+['rf', 'Beim Kraulen atmet man zur Seite ein.', true, 'Der Kopf dreht sich kurz zur Seite, dann wieder ins Wasser.', '🏊'],
+['w', 'Warum soll man sich nach dem Schwimmen gut abtrocknen und warm anziehen?', '🧣', 'damit man nicht friert und krank wird', ['damit die Haare schneller wachsen', 'damit das Wasser im Becken bleibt', 'damit man schneller schwimmt'], 'Nasse Haut kühlt schnell aus.'],
+['o', 'Ordne die Schwimmabzeichen vom ersten bis zum schwersten.', ['Seepferdchen', 'Bronze', 'Silber', 'Gold'], 'Seepferdchen ist das erste, Gold das schwerste.'],
+['w', 'Was ist ein Rettungsring?', '🛟', 'ein Ring, der schwimmt und den man zuwirft', ['ein Schmuckring, den Bademeister tragen', 'ein Gummiring, mit dem Hunde spielen', 'ein Ring zum Turnen in der Halle'], 'Am Rettungsring kann man sich festhalten, bis Hilfe kommt.'],
+['rf', 'Wer im Wasser einen Krampf bekommt, ruft laut um Hilfe und versucht, ruhig zu bleiben.', true, 'Ruhig bleiben und Hilfe holen ist das Wichtigste.', '🆘']
+];
+const SP_BALL1 = [
+['w', 'Wie viele Spielerinnen hat ein Team beim Fußball auf dem Feld?', '⚽', '11', ['5', '7', '15'], 'Zehn Feldspielerinnen und eine Torhüterin.'],
+['w', 'Wie viele Spieler hat ein Team beim Basketball auf dem Feld?', '🏀', '5', ['7', '11', '3'], 'Dazu kommen Auswechselspieler auf der Bank.'],
+['w', 'Wie viele Spielerinnen hat ein Team beim Handball auf dem Feld?', '🤾', '7', ['5', '11', '9'], 'Sechs Feldspielerinnen und eine Torhüterin.'],
+['w', 'Wie viele Spieler hat ein Team beim Volleyball auf dem Feld?', '🏐', '6', ['4', '9', '11'], 'Drei stehen vorne am Netz, drei hinten.'],
+['w', 'Wie hoch hängt ein Basketballkorb?', '🏀', '3 Meter 5 Zentimeter', ['1 Meter 50 Zentimeter', '6 Meter 10 Zentimeter', '2 Meter 20 Zentimeter'], 'Der Korb hängt so hoch, dass auch große Spieler springen müssen.'],
+['w', 'Womit spielt man beim Volleyball den Ball meistens?', '🏐', 'mit Händen und Unterarmen', ['nur mit den Füßen und Knien', 'mit einem kleinen Schläger', 'vor allem mit dem Kopf'], 'Pritschen mit den Fingern, Baggern mit den Unterarmen.'],
+['w', 'Wie oft darf ein Volleyball-Team den Ball berühren, bevor er übers Netz muss?', '🏐', 'höchstens dreimal', ['höchstens einmal', 'höchstens zehnmal', 'so oft es will'], 'Nach höchstens drei Berührungen muss der Ball auf die andere Seite.'],
+['w', 'Wie viele Punkte gibt ein Korb von weit hinter der Dreierlinie?', '🏀', '3', ['1', '2', '5'], 'Ein normaler Korb zählt 2 Punkte, ein Freiwurf 1 Punkt.'],
+['w', 'Wie heißt beim Handball der Strafwurf?', '🤾', 'Siebenmeter', ['Elfmeter', 'Freistoß', 'Einwurf'], 'Beim Fußball gibt es dafür den Elfmeter.'],
+['s', 'Womit wird gespielt?', ['Hand', 'Fuß', 'Schläger'], [['Handball', 0], ['Basketball', 0], ['Volleyball', 0], ['Fußball', 1], ['Fußballtennis', 1], ['Tennis', 2], ['Hockey', 2], ['Badminton', 2], ['Tischtennis', 2]], 'Manche Ballspiele spielt man mit der Hand, manche mit dem Fuß, manche mit einem Schläger.'],
+['w', 'Was ist Völkerball?', '🔴', 'ein Spiel, bei dem man Gegner mit dem Ball abwirft', ['ein Spiel, bei dem man den Ball in Körbe legt', 'ein Wettlauf rund um alle Länder der Welt', 'ein Tanz, bei dem alle einen Ball halten'], 'Wer getroffen wird, geht ins Außenfeld.'],
+['rf', 'Beim Basketball darf man mit dem Ball in der Hand beliebig weit laufen.', false, 'Man muss dribbeln, also den Ball beim Laufen auf den Boden prellen.', '🏀'],
+['w', 'Was heißt „dribbeln“?', '🏀', 'den Ball beim Laufen eng führen', ['den Ball weit wegschießen', 'den Ball fest umarmen', 'den Ball ins Netz werfen'], 'Beim Basketball prellt man ihn, beim Fußball führt man ihn mit dem Fuß.'],
+['w', 'Was ist ein Pass?', '➡️', 'Man spielt den Ball zu jemandem aus dem Team.', ['Man schießt den Ball ins eigene Tor.', 'Man hält den Ball ganz lange fest.', 'Man wirft den Ball ins Publikum.'], 'Gute Pässe machen ein Team stark.'],
+['z', 'Was passt zusammen?', [['Basketball', 'Korb'], ['Volleyball', 'Netz'], ['Handball', 'Tor mit Torraum'], ['Tennis', 'Schläger']], 'Jedes Ballspiel hat sein Ziel.'],
+['rf', 'In einer Mannschaft ist es wichtig, den Ball auch abzugeben.', true, 'Zusammenspielen ist stärker als allein dribbeln.', '🤝'],
+['w', 'Was macht man beim Brennball, nachdem man den Ball ins Feld geworfen hat?', '🔥', 'um die Male laufen', ['sich hinsetzen', 'den Ball zurückholen', 'ins Tor gehen'], 'Wer nicht rechtzeitig an einem Mal ist, wenn der Ball im Brennmal landet, ist verbrannt.']
+];
+const SP_BALL2 = [
+['w', 'Wie viele Punkte braucht man beim Volleyball, um einen Satz zu gewinnen?', '🏐', '25', ['10', '11', '21'], 'Man braucht dazu zwei Punkte Vorsprung.'],
+['w', 'Bei welcher Sportart gewinnt man einen Satz mit 11 Punkten?', '🏓', 'Tischtennis', ['Volleyball', 'Basketball', 'Fußball'], 'Auch hier braucht man zwei Punkte Vorsprung.'],
+['w', 'Wie zählt man im Tennis die ersten Punkte?', '🎾', '15, 30, 40', ['1, 2, 3', '10, 20, 30', '5, 10, 15'], 'Wer nach 40 noch einen Punkt macht, gewinnt das Spiel.'],
+['w', 'Wie lange dauert ein Fußballspiel der Erwachsenen ohne Verlängerung?', '⏱️', '2 mal 45 Minuten', ['2 mal 20 Minuten', '4 mal 15 Minuten', '1 mal 30 Minuten'], 'Dazwischen ist eine Halbzeitpause.'],
+['w', 'Wie lange dauert ein Handballspiel der Erwachsenen?', '⏱️', '2 mal 30 Minuten', ['2 mal 45 Minuten', '4 mal 10 Minuten', '3 mal 20 Minuten'], 'Zwei Halbzeiten zu je 30 Minuten.'],
+['w', 'In wie viele Abschnitte ist ein Basketballspiel geteilt?', '🏀', 'vier', ['zwei', 'drei', 'sechs'], 'Die Abschnitte heißen Viertel.'],
+['w', 'Was ist bei Sitzvolleyball anders?', '♿', 'Man spielt im Sitzen auf dem Boden.', ['Man spielt in einem Becken im Wasser.', 'Man spielt ganz ohne ein Netz.', 'Man spielt mit zwei Bällen zugleich.'], 'Sitzvolleyball ist eine Sportart bei den Paralympics.'],
+['w', 'Was ist beim Goalball besonders?', '🔔', 'Man hört eine Glocke im Ball und sieht nichts.', ['Der Ball ist aus Glas und leuchtet im Dunkeln.', 'Man spielt auf hohen Stelzen aus Holz.', 'Das Tor steht oben auf dem Hallendach.'], 'Goalball wurde für blinde und sehbehinderte Menschen erfunden. Alle tragen Augenbinden.'],
+['w', 'Wie viele Spieler hat ein Team beim Eishockey auf dem Eis?', '🏒', '6', ['11', '4', '9'], 'Fünf Feldspieler und ein Torhüter.'],
+['w', 'Wie heißt die Scheibe, mit der man Eishockey spielt?', '🏒', 'Puck', ['Federball', 'Kugel', 'Diskus'], 'Der Puck ist eine flache Scheibe aus Hartgummi.'],
+['w', 'Wie heißt es, wenn man beim Tennis den Ball ins Spiel bringt?', '🎾', 'Aufschlag', ['Anstoß', 'Einwurf', 'Abstoß'], 'Beim Aufschlag wirft man den Ball hoch und schlägt ihn übers Netz.'],
+['w', 'Womit spielt man beim Badminton statt mit einem Ball?', '🏸', 'mit einem Federball', ['mit einem Lederball', 'mit einem Puck', 'mit einer Kugel'], 'Der Federball fliegt mit der Spitze voran.'],
+['s', 'Mit Netz oder mit Tor?', ['Netz', 'Tor'], [['Volleyball', 0], ['Tennis', 0], ['Badminton', 0], ['Tischtennis', 0], ['Fußball', 1], ['Handball', 1], ['Hockey', 1], ['Eishockey', 1]], 'Bei Netzspielen muss der Ball übers Netz, bei Torspielen ins Tor.'],
+['w', 'Aus welchem Land kommt der Basketball?', '🗽', 'aus den USA', ['aus Brasilien', 'aus China', 'aus Ägypten'], 'Er wurde 1891 von einem Sportlehrer erfunden. Anfangs nahm man Pfirsichkörbe.'],
+['rf', 'Beim Handball dürfen nur die Torhüter im Torraum stehen.', true, 'Feldspieler dürfen den Torraum nicht betreten, aber darüber springen und werfen.', '🤾'],
+['z', 'Wie viele Spieler sind pro Team auf dem Feld?', [['Fußball', '11'], ['Handball', '7'], ['Volleyball', '6'], ['Basketball', '5']], 'Fußball 11, Handball 7, Volleyball 6, Basketball 5.']
+];
+const SP_KOERPER1 = [
+['w', 'Was passiert mit deinem Herz, wenn du rennst?', '❤️', 'Es schlägt schneller.', ['Es wird ganz kalt.', 'Es schlägt langsamer.', 'Es wird kleiner.'], 'Die Muskeln brauchen mehr Sauerstoff, darum pumpt das Herz schneller.'],
+['w', 'Wo kannst du deinen Puls gut fühlen?', '🫀', 'am Handgelenk', ['am Knie', 'an der Nase', 'am Ellbogen'], 'Auch am Hals kann man ihn fühlen.'],
+['w', 'Warum schwitzt du beim Sport?', '💦', 'Schweiß kühlt den Körper.', ['Schweiß macht stark.', 'Schweiß wärmt die Haut.', 'Schweiß macht schneller.'], 'Wenn der Schweiß trocknet, wird die Haut kühler.'],
+['w', 'Warum atmest du beim Sport schneller?', '🫁', 'Der Körper braucht mehr Sauerstoff.', ['Die Lunge wird sonst zu groß.', 'Die Luft in der Halle ist dünn.', 'Man will lauter sein als andere.'], 'Mit jedem Atemzug holen wir Sauerstoff für die Muskeln.'],
+['w', 'Was trinkst du am besten, wenn du beim Sport Durst hast?', '💧', 'Wasser', ['Kakao', 'Limonade', 'Milchshake'], 'Wasser löscht den Durst ohne Zucker.'],
+['w', 'Was ist Muskelkater?', '😖', 'schmerzende Muskeln nach ungewohnter Anstrengung', ['eine Katze, die immer mit zum Sport kommt', 'ein besonders dicker Muskel hinten am Bein', 'ein Krampf, der nachts beim Schlafen kommt'], 'Nach ein paar Tagen ist er wieder weg.'],
+['w', 'Welcher Muskel beugt deinen Arm?', '💪', 'der Bizeps', ['der Wadenmuskel', 'der Bauchmuskel', 'der Gesäßmuskel'], 'Der Bizeps sitzt vorne am Oberarm.'],
+['w', 'Warum dehnt man sich nach dem Sport?', '🧘', 'damit die Muskeln beweglich bleiben', ['damit man über Nacht größer wird', 'damit man abends schneller einschläft', 'damit die Sportsachen besser passen'], 'Dehnen hält die Muskeln geschmeidig.'],
+['s', 'Gut oder nicht gut für deinen Körper?', ['gut', 'nicht gut'], [['jeden Tag bewegen', 0], ['genug schlafen', 0], ['Wasser trinken', 0], ['Obst essen', 0], ['den ganzen Tag sitzen', 1], ['viel Süßes trinken', 1], ['ohne Aufwärmen losrennen', 1], ['zu wenig schlafen', 1]], 'Bewegung, Schlaf, Wasser und gutes Essen halten fit.'],
+['rf', 'Nach dem Rennen ist dein Puls höher als vorher.', true, 'Nach einer Pause wird er wieder langsamer.', '❤️'],
+['w', 'Was ist Ausdauer?', '🔋', 'lange durchhalten können', ['schwere Sachen heben', 'ganz schnell starten', 'sich weit dehnen können'], 'Ausdauer brauchst du zum Beispiel beim langen Laufen.'],
+['w', 'Was trainierst du, wenn du schwere Sachen hebst oder Klimmzüge machst?', '🏋️', 'die Kraft', ['die Ausdauer', 'die Beweglichkeit', 'das Gehör'], 'Kraft steckt in den Muskeln.'],
+['w', 'Was trainierst du, wenn du auf einem Bein balancierst?', '🦩', 'das Gleichgewicht', ['die Kraft im Arm', 'das Sehen', 'die Ausdauer'], 'Flamingos können das sehr gut.'],
+['z', 'Was passt zusammen?', [['Ausdauer', 'lange laufen'], ['Kraft', 'Liegestütze'], ['Beweglichkeit', 'Spagat'], ['Schnelligkeit', 'Sprint']], 'Das sind wichtige Fähigkeiten im Sport.'],
+['rf', 'Kinder sollten sich jeden Tag mindestens eine Stunde bewegen.', true, 'Das empfehlen Fachleute, zum Beispiel die Weltgesundheitsorganisation.', '🏃'],
+['w', 'Was hilft deinem Körper, sich nach dem Sport zu erholen?', '😴', 'Schlaf und Pausen', ['noch mehr Sport ohne Pause', 'ganz viele Süßigkeiten', 'Fernsehen bis spät'], 'In der Pause erholen sich die Muskeln.']
+];
+const SP_KOERPER2 = [
+['w', 'Was verbindet den Wadenmuskel mit der Ferse?', '🦶', 'die Achillessehne', ['die Wirbelsäule', 'das Schienbein', 'der Meniskus'], 'Die Achillessehne ist die stärkste Sehne im Körper.'],
+['w', 'Was machen Muskeln, wenn sie arbeiten?', '💪', 'Sie ziehen sich zusammen.', ['Sie werden zu Knochen.', 'Sie werden länger und weich.', 'Sie füllen sich mit Luft.'], 'Dabei ziehen sie an den Knochen und bewegen sie.'],
+['w', 'Was ist die PECH-Regel bei einer Sportverletzung?', '🧊', 'Pause, Eis, Druckverband, Hochlagern', ['Pflaster, Eis, Creme, Hinsetzen', 'Pflaster, Essen, Creme, Hüpfen', 'Pause, Essen, Creme, Hüpfen'], 'Das hilft bei Prellungen oder Verstauchungen. Und immer einem Erwachsenen Bescheid sagen.'],
+['w', 'Was ist bei einem Krampf in der Wade hilfreich?', '🦵', 'den Muskel vorsichtig dehnen', ['weiterrennen so schnell es geht', 'den Muskel kräftig schlagen', 'auf einem Bein hüpfen'], 'Dehnen löst den Krampf meist schnell.'],
+['w', 'Wie nennt man die Fähigkeit, Bewegungen geschickt zu steuern, zum Beispiel beim Jonglieren?', '🤹', 'Koordination', ['Ausdauer', 'Muskelkraft', 'Gelenkigkeit'], 'Koordination heißt: Arme, Beine und Augen arbeiten gut zusammen.'],
+['w', 'Woraus gewinnt der Körper viel Energie für Sport?', '🍝', 'aus Nudeln, Brot und Kartoffeln', ['aus Salz, Pfeffer und Essig', 'aus Wasser, Tee und Kaffee', 'aus Luft, Licht und Wärme'], 'Sie enthalten Kohlenhydrate, die Energie liefern.'],
+['w', 'Was hilft den Knochen, stark zu werden?', '🦴', 'viel Bewegung und Milchprodukte', ['den ganzen Tag auf dem Sofa sitzen', 'jeden Tag viele Süßigkeiten essen', 'jede Nacht viel zu wenig schlafen'], 'In Milchprodukten steckt Kalzium, und Bewegung stärkt die Knochen.'],
+['rf', 'Wer regelmäßig Sport macht, dessen Herz wird stärker.', true, 'Das Herz ist ein Muskel und wird durch Training kräftiger.', '❤️'],
+['w', 'Wie misst man den Puls für eine Minute schnell?', '⏱️', 'Schläge 15 Sekunden lang zählen, mal 4', ['Atemzüge eine Minute lang zählen, mal 2', 'Schritte bis zur Tür zählen, mal 10', 'Herzschläge in einer Stunde schätzen'], '15 Sekunden mal 4 sind 60 Sekunden, also eine Minute.'],
+['w', 'Dein Puls: 25 Schläge in 15 Sekunden. Wie viele sind das in einer Minute?', '❤️', '100', ['40', '75', '125'], '25 mal 4 ist 100.'],
+['s', 'Was trainiert eher die Ausdauer, was die Kraft?', ['Ausdauer', 'Kraft'], [['lange Rad fahren', 0], ['Schwimmen ohne Pause', 0], ['Dauerlauf', 0], ['Seilspringen lange am Stück', 0], ['Klimmzüge', 1], ['Liegestütze', 1], ['Kniebeugen mit Rucksack', 1], ['am Tau hochklettern', 1]], 'Ausdauer: lange und gleichmäßig. Kraft: kurz und schwer.'],
+['w', 'Warum kühlt Schweiß den Körper?', '💦', 'Er verdunstet auf der Haut und nimmt Wärme mit.', ['Er ist von Anfang an kälter als Eiswasser.', 'Er hält den warmen Wind von der Haut ab.', 'Er macht die Haut dicker und fester.'], 'Beim Verdunsten wird Wärme verbraucht, darum wird die Haut kühler.'],
+['w', 'Was bildet der Körper bei Sonne auf der Haut?', '☀️', 'Vitamin D', ['Vitamin Z', 'Zucker', 'Muskeln'], 'Vitamin D ist wichtig für starke Knochen.'],
+['z', 'Was passt zusammen?', [['Herz', 'pumpt Blut'], ['Lunge', 'nimmt Sauerstoff auf'], ['Muskeln', 'bewegen die Knochen'], ['Gelenke', 'machen uns beweglich']], 'Alle Teile arbeiten beim Sport zusammen.'],
+['rf', 'Bei Schmerzen soll man trotzdem immer weiter trainieren.', false, 'Schmerz ist ein Warnsignal. Pause machen und Bescheid sagen.', '⚠️'],
+['w', 'Wie lange sollten Kinder in deinem Alter ungefähr jede Nacht schlafen?', '😴', 'etwa 9 bis 11 Stunden', ['etwa 4 bis 5 Stunden', 'etwa 6 bis 7 Stunden', 'etwa 14 bis 16 Stunden'], 'Im Schlaf erholt sich der Körper und die Muskeln wachsen.']
+];
+
+
+const SP_NAMEN = ['Lia', 'Ben', 'Mia', 'Emil', 'Ida', 'Finn', 'Lea', 'Paul', 'Mila', 'Ole', 'Ela', 'Tom', 'Jana', 'Noah'];
+const spMcm = cm => `${Math.floor(cm / 100)} m ${cm % 100} cm`;
+function genSpRechnen(ctx) {
+const lv = Math.max(1, Math.min(4, (ctx && ctx.lv) || 1)), n1 = R.pick(SP_NAMEN), n2 = R.pick(SP_NAMEN.filter(x => x !== n1));
+const N = (prompt, answer, unit, explain, e) => mkNumber({ prompt, visual: bigEmoji(e, 'sm'), answer, unit, explain, key: 'sprc' + prompt });
+const t = R.int(0, 4);
+if (lv === 1) {
+if (t === 0) { const a = R.int(1, 6), b = R.int(1, 6); return N(`Team Rot schießt ${a} Tore, Team Blau schießt ${b} Tore. Wie viele Tore fallen zusammen?`, a + b, 'Tore', `${a} + ${b} = ${a + b}`, '⚽'); }
+if (t === 1) { const a = R.int(3, 10), b = R.int(2, 10); return N(`${n1} läuft ${a} Runden, dann noch ${b} Runden. Wie viele Runden sind das zusammen?`, a + b, 'Runden', `${a} + ${b} = ${a + b}`, '🏃'); }
+if (t === 2) { const h = R.int(3, 10); return N(`${2 * h} Kinder spielen. Sie bilden zwei gleich große Mannschaften. Wie viele Kinder sind in jeder Mannschaft?`, h, 'Kinder', `${h} + ${h} = ${2 * h}`, '👥'); }
+if (t === 3) { const a = R.int(8, 20), b = R.int(2, a - 2); return N(`Im Ballnetz sind ${a} Bälle. ${b} Kinder nehmen sich je einen Ball. Wie viele Bälle sind noch im Netz?`, a - b, 'Bälle', `${a} − ${b} = ${a - b}`, '🏐'); }
+const a = R.int(5, 12), b = R.int(1, a - 1); return N(`${n1} hüpft ${a} Mal mit dem Seil, ${n2} hüpft ${b} Mal. Wie viele Sprünge schafft ${n1} mehr?`, a - b, 'Sprünge', `${a} − ${b} = ${a - b}`, '🪢');
+}
+if (lv === 2) {
+if (t === 0) { const a = R.pick([2, 5, 10]), b = R.int(3, 10); return N(`Jedes Kind macht ${a} Hampelmänner. ${b} Kinder machen mit. Wie viele Hampelmänner sind das zusammen?`, a * b, 'Hampelmänner', `${b} mal ${a} = ${a * b}`, '⭐'); }
+if (t === 1) { const k = R.int(3, 10); return N(`Beim Basketball zählt ein Korb 2 Punkte. ${n1} trifft ${k} Mal. Wie viele Punkte sind das?`, 2 * k, 'Punkte', `${k} mal 2 = ${2 * k}`, '🏀'); }
+if (t === 2) { const a = R.int(55, 85), d = R.int(3, 15); return N(`${n1} springt ${a} cm weit. Beim zweiten Versuch springt ${n1} ${d} cm weiter. Wie weit ist der zweite Sprung?`, a + d, 'cm', `${a} + ${d} = ${a + d}`, '📏'); }
+if (t === 3) { const x = R.pick([15, 20, 25, 30, 35, 40, 45]); return N(`Das Training dauert 60 Minuten. Nach ${x} Minuten ist eine kurze Pause. Wie viele Minuten dauert das Training danach noch?`, 60 - x, 'Minuten', `60 − ${x} = ${60 - x}`, '⏱️'); }
+const g = R.pick([2, 3, 4, 5]), m = R.int(2, 6); return N(`${g * m} Kinder bilden Teams mit je ${g} Kindern. Wie viele Teams gibt es?`, m, 'Teams', `${g * m} : ${g} = ${m}`, '👥');
+}
+if (lv === 3) {
+if (t === 0) { const r = R.int(1, 2); return N(`Eine Runde auf der Laufbahn ist 400 m lang. ${n1} läuft ${r === 1 ? 'eine Runde' : '2 Runden'}. Wie viele Meter fehlen dann noch bis 1000 m?`, 1000 - 400 * r, 'm', `${r} mal 400 m = ${400 * r} m. 1000 − ${400 * r} = ${1000 - 400 * r}`, '🏟️'); }
+if (t === 1) { const b = R.int(4, 20); return N(`Ein Becken im Hallenbad ist 25 m lang. ${n1} schwimmt ${b} Bahnen. Wie viele Meter sind das?`, 25 * b, 'm', `${b} mal 25 m = ${25 * b} m`, '🏊'); }
+if (t === 2) { const a = R.int(220, 320), b = a - R.int(8, 60); return N(`Weitsprung: ${n1} springt ${spMcm(a)}, ${n2} springt ${spMcm(b)}. Wie viele Zentimeter weiter ist ${n1} gesprungen?`, a - b, 'cm', `${a} cm − ${b} cm = ${a - b} cm`, '📏'); }
+if (t === 3) { const a = R.int(120, 300), b = R.int(120, 300), c = R.int(120, 300); return N(`Beim Sportfest bekommt ${n1} im Sprint ${a} Punkte, im Weitsprung ${b} Punkte und im Wurf ${c} Punkte. Wie viele Punkte sind das zusammen?`, a + b + c, 'Punkte', `${a} + ${b} + ${c} = ${a + b + c}`, '📜'); }
+const p = R.int(8, 19), k = R.int(3, 8); return N(`Ein Ball kostet ${p} €. Die Klasse kauft ${k} Bälle. Wie viel kostet das?`, p * k, '€', `${k} mal ${p} € = ${p * k} €`, '⚽');
+}
+if (t === 0) { const m = R.int(1, 4), s = R.pick([5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55]); return N(`${n1} schwimmt ${m} ${m === 1 ? 'Minute' : 'Minuten'} und ${s} Sekunden. Wie viele Sekunden sind das?`, 60 * m + s, 'Sekunden', `${m} mal 60 + ${s} = ${60 * m + s}`, '⏱️'); }
+if (t === 1) { const k = R.int(2, 9), m = R.pick([100, 250, 300, 450, 500, 600, 750, 800, 900]); return N(`Die Radtour ist ${k} km ${m} m lang. Wie viele Meter sind das?`, k * 1000 + m, 'm', `${k} km = ${k * 1000} m. ${k * 1000} + ${m} = ${k * 1000 + m}`, '🚴'); }
+if (t === 2) { const [L, s] = R.pick([[25, 400], [25, 500], [50, 800], [50, 1000], [50, 1500], [25, 1000]]); return N(`Ein Becken ist ${L} m lang. ${n1} schwimmt ${s} m. Wie viele Bahnen sind das?`, s / L, 'Bahnen', `${s} : ${L} = ${s / L}`, '🏊'); }
+if (t === 3) { const n = R.int(3, 6), sp = n * (n - 1) / 2, reihe = Array.from({ length: n - 1 }, (_, i) => n - 1 - i).join(' + '); return N(`Bei einem Turnier spielen ${n} Teams. Jedes Team spielt genau einmal gegen jedes andere Team. Wie viele Spiele gibt es?`, sp, 'Spiele', `Das erste Team spielt gegen ${n - 1} andere, das nächste noch gegen ${n - 2} neue und so weiter: ${reihe} = ${sp}`, '🏆'); }
+const s = R.int(2, 8), u = R.int(1, 5); return N(`Für einen Sieg gibt es 3 Punkte, für ein Unentschieden 1 Punkt. Team Grün hat ${s} Siege und ${u} Unentschieden. Wie viele Punkte hat Team Grün?`, 3 * s + u, 'Punkte', `${s} mal 3 = ${3 * s}. ${3 * s} + ${u} = ${3 * s + u}`, '📋');
+}
+
+
+const SP_BEW = [['⭐', 'Mach 10 Hampelmänner.'], ['🦩', 'Steh wie ein Flamingo auf einem Bein und zähl bis 15. Dann das andere Bein.'], ['🐸', 'Hüpf 5 Mal wie ein Frosch.'], ['🔄', 'Kreise die Arme 10 Mal vorwärts und 10 Mal rückwärts.'],
+['🏃', 'Lauf 20 Sekunden auf der Stelle.'], ['🪑', 'Mach 8 Kniebeugen. Der Rücken bleibt gerade.'], ['🩰', 'Stell dich 10 Mal auf die Zehenspitzen und wieder runter.'], ['🦒', 'Streck dich ganz lang wie eine Giraffe und zähl bis 10.'],
+['🐻', 'Krabbel 6 Schritte wie ein Bär auf Händen und Füßen.'], ['🌬️', 'Atme 5 Mal tief ein und langsam wieder aus.'], ['🦘', 'Hüpf 8 Mal wie ein Känguru nach vorne.'], ['🐢', 'Geh ganz langsam wie eine Schildkröte einmal durchs Zimmer.'],
+['🌳', 'Steh still wie ein Baum, die Arme nach oben, und zähl bis 10.'], ['🦀', 'Geh 5 Schritte seitwärts wie ein Krebs und wieder zurück.'], ['⚽', 'Tipp 10 Mal abwechselnd mit den Fußspitzen auf einen gedachten Ball.'], ['🧍', 'Schüttle erst die Hände aus, dann die Arme, dann die Beine.'],
+['🔀', 'Berühre mit dem rechten Ellbogen das linke Knie und umgekehrt, 10 Mal.'], ['🎯', 'Knüll ein Blatt Papier zusammen und wirf es 5 Mal in einen Korb.'], ['🐭', 'Mach dich ganz klein wie eine Maus und dann ganz groß wie ein Riese, 5 Mal.'], ['🕺', 'Tanz 30 Sekunden zu einem Lied in deinem Kopf.'],
+['🧘', 'Setz dich in den Schneidersitz, schließ die Augen und zähl langsam bis 20.'], ['✈️', 'Breite die Arme aus wie ein Flugzeug und flieg eine Runde durchs Zimmer.'], ['🐍', 'Leg dich auf den Bauch und heb den Oberkörper wie eine Schlange, 5 Mal.'], ['🔢', 'Zähl laut bis 10 und klatsch bei jeder geraden Zahl.'],
+['🦶', 'Heb mit den Zehen einen Socken vom Boden auf, mit jedem Fuß einmal.'], ['🏋️', 'Drück die Handflächen vor der Brust 10 Sekunden fest zusammen.']];
+function spwS() { const s = isObj(S.spw) ? S.spw : (S.spw = {}); if (typeof s.done !== 'number' || !isFinite(s.done)) s.done = 0; if (typeof s.cur !== 'number' || !isFinite(s.cur) || s.cur < 0 || s.cur >= SP_BEW.length) s.cur = R.int(0, SP_BEW.length - 1); return s; }
+function showBewegung() {
+const s = spwS(), [e, t] = SP_BEW[s.cur];
+setView(`<header class="pagehead"><div class="wrap">${backBtn('world', 'data-w="sport"')}<div><h1>Bewegungspause</h1><p>Kurz aufstehen, bewegen, weiterlernen</p></div><div class="art">${ART.sport}</div></div></header>
+    <main class="wrap spw"><section class="card spw-karte"><div class="spw-e" aria-hidden="true">${e}</div><p class="spw-t">${esc(t)}</p>
+      <div class="acts"><button class="btn" data-act="spwneu">🎲 Andere Übung</button><button class="btn ghost" data-act="spwok">✅ Geschafft!</button></div>
+      <p class="muted spw-note">Mach genug Platz um dich herum. Wenn etwas wehtut, hör auf.</p></section>
+      <p class="muted" style="text-align:center">Schon ${plural(s.done, 'Übung', 'Übungen')} geschafft 💪</p></main>`, 'sport');
+}
+if (typeof ACT !== 'undefined') Object.assign(ACT, {
+spwneu: () => { const s = spwS(); let v = s.cur; while (v === s.cur && SP_BEW.length > 1) v = R.int(0, SP_BEW.length - 1); s.cur = v; save(); try { Sound.tone(520, 0, .06, 'sine', .05); } catch (e) { } showBewegung(); },
+spwok: () => { const s = spwS(); s.done++; let v = s.cur; while (v === s.cur && SP_BEW.length > 1) v = R.int(0, SP_BEW.length - 1); s.cur = v; save(); try { Sound.good(); } catch (e) { } if (s.done % 5 === 0 && typeof confetti === 'function') confetti(40); toast(s.done % 5 === 0 ? `Super, schon ${s.done} Übungen! 🎉` : 'Klasse gemacht! 💪'); showBewegung(); }
+});
+
+
+(function () {
+if (typeof WORLDS === 'undefined' || typeof GAMES === 'undefined' || typeof GROUPS === 'undefined') return;
+const ki = WORLDS.findIndex(w => w.id === 'kunst');
+if (!WORLDS.some(w => w.id === 'musik')) WORLDS.splice(ki >= 0 ? ki + 1 : WORLDS.length, 0,
+{ id: 'musik', name: 'Musik', tag: 'Rhythmus, Singen, Instrumente, Noten & Hören' },
+{ id: 'sport', name: 'Sport', tag: 'Bewegung, Fair Play, Laufen, Turnen, Schwimmen & Ballspiele' });
+const ku = WORLDS.find(w => w.id === 'kunst'); if (ku) ku.tag = 'Malen, Farben, Künstler & Techniken';
+const wi = WORLDS.find(w => w.id === 'wissen'); if (wi) wi.tag = 'Länder, Erfindungen, Kultur, Umwelt & mehr';
+
+
+const alt = id => { const g = GROUPS[id]; delete GROUPS[id]; return g; };
+const kMusik = alt('k-musik') || {}, kHoeren = alt('k-hoeren') || {}, wFuss = alt('w-fussball') || {};
+GROUPS['mu-machen'] = { w: 'musik', t: 'Musik machen' };
+GROUPS['k-hoeren'] = Object.assign(kHoeren, { w: 'musik', t: 'Musik hören' });
+GROUPS['k-musik'] = Object.assign(kMusik, { w: 'musik', t: 'Instrumente & Noten' });
+GROUPS['mu-welt'] = { w: 'musik', t: 'Musik & Menschen' };
+GROUPS['sp-bewegen'] = { w: 'sport', t: 'Bewegen & Fair Play' };
+GROUPS['sp-felder'] = { w: 'sport', t: 'Laufen, Turnen & Schwimmen' };
+GROUPS['sp-ball'] = { w: 'sport', t: 'Ballspiele' };
+GROUPS['w-fussball'] = Object.assign(wFuss, { w: 'sport', t: 'Fußballwissen' });
+GROUPS['sp-wissen'] = { w: 'sport', t: 'Sportwissen & Rechnen' };
+if (typeof GROUP_ICON !== 'undefined') Object.assign(GROUP_ICON, { 'mu-machen': '🥁', 'k-musik': '🎼', 'mu-welt': '🎤', 'sp-bewegen': '🤸', 'sp-felder': '🏃', 'sp-ball': '🏀', 'w-fussball': '⚽', 'sp-wissen': '🏅' });
+
+
+Object.keys(GAMES).forEach(id => { const g = GAMES[id]; if (!g) return; if (g.g === 'k-musik' || g.g === 'k-hoeren') g.w = 'musik'; if (g.g === 'w-fussball') g.w = 'sport'; });
+['mkomponisten', 'mwoerter', 'mtanz', 'mstimme', 'mepochen', 'mprogramm', 'mmedien'].forEach(id => { if (GAMES[id]) GAMES[id].g = 'mu-welt'; });
+['sport', 'olympia'].forEach(id => { if (GAMES[id]) Object.assign(GAMES[id], { w: 'sport', g: 'sp-wissen' }); });
+
+
+const neu = (id, o) => { if (!GAMES[id]) GAMES[id] = Object.assign({ id }, o); };
+const k2 = (A, B) => ctx => { const L = B && ((ctx && ctx.lv) || 1) >= 2 ? B : A; return k2Aufgabe(ctx && ctx.draw ? ctx.draw(L) : R.pick(L)); };
+const L12 = { max: 2, klv: [1, 2], start: [1, 2, 2, 2] }, L23 = { max: 2, klv: [2, 3], start: [1, 1, 2, 2] }, L34 = { max: 2, klv: [3, 4], start: [1, 1, 1, 2] };
+neu('murhythmus', Object.assign({ w: 'musik', g: 'mu-machen', o: 1, t: 'Rhythmus-Sprache', d: 'Ta, Ti-ti und Ta-a lesen und sprechen', i: '🥁', gen: genMuRhythmus }, L12));
+neu('mukoerper', Object.assign({ w: 'musik', g: 'mu-machen', o: 2, t: 'Körper-Musik', d: 'Klatschen, stampfen, patschen, schnipsen', i: '👏', gen: ctx => ((ctx && ctx.lv) || 1) >= 2 && R.chance(.55) ? genMuKoerperMuster() : k2(MU_KOERPER1, MU_KOERPER2)(ctx) }, L12));
+neu('mugefuehl', Object.assign({ w: 'musik', g: 'mu-machen', o: 3, t: 'Musik und Gefühle', d: 'Fröhlich, ruhig, spannend, Tempo und Lautstärke', i: '🎭', gen: k2(MU_GEFUEHL1, MU_GEFUEHL2) }, L12));
+neu('mubauen', Object.assign({ w: 'musik', g: 'mu-machen', o: 4, t: 'Instrumente selber bauen', d: 'Rassel, Trommel, Flaschen und warum es klingt', i: '🥫', gen: k2(MU_BAUEN1, MU_BAUEN2) }, L23));
+neu('muberufe', { w: 'musik', g: 'mu-welt', t: 'Berufe in der Musik', d: 'Dirigentin, Geigenbauer, DJ und mehr', i: '🎙️', gen: k2(MU_BERUFE), max: 1, klv: [2], start: [1, 1, 1, 1] });
+neu('mustile', Object.assign({ w: 'musik', g: 'mu-welt', t: 'Musikstile', d: 'Klassik, Jazz, Rock, Hip-Hop und Samba', i: '🎸', gen: k2(MU_STILE1, MU_STILE2) }, L34));
+neu('muform', Object.assign({ w: 'musik', g: 'k-musik', t: 'Wie ist ein Lied gebaut?', d: 'Strophe, Refrain, Kanon, Rondo', i: '🧩', gen: k2(MU_FORM1, MU_FORM2) }, L34));
+neu('spsparten', Object.assign({ w: 'sport', g: 'sp-bewegen', o: 1, t: 'Welche Sportart?', d: 'Sportarten, Sachen und Orte', i: '🏅', gen: ctx => ((ctx && ctx.lv) || 1) < 2 && R.chance(.45) ? genSpBild(ctx) : k2(SP_SPARTEN1, SP_SPARTEN2)(ctx) }, L12));
+neu('spfair', Object.assign({ w: 'sport', g: 'sp-bewegen', o: 2, t: 'Fair Play & Sicherheit', d: 'Regeln, Hallenschuhe, gewinnen und verlieren', i: '🤝', gen: k2(SP_FAIR1, SP_FAIR2) }, L12));
+neu('spkoerper', Object.assign({ w: 'sport', g: 'sp-bewegen', o: 3, t: 'Mein Körper beim Sport', d: 'Herz, Puls, Muskeln, Ausdauer und Kraft', i: '❤️', gen: k2(SP_KOERPER1, SP_KOERPER2) }, L34));
+neu('spwuerfel', { w: 'sport', g: 'sp-bewegen', o: 4, t: 'Bewegungspause', d: 'Kleine Übungen zum Mitmachen', i: '🎲', type: 'tool', open: () => showBewegung() });
+neu('spleicht', Object.assign({ w: 'sport', g: 'sp-felder', o: 1, t: 'Laufen, Springen, Werfen', d: 'Sprint, Staffel, Weitsprung und Ballwurf', i: '🏃', gen: k2(SP_LEICHT1, SP_LEICHT2) }, L23));
+neu('spturnen', Object.assign({ w: 'sport', g: 'sp-felder', o: 2, t: 'Turnen & Geräte', d: 'Rolle, Kasten, Reck und Barren', i: '🤸', gen: k2(SP_TURNEN1, SP_TURNEN2) }, L23));
+neu('spschwimm', Object.assign({ w: 'sport', g: 'sp-felder', o: 3, t: 'Schwimmen & Baderegeln', d: 'Seepferdchen, Schwimmarten und sicher baden', i: '🏊', gen: k2(SP_SCHWIMM1, SP_SCHWIMM2) }, L23));
+neu('spball', Object.assign({ w: 'sport', g: 'sp-ball', o: 1, t: 'Ballspiele & Mannschaften', d: 'Basketball, Handball, Volleyball und mehr', i: '🏀', gen: k2(SP_BALL1, SP_BALL2) }, L34));
+neu('sprechnen', { w: 'sport', g: 'sp-wissen', o: 3, t: 'Sport rechnen', d: 'Tore, Runden, Weiten und Zeiten', i: '📏', gen: genSpRechnen, max: 4, klv: [1, 2, 3, 4], start: [1, 2, 3, 4] });
+})();
+
+
+if (typeof ART !== 'undefined') {
+ART.musik = `<svg viewBox="0 0 150 120"><ellipse cx="42" cy="30" rx="9" ry="6.5" class="a-soft" transform="rotate(-20 42 30)"/><rect x="48" y="4" width="4" height="26" class="a-soft"/>
+    <path d="M14 70 v28 c0 12 56 12 56 0 v-28" class="a-card"/><ellipse cx="42" cy="70" rx="28" ry="9" class="a-soft2"/><path d="M18 78 l8 20 l8 -20 l8 20 l8 -20 l8 20 l8 -20" class="a-vein"/>
+    <path d="M30 60 L 8 40" stroke="#8D5A3B" stroke-width="5" stroke-linecap="round"/><path d="M56 60 L 74 36" stroke="#8D5A3B" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="94" cy="96" rx="12" ry="9" class="a-card" transform="rotate(-20 94 96)"/><ellipse cx="130" cy="88" rx="12" ry="9" class="a-card" transform="rotate(-20 130 88)"/>
+    <rect x="102" y="30" width="5" height="64" class="a-card"/><rect x="138" y="22" width="5" height="64" class="a-card"/><path d="M102 30 L 143 22 L 143 34 L 102 42 Z" class="a-card"/></svg>`;
+ART.sport = `<svg viewBox="0 0 150 120"><circle cx="46" cy="72" r="34" class="a-card"/><path d="M46 56 l15 11 l-6 18 h-18 l-6 -18 z" class="a-ink"/>
+    <path d="M46 56 V 38 M61 67 L 78 61 M55 85 L 66 100 M37 85 L 26 100 M31 67 L 14 61" class="a-vein"/>
+    <rect x="104" y="12" width="12" height="10" rx="3" class="a-soft2"/><circle cx="110" cy="54" r="30" class="a-soft2"/><circle cx="110" cy="54" r="23" class="a-card"/>
+    <path d="M110 54 V 37 M110 54 L 122 62" stroke="var(--w-deep)" stroke-width="4" stroke-linecap="round"/><circle cx="110" cy="54" r="3.5" class="a-ink"/></svg>`;
+}
+if (typeof ZUF_W !== 'undefined') Object.assign(ZUF_W, { musik: '🎵', sport: '🤸' });
+if (typeof MIS_WELT !== 'undefined') Object.assign(MIS_WELT, { musik: ['🎵', 'Musik'], sport: ['🤸', 'Sport'] });
+if (typeof DS_EMO !== 'undefined') Object.assign(DS_EMO, { musik: '🎵', sport: '🏃' });
+if (typeof DS_BODEN !== 'undefined') Object.assign(DS_BODEN, { musik: 'farbe', sport: 'wald' });
+if (typeof DS_SZ !== 'undefined') Object.assign(DS_SZ, {
+musik: `<ellipse cx="60" cy="70" rx="12" ry="9" fill="#FFF" transform="rotate(-20 60 70)"/><ellipse cx="104" cy="62" rx="12" ry="9" fill="#FFF" transform="rotate(-20 104 62)"/><rect x="68" y="14" width="5" height="56" fill="#FFF"/><rect x="112" y="6" width="5" height="56" fill="#FFF"/><path d="M68 14 L 117 6 L 117 18 L 68 26 Z" fill="#FFF"/><path d="M170 78 v-30 c0 -10 60 -10 60 0 v30 z" fill="#FFF"/><ellipse cx="200" cy="46" rx="30" ry="8" fill="rgba(0,0,0,.18)"/>`,
+sport: `<circle cx="80" cy="50" r="28" fill="#FFF"/><path d="M80 36 l13 10 l-5 15 h-16 l-5 -15 z" fill="rgba(0,0,0,.18)"/><path d="M150 78 V 26 H 250 V 78" fill="none" stroke="#FFF" stroke-width="6"/><path d="M150 26 L 170 44 H 230 L 250 26" fill="none" stroke="#FFF" stroke-width="3" opacity=".7"/>`
+});
+
+if (typeof dsKarte === 'function' && typeof dsInsel === 'function') {
+dsKarte = function () {
+if (typeof WORLDS === 'undefined') return '';
+const W = WORLDS, n = W.length, ob = Math.ceil(n / 2), step = 900 / ob;
+const breit = W.map((w, k) => k % 2 === 0 ? [w, step * (k / 2 + .5), 92] : [w, step * ((k + 1) / 2), 210]);
+const reihen = Math.ceil(n / 3), H = reihen * 140 + 44, rest = n % 3;
+const hoch = W.map((w, k) => { const r = Math.floor(k / 3), letzte = r === reihen - 1 && rest; return [w, 70 + (k % 3) * 130 + (letzte ? (3 - rest) * 65 : 0), 74 + r * 140]; });
+const meer = id => `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8FDCF7"/><stop offset="1" stop-color="#2A93CF"/></linearGradient></defs>`;
+const wellen = (z, w, h) => Array.from({ length: z }, (_, k) => `<path d="M${(k * 137) % w} ${30 + (k * 71) % (h - 40)} q 12 -5 24 0 t 24 0" class="ds-wl" style="animation-delay:${(k % 5) * .8}s"/>`).join('');
+const rx = n > 9 ? 56 : 62;
+return `<section class="ds-karte-w" aria-label="Inselkarte der Lernwelten">
+    <svg class="ds-karte ds-breit" viewBox="0 0 900 290" role="img">${meer('dsM1')}<rect width="900" height="290" rx="22" fill="url(#dsM1)"/>${wellen(16, 900, 290)}
+      <g class="ds-wolken"><ellipse cx="120" cy="26" rx="44" ry="11" fill="#FFF" opacity=".75"/><ellipse cx="620" cy="22" rx="56" ry="12" fill="#FFF" opacity=".7"/></g>
+      ${dsBoot('M -40 155 C 200 120, 400 190, 600 150 S 860 130, 940 160')}${breit.map(([w, x, y]) => dsInsel(w, x, y, rx, 32)).join('')}</svg>
+    <svg class="ds-karte ds-hoch" viewBox="0 0 400 ${H}" role="img">${meer('dsM2')}<rect width="400" height="${H}" rx="22" fill="url(#dsM2)"/>${wellen(14, 400, H)}
+      ${dsBoot('M -40 140 C 120 120, 260 170, 440 140')}${hoch.map(([w, x, y]) => dsInsel(w, x, y, 50, 27, true)).join('')}</svg>
+    <p class="ds-tipp">Tippe auf eine Insel. Die rote Fahne startet das Abenteuer der Insel.</p></section>`;
+};
+}
 
 /*@@src ratebremse770.js@@*/
 
