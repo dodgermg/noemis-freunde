@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-J52wpPZGc/JLGhKc+R1w/a6qVOFHHovc8Ji4O76mmaI=' 'sha256-a1WKwIjHD3pa1vN2mOFs2Pn26EG+PJgg5rYXKrB6iGk=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-nVkPh9U4i2gC0PYjt9thtlwRpYLfO6anI/zSJQaSKyg=' 'sha256-LG/3CN2qMYlEWk0SZY3s/sJiGLa+32f8dwnxK30H9Zo=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -10617,8 +10617,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.25.0';
-var MAP = {"probe":0,"files":[[10607,"fehler_kern.js"],[10896,null],[10898,"data.js"],[11675,"data_more.js"],[12054,"data_su2.js"],[12281,"data_es.js"],[12654,"data_wissen.js"],[12856,"data_v21.js"],[13544,"data_v24.js"],[14035,"data_v25.js"],[14524,"data_v26.js"],[14623,"data_v29.js"],[14935,"data_v30.js"],[15296,"data_v31.js"],[15602,"data_kunst.js"],[15799,"data_v214.js"],[15902,"data_v216.js"],[16195,"schrift.js"],[16499,"eingabe.js"],[16710,"data_k34m.js"],[17231,"data_k34d.js"],[17585,"data_k34s.js"],[18043,"data_v224.js"],[18916,"data_v225w.js"],[19285,"data_v225k.js"],[19729,"data_herz.js"],[20083,"data_fb226.js"],[20226,"data_tf226.js"],[20433,"data_v227a.js"],[21535,"data_v227b.js"],[22489,"data_h28b.js"],[22529,"data_l28a.js"],[23395,"data_l28b.js"],[24575,"data_schaetz.js"],[25057,"data_party8.js"],[25107,"data_alce.js"],[25781,"data_alce2.js"],[26030,"data_alce3.js"],[26445,"data_alce4.js"],[27264,"registry.js"],[27778,"app.js"],[29101,"fun.js"],[29689,"fun2.js"],[30005,"atelier.js"],[30379,"kunst225.js"],[30569,"herz.js"],[30933,"reise.js"],[31235,"iglu.js"],[31401,"offline.js"],[31511,"party.js"],[31995,"meine.js"],[32351,"loeffel.js"],[32522,"trend.js"],[33064,"fun228a.js"],[33925,"fun228b.js"],[34602,"kueche.js"],[35641,"stimme.js"],[35696,"klassen.js"],[35849,"freunde_vorab.js"],[35870,"mut.js"],[36292,"schule.js"],[36781,"fussball226.js"],[37103,"schaetzen.js"],[37534,"party8.js"],[38153,"tiere.js"],[38612,"fussball232.js"],[38827,"party8b.js"],[39129,"weg.js"],[39350,"px.js"],[39775,"px_fein.js"],[39852,"px_data.js"],[40109,"pxwelt.js"],[40193,"px_abenteuer.js"],[41026,"px_abenteuer2.js"],[41781,"px_abenteuer3.js"],[42172,"px_abenteuer4.js"],[42382,"px_baukasten.js"],[42509,"px_abenteuer_fein.js"],[42738,"px_abenteuer_fein2.js"],[43090,"px_abenteuer5.js"],[43497,"px_abenteuer6.js"],[43774,"px_abenteuer7.js"],[44130,"px_level300.js"],[44681,"px_schwach300.js"],[44755,"px_zwei300.js"],[44869,"px_abenteuer8.js"],[45226,"px_abenteuer9.js"],[45580,"px_level660.js"],[45921,"px_abenteuer10.js"],[46070,"px_level730.js"],[46159,"px_abenteuer11.js"],[46313,"px_level740.js"],[46402,"px_geist740.js"],[46498,"px_abenteuer12.js"],[46644,"px_level760.js"],[46733,"px_abenteuer13.js"],[46869,"px_level770.js"],[46958,"px_abenteuer14.js"],[47082,"px_level7130.js"],[47171,"px_abenteuer15.js"],[47338,"px_level7180.js"],[47604,"lumicheckt300.js"],[47797,"schreiben300.js"],[48011,"rechenkarte300.js"],[48131,"einmaleins730.js"],[48308,"lerncheck300.js"],[48531,"material300.js"],[48861,"lernweg300.js"],[49385,"px_ski.js"],[50027,"px_wurf.js"],[50556,"px_insel.js"],[51757,"px_kicker.js"],[52692,"px_eis.js"],[53678,"px_run.js"],[54893,"px_brk.js"],[55855,"px_pol.js"],[57206,"px_frog.js"],[58466,"px_angel.js"],[59781,"px_golf.js"],[60815,"px_tauch.js"],[62080,"px_hockey.js"],[63036,"px_lab.js"],[64371,"px_plopp.js"],[65577,"px_stadion.js"],[67088,"px_stadion2.js"],[67140,"px_training.js"],[67509,"cm.js"],[67999,"cmwelt.js"],[68055,"cm_baeck.js"],[68848,"cm_bahn.js"],[69612,"cm_detek.js"],[70329,"cm_markt.js"],[71042,"ff.js"],[71199,"ff_mathe.js"],[73189,"ff_deutsch.js"],[74781,"ff_sach_a.js"],[77041,"ff_sach_b.js"],[79271,"ff_sprachen.js"],[81679,"zm.js"],[82592,"tt.js"],[82805,"data_tagebuch.js"],[82848,"data_hoerspiel.js"],[83007,"leseecke.js"],[83334,"kt.js"],[83637,"comicbuch.js"],[83915,"alce.js"],[84078,"alce_aufg.js"],[84269,"formen.js"],[84720,"data_formen.js"],[84961,"data_formen2.js"],[85183,"spielzeit.js"],[85405,"data_faktmeinung.js"],[85524,"data_es248.js"],[85788,"data_en249.js"],[86027,"data_wissen249.js"],[86458,"data_kunst249.js"],[86741,"data_fussball250.js"],[86865,"data_werte252.js"],[87118,"data_lesen252.js"],[87179,"data_k34_252.js"],[87265,"art254.js"],[87383,"data_werte255.js"],[87521,"data_lesen255.js"],[87657,"forscher255.js"],[87805,"zufall250.js"],[87851,"stufe259.js"],[87861,"advent.js"],[88124,"wdh.js"],[88222,"eswarm288.js"],[88273,"abwechslung294.js"],[88348,"bilder293a.js"],[88438,"bilder293b.js"],[88568,"bilder293c.js"],[88666,"bilder293d.js"],[88788,"bilder293e.js"],[88952,"bilder293f.js"],[89033,"bilder292.js"],[89479,"denk.js"],[89516,"data_viaje265.js"],[89659,"klassenarbeit.js"],[89792,"quizduell.js"],[89915,"neu267.js"],[90180,"prog.js"],[90285,"lernstand.js"],[90352,"blatt.js"],[90454,"uebung295.js"],[90776,"schuh296.js"],[90984,"uebung297.js"],[91371,"minus298.js"],[91612,"schrift299.js"],[91740,"data_es271.js"],[91854,"plus269.js"],[91948,"schach.js"],[92180,"schachtaktik.js"],[92432,"schachreise740.js"],[92517,"fun270.js"],[92680,"data_neu274.js"],[92897,"plus272.js"],[92951,"spiele274.js"],[93074,"kasten.js"],[93178,"erklaer.js"],[93291,"apa.js"],[93372,"neu276.js"],[93513,"spiele276.js"],[93563,"neu277.js"],[93742,"spiele277.js"],[93997,"lernen278.js"],[94266,"spiele278.js"],[94609,"lernen279.js"],[94935,"lernen279b.js"],[95344,"spanisch280.js"],[95636,"spanisch283.js"],[95869,"mehr281.js"],[96015,"grafik280.js"],[96394,"tiefsee280.js"],[96672,"abenteuer280.js"],[96884,"abenteuer281.js"],[96996,"design281.js"],[97128,"party281.js"],[97259,"grafik281.js"],[97476,"traumtor292.js"],[97683,"kart293.js"],[97960,"lumi_live.js"],[98076,"sicher.js"],[98260,"stil.js"],[98314,"zurueck287.js"],[98357,"nfbilder300.js"],[98520,"formen300.js"],[99127,"musik300.js"],[99339,"lernweg300b.js"],[99462,"lernweg300c.js"],[99622,"espanol300.js"],[99728,"fabel310_bild.js"],[99979,"fabel310.js"],[100370,"eisbude310.js"],[100596,"turbo310.js"],[100801,"sumo310.js"],[100936,"beifahrer310.js"],[101011,"dreier310.js"],[101127,"ring310.js"],[101236,"loch330.js"],[101586,"reise340.js"],[101656,"fisch340.js"],[102212,"rutsche340.js"],[102623,"knobel340.js"],[102861,"frucht350.js"],[103166,"vulkan350.js"],[103409,"delfin350.js"],[103604,"musik350.js"],[103774,"arcade360.js"],[103890,"strasse360.js"],[104186,"blasen360.js"],[104394,"meer360.js"],[104563,"spirale360.js"],[104727,"sterne360.js"],[104934,"alt360a.js"],[105204,"alt360b.js"],[105397,"alt360c.js"],[105651,"alt360d.js"],[105814,"alt370a.js"],[106011,"alt370b.js"],[106215,"alt370c.js"],[106353,"gl390.js"],[106596,"lauf390.js"],[107105,"ab3_level.js"],[107450,"abenteuer400.js"],[107944,"figuren410.js"],[108039,"kart410.js"],[108392,"show410.js"],[108707,"ball410.js"],[109020,"fussball420.js"],[109445,"farbe420.js"],[109726,"flug430.js"],[109916,"sport430.js"],[110287,"insel440.js"],[110567,"buddel440.js"],[110926,"party450.js"],[111334,"tiere450.js"],[111746,"malbuch460a.js"],[112069,"malbuch460b.js"],[112328,"malbuch460c.js"],[112433,"malkunst590.js"],[112975,"malweihn7180.js"],[113386,"malweihn7230.js"],[113717,"malweich7240.js"],[114261,"malweich7250.js"],[114591,"airhockey470.js"],[114868,"zwei480.js"],[114902,"minigolf480.js"],[115179,"schneeball480.js"],[115477,"billard480.js"],[115702,"kissen490.js"],[116048,"gleiter490.js"],[116422,"koch490.js"],[116856,"pxzwei501.js"],[116879,"belohnung311.js"],[117040,"belohnung480.js"],[117123,"einst502.js"],[117164,"pixmal510_bilder.js"],[117476,"pixmal530_bilder.js"],[117598,"pixmal7180_bilder.js"],[117638,"pixmal510.js"],[118240,"druck311.js"],[118422,"zwei580.js"],[118609,"gym550.js"],[118933,"gym550_mathe5.js"],[119201,"gym550_deutsch5.js"],[119403,"gym550_englisch5.js"],[119514,"gym550_nawi5.js"],[119777,"gym550_gesell5.js"],[120011,"gym550_mehr5.js"],[120165,"gym600_mathe6.js"],[120411,"gym600_deutsch6.js"],[120573,"gym600_englisch6.js"],[120726,"gym600_nawi6.js"],[121014,"gym600_gesell6.js"],[121219,"gym630_mathe7.js"],[121500,"gym630_mathe8.js"],[121719,"gym630_deutsch.js"],[121991,"gym630_englisch.js"],[122211,"gym630_nawi7.js"],[122459,"gym630_nawi8.js"],[122699,"gym630_gesell.js"],[123075,"gym630_mehr.js"],[123443,"gym700_5.js"],[123978,"gym700_6a.js"],[124369,"gym700_6b.js"],[124729,"gym720_7a.js"],[125034,"gym720_7b.js"],[125423,"gym720_8a.js"],[125706,"gym720_8b.js"],[126221,"gym730_56.js"],[126438,"gym740_mehr.js"],[126607,"gym740_9.js"],[126993,"gym750_d5.js"],[127122,"gym750_e5.js"],[127328,"gym750_e67.js"],[127423,"gym750_nawi.js"],[127568,"gym750_gesell.js"],[127721,"gym750_mathe.js"],[127992,"gym790_9m.js"],[128304,"gym790_9de.js"],[128743,"gym790_9n.js"],[129156,"gym790_9g.js"],[129543,"gym790_tief.js"],[129837,"gym7100_9.js"],[130015,"gym7130_10m.js"],[130454,"gym7130_10g.js"],[130836,"gym7130_10s.js"],[131055,"k2_610.js"],[131132,"k2_sach610a.js"],[131381,"k2_sach610b.js"],[131876,"k2_deutsch610.js"],[132210,"k2_englisch610.js"],[132375,"k34_650.js"],[132652,"k34_sach650b.js"],[132961,"k34_sach650c.js"],[133390,"k34_deutsch650.js"],[133769,"k34_mehr650.js"],[134441,"lern670.js"],[134517,"werte680.js"],[134939,"kunst680.js"],[135345,"englisch680.js"],[135565,"englisch750.js"],[135763,"kunst690.js"],[135857,"hoeren690.js"],[135999,"werte700.js"],[136269,"kunst700.js"],[136601,"es710.js"],[137056,"mehr710.js"],[137413,"es720.js"],[137925,"mehr730.js"],[138192,"mehr730d.js"],[138296,"mathe740.js"],[138577,"es740.js"],[138661,"es750.js"],[138809,"deutsch740.js"],[138980,"deutsch750.js"],[139196,"spiele760.js"],[139426,"lernen770.js"],[139653,"m4_7100.js"],[139900,"k4_7100.js"],[140263,"musport_7110.js"],[140944,"fit_7130.js"],[141080,"es7130.js"],[141200,"kunst7140.js"],[141244,"lehrplan7140.js"],[141432,"merkblatt7140.js"],[141721,"ratebremse770.js"],[141777,"pixel611.js"],[141813,"px620.js"],[142000,"px_arena.js"],[142393,"px_billard.js"],[142654,"px_koch.js"],[143053,"px_kart.js"],[143413,"px640.js"],[143436,"px_kissen.js"],[143817,"px_autoball.js"],[144112,"px_buddel.js"],[144344,"px_inselab.js"],[144576,"px720.js"],[144695,"px_tennis.js"],[145088,"px_natur.js"],[145645,"px_zweiweg.js"],[146023,"px_takt.js"],[146367,"px_buch.js"],[146741,"px_dorf.js"],[147151,"px_turm770.js"],[147441,"px_schlange770.js"],[147636,"px_bloecke770.js"],[147854,"px_kraft7180.js"],[148305,"px_karriere7180.js"],[148620,"px_tierfreunde7180.js"],[148885,"px_geschichte7180.js"],[149152,"lg800_basis.js"],[149316,"lg800_garten.js"],[149541,"lg800_bahnhof.js"],[149765,"lg800_karte.js"],[150054,"gym800_koord.js"],[150204,"lg810_kombi.js"],[150439,"lg810_buecherei.js"],[150656,"uebung7190.js"],[150942,"uebung7200.js"],[151212,"uebung7210.js"],[151340,"uebung7220.js"],[151642,"freunde.js"],[151779,"start.js"],[151789,null],[151799,null]]};
+var VER = '7.26.0';
+var MAP = {"probe":0,"files":[[10607,"fehler_kern.js"],[10896,null],[10898,"data.js"],[11675,"data_more.js"],[12054,"data_su2.js"],[12281,"data_es.js"],[12654,"data_wissen.js"],[12856,"data_v21.js"],[13544,"data_v24.js"],[14035,"data_v25.js"],[14524,"data_v26.js"],[14623,"data_v29.js"],[14935,"data_v30.js"],[15296,"data_v31.js"],[15602,"data_kunst.js"],[15799,"data_v214.js"],[15902,"data_v216.js"],[16195,"schrift.js"],[16499,"eingabe.js"],[16710,"data_k34m.js"],[17231,"data_k34d.js"],[17585,"data_k34s.js"],[18043,"data_v224.js"],[18916,"data_v225w.js"],[19285,"data_v225k.js"],[19729,"data_herz.js"],[20083,"data_fb226.js"],[20226,"data_tf226.js"],[20433,"data_v227a.js"],[21535,"data_v227b.js"],[22489,"data_h28b.js"],[22529,"data_l28a.js"],[23395,"data_l28b.js"],[24575,"data_schaetz.js"],[25057,"data_party8.js"],[25107,"data_alce.js"],[25781,"data_alce2.js"],[26030,"data_alce3.js"],[26445,"data_alce4.js"],[27264,"registry.js"],[27778,"app.js"],[29102,"fun.js"],[29690,"fun2.js"],[30006,"atelier.js"],[30380,"kunst225.js"],[30570,"herz.js"],[30934,"reise.js"],[31236,"iglu.js"],[31402,"offline.js"],[31512,"party.js"],[31996,"meine.js"],[32352,"loeffel.js"],[32523,"trend.js"],[33065,"fun228a.js"],[33926,"fun228b.js"],[34603,"kueche.js"],[35642,"stimme.js"],[35697,"klassen.js"],[35850,"freunde_vorab.js"],[35871,"mut.js"],[36293,"schule.js"],[36782,"fussball226.js"],[37104,"schaetzen.js"],[37535,"party8.js"],[38154,"tiere.js"],[38613,"fussball232.js"],[38828,"party8b.js"],[39130,"weg.js"],[39351,"px.js"],[39776,"px_fein.js"],[39853,"px_data.js"],[40110,"pxwelt.js"],[40194,"px_abenteuer.js"],[41027,"px_abenteuer2.js"],[41782,"px_abenteuer3.js"],[42173,"px_abenteuer4.js"],[42383,"px_baukasten.js"],[42510,"px_abenteuer_fein.js"],[42739,"px_abenteuer_fein2.js"],[43091,"px_abenteuer5.js"],[43498,"px_abenteuer6.js"],[43775,"px_abenteuer7.js"],[44131,"px_level300.js"],[44682,"px_schwach300.js"],[44756,"px_zwei300.js"],[44870,"px_abenteuer8.js"],[45227,"px_abenteuer9.js"],[45581,"px_level660.js"],[45922,"px_abenteuer10.js"],[46071,"px_level730.js"],[46160,"px_abenteuer11.js"],[46314,"px_level740.js"],[46403,"px_geist740.js"],[46499,"px_abenteuer12.js"],[46645,"px_level760.js"],[46734,"px_abenteuer13.js"],[46870,"px_level770.js"],[46959,"px_abenteuer14.js"],[47083,"px_level7130.js"],[47172,"px_abenteuer15.js"],[47339,"px_level7180.js"],[47605,"lumicheckt300.js"],[47798,"schreiben300.js"],[48012,"rechenkarte300.js"],[48132,"einmaleins730.js"],[48309,"lerncheck300.js"],[48532,"material300.js"],[48862,"lernweg300.js"],[49386,"px_ski.js"],[50028,"px_wurf.js"],[50557,"px_insel.js"],[51758,"px_kicker.js"],[52693,"px_eis.js"],[53679,"px_run.js"],[54894,"px_brk.js"],[55856,"px_pol.js"],[57207,"px_frog.js"],[58467,"px_angel.js"],[59782,"px_golf.js"],[60816,"px_tauch.js"],[62081,"px_hockey.js"],[63037,"px_lab.js"],[64372,"px_plopp.js"],[65578,"px_stadion.js"],[67089,"px_stadion2.js"],[67141,"px_training.js"],[67510,"cm.js"],[68000,"cmwelt.js"],[68056,"cm_baeck.js"],[68849,"cm_bahn.js"],[69613,"cm_detek.js"],[70330,"cm_markt.js"],[71043,"ff.js"],[71200,"ff_mathe.js"],[73190,"ff_deutsch.js"],[74782,"ff_sach_a.js"],[77042,"ff_sach_b.js"],[79272,"ff_sprachen.js"],[81680,"zm.js"],[82593,"tt.js"],[82806,"data_tagebuch.js"],[82849,"data_hoerspiel.js"],[83008,"leseecke.js"],[83335,"kt.js"],[83638,"comicbuch.js"],[83916,"alce.js"],[84079,"alce_aufg.js"],[84270,"formen.js"],[84721,"data_formen.js"],[84962,"data_formen2.js"],[85184,"spielzeit.js"],[85406,"data_faktmeinung.js"],[85525,"data_es248.js"],[85789,"data_en249.js"],[86028,"data_wissen249.js"],[86459,"data_kunst249.js"],[86742,"data_fussball250.js"],[86866,"data_werte252.js"],[87119,"data_lesen252.js"],[87180,"data_k34_252.js"],[87266,"art254.js"],[87384,"data_werte255.js"],[87522,"data_lesen255.js"],[87658,"forscher255.js"],[87806,"zufall250.js"],[87852,"stufe259.js"],[87862,"advent.js"],[88125,"wdh.js"],[88223,"eswarm288.js"],[88274,"abwechslung294.js"],[88349,"bilder293a.js"],[88439,"bilder293b.js"],[88569,"bilder293c.js"],[88667,"bilder293d.js"],[88789,"bilder293e.js"],[88953,"bilder293f.js"],[89034,"bilder292.js"],[89480,"denk.js"],[89517,"data_viaje265.js"],[89660,"klassenarbeit.js"],[89793,"quizduell.js"],[89916,"neu267.js"],[90181,"prog.js"],[90286,"lernstand.js"],[90353,"blatt.js"],[90455,"uebung295.js"],[90777,"schuh296.js"],[90985,"uebung297.js"],[91372,"minus298.js"],[91613,"schrift299.js"],[91741,"data_es271.js"],[91855,"plus269.js"],[91949,"schach.js"],[92181,"schachtaktik.js"],[92433,"schachreise740.js"],[92518,"fun270.js"],[92681,"data_neu274.js"],[92898,"plus272.js"],[92952,"spiele274.js"],[93075,"kasten.js"],[93179,"erklaer.js"],[93292,"apa.js"],[93373,"neu276.js"],[93514,"spiele276.js"],[93564,"neu277.js"],[93743,"spiele277.js"],[93998,"lernen278.js"],[94267,"spiele278.js"],[94610,"lernen279.js"],[94936,"lernen279b.js"],[95345,"spanisch280.js"],[95637,"spanisch283.js"],[95870,"mehr281.js"],[96016,"grafik280.js"],[96395,"tiefsee280.js"],[96673,"abenteuer280.js"],[96885,"abenteuer281.js"],[96997,"design281.js"],[97129,"party281.js"],[97260,"grafik281.js"],[97477,"traumtor292.js"],[97684,"kart293.js"],[97961,"lumi_live.js"],[98077,"sicher.js"],[98261,"stil.js"],[98315,"zurueck287.js"],[98358,"nfbilder300.js"],[98521,"formen300.js"],[99128,"musik300.js"],[99340,"lernweg300b.js"],[99463,"lernweg300c.js"],[99623,"espanol300.js"],[99729,"fabel310_bild.js"],[99980,"fabel310.js"],[100371,"eisbude310.js"],[100597,"turbo310.js"],[100802,"sumo310.js"],[100937,"beifahrer310.js"],[101012,"dreier310.js"],[101128,"ring310.js"],[101237,"loch330.js"],[101587,"reise340.js"],[101657,"fisch340.js"],[102213,"rutsche340.js"],[102624,"knobel340.js"],[102862,"frucht350.js"],[103167,"vulkan350.js"],[103410,"delfin350.js"],[103605,"musik350.js"],[103775,"arcade360.js"],[103891,"strasse360.js"],[104187,"blasen360.js"],[104395,"meer360.js"],[104564,"spirale360.js"],[104728,"sterne360.js"],[104935,"alt360a.js"],[105205,"alt360b.js"],[105398,"alt360c.js"],[105652,"alt360d.js"],[105815,"alt370a.js"],[106012,"alt370b.js"],[106216,"alt370c.js"],[106354,"gl390.js"],[106597,"lauf390.js"],[107106,"ab3_level.js"],[107451,"abenteuer400.js"],[107945,"figuren410.js"],[108040,"kart410.js"],[108393,"show410.js"],[108708,"ball410.js"],[109021,"fussball420.js"],[109446,"farbe420.js"],[109727,"flug430.js"],[109917,"sport430.js"],[110288,"insel440.js"],[110568,"buddel440.js"],[110927,"party450.js"],[111335,"tiere450.js"],[111747,"malbuch460a.js"],[112070,"malbuch460b.js"],[112329,"malbuch460c.js"],[112434,"malkunst590.js"],[112976,"malweihn7180.js"],[113387,"malweihn7230.js"],[113718,"malweich7240.js"],[114262,"malweich7250.js"],[114592,"malszene7260.js"],[115402,"airhockey470.js"],[115679,"zwei480.js"],[115713,"minigolf480.js"],[115990,"schneeball480.js"],[116288,"billard480.js"],[116513,"kissen490.js"],[116859,"gleiter490.js"],[117233,"koch490.js"],[117667,"pxzwei501.js"],[117690,"belohnung311.js"],[117851,"belohnung480.js"],[117934,"einst502.js"],[117975,"pixmal510_bilder.js"],[118287,"pixmal530_bilder.js"],[118409,"pixmal7180_bilder.js"],[118449,"pixmal510.js"],[119051,"druck311.js"],[119233,"zwei580.js"],[119420,"gym550.js"],[119744,"gym550_mathe5.js"],[120012,"gym550_deutsch5.js"],[120214,"gym550_englisch5.js"],[120325,"gym550_nawi5.js"],[120588,"gym550_gesell5.js"],[120822,"gym550_mehr5.js"],[120976,"gym600_mathe6.js"],[121222,"gym600_deutsch6.js"],[121384,"gym600_englisch6.js"],[121537,"gym600_nawi6.js"],[121825,"gym600_gesell6.js"],[122030,"gym630_mathe7.js"],[122311,"gym630_mathe8.js"],[122530,"gym630_deutsch.js"],[122802,"gym630_englisch.js"],[123022,"gym630_nawi7.js"],[123270,"gym630_nawi8.js"],[123510,"gym630_gesell.js"],[123886,"gym630_mehr.js"],[124254,"gym700_5.js"],[124789,"gym700_6a.js"],[125180,"gym700_6b.js"],[125540,"gym720_7a.js"],[125845,"gym720_7b.js"],[126234,"gym720_8a.js"],[126517,"gym720_8b.js"],[127032,"gym730_56.js"],[127249,"gym740_mehr.js"],[127418,"gym740_9.js"],[127804,"gym750_d5.js"],[127933,"gym750_e5.js"],[128139,"gym750_e67.js"],[128234,"gym750_nawi.js"],[128379,"gym750_gesell.js"],[128532,"gym750_mathe.js"],[128803,"gym790_9m.js"],[129115,"gym790_9de.js"],[129554,"gym790_9n.js"],[129967,"gym790_9g.js"],[130354,"gym790_tief.js"],[130648,"gym7100_9.js"],[130826,"gym7130_10m.js"],[131265,"gym7130_10g.js"],[131647,"gym7130_10s.js"],[131866,"k2_610.js"],[131943,"k2_sach610a.js"],[132192,"k2_sach610b.js"],[132687,"k2_deutsch610.js"],[133021,"k2_englisch610.js"],[133186,"k34_650.js"],[133463,"k34_sach650b.js"],[133772,"k34_sach650c.js"],[134201,"k34_deutsch650.js"],[134580,"k34_mehr650.js"],[135252,"lern670.js"],[135328,"werte680.js"],[135750,"kunst680.js"],[136156,"englisch680.js"],[136376,"englisch750.js"],[136574,"kunst690.js"],[136668,"hoeren690.js"],[136810,"werte700.js"],[137080,"kunst700.js"],[137412,"es710.js"],[137867,"mehr710.js"],[138224,"es720.js"],[138736,"mehr730.js"],[139003,"mehr730d.js"],[139107,"mathe740.js"],[139388,"es740.js"],[139472,"es750.js"],[139620,"deutsch740.js"],[139791,"deutsch750.js"],[140007,"spiele760.js"],[140237,"lernen770.js"],[140464,"m4_7100.js"],[140711,"k4_7100.js"],[141074,"musport_7110.js"],[141755,"fit_7130.js"],[141891,"es7130.js"],[142011,"kunst7140.js"],[142055,"lehrplan7140.js"],[142243,"merkblatt7140.js"],[142532,"ratebremse770.js"],[142588,"pixel611.js"],[142624,"px620.js"],[142811,"px_arena.js"],[143204,"px_billard.js"],[143465,"px_koch.js"],[143864,"px_kart.js"],[144224,"px640.js"],[144247,"px_kissen.js"],[144628,"px_autoball.js"],[144923,"px_buddel.js"],[145155,"px_inselab.js"],[145387,"px720.js"],[145506,"px_tennis.js"],[145899,"px_natur.js"],[146456,"px_zweiweg.js"],[146834,"px_takt.js"],[147178,"px_buch.js"],[147552,"px_dorf.js"],[147962,"px_turm770.js"],[148252,"px_schlange770.js"],[148447,"px_bloecke770.js"],[148665,"px_kraft7180.js"],[149116,"px_karriere7180.js"],[149431,"px_tierfreunde7180.js"],[149696,"px_geschichte7180.js"],[149963,"lg800_basis.js"],[150127,"lg800_garten.js"],[150352,"lg800_bahnhof.js"],[150576,"lg800_karte.js"],[150865,"gym800_koord.js"],[151015,"lg810_kombi.js"],[151250,"lg810_buecherei.js"],[151467,"uebung7190.js"],[151753,"uebung7200.js"],[152023,"uebung7210.js"],[152151,"uebung7220.js"],[152453,"freunde.js"],[152590,"start.js"],[152600,null],[152610,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -27779,9 +27779,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.25.0';
+const APP_VERSION = '7.26.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.26.0", d: "04.12.2026", t: ["Neu im Malbuch: Weihnachts-Szenen mit 100 vollen Ausmalbildern wie aus einem Weihnachts-Malbuch. Auf jeder Seite ist viel los: der Weihnachtsmann winkt, Rentiere springen durch den Schnee, Pinguine mit Strickmütze und Ohrenwärmern, Kinder beim Rodeln und Schmücken, Waldtiere am Futterhaus, Wichtel in der Werkstatt, Nikolaus mit Stab und Stiefeln, die Krippe mit Maria, Josef, Hirten und den Heiligen Drei Königen, die vier Adventssonntage, Weihnachtsmarkt mit Karussell, Schwibbogen und Pyramide. Dazu Häuser mit Schneedach, geschmückte Bäume mit Ketten, bauschige Wolken, große Schneeflocken und ein Mond mit Gesicht. Jedes Bild gibt es in vier Stufen, von Einfach bis Viele Details. Das Malbuch öffnet einmal beim neuen Bereich"] },
 { v: "7.25.0", d: "04.12.2026", t: ["Weihnachts-Bilderbuch: 50 neue Ausmalbilder im weichen Bilderbuch-Stil, jetzt sind es 100. Neu dabei sind Hund, Eichhörnchen, Robbe, Einhorn, ein kleiner Dino, Kinder in Winterjacken und ein Nussknacker, dazu Lebkuchenhaus, Schneekugel, Tasse Kakao, Plätzchenteller, Spielzeug-Eisenbahn, Schaukelpferd, Weihnachtsstern im Topf, Haustür mit Kranz, Weihnachtsmarkt, Rodeln und Schlittschuhlaufen. Jedes Bild gibt es wieder in vier Stufen, von Einfach bis Viele Details"] },
 { v: "7.24.0", d: "04.12.2026", t: ["Neu im Malbuch: das Weihnachts-Bilderbuch mit 50 Ausmalbildern in einem weicheren Bilderbuch-Stil. Runde Formen, klare Linien und keine Muster, dafür ganze Szenen: Schneemann, Pinguin, Rentier, Teddy, Eisbär, Katze, Fuchs, Eule, Hase, Igel, Maus, Wichtel, Weihnachtsmann und Engel, dazu Kamin, Fenster, Iglu, Schlitten, Adventskranz und ein Bild mit „Frohe Weihnachten“. Jedes Bild gibt es in vier Stufen: Einfach nur mit den großen Formen, Mittel mit Hintergrund, Normal mit Schal, Schmuck und Sternen, Viele Details mit vielen kleinen Flächen. Das Malbuch öffnet einmal beim neuen Bereich"] },
 { v: "7.23.0", d: "04.12.2026", t: ["Weihnachts-Malbuch: 101 neue Ausmalbilder, jetzt sind es 125 verschiedene. Neu sind zum Beispiel Tiere mit Weihnachtsmütze, Lebkuchenmänner, Kamin und Weihnachtsstube, Fensterbilder, Weihnachtsmarkt-Buden, Adventskalender zum Ausmalen, Kugeln, Sterne, Kerzen, Tannenwälder, drei neue Mandalas und Szenen mit Schneemann, Rentier, Engeln und Nussknackern. Jedes Bild gibt es in vier Stufen, von Einfach bis Viele Details"] },
@@ -114587,6 +114588,816 @@ const WS_BILDER2 = [
 ['Die Weihnachtsfreunde', d => wsHimmel(d, { frei: [[368, 420, 340]] }) + wsBoden(800, d) + wsFig('schneemann', 380, 880, 1, d) + wsFig('rentier', 140, 905, .8, d) + wsFig('pinguin', 605, 910, .8, d) + (d >= .5 ? wsTeil(wsGeschenk(90, 80, d), 250, 930, 1) + wsTeil(wsGeschenk(80, 70, d), 490, 935, 1) : '')]
 ];
 WS_BILDER.push(...WS_BILDER2);
+
+/*@@src malszene7260.js@@*/
+
+
+
+
+
+
+
+
+const szPt = ([x, y]) => `${wsN(x)} ${wsN(y)}`;
+
+
+function szBausch(pts, f = .6, zu = true) {
+let p = 'M' + szPt(pts[0]); const n = pts.length, m = zu ? n : n - 1;
+for (let i = 0; i < m; i++) { const a = pts[i], b = pts[(i + 1) % n];
+if (a[2] === 'L') { p += ' L' + szPt(b); continue; }
+const L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, r = wsN(L * (typeof a[2] === 'number' ? a[2] : f)); p += ` A${r} ${r} 0 0 1 ${szPt(b)}`; }
+return p + (zu ? ' Z' : '');
+}
+function szRund(cx, cy, rx, ry, n, f = .6, a0 = 0) { const pts = []; for (let k = 0; k < n; k++) { const a = a0 + Math.PI * 2 * k / n; pts.push([cx + Math.cos(a) * rx, cy + Math.sin(a) * ry]); } return szBausch(pts, f); }
+function szFellR(x0, y0, x1, y1, nx, ny = 1, f = .62) {
+const pts = []; for (let k = 0; k < nx; k++) pts.push([x0 + (x1 - x0) * k / nx, y0]); for (let k = 0; k < ny; k++) pts.push([x1, y0 + (y1 - y0) * k / ny]);
+for (let k = 0; k < nx; k++) pts.push([x1 - (x1 - x0) * k / nx, y1]); for (let k = 0; k < ny; k++) pts.push([x0, y1 - (y1 - y0) * k / ny]);
+return szBausch(pts, f);
+}
+const szDreh = (x, y, a, inner) => `<g transform="translate(${wsN(x)} ${wsN(y)}) rotate(${wsN(a)})">${inner}</g>`;
+const szLerp = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+
+
+const szLach = (P, x, y, r) => P.l(`M${wsN(x - r)} ${wsN(y + r * .35)} Q${wsN(x)} ${wsN(y - r * 1.15)} ${wsN(x + r)} ${wsN(y + r * .35)}`, 'd');
+function szMund(P, x, y, w, zunge = true) {
+let t = P.f(`M${wsN(x - w)} ${wsN(y)} Q${wsN(x)} ${wsN(y + w * .28)} ${wsN(x + w)} ${wsN(y)} C${wsN(x + w * .92)} ${wsN(y + w * 1.32)} ${wsN(x - w * .92)} ${wsN(y + w * 1.32)} ${wsN(x - w)} ${wsN(y)} Z`, 'm');
+if (zunge) t += P.f(`M${wsN(x - w * .52)} ${wsN(y + w * .84)} C${wsN(x - w * .36)} ${wsN(y + w * .5)} ${wsN(x + w * .36)} ${wsN(y + w * .5)} ${wsN(x + w * .52)} ${wsN(y + w * .84)} C${wsN(x + w * .3)} ${wsN(y + w * 1.02)} ${wsN(x - w * .3)} ${wsN(y + w * 1.02)} ${wsN(x - w * .52)} ${wsN(y + w * .84)} Z`, 'f');
+return t;
+}
+const szWange = (P, x, y, r) => P.e(x, y, r, r * .7, 'f');
+function szStrick(P, cx, y, b, d) {
+let t = szRund(cx, y - b * 1.12, b * .3, b * .3, 9, .6);
+t = P.f(t) + P.f(`M${wsN(cx - b)} ${wsN(y)} C${wsN(cx - b)} ${wsN(y - b * 1.25)} ${wsN(cx + b)} ${wsN(y - b * 1.25)} ${wsN(cx + b)} ${wsN(y)} Z`);
+if (d >= 1) [-.5, 0, .5].forEach(fx => { t += P.l(`M${wsN(cx + fx * b * .9)} ${wsN(y - 4)} Q${wsN(cx + fx * b * .7)} ${wsN(y - b * .55)} ${wsN(cx + fx * b * .35)} ${wsN(y - b * .86)}`, 'f'); });
+t += P.rr(cx - b * 1.08, y - b * .2, cx + b * 1.08, y + b * .24, 12);
+if (d >= .5) for (let k = -4; k <= 4; k++) t += P.l(`M${wsN(cx + k * b * .22)} ${wsN(y - b * .14)} L${wsN(cx + k * b * .22)} ${wsN(y + b * .18)}`, 'f');
+return t;
+}
+function szOhr(P, cx, y, b) {
+return P.rohr([[cx - b * .98, y], [cx - b * .7, y - b * .86], [cx, y - b * 1.16], [cx + b * .7, y - b * .86], [cx + b * .98, y]], 16, 'm') + P.f(szRund(cx - b * 1.02, y + 4, b * .3, b * .34, 9)) + P.f(szRund(cx + b * 1.02, y + 4, b * .3, b * .34, 9));
+}
+function szFaeustling(P, x, y, a, s = 1) {
+return szDreh(x, y, a, P.f(`M${-22 * s} 0 C${-28 * s} ${-36 * s} ${-20 * s} ${-64 * s} ${4 * s} ${-64 * s} C${26 * s} ${-64 * s} ${32 * s} ${-40 * s} ${26 * s} 0 Z`) + P.f(`M${-20 * s} ${-18 * s} C${-42 * s} ${-22 * s} ${-48 * s} ${-44 * s} ${-36 * s} ${-50 * s} C${-26 * s} ${-54 * s} ${-18 * s} ${-42 * s} ${-14 * s} ${-34 * s} Z`));
+}
+
+
+function szWolke(x, y, w, v = 0) {
+const h = w * .46, ws = [[180, 0], [208, .9], [240, 1], [275, 1.06], [310, .95], [338, .9], [360, 0]].map(([g, k], i) => { const a = (g + (i && i < 6 ? (v % 3 - 1) * 6 : 0)) * Math.PI / 180; return [x + Math.cos(a) * w / 2, y + Math.sin(a) * h * (k || 0) - (i === 0 || i === 6 ? h * .12 : 0)]; });
+const pts = ws.map((p, i) => i === 6 ? [p[0], p[1], .55] : [p[0], p[1], .56]);
+pts.push([x + w * .32, y + 4, .62], [x - w * .1, y + 6, .62], [x - w * .38, y + 2, .6]);
+return `<path d="${szBausch(pts)}" stroke-width="${WS_L.m}"/>`;
+}
+function szMond(x, y, R, d) {
+const P = wsStift(1), c = Math.cos(70 * Math.PI / 180), s = Math.sin(70 * Math.PI / 180), ox = x + R * c, oy1 = y - R * s, oy2 = y + R * s;
+let t = P.f(`M${wsN(ox)} ${wsN(oy1)} A${R} ${R} 0 1 0 ${wsN(ox)} ${wsN(oy2)} A${wsN(R * 1.15)} ${wsN(R * 1.15)} 0 0 1 ${wsN(ox)} ${wsN(oy1)} Z`);
+if (d >= .5) t += szLach(P, x - R * .42, y - R * .22, R * .13) + P.l(`M${wsN(x - R * .56)} ${wsN(y + R * .22)} Q${wsN(x - R * .36)} ${wsN(y + R * .38)} ${wsN(x - R * .2)} ${wsN(y + R * .2)}`, 'm');
+if (d >= 1) t += szWange(P, x - R * .7, y + R * .02, R * .1);
+return t;
+}
+function szFlockeD(cx, cy, R, rot = 0) {
+const h = R * .1, a = 52 * Math.PI / 180, sa = Math.sin(a), ca = Math.cos(a), re = [['L', h, -h * 1.732]];
+const ast = (b, l) => { const t1 = h * (1 - ca) / sa, t2 = h * (1 + ca) / sa; re.push(['L', h, -b + h * sa - t1 * ca], ['L', h * ca + l * sa, -b + h * sa - l * ca], ['A', -h * ca + l * sa, -b - h * sa - l * ca], ['L', h, -b - h * sa - t2 * ca]); };
+ast(R * .42, R * .3); ast(R * .7, R * .2); re.push(['L', h, -R], ['A', -h, -R]);
+const arm = re.slice(); for (let i = re.length - 3; i >= 0; i--) arm.push([re[i + 1][0], -re[i][1], re[i][2]]);
+let p = '';
+for (let k = 0; k < 6; k++) { const ph = (-60 * k + rot) * Math.PI / 180, co = Math.cos(ph), si = Math.sin(ph);
+arm.forEach(([c, x, y], i) => { if (k && !i) return; const X = cx + x * co - y * si, Y = cy + x * si + y * co; p += (!p ? 'M' : c === 'A' ? ` A${wsN(h)} ${wsN(h)} 0 0 0 ` : ' L') + `${wsN(X)} ${wsN(Y)}`; }); }
+return p + ' Z';
+}
+function szFlocke(x, y, R, d = 1, rot = 0) { const P = wsStift(1); return P.f(szFlockeD(x, y, R, rot), 'm') + (d >= 1 ? P.f(wsSternD(x, y, R * .26, R * .2, 6, -90 + rot, .3), 'f') : ''); }
+function szSternS(x, y, R, d, strahlen = true) {
+const P = wsStift(1); let t = P.f(wsSternD(x, y, R, R * .5), 'd');
+if (strahlen && d >= .5) for (let k = 0; k < 8; k++) { const a = (k * 45 - 22.5) * Math.PI / 180, r1 = R * 1.25, r2 = R * (k % 2 ? 1.6 : 1.8); t += P.l(`M${wsN(x + Math.cos(a) * r1)} ${wsN(y + Math.sin(a) * r1)} L${wsN(x + Math.cos(a) * r2)} ${wsN(y + Math.sin(a) * r2)}`, 'm'); }
+return t;
+}
+
+
+function szTiers(h, n, W, st) {
+const top = -h, L = [];
+for (let k = n - 1; k >= 0; k--) { const y0 = top + (h - st) * k / (n + .25), y1 = top + (h - st) * Math.min(1, (k + 1.3) / (n + .25)), ww = W * (.38 + .62 * (k + 1) / n), m = Math.max(3, Math.round(ww / 34)), dy = y1 - y0;
+const re = [[0, y0], [ww * .3, y0 + dy * .45], [ww * .78, y1 - dy * .18], [ww, y1 - 4]];
+let p = `M0 ${wsN(y0)} C${szPt(re[1])} ${szPt(re[2])} ${szPt(re[3])}`;
+for (let j = 1; j <= m; j++) { const xa = ww - 2 * ww * (j - 1) / m, xb = ww - 2 * ww * j / m; p += ` Q${wsN((xa + xb) / 2)} ${wsN(y1 + 14)} ${wsN(xb)} ${wsN(y1 - 4)}`; }
+p += ` C${wsN(-ww * .78)} ${wsN(y1 - dy * .18)} ${wsN(-ww * .3)} ${wsN(y0 + dy * .45)} 0 ${wsN(y0)} Z`;
+L.push({ p, y0, y1, ww, re, k }); }
+return L;
+}
+function szKugelK(P, x, y, r, d, art = 0) {
+let t = P.rr(x - r * .3, y - r - 8, x + r * .3, y - r + 2, 3, 'f') + P.c(x, y, r, 'm');
+if (d >= 1) t += art % 2 ? P.l(`M${wsN(x - r)} ${wsN(y)} Q${wsN(x - r * .5)} ${wsN(y - r * .35)} ${wsN(x)} ${wsN(y)} Q${wsN(x + r * .5)} ${wsN(y + r * .35)} ${wsN(x + r)} ${wsN(y)}`, 'f') : P.l(`M${wsN(x - r * .9)} ${wsN(y - r * .3)} Q${wsN(x)} ${wsN(y - r * .1)} ${wsN(x + r * .9)} ${wsN(y - r * .3)} M${wsN(x - r * .9)} ${wsN(y + r * .3)} Q${wsN(x)} ${wsN(y + r * .5)} ${wsN(x + r * .9)} ${wsN(y + r * .3)}`, 'f');
+return t;
+}
+function szBaum(h, d, o = {}) {
+const P = wsStift(1), n = o.n || (h > 430 ? 5 : 4), W = h * .44, st = h * .1, tiers = szTiers(h, n, W, st);
+let t = P.rr(-h * .06, -st - 8, h * .06, 0, 6);
+if (o.topf) t += P.f(`M${wsN(-h * .14)} 0 L${wsN(h * .14)} 0 L${wsN(h * .17)} ${wsN(-h * .1)} L${wsN(-h * .17)} ${wsN(-h * .1)} Z`) + P.rr(-h * .19, -h * .12, h * .19, -h * .08, 6, 'm');
+tiers.forEach(T => { t += P.f(T.p); });
+const R = Math.max(9, h * .026);
+tiers.slice().reverse().forEach((T, i) => {
+const { y0, y1, ww } = T, dy = y1 - y0;
+if (d >= 1 && i > 0) {
+const s = i % 2 ? 1 : -1, A = [-s * ww * .56, y0 + dy * .38], C = [0, y1 - dy * .02], B = [s * ww * .72, y0 + dy * .66];
+let alt = A, weg = 0; const rb = Math.max(5, h * .011);
+for (let k = 0; k <= 60; k++) { const u = k / 60, q = [(1 - u) * (1 - u) * A[0] + 2 * (1 - u) * u * C[0] + u * u * B[0], (1 - u) * (1 - u) * A[1] + 2 * (1 - u) * u * C[1] + u * u * B[1]]; weg += Math.hypot(q[0] - alt[0], q[1] - alt[1]); alt = q; if (k === 0 || weg >= rb * 2.7) { t += P.c(q[0], q[1], rb, 'f'); weg = 0; } }
+}
+if (d >= .5) { const m = Math.max(1, Math.round(ww / 70)); for (let j = 0; j < m; j++) { const fx = m === 1 ? (i % 2 ? .3 : -.3) : -.62 + 1.24 * j / (m - 1), x = fx * ww * .78, y = y1 - R * 2.1 - Math.abs(fx) * 6, art = (i + j) % 4;
+if (art === 3 && d >= 1) t += `<path d="${wsSternD(x, y + 4, R * 1.2, R * .6)}" stroke-width="${WS_L.m}"/>`;
+else if (art === 1 && d >= 1 && i > 0) t += wsSchleife(x, y - 4, Math.max(.32, h / 1400), d);
+else t += szKugelK(P, x, y, R, d, i + j); } }
+});
+if (o.stern !== false) t += szSternS(0, -h - 2, Math.max(22, h * .075), d, o.strahlen !== false);
+return t;
+}
+function szSchneetanne(h, d) {
+const P = wsStift(1), n = h > 260 ? 4 : 3, tiers = szTiers(h, n, h * .36, h * .1);
+let t = P.rr(-h * .05, -h * .1 - 6, h * .05, 0, 5);
+tiers.forEach(T => { t += P.f(T.p);
+if (d >= .5) { const [p0, p1, p2, p3] = T.re, u = .58, a = szLerp(p0, p1, u), b = szLerp(p1, p2, u), c = szLerp(p2, p3, u), ab = szLerp(a, b, u), bc = szLerp(b, c, u), M = szLerp(ab, bc, u);
+let s = `M${szPt(p0)} C${szPt(a)} ${szPt(ab)} ${szPt(M)}`; const k = Math.max(2, Math.round(M[0] * 2 / 34));
+for (let j = 0; j < k; j++) { const xa = M[0] - 2 * M[0] * j / k, xb = M[0] - 2 * M[0] * (j + 1) / k; s += ` Q${wsN((xa + xb) / 2)} ${wsN(M[1] + (j % 2 ? 16 : 24))} ${wsN(xb)} ${wsN(M[1])}`; }
+s += ` C${wsN(-ab[0])} ${wsN(ab[1])} ${wsN(-a[0])} ${wsN(a[1])} ${szPt(p0)} Z`; t += P.f(s, 'm'); } });
+return t;
+}
+function szHaus(w, h, d, o = {}) {
+const P = wsStift(1), yw = -h * .56, tw = w * .24;
+let t = '';
+const sx = o.links ? -w * .34 : w * .16;
+t += P.rr(sx, -h * 1.02, sx + w * .17, -h * .66, 4) + P.f(szFellR(sx - 10, -h * 1.06, sx + w * .17 + 10, -h * 1.0, 3, 1), 'm');
+if (d >= .5) [[0, -h * 1.16, 20], [16, -h * 1.27, 26], [4, -h * 1.42, 32]].forEach(([dx, y, r], i) => { t += P.f(szRund(sx + w * .085 + dx + i * 10, y, r * 1.2, r, 7, .6), 'm'); });
+t += P.rr(-w / 2, yw, w / 2, 0, 6);
+if (d >= 2) for (let y = yw + 40; y < -10; y += 40) t += P.l(`M${wsN(-w / 2)} ${wsN(y)} L${wsN(w / 2)} ${wsN(y)}`, 'f');
+t += P.f(`M${wsN(-w / 2 - 24)} ${wsN(yw + 6)} L0 ${wsN(-h)} L${wsN(w / 2 + 24)} ${wsN(yw + 6)} Z`);
+const ex = w / 2 + 40, ey = yw + 8; let sn = `M${wsN(-ex)} ${wsN(ey - 10)} Q${wsN(-ex - 6)} ${wsN(ey - 30)} ${wsN(-ex + 20)} ${wsN(ey - 40)} L${wsN(-12)} ${wsN(-h - 14)} Q0 ${wsN(-h - 22)} 12 ${wsN(-h - 14)} L${wsN(ex - 20)} ${wsN(ey - 40)} Q${wsN(ex + 6)} ${wsN(ey - 30)} ${wsN(ex)} ${wsN(ey - 10)}`;
+const m = Math.max(5, Math.round(w / 34)); for (let j = 0; j < m; j++) { const xa = ex - 2 * ex * j / m, xb = ex - 2 * ex * (j + 1) / m, tief = j % 3 === 1 ? 30 : 16; sn += ` Q${wsN((xa + xb) / 2)} ${wsN(ey + tief)} ${wsN(xb)} ${wsN(ey - 10)}`; }
+t += P.f(sn + ' Z');
+if (d >= 1) for (let j = 0; j < m; j += 2) { const x = ex - 2 * ex * (j + .5) / m; if (Math.abs(x) < w / 2) t += P.f(`M${wsN(x - 6)} ${wsN(ey + 8)} L${wsN(x)} ${wsN(ey + 30)} L${wsN(x + 6)} ${wsN(ey + 8)} Z`, 'f'); }
+const fen = (x, rund) => { const fw = w * .2, fh = -yw * .36, fy = yw - yw * .22; let s = rund ? P.f(`M${wsN(x - fw / 2)} ${wsN(fy + fh)} L${wsN(x - fw / 2)} ${wsN(fy + fw / 2)} A${wsN(fw / 2)} ${wsN(fw / 2)} 0 0 1 ${wsN(x + fw / 2)} ${wsN(fy + fw / 2)} L${wsN(x + fw / 2)} ${wsN(fy + fh)} Z`, 'm') : P.rr(x - fw / 2, fy, x + fw / 2, fy + fh, 6, 'm');
+if (d >= .5) s += P.l(`M${wsN(x)} ${wsN(fy + (rund ? 6 : 0))} L${wsN(x)} ${wsN(fy + fh)} M${wsN(x - fw / 2)} ${wsN(fy + fh * .55)} L${wsN(x + fw / 2)} ${wsN(fy + fh * .55)}`, 'm');
+s += P.f(szFellR(x - fw / 2 - 10, fy + fh - 4, x + fw / 2 + 10, fy + fh + 12, 3, 1), 'm'); return s; };
+t += fen(-w * .3, o.rund) + fen(w * .3, o.rund);
+t += P.f(`M${wsN(-tw / 2)} 0 L${wsN(-tw / 2)} ${wsN(yw * .62)} A${wsN(tw / 2)} ${wsN(tw / 2)} 0 0 1 ${wsN(tw / 2)} ${wsN(yw * .62)} L${wsN(tw / 2)} 0 Z`) + P.c(tw * .28, yw * .3, 5, 'f');
+if (d >= .5 && o.kranz !== false) t += P.f(`${wsEl(0, yw * .7, tw * .3, tw * .3)} ${wsEl(0, yw * .7, tw * .15, tw * .15)}`, 'm', ' fill-rule="evenodd"') + (d >= 1 ? wsSchleife(0, yw * .7 + tw * .26, .22, d) : '');
+if (d >= 2) for (let j = 0; j <= 10; j++) { const x = -w / 2 - 20 + (w + 40) * j / 10; t += P.e(x, ey + 22 + (j % 2) * 6, 6, 9, 'f'); }
+return t;
+}
+function szGeschenk(w, h, d, muster = 'punkte', o = {}) {
+const P = wsStift(1), dk = Math.min(44, h * .28), bw = Math.max(16, w * .16), box = wsRR(-w / 2, -h + dk * .7, w / 2, 0, 8);
+let innen = '';
+if (d >= 1) { const n = Math.max(4, Math.round(w * h / 2600));
+for (let k = 0; k < n; k++) { const x = -w / 2 + ((k * 37 + 11) % 100) / 100 * w, y = -h + dk + 6 + ((k * 61 + 23) % 100) / 100 * (h - dk - 6), r = Math.max(7, Math.min(w, h) * .07);
+if (Math.abs(x) < bw * .8) continue;
+if (muster === 'sterne') innen += `<path d="${wsSternD(x, y, r * 1.3, r * .65)}" stroke-width="${WS_L.f}"/>`;
+else if (muster === 'herzen') innen += `<path d="${mkHerzD(x, y, r * .9)}" stroke-width="${WS_L.f}"/>`;
+else if (muster === 'punkte') innen += P.c(x, y, r * .7, 'f'); }
+if (muster === 'streifen') for (let x = -w; x < w; x += 34) innen += P.f(`M${wsN(x)} 0 L${wsN(x + 14)} 0 L${wsN(x + 14 + h)} ${wsN(-h)} L${wsN(x + h)} ${wsN(-h)} Z`, 'f'); }
+let t = innen ? P.clip(box, innen) : P.f(box);
+t += P.rr(-bw / 2, -h + dk * .7, bw / 2, 0, 3, 'm') + P.rr(-w / 2 - 10, -h, w / 2 + 10, -h + dk, 8) + P.rr(-bw / 2, -h, bw / 2, -h + dk, 3, 'm');
+if (o.schleife !== false) t += wsSchleife(0, -h, Math.max(.36, Math.min(1, w / 230)), d);
+return t;
+}
+function szGlocken(d) {
+const P = wsStift(1);
+let t = wsStechpalme(-40, -150, .9, -20, d) + wsStechpalme(40, -150, .9, 200, d);
+t += szDreh(-48, -10, 16, wsAt(0, 0, .52, wsGlocke(1, d))) + szDreh(48, -10, -16, wsAt(0, 0, .52, wsGlocke(1, d)));
+return t + wsSchleife(0, -150, .5, d);
+}
+function szBoden(y, d, o = {}) {
+const P = wsStift(1), x0 = MK_X0 - 30, x1 = MK_X1 + 30, v = o.v || 0;
+let t = '';
+if (d >= .5 && o.huegel !== false) t += P.f(`M${x0} ${y - 30} C${120 + v * 20} ${y - 130} ${260} ${y - 110} ${380 - v * 30} ${y - 50} C${480} ${y - 120} ${640 - v * 20} ${y - 140} ${x1} ${y - 50} L${x1} ${y + 40} L${x0} ${y + 40} Z`, 'm');
+t += P.f(`M${x0} ${y} C${150} ${y - 36} ${300} ${y + 18} ${420} ${y - 8} C${540} ${y - 34} ${650} ${y - 6} ${x1} ${y - 24} L${x1} ${MK_Y1 + 30} L${x0} ${MK_Y1 + 30} Z`);
+if (d >= 1) [[90, y + 60, 40], [330, y + 96, 56], [600, y + 70, 46], [200, y + 150, 50], [520, y + 160, 40]].forEach(([x, yy, w]) => { if (yy < MK_Y1 - 20) t += P.l(`M${x - w} ${yy} Q${x} ${yy - 16} ${x + w} ${yy}`, 'f'); });
+return t;
+}
+function szLichterkette(pts, d, n = 14) {
+const P = wsStift(1), weg = wsGlatt(pts, false);
+let t = P.l(weg, 'm');
+if (d < .5) return t;
+const L = []; for (let i = 0; i < pts.length - 1; i++) for (let k = 0; k < 20; k++) L.push(szLerp(pts[i], pts[i + 1], k / 20));
+for (let j = 1; j < n; j++) { const [x, y] = L[Math.round(j / n * (L.length - 1))], a = j % 2 ? 14 : -14; t += szDreh(x, y + 2, a, P.rr(-5, 0, 5, 10, 2, 'f') + P.f('M0 8 C14 14 14 34 0 40 C-14 34 -14 14 0 8 Z', 'm')); }
+return t;
+}
+function szFenster(x0, y0, x1, y1, d) {
+const P = wsStift(1), mx = (x0 + x1) / 2, my = (y0 + y1) / 2;
+let innen = P.f(`M${x0 - 20} ${y0 - 20} L${x1 + 20} ${y0 - 20} L${x1 + 20} ${y1 + 20} L${x0 - 20} ${y1 + 20} Z`, 'f');
+if (d >= .5) innen += szMond(x0 + (x1 - x0) * .72, y0 + (y1 - y0) * .26, (x1 - x0) * .12, d) + wsTeil(szSchneetanne((y1 - y0) * .42, d), x0 + (x1 - x0) * .28, y1 - (y1 - y0) * .12, 1);
+if (d >= 1) innen += szFlocke(x0 + (x1 - x0) * .3, y0 + (y1 - y0) * .2, 18, d) + szFlocke(x0 + (x1 - x0) * .55, y0 + (y1 - y0) * .45, 14, d);
+innen += P.f(`M${x0 - 20} ${y1 - (y1 - y0) * .14} C${mx - 60} ${y1 - (y1 - y0) * .2} ${mx + 60} ${y1 - (y1 - y0) * .08} ${x1 + 20} ${y1 - (y1 - y0) * .16} L${x1 + 20} ${y1 + 20} L${x0 - 20} ${y1 + 20} Z`, 'm');
+let t = P.rr(x0 - 22, y0 - 22, x1 + 22, y1 + 22, 12) + P.clip(wsRR(x0, y0, x1, y1, 6), innen, 'm');
+t += P.rr(mx - 9, y0, mx + 9, y1, 2, 'm') + P.rr(x0, my - 9, x1, my + 9, 2, 'm') + P.rr(x0 - 40, y1 + 14, x1 + 40, y1 + 42, 8);
+return t;
+}
+function szSessel(d) {
+const P = wsStift(1);
+let t = P.f('M-120 -150 C-130 -270 -90 -330 0 -330 C90 -330 130 -270 120 -150 Z');
+if (d >= 1) t += P.l('M-60 -300 L-60 -160 M0 -312 L0 -160 M60 -300 L60 -160', 'f');
+t += P.rr(-110, -170, 110, -110, 20) + P.f('M-150 -40 L-150 -190 C-150 -230 -100 -230 -100 -190 L-100 -40 Z') + P.f('M150 -40 L150 -190 C150 -230 100 -230 100 -190 L100 -40 Z');
+t += P.rr(-160, -60, 160, -20, 12) + P.rr(-140, -24, -120, 0, 4, 'm') + P.rr(120, -24, 140, 0, 4, 'm');
+if (d >= .5) t += P.rr(-60, -200, 60, -140, 24, 'm');
+return t;
+}
+function szTeppich(cx, cy, rx, ry, d) { const P = wsStift(1); return P.e(cx, cy, rx, ry) + (d >= .5 ? P.e(cx, cy, rx * .8, ry * .72, 'm') : '') + (d >= 1 ? P.e(cx, cy, rx * .55, ry * .44, 'f') : ''); }
+function szAdventskranz(n, d) {
+const P = wsStift(1), xs = [[-120, -40], [-46, -60], [46, -60], [120, -40]];
+let t = P.e(0, -20, 200, 64) + P.e(0, -26, 128, 34, 'm');
+for (let k = 0; k < 12; k++) { const a = Math.PI * 2 * k / 12; if (Math.sin(a) <= .1) t += wsStechpalme(Math.cos(a) * 170, -20 + Math.sin(a) * 46, .6, k * 30, d); }
+xs.slice().sort((a, b) => a[1] - b[1]).forEach(([x, y]) => { const i = xs.findIndex(q => q[0] === x), brennt = i < n;
+t += wsAt(x, y, 1, brennt ? wsKerze(56, 160, d) : P.rr(-28, -160, 28, 0, 8) + P.l('M0 -160 L0 -176', 'm')); });
+for (let k = 0; k < 12; k++) { const a = Math.PI * 2 * k / 12; if (Math.sin(a) > .1) t += wsStechpalme(Math.cos(a) * 176, -14 + Math.sin(a) * 52, .62, k * 30 + 10, d); }
+if (d >= 1) [[-170, 10], [170, 10], [0, 40]].forEach(([x, y]) => { t += P.c(x, y, 14, 'm'); });
+if (d >= .5) t += wsSchleife(0, 34, .45, d);
+return t;
+}
+function szTisch(w, d, decke = true) {
+const P = wsStift(1), h = 220;
+let t = P.rr(-w / 2 + 20, -h, -w / 2 + 44, 0, 6) + P.rr(w / 2 - 44, -h, w / 2 - 20, 0, 6);
+if (decke) { let p = `M${-w / 2 - 10} ${-h - 10} L${w / 2 + 10} ${-h - 10} L${w / 2 + 10} ${-h + 60}`; const m = Math.round(w / 50); for (let j = 0; j < m; j++) { const xa = w / 2 + 10 - (w + 20) * j / m, xb = w / 2 + 10 - (w + 20) * (j + 1) / m; p += ` Q${wsN((xa + xb) / 2)} ${-h + 84} ${wsN(xb)} ${-h + 60}`; } t += P.f(p + ' Z'); if (d >= 1) t += P.l(`M${-w / 2} ${-h + 40} L${w / 2} ${-h + 40}`, 'f'); }
+else t += P.rr(-w / 2 - 10, -h - 10, w / 2 + 10, -h + 14, 6);
+return t;
+}
+function szNoten(x, y, s = 1) {
+const P = wsStift(1);
+return wsAt(x, y, s, P.e(-20, 0, 16, 12) + P.e(30, -10, 16, 12) + P.rr(-8, -70, -2, -2, 2, 'm') + P.rr(42, -80, 48, -12, 2, 'm') + P.f('M-8 -74 L48 -84 L48 -66 L-8 -56 Z', 'm'));
+}
+function szStiefel(d, voll = true) {
+const P = wsStift(1);
+let t = '';
+if (voll) { t += wsAt(-30, -230, 1, wsZuckerstange(120, d)) + P.c(30, -240, 34) + (d >= .5 ? P.l('M30 -274 L34 -286', 'm') + P.c(-14, -250, 22, 'm') : '') + (d >= 1 ? wsAt(60, -220, .5, WS_FIG.lebkuchen(d)) : ''); }
+t += P.f('M-80 -220 L40 -220 L40 -90 C40 -60 70 -50 110 -44 C150 -38 160 -10 150 0 L-80 0 C-90 0 -90 -10 -90 -20 Z') + P.f(szFellR(-100, -252, 60, -206, 5, 1));
+if (d >= .5) t += P.rr(-90, -16, 154, 4, 6, 'm');
+if (d >= 1) [-50, -10, 20].forEach((x, i) => { t += P.c(x, -150 + i * 20, 9, 'f'); });
+return t;
+}
+function szWunschzettel(d) {
+const P = wsStift(1);
+let t = P.f('M-70 -220 L70 -220 L70 -30 C70 0 40 10 20 0 L-70 0 Z') + P.rr(-82, -236, 82, -210, 12, 'm') + P.f('M20 0 C40 10 70 0 70 -30 C50 -40 30 -30 20 0 Z', 'm');
+if (d >= .5) for (let y = -186; y < -30; y += 26) t += P.l(`M-50 ${y} L50 ${y}`, 'f');
+if (d >= 1) t += `<path d="${mkHerzD(-30, -40, 12)}" stroke-width="${WS_L.f}"/>` + `<path d="${wsSternD(36, -190, 12, 6)}" stroke-width="${WS_L.f}"/>`;
+return t;
+}
+function szSchild(d, text) {
+const P = wsStift(1);
+let t = P.rr(-14, -300, 14, 0, 6) + P.f('M-130 -290 L110 -290 L150 -250 L110 -210 L-130 -210 Z') + P.f(szFellR(-138, -300, 120, -284, 6, 1), 'm');
+if (text) t += `<text x="-8" y="-236" font-size="40" font-weight="900" text-anchor="middle" fill="#fff" stroke="#000" stroke-width="2.4" font-family="ui-rounded, 'Arial Rounded MT Bold', system-ui, sans-serif">${text}</text>`;
+if (d >= .5) t += P.f(szFellR(-40, -20, 40, 4, 3, 1), 'm');
+return t;
+}
+function szVogelhaus(d) {
+const P = wsStift(1);
+let t = P.rr(-12, -170, 12, 0, 5) + P.rr(-80, -250, 80, -160, 6) + P.rr(-100, -168, 100, -150, 6, 'm') + P.c(0, -206, 22, 'm');
+t += P.f('M-110 -240 L0 -310 L110 -240 Z') + P.f('M-120 -236 Q-124 -256 -100 -262 L-10 -318 Q0 -324 10 -318 L100 -262 Q124 -256 120 -236 Q100 -226 80 -236 Q60 -224 40 -236 Q20 -226 0 -236 Q-20 -224 -40 -236 Q-60 -226 -80 -236 Q-100 -224 -120 -236 Z', 'm');
+return t;
+}
+function szStall(d) {
+const P = wsStift(1);
+let t = P.f('M-280 0 L-280 -330 L280 -330 L280 0 Z', 'm');
+if (d >= .5) for (let x = -230; x < 280; x += 56) t += P.l(`M${x} -330 L${x} 0`, 'f');
+t += P.rr(-300, -340, -260, 0, 6) + P.rr(260, -340, 300, 0, 6);
+t += P.f('M-340 -300 L0 -470 L340 -300 L320 -280 L0 -440 L-320 -280 Z');
+if (d >= 1) for (let k = -6; k <= 6; k++) t += P.l(`M${k * 50} ${-440 + Math.abs(k) * 25} L${k * 54} ${-470 + Math.abs(k) * 27}`, 'f');
+return t;
+}
+
+
+const SZ_FIG = {
+santa: (d, o = {}) => {
+const P = wsStift(1), arme = o.arme || 'beide';
+let t = '';
+if (o.sack) { t += P.f(wsGlatt([[-120, -290], [-70, -250], [-60, -140], [-80, -30], [-170, -8], [-250, -50], [-262, -150], [-230, -250], [-170, -296]])) + P.f('M-176 -296 C-170 -330 -120 -330 -112 -292 C-130 -282 -160 -282 -176 -296 Z', 'm') + P.rr(-170, -300, -118, -284, 6, 'm');
+if (d >= 1) t += `<path d="${wsSternD(-170, -150, 26, 13)}" stroke-width="${WS_L.m}"/>`; }
+[-1, 1].forEach(s => { const hoch = arme === 'beide' || (arme === 'rechts' && s === 1);
+if (hoch) t += P.rohr([[s * 76, -312], [s * 136, -344], [s * 178, -396]], 54) + szDreh(s * 180, -402, s * 36, P.f(szFellR(-36, -16, 36, 16, 4, 1))) + szFaeustling(P, s * 196, -420, s * 30);
+else t += P.rohr([[s * 80, -312], [s * 114, -262], [s * 122, -206]], 52) + szDreh(s * 122, -200, 0, P.f(szFellR(-34, -16, 34, 16, 4, 1))) + szFaeustling(P, s * 122, -186, 180); });
+t += P.f('M-86 -172 L86 -172 L84 -62 L16 -62 L14 -118 Q0 -126 -14 -118 L-16 -62 L-84 -62 Z');
+[-1, 1].forEach(s => { t += P.f(`M${s * 12} -56 L${s * 12} 0 L${s * 118} 0 C${s * 132} 0 ${s * 134} -22 ${s * 118} -30 C${s * 102} -38 ${s * 90} -40 ${s * 88} -56 Z`) + P.f(szFellR(s < 0 ? -94 : 8, -82, s < 0 ? -8 : 94, -52, 4, 1)); });
+t += P.f('M-80 -338 C-104 -328 -126 -252 -134 -170 L134 -170 C126 -252 104 -328 80 -338 Q0 -354 -80 -338 Z');
+t += P.rr(-130, -264, 130, -232, 8) + P.rr(-30, -270, 30, -226, 8) + P.rr(-15, -257, 15, -239, 3, 'm');
+t += P.f(szFellR(-22, -322, 22, -270, 1, 3)) + P.f(szFellR(-22, -226, 22, -186, 1, 2)) + P.f(szFellR(-144, -192, 144, -152, 7, 1));
+t += P.f(szRund(0, -372, 100, 90, 14, .62, Math.PI / 2)) + P.e(0, -418, 62, 44);
+if (d >= 1) t += P.l('M-60 -330 Q-50 -310 -34 -300 M60 -330 Q50 -310 34 -300 M-80 -360 Q-76 -340 -66 -326 M80 -360 Q76 -340 66 -326', 'f');
+t += szMund(P, 0, -362, 22) + P.g([[0, -386], [-22, -402], [-56, -398], [-72, -380], [-48, -366], [-18, -372]], 'd') + P.g([[0, -386], [22, -402], [56, -398], [72, -380], [48, -366], [18, -372]], 'd') + P.c(0, -398, 15);
+t += o.augen === 'offen' ? P.auge(-28, -428, 9) + P.auge(28, -428, 9) : szLach(P, -28, -428, 11) + szLach(P, 28, -428, 11);
+if (d >= .5) t += szWange(P, -52, -412, 11) + szWange(P, 52, -412, 11) + P.f('M-46 -452 Q-30 -464 -12 -452 Q-30 -446 -46 -452 Z', 'm') + P.f('M46 -452 Q30 -464 12 -452 Q30 -446 46 -452 Z', 'm');
+const hut = P.f('M-74 -468 C-72 -530 -32 -568 20 -572 C74 -576 110 -546 122 -500 C128 -478 130 -456 126 -436 C114 -450 102 -466 92 -482 C88 -476 82 -470 76 -468 Z') + P.f(szRund(124, -426, 25, 25, 9, .6));
+t += (arme === 'rechts' ? `<g transform="scale(-1 1)">${hut}</g>` : hut) + P.f(szFellR(-90, -478, 90, -442, 6, 1));
+if (d >= 2) t += P.l('M-40 -500 Q0 -520 40 -530 M-20 -540 Q20 -556 60 -556', 'f');
+return t;
+},
+rentierS: (d, o = {}) => {
+const P = wsStift(1), reh = o.reh, steh = o.stehen;
+let t = P.f(szRund(-138, -214, 22, 16, 6));
+const bein = steh ? [[[-86, -140], [-88, -16]], [[-52, -130], [-50, -12]], [[56, -130], [58, -14]], [[88, -140], [92, -18]]] : [[[-84, -150], [-134, -112], [-188, -124]], [[-104, -136], [-152, -82], [-206, -80]], [[84, -150], [132, -118], [178, -138]], [[60, -134], [104, -90], [154, -92]]];
+bein.forEach(L => { t += P.rohr(L, 30); const e = L[L.length - 1]; t += P.s(wsEl(e[0], e[1] + (steh ? 6 : 0), 17, 14)); });
+t += P.f(wsGlatt([[-132, -200], [-90, -248], [0, -258], [80, -242], [128, -202], [128, -150], [92, -120], [0, -112], [-92, -120], [-134, -150]]));
+if (d >= .5) t += P.f(wsGlatt([[-84, -130], [0, -138], [84, -132], [40, -118], [-40, -118]]), 'f');
+if (d >= 1) [[-40, -222], [-6, -232], [28, -222], [-70, -204], [-22, -200], [8, -208]].slice(0, reh || d >= 2 ? 6 : 3).forEach(([x, y]) => { t += P.e(x, y, 9, 7, 'f'); });
+t += P.f(wsGlatt([[40, -222], [80, -286], [130, -318], [176, -288], [156, -232], [110, -196]]));
+if (!reh) { t += P.rohr([[146, -376], [136, -430], [114, -468]], 20, 'm') + P.rohr([[138, -422], [170, -452]], 15, 'm') + P.rohr([[128, -448], [96, -466]], 13, 'm') + P.rohr([[180, -378], [196, -428], [224, -458]], 20, 'm') + P.rohr([[194, -420], [226, -430]], 15, 'm');
+if (o.lichter && d >= .5) [[114, -468], [96, -466], [170, -452], [224, -458], [226, -430]].forEach(([x, y], i) => { t += szDreh(x, y, i * 40, P.f('M0 -6 C14 -2 14 18 0 24 C-14 18 -14 -2 0 -6 Z', 'm')); }); }
+t += P.f(reh ? 'M124 -350 C80 -396 46 -404 36 -388 C52 -360 88 -338 118 -332 Z' : 'M124 -348 C92 -378 64 -384 54 -370 C70 -348 94 -334 118 -330 Z');
+t += P.f(wsGlatt([[92, -312], [112, -362], [162, -384], [214, -370], [242, -338], [266, -320], [272, -292], [252, -274], [204, -266], [152, -268], [104, -284]]));
+if (reh) t += P.f('M190 -372 C200 -418 232 -432 244 -418 C240 -394 218 -374 198 -364 Z');
+t += o.augen === 'offen' ? P.auge(188, -332, 11) : szLach(P, 188, -334, 12);
+t += szMund(P, 232, -286, 15) + (reh ? P.s(wsEl(270, -304, 12, 10)) : P.c(268, -304, 19));
+if (d >= .5) t += szWange(P, 208, -306, 11);
+if (!o.ohneGlocke) t += szDreh(100, -244, -42, P.rr(-54, -12, 54, 12, 8)) + wsAt(92, -186, .28, wsGlocke(1, d));
+return t;
+},
+pinguinS: (d, o = {}) => {
+const P = wsStift(1), a = o.arme || 'hoch';
+const fl = a === 'hoch' ? 'M-100 -176 C-150 -196 -188 -246 -182 -270 C-160 -272 -120 -234 -94 -204 Z' : a === 'aus' ? 'M-110 -164 C-160 -166 -198 -136 -198 -116 C-170 -108 -130 -122 -106 -134 Z' : 'M-110 -180 C-140 -150 -150 -90 -136 -70 C-120 -90 -110 -130 -104 -150 Z';
+let t = P.f(fl) + `<g transform="scale(-1 1)">${P.f(fl)}</g>` + P.e(-46, -8, 42, 15) + P.e(46, -8, 42, 15);
+t += P.f('M0 -302 C82 -302 126 -232 126 -152 C126 -60 86 -10 0 -10 C-86 -10 -126 -60 -126 -152 C-126 -232 -82 -302 0 -302 Z');
+t += P.f('M0 -226 C-30 -272 -98 -264 -96 -200 C-94 -150 -52 -132 0 -136 C52 -132 94 -150 96 -200 C98 -264 30 -272 0 -226 Z', 'm') + P.f('M-78 -138 C-92 -80 -62 -24 0 -22 C62 -24 92 -80 78 -138 C40 -124 -40 -124 -78 -138 Z', 'm');
+t += o.augen === 'offen' ? P.auge(-34, -204, 12) + P.auge(34, -204, 12) : szLach(P, -36, -206, 12) + szLach(P, 36, -206, 12);
+t += P.f('M-14 -182 C-8 -162 8 -162 14 -182 Z', 'm') + P.f('M-22 -186 C-10 -198 10 -198 22 -186 C10 -178 -10 -178 -22 -186 Z', 'm');
+if (d >= .5) t += szWange(P, -62, -184, 11) + szWange(P, 62, -184, 11);
+if (o.schal) t += wsSchal(P, 0, -142, 86, d, o.schal === 'links' ? -1 : 1);
+if (o.muetze === 'strick') t += szStrick(P, 0, -270, 94, d); else if (o.muetze === 'ohr') t += szOhr(P, 0, -206, 116); else if (o.muetze === 'weihnacht') t += wsMuetze(P, 0, -268, 82, d);
+return t;
+},
+kindS: (d, o = {}) => {
+const P = wsStift(1), arme = o.arme || 'rechts';
+let t = '';
+if (o.zoepfe) [-1, 1].forEach(s => { t += P.f(szRund(s * 92, -262, 24, 34, 8, .6)) + wsSchleife(s * 82, -290, .26, d); });
+t += P.rr(-52, -104, -14, -36, 8) + P.rr(14, -104, 52, -36, 8);
+[-1, 1].forEach(s => { t += P.f(`M${s * 8} -44 L${s * 8} 0 L${s * 70} 0 C${s * 84} 0 ${s * 86} -18 ${s * 72} -26 L${s * 58} -30 L${s * 58} -44 Z`) + P.rr(s < 0 ? -62 : 4, -54, s < 0 ? -4 : 62, -38, 8, 'm'); });
+[-1, 1].forEach(s => { const hoch = arme === 'beide' || (arme === 'rechts' && s === 1);
+if (hoch) t += P.rohr([[s * 46, -218], [s * 92, -250], [s * 112, -298]], 36) + szFaeustling(P, s * 114, -306, s * 18, .85) + (o.stern && s === 1 ? P.rohr([[112, -320], [112, -420]], 10, 'm') + szSternS(112, -452, 44, d, false) : '');
+else t += P.rohr([[s * 48, -216], [s * 82, -178], [s * 92, -134]], 36) + szFaeustling(P, s * 92, -128, 180, .85); });
+t += P.f('M-50 -238 L50 -238 C70 -190 84 -140 90 -86 L-90 -86 C-84 -140 -70 -190 -50 -238 Z');
+if (o.muetze === 'krone') t += P.f('M-46 -236 L46 -236 C76 -150 96 -60 100 -60 L-100 -60 C-96 -60 -76 -150 -46 -236 Z') + P.f(szFellR(-104, -78, 104, -54, 6, 1), 'm');
+if (d >= .5) [-196, -164, -132].forEach(y => { t += P.rr(-8, y - 6, 8, y + 6, 3, 'm'); });
+if (d >= 1) t += P.rr(-76, -130, -42, -100, 6, 'f') + P.rr(42, -130, 76, -100, 6, 'f');
+if (!o.zoepfe && o.muetze !== 'krone') t += P.f(szRund(0, -310, 80, 74, 12, .6));
+else t += P.f(szRund(0, -312, 82, 78, 12, .6));
+t += P.c(0, -296, 70);
+t += P.f('M-62 -322 C-40 -350 40 -350 62 -322 C40 -334 20 -326 0 -336 C-20 -326 -40 -334 -62 -322 Z', 'm');
+t += o.augen === 'offen' ? P.auge(-26, -292, 10) + P.auge(26, -292, 10) : szLach(P, -26, -294, 10) + szLach(P, 26, -294, 10);
+t += szMund(P, 0, -266, 15) + P.l('M-5 -280 Q0 -284 5 -280', 'f');
+if (d >= .5) t += szWange(P, -44, -272, 10) + szWange(P, 44, -272, 10);
+t += wsSchal(P, 0, -232, 54, d, -1);
+const m = o.muetze || 'strick';
+if (m === 'strick') t += szStrick(P, 0, -340, 76, d); else if (m === 'ohr') t += szOhr(P, 0, -296, 80); else if (m === 'weihnacht') t += wsMuetze(P, 0, -340, 72, d);
+else if (m === 'krone') t += P.f('M-56 -332 L-64 -404 L-30 -372 L0 -414 L30 -372 L64 -404 L56 -332 Z') + P.rr(-60, -346, 60, -326, 6, 'm') + (d >= .5 ? P.c(0, -360, 8, 'f') + P.c(-34, -356, 6, 'f') + P.c(34, -356, 6, 'f') : '');
+return t;
+},
+nikolaus: (d) => {
+const P = wsStift(1);
+let t = P.rohr([[150, 0], [150, -470]], 16) + P.rohr([[150, -470], [152, -520], [178, -548], [210, -536], [214, -508], [196, -494]], 16);
+t += P.f('M-70 -330 C-100 -250 -130 -120 -140 -4 L140 -4 C130 -120 100 -250 70 -330 Z') + P.e(-40, -4, 32, 12) + P.e(40, -4, 32, 12);
+t += P.f('M-82 -338 C-150 -262 -170 -150 -150 -84 L150 -84 C170 -150 150 -262 82 -338 Q0 -352 -82 -338 Z');
+if (d >= .5) t += P.rr(-24, -304, 24, -84, 6, 'm');
+if (d >= 1) [-270, -220, -170, -120].forEach(y => { t += P.f(`M-6 ${y - 14} L6 ${y - 14} L6 ${y - 6} L14 ${y - 6} L14 ${y + 6} L6 ${y + 6} L6 ${y + 14} L-6 ${y + 14} L-6 ${y + 6} L-14 ${y + 6} L-14 ${y - 6} L-6 ${y - 6} Z`, 'f'); });
+t += P.f(wsGlatt([[60, -330], [112, -300], [156, -270], [150, -232], [118, -238], [74, -270]])) + P.c(148, -252, 22);
+t += P.f(wsGlatt([[-60, -330], [-110, -290], [-132, -236], [-112, -220], [-86, -260]])) + P.rr(-196, -286, -100, -196, 8) + P.rr(-190, -280, -106, -202, 4, 'm') + P.c(-118, -220, 20);
+if (d >= 1) t += P.l('M-180 -260 L-120 -260 M-180 -244 L-120 -244', 'f');
+t += P.f(szRund(0, -348, 94, 112, 14, .62, Math.PI / 2)) + P.e(0, -418, 60, 42);
+t += P.l('M-18 -350 Q0 -340 18 -350', 'm') + P.g([[0, -390], [-22, -404], [-54, -400], [-66, -384], [-44, -372], [-18, -378]], 'd') + P.g([[0, -390], [22, -404], [54, -400], [66, -384], [44, -372], [18, -378]], 'd') + P.c(0, -402, 13);
+t += szLach(P, -26, -428, 10) + szLach(P, 26, -428, 10);
+if (d >= .5) t += szWange(P, -48, -412, 10) + szWange(P, 48, -412, 10);
+t += P.f('M-66 -452 C-76 -530 -40 -590 0 -612 C40 -590 76 -530 66 -452 Z') + P.rr(-72, -470, 72, -444, 8, 'm');
+t += P.f('M-8 -562 L8 -562 L8 -540 L28 -540 L28 -524 L8 -524 L8 -490 L-8 -490 L-8 -524 L-28 -524 L-28 -540 L-8 -540 Z', 'm');
+return t;
+},
+maria: (d) => {
+const P = wsStift(1);
+let t = d >= .5 ? P.f(`${wsEl(0, -296, 76, 76)} ${wsEl(0, -296, 62, 62)}`, 'm', ' fill-rule="evenodd"') : '';
+t += P.f(wsGlatt([[0, -350], [62, -330], [86, -272], [94, -190], [114, -100], [136, -6], [0, 0], [-136, -6], [-114, -100], [-94, -190], [-86, -272], [-62, -330]]));
+t += P.f('M-48 -226 L48 -226 C68 -150 84 -80 94 -4 L-94 -4 C-84 -80 -68 -150 -48 -226 Z', 'm');
+if (d >= 1) t += P.l('M-60 -100 Q0 -88 60 -100 M-72 -50 Q0 -36 72 -50', 'f');
+t += P.c(0, -276, 48) + P.l('M-42 -296 Q-20 -320 0 -318 Q20 -320 42 -296', 'm');
+t += P.l('M-30 -278 Q-21 -268 -12 -278 M12 -278 Q21 -268 30 -278', 'd') + P.l('M-10 -252 Q0 -246 10 -252', 'm');
+if (d >= .5) t += szWange(P, -30, -260, 8) + szWange(P, 30, -260, 8);
+t += P.e(-30, -168, 30, 22) + P.e(30, -168, 30, 22) + P.f('M-18 -160 C-22 -192 -8 -206 0 -206 C8 -206 22 -192 18 -160 Z', 'm');
+return t;
+},
+josef: (d, o = {}) => {
+const P = wsStift(1);
+let t = '';
+if (d >= .5 && !o.hirte && !o.ohneSchein) t += P.f(`${wsEl(0, -366, 78, 78)} ${wsEl(0, -366, 64, 64)}`, 'm', ' fill-rule="evenodd"');
+t += P.rr(120, -470, 136, 0, 6) + (o.hirte ? P.rohr([[128, -470], [128, -510], [150, -536], [178, -524], [180, -496]], 16) : '');
+t += P.f('M-60 -300 C-90 -220 -110 -110 -116 -4 L116 -4 C110 -110 90 -220 60 -300 Z') + P.e(-40, -4, 30, 10) + P.e(40, -4, 30, 10);
+if (d >= .5) t += P.rr(-94, -164, 94, -146, 6, 'm');
+if (d >= 1) t += P.l('M-20 -146 L-30 -100 M20 -146 L30 -100', 'm');
+t += P.f(wsGlatt([[56, -300], [108, -282], [138, -258], [130, -228], [98, -236], [66, -262]])) + P.c(128, -246, 20);
+t += P.f(wsGlatt([[-56, -300], [-96, -250], [-104, -190], [-80, -182], [-70, -240]])) + P.c(-92, -178, 18);
+t += P.c(0, -350, 52);
+if (!o.jung) t += P.f(wsGlatt([[-50, -352], [-42, -310], [-20, -286], [0, -280], [20, -286], [42, -310], [50, -352], [30, -330], [0, -326], [-30, -330]])) + P.l('M-12 -312 Q0 -304 12 -312', 'm');
+else t += P.l('M-14 -322 Q0 -310 14 -322', 'm');
+t += P.auge(-20, -358, 8) + P.auge(20, -358, 8) + P.l('M-4 -340 Q0 -334 4 -340', 'f');
+if (d >= .5) t += szWange(P, -34, -338, 8) + szWange(P, 34, -338, 8);
+t += P.f(wsGlatt([[0, -418], [52, -406], [68, -372], [74, -320], [82, -268], [60, -268], [54, -340], [40, -384], [-40, -384], [-54, -340], [-60, -268], [-82, -268], [-74, -320], [-68, -372], [-52, -406]])) + P.rr(-56, -394, 56, -378, 6, 'm');
+return t;
+},
+krippe: (d) => {
+const P = wsStift(1);
+let t = P.rohr([[-120, 0], [-56, -120]], 16) + P.rohr([[-56, 0], [-120, -120]], 16) + P.rohr([[120, 0], [56, -120]], 16) + P.rohr([[56, 0], [120, -120]], 16);
+t += P.f('M-134 -150 L134 -150 L112 -72 L-112 -72 Z');
+if (d >= 1) t += P.l('M-126 -124 L126 -124 M-118 -98 L118 -98', 'f');
+t += P.f(wsGlatt([[-146, -150], [-104, -174], [-40, -168], [0, -178], [50, -170], [112, -176], [150, -150], [100, -140], [-100, -140]]), 'm');
+if (d >= .5) [-120, -84, 90, 124].forEach((x, i) => { t += P.l(`M${x} -150 L${x + (i % 2 ? 10 : -10)} -186`, 'f'); });
+if (d >= .5) t += P.f(`${wsEl(-62, -196, 42, 42)} ${wsEl(-62, -196, 33, 33)}`, 'm', ' fill-rule="evenodd"');
+t += P.f(wsGlatt([[-40, -212], [40, -214], [92, -200], [96, -176], [40, -164], [-40, -166]])) + (d >= 1 ? P.l('M0 -212 Q10 -190 0 -166 M40 -212 Q50 -190 40 -164', 'f') : '');
+t += P.c(-62, -192, 28) + P.l('M-76 -192 Q-70 -186 -64 -192 M-58 -192 Q-52 -186 -46 -192', 'm') + P.l('M-66 -178 Q-60 -174 -54 -178', 'f');
+return t;
+},
+schaf: (d) => {
+const P = wsStift(1);
+let t = '';
+[-60, -26, 30, 60].forEach(x => { t += P.rr(x - 10, -70, x + 10, -6, 6) + P.s(wsEl(x, -4, 12, 7)); });
+t += P.f(szRund(-6, -108, 100, 66, 13, .6));
+if (d >= 1) [[-50, -120], [-10, -140], [30, -114], [-30, -90]].forEach(([x, y]) => { t += P.l(`M${x - 12} ${y} Q${x} ${y - 12} ${x + 12} ${y}`, 'f'); });
+t += P.e(66, -164, 24, 10) + szDreh(98, -134, -20, P.e(0, 0, 32, 42)) + P.f(szRund(90, -172, 28, 16, 7, .6));
+t += szLach(P, 104, -138, 8) + P.l('M112 -110 Q118 -104 124 -110', 'm');
+if (d >= .5) t += szWange(P, 118, -126, 7);
+return t;
+},
+esel: (d) => {
+const P = wsStift(1);
+let t = szDreh(-50, -360, -18, P.e(0, 0, 22, 66)) + szDreh(50, -360, 18, P.e(0, 0, 22, 66));
+if (d >= .5) t += szDreh(-50, -356, -18, P.e(0, 0, 10, 46, 'f')) + szDreh(50, -356, 18, P.e(0, 0, 10, 46, 'f'));
+t += P.rr(-58, -90, -18, 0, 16) + P.rr(18, -90, 58, 0, 16) + P.s(wsEl(-38, -6, 22, 8)) + P.s(wsEl(38, -6, 22, 8));
+t += P.f('M0 -200 C62 -200 94 -150 92 -96 C90 -50 60 -30 0 -30 C-60 -30 -90 -50 -92 -96 C-94 -150 -62 -200 0 -200 Z') + P.e(-86, -120, 22, 40) + P.e(86, -120, 22, 40);
+t += P.e(0, -282, 68, 78) + P.e(0, -228, 52, 38, 'm') + P.e(-18, -230, 7, 9, 'f') + P.e(18, -230, 7, 9, 'f') + P.f(szRund(0, -352, 34, 18, 7, .6), 'm');
+t += szLach(P, -28, -292, 10) + szLach(P, 28, -292, 10) + P.l('M-20 -206 Q0 -196 20 -206', 'm');
+if (d >= .5) t += szWange(P, -50, -264, 9) + szWange(P, 50, -264, 9);
+return t;
+},
+ochse: (d) => {
+const P = wsStift(1);
+let t = P.f('M-62 -326 C-110 -330 -134 -362 -126 -384 C-104 -360 -84 -352 -56 -346 Z') + P.f('M62 -326 C110 -330 134 -362 126 -384 C104 -360 84 -352 56 -346 Z');
+t += P.rr(-62, -90, -18, 0, 16) + P.rr(18, -90, 62, 0, 16) + P.s(wsEl(-40, -6, 24, 8)) + P.s(wsEl(40, -6, 24, 8));
+t += P.f('M0 -206 C70 -206 104 -150 102 -96 C100 -50 66 -30 0 -30 C-66 -30 -100 -50 -102 -96 C-104 -150 -70 -206 0 -206 Z') + P.e(-96, -120, 24, 40) + P.e(96, -120, 24, 40);
+if (d >= 1) t += P.e(-40, -140, 22, 16, 'f') + P.e(50, -90, 18, 14, 'f');
+t += P.e(-96, -300, 34, 14) + P.e(96, -300, 34, 14) + P.e(0, -286, 80, 70) + P.e(0, -232, 64, 36, 'm') + P.e(-22, -232, 8, 10, 'f') + P.e(22, -232, 8, 10, 'f');
+if (d >= .5) t += P.f(szRund(0, -344, 30, 16, 7, .6), 'm');
+t += szLach(P, -32, -294, 10) + szLach(P, 32, -294, 10);
+if (d >= .5) t += szWange(P, -56, -270, 9) + szWange(P, 56, -270, 9);
+return t;
+},
+koenig: (d, o = {}) => {
+const P = wsStift(1), v = o.v || 0;
+let t = P.f('M-70 -310 C-130 -240 -150 -120 -150 -10 L150 -10 C150 -120 130 -240 70 -310 Z') + P.f('M-40 -290 L40 -290 L72 -8 L-72 -8 Z', 'm') + P.f(szFellR(-160, -30, 160, 4, 8, 1));
+if (d >= 1) [[-100, -150], [100, -150], [-110, -80], [110, -80]].forEach(([x, y]) => { t += `<path d="${wsSternD(x, y, 12, 6)}" stroke-width="${WS_L.f}"/>`; });
+t += P.f(wsGlatt([[-66, -300], [-110, -240], [-90, -190], [-40, -196], [-60, -240]])) + P.f(wsGlatt([[66, -300], [110, -240], [90, -190], [40, -196], [60, -240]]));
+t += P.c(-40, -196, 18) + P.c(40, -196, 18);
+if (v === 0) t += wsAt(0, -170, 1, szGeschenk(90, 74, d, 'sterne', { schleife: true }));
+else if (v === 1) t += P.f('M-34 -170 L34 -170 L44 -240 L-44 -240 Z') + P.rr(-50, -254, 50, -236, 6, 'm') + P.c(0, -264, 12, 'm');
+else t += P.f('M-40 -170 C-60 -200 -50 -240 0 -244 C50 -240 60 -200 40 -170 Z') + P.e(0, -244, 30, 10, 'm') + P.c(0, -262, 10, 'm');
+t += P.f(szFellR(-84, -326, 84, -292, 5, 1)) + P.c(0, -360, 50);
+if (v !== 1) t += P.f(wsGlatt(v === 2 ? [[-48, -362], [-40, -300], [-20, -264], [0, -254], [20, -264], [40, -300], [48, -362], [30, -336], [0, -332], [-30, -336]] : [[-46, -360], [-38, -322], [-18, -300], [0, -296], [18, -300], [38, -322], [46, -360], [28, -340], [0, -336], [-28, -340]])) + P.l('M-12 -324 Q0 -316 12 -324', 'm');
+else t += P.l('M-14 -332 Q0 -320 14 -332', 'm');
+t += P.auge(-20, -366, 8) + P.auge(20, -366, 8) + P.l('M-4 -348 Q0 -342 4 -348', 'f');
+if (d >= .5) t += szWange(P, -34, -346, 8) + szWange(P, 34, -346, 8);
+const kr = v === 2 ? 'M-50 -398 L-50 -456 L-26 -432 L0 -470 L26 -432 L50 -456 L50 -398 Z' : v === 1 ? 'M-48 -398 C-56 -440 -30 -470 0 -476 C30 -470 56 -440 48 -398 Z' : 'M-52 -398 L-60 -452 L-30 -428 L0 -464 L30 -428 L60 -452 L52 -398 Z';
+t += P.f(kr) + P.rr(-56, -408, 56, -390, 6, 'm');
+if (d >= .5) t += P.c(0, -428, 8, 'f') + (v !== 1 ? P.c(-34, -424, 6, 'f') + P.c(34, -424, 6, 'f') : P.c(0, -482, 10, 'm'));
+return t;
+}
+};
+
+
+function szKirche(w, d) {
+const P = wsStift(1), h = w * .9, tx = -w * .28, tw = w * .3;
+let t = P.rr(tx - tw / 2, -h * 1.45, tx + tw / 2, 0, 4) + P.f(`M${wsN(tx - tw / 2 - 10)} ${wsN(-h * 1.45)} L${wsN(tx)} ${wsN(-h * 2.05)} L${wsN(tx + tw / 2 + 10)} ${wsN(-h * 1.45)} Z`);
+t += P.l(`M${wsN(tx)} ${wsN(-h * 2.05)} L${wsN(tx)} ${wsN(-h * 2.2)}`, 'm') + `<path d="${wsSternD(tx, -h * 2.25, 16, 8)}" stroke-width="${WS_L.m}"/>`;
+t += P.c(tx, -h * 1.22, tw * .3, 'm') + (d >= 1 ? P.l(`M${wsN(tx)} ${wsN(-h * 1.22)} L${wsN(tx)} ${wsN(-h * 1.3)} M${wsN(tx)} ${wsN(-h * 1.22)} L${wsN(tx + tw * .16)} ${wsN(-h * 1.22)}`, 'f') : '');
+t += P.rr(tx + tw / 2, -h * .62, w / 2, 0, 4) + P.f(`M${wsN(tx + tw / 2)} ${wsN(-h * .58)} L${wsN(tx + tw / 2)} ${wsN(-h * .92)} L${wsN(w / 2 + 16)} ${wsN(-h * .58)} Z`);
+t += P.f(szFellR(tx + tw / 2 - 4, -h * .66, w / 2 + 22, -h * .56, 6, 1), 'm');
+t += P.f(`M${wsN(tx - tw * .22)} 0 L${wsN(tx - tw * .22)} ${wsN(-h * .3)} A${wsN(tw * .22)} ${wsN(tw * .22)} 0 0 1 ${wsN(tx + tw * .22)} ${wsN(-h * .3)} L${wsN(tx + tw * .22)} 0 Z`, 'm');
+[w * .12, w * .32].forEach(x => { t += P.f(`M${wsN(x - 16)} ${wsN(-h * .14)} L${wsN(x - 16)} ${wsN(-h * .36)} A16 16 0 0 1 ${wsN(x + 16)} ${wsN(-h * .36)} L${wsN(x + 16)} ${wsN(-h * .14)} Z`, 'm'); });
+return t;
+}
+function szIglu(w, d) {
+const P = wsStift(1), H = w * .58, dome = `M${wsN(-w / 2)} 0 C${wsN(-w / 2)} ${wsN(-H * 1.33)} ${wsN(w / 2)} ${wsN(-H * 1.33)} ${wsN(w / 2)} 0 Z`;
+let innen = '';
+if (d >= .5) for (let y = -H * .25, j = 0; y > -H; y -= H * .22, j++) { innen += P.l(`M${wsN(-w)} ${wsN(y)} L${wsN(w)} ${wsN(y)}`, 'f'); if (d >= 1) for (let x = -w / 2 + (j % 2) * w * .1; x < w / 2; x += w * .2) innen += P.l(`M${wsN(x)} ${wsN(y)} L${wsN(x)} ${wsN(y + H * .22)}`, 'f'); }
+let t = innen ? P.clip(dome, innen) : P.f(dome);
+t += P.f(`M${wsN(w * .1)} 0 L${wsN(w * .1)} ${wsN(-H * .42)} C${wsN(w * .1)} ${wsN(-H * .72)} ${wsN(w * .5)} ${wsN(-H * .72)} ${wsN(w * .5)} ${wsN(-H * .42)} L${wsN(w * .5)} 0 Z`) + P.f(`M${wsN(w * .2)} 0 L${wsN(w * .2)} ${wsN(-H * .3)} C${wsN(w * .2)} ${wsN(-H * .52)} ${wsN(w * .4)} ${wsN(-H * .52)} ${wsN(w * .4)} ${wsN(-H * .3)} L${wsN(w * .4)} 0 Z`, 'm');
+return t;
+}
+function szEisberg(w, h, d) { const P = wsStift(1); return P.f(wsGlatt([[-w / 2, 0], [-w * .36, -h * .55], [-w * .2, -h * .7], [-w * .04, -h], [w * .14, -h * .78], [w * .3, -h * .82], [w * .46, -h * .3], [w / 2, 0]])) + (d >= 1 ? P.l(`M${wsN(-w * .04)} ${wsN(-h * .9)} L${wsN(-w * .1)} ${wsN(-h * .5)} M${wsN(w * .3)} ${wsN(-h * .72)} L${wsN(w * .22)} ${wsN(-h * .4)}`, 'f') : ''); }
+function szKarussell(w, d) {
+const P = wsStift(1), h = w * 1.1, yd = -h * .74;
+let t = P.e(0, -36, w / 2, 34) + P.rr(-w / 2, -40, w / 2, -6, 10);
+[-w * .34, 0, w * .34].forEach(x => { t += P.rr(x - 7, yd + 30, x + 7, -60, 4, 'm'); });
+t += wsAt(-w * .34, -96, .32, SZ_FIG.rentierS(d, { ohneGlocke: true })) + wsAt(w * .34, -96, .32, SZ_FIG.rentierS(d, { ohneGlocke: true }), true) + wsAt(0, -70, .5, wsSchlitten(220, d));
+t += P.f(`M${wsN(-w * .58)} ${wsN(yd)} L0 ${wsN(-h)} L${wsN(w * .58)} ${wsN(yd)} Z`);
+if (d >= 1) [-.3, -.1, .1, .3].forEach(fx => { t += P.l(`M0 ${wsN(-h)} L${wsN(fx * w * 1.9)} ${wsN(yd)}`, 'f'); });
+let z = `M${wsN(w * .6)} ${wsN(yd - 4)}`; const n = 8; for (let j = 0; j < n; j++) { const xa = w * .6 - w * 1.2 * j / n, xb = w * .6 - w * 1.2 * (j + 1) / n; z += ` Q${wsN((xa + xb) / 2)} ${wsN(yd + 46)} ${wsN(xb)} ${wsN(yd - 4)}`; }
+t += P.f(z + ` L${wsN(-w * .6)} ${wsN(yd - 22)} L${wsN(w * .6)} ${wsN(yd - 22)} Z`, 'm');
+if (d >= .5) for (let j = 0; j < n; j++) t += P.c(w * .6 - w * 1.2 * (j + .5) / n, yd + 22, 6, 'f');
+return t + szSternS(0, -h - 26, 26, d, d >= 1);
+}
+function szSchwibbogen(w, d) {
+const P = wsStift(1), R = w / 2, r = R - 30, yb = -70;
+let innen = wsTeil(szKirche(120, d), -R * .32, yb, 1) + wsTeil(szHaus(150, 150, d, { kranz: false }), R * .38, yb, 1) + wsTeil(szSchneetanne(130, d), -R * .72, yb, 1) + wsTeil(szSchneetanne(110, d), R * .74, yb, 1);
+if (d >= .5) innen += wsAt(R * .05, yb, .26, SZ_FIG.kindS(d, { arme: 'unten' })) + szSternS(R * .1, yb - r * .78, 18, d, false);
+let t = P.clip(`M${wsN(-r)} ${yb} A${wsN(r)} ${wsN(r)} 0 0 1 ${wsN(r)} ${yb} Z`, innen, 'm');
+t += P.f(`M${wsN(-R)} ${yb} A${wsN(R)} ${wsN(R)} 0 0 1 ${wsN(R)} ${yb} L${wsN(r)} ${yb} A${wsN(r)} ${wsN(r)} 0 0 0 ${wsN(-r)} ${yb} Z`);
+if (d >= 1) t += P.l(`M${wsN(-R + 15)} ${yb} A${wsN(R - 15)} ${wsN(R - 15)} 0 0 1 ${wsN(R - 15)} ${yb}`, 'f');
+for (let k = 0; k < 7; k++) { const a = Math.PI * (1 - (k + .5) / 7), x = Math.cos(a) * R, y = yb - Math.sin(a) * R; t += wsAt(x, y + 8, 1, wsKerze(24, 56, d)); }
+return t + P.rr(-R - 24, yb - 4, R + 24, 0, 8) + (d >= .5 ? P.rr(-R - 10, -28, R + 10, -14, 4, 'f') : '');
+}
+function szPyramide(d) {
+const P = wsStift(1), E = [[-40, 380], [-240, 300], [-420, 220]];
+let t = P.rr(-9, -600, 9, -40, 4);
+for (let k = 0; k < 8; k++) t += szDreh(0, -640, k * 45, P.f('M0 0 C20 -16 70 -18 110 -6 C70 6 20 10 0 0 Z', 'm'));
+t += P.c(0, -640, 16) + P.c(0, -700, 10, 'm');
+E.forEach(([y, w], i) => { if (i < 2) [-1, 1].forEach(s => { t += P.rr(s * w * .42 - 6, E[i + 1][0], s * w * .42 + 6, y - 14, 3, 'm'); });
+t += P.e(0, y - 8, w / 2, 20) + P.rr(-w / 2, y - 8, w / 2, y + 8, 6, 'm');
+if (i === 0) t += wsAt(-110, y - 14, .32, SZ_FIG.schaf(d)) + wsAt(110, y - 14, .32, SZ_FIG.schaf(d), true) + wsAt(-40, y - 14, .26, SZ_FIG.josef(d, { jung: true, hirte: true }));
+if (i === 1) t += wsAt(-60, y - 14, .3, SZ_FIG.maria(d)) + wsAt(56, y - 14, .38, SZ_FIG.krippe(d));
+if (i === 2) t += wsAt(-50, y - 14, .28, WS_FIG.engel(d)) + wsAt(50, y - 14, .28, WS_FIG.engel(d));
+[-1, 1].forEach(s => { t += wsAt(s * (w / 2 - 14), y - 12, 1, wsKerze(22, 60, d)); }); });
+return t + P.rr(-200, -40, 200, 0, 10);
+}
+function szSchneemannKlein(d) { return WS_FIG.schneemann(d); }
+
+
+const SZ_T = {
+santa: [(d, o) => SZ_FIG.santa(d, o), o => [o.sack ? -270 : -230, 230, 590]],
+rentier: [(d, o) => SZ_FIG.rentierS(d, o), o => [-215, 280, o.reh ? 440 : 470]],
+reh: [(d, o) => SZ_FIG.rentierS(d, Object.assign({ reh: true, ohneGlocke: true }, o)), () => [-215, 280, 440]],
+pinguin: [(d, o) => SZ_FIG.pinguinS(d, o), o => [-200, 200, o.muetze === 'strick' ? 410 : 340]],
+kind: [(d, o) => SZ_FIG.kindS(d, o), o => [-130, 140, o.stern ? 500 : 420]],
+niko: [d => SZ_FIG.nikolaus(d), () => [-200, 230, 620]],
+maria: [d => SZ_FIG.maria(d), () => [-140, 140, 380]],
+josef: [(d, o) => SZ_FIG.josef(d, o), o => [-110, 185, 540]],
+krippe: [d => SZ_FIG.krippe(d), () => [-150, 150, 240]],
+schaf: [d => SZ_FIG.schaf(d), () => [-110, 130, 200]],
+esel: [d => SZ_FIG.esel(d), () => [-100, 100, 430]],
+ochse: [d => SZ_FIG.ochse(d), () => [-130, 130, 390]],
+koenig: [(d, o) => SZ_FIG.koenig(d, o), () => [-160, 160, 480]],
+engel: [d => WS_FIG.engel(d), () => [-180, 180, 380]],
+wichtel: [d => WS_FIG.wichtel(d), () => [-110, 145, 430]],
+schneemann: [(d, o) => WS_FIG.schneemann(d, o), () => [-200, 200, 480]],
+teddy: [(d, o) => WS_FIG.teddy(d, o), () => [-140, 140, 400]],
+katze: [(d, o) => WS_FIG.katze(d, o), () => [-100, 170, 380]],
+fuchs: [(d, o) => WS_FIG.fuchs(d, o), () => [-100, 180, 400]],
+eule: [(d, o) => WS_FIG.eule(d, o), () => [-150, 150, 360]],
+hase: [(d, o) => WS_FIG.hase(d, o), () => [-100, 110, 490]],
+igel: [(d, o) => WS_FIG.igel(d, o), () => [-200, 230, 190]],
+maus: [(d, o) => WS_FIG.maus(d, o), () => [-100, 150, 290]],
+vogel: [d => WS_FIG.vogel(d), () => [-130, 170, 180]],
+lebkuchen: [d => WS_FIG.lebkuchen(d), () => [-170, 170, 400]],
+hund: [(d, o) => WS_FIG.hund(d, o), () => [-130, 150, 340]],
+eichi: [(d, o) => WS_FIG.eichhoernchen(d, o), () => [-90, 180, 380]],
+robbe: [(d, o) => WS_FIG.robbe(d, o), () => [-160, 160, 320]],
+nussk: [d => WS_FIG.nussknacker(d), () => [-95, 95, 510]],
+rentierV: [d => WS_FIG.rentier(d), () => [-160, 160, 450]],
+baum: [(d, o) => szBaum(o.h || 560, d, o), o => [-(o.h || 560) * .48, (o.h || 560) * .48, (o.h || 560) * 1.08]],
+tanne: [(d, o) => szSchneetanne(o.h || 260, d), o => [-(o.h || 260) * .4, (o.h || 260) * .4, o.h || 260]],
+haus: [(d, o) => szHaus(o.w || 300, o.h || 300, d, o), o => [-(o.w || 300) / 2 - 44, (o.w || 300) / 2 + 44, (o.h || 300) * 1.3]],
+kirche: [(d, o) => szKirche(o.w || 260, d), o => [-(o.w || 260) * .45, (o.w || 260) * .55, (o.w || 260) * 2]],
+geschenk: [(d, o) => szGeschenk(o.w || 120, o.h || 100, d, o.muster || 'punkte'), o => [-(o.w || 120) / 2 - 12, (o.w || 120) / 2 + 12, (o.h || 100) + 50]],
+glocken: [d => szGlocken(d), () => [-120, 120, 220]],
+stange: [(d, o) => wsZuckerstange(o.h || 160, d), o => [-14, (o.h || 160) * .32, o.h || 160]],
+laterne: [(d, o) => wsLaterne(o.h || 300, d), o => [-(o.h || 300) * .3, (o.h || 300) * .3, (o.h || 300) * 1.05]],
+schlitten: [(d, o) => wsSchlitten(o.w || 360, d), o => [-(o.w || 360) * .58, (o.w || 360) * .58, 240]],
+kerze: [(d, o) => wsKerze(o.w || 60, o.h || 180, d), o => [-(o.w || 60) / 2, (o.w || 60) / 2, (o.h || 180) + 90]],
+stiefel: [(d, o) => szStiefel(d, o.voll !== false), () => [-100, 160, 330]],
+stall: [d => szStall(d), () => [-340, 340, 480]],
+schild: [(d, o) => szSchild(d, o.text), () => [-140, 150, 300]],
+vogelhaus: [d => szVogelhaus(d), () => [-120, 120, 320]],
+sessel: [d => szSessel(d), () => [-160, 160, 330]],
+tisch: [(d, o) => szTisch(o.w || 420, d, o.decke !== false), o => [-(o.w || 420) / 2 - 10, (o.w || 420) / 2 + 10, 230]],
+kranz: [(d, o) => szAdventskranz(o.n || 0, d), () => [-210, 210, 300]],
+iglu: [(d, o) => szIglu(o.w || 360, d), o => [-(o.w || 360) / 2, (o.w || 360) / 2, (o.w || 360) * .6]],
+eisberg: [(d, o) => szEisberg(o.w || 300, o.h || 220, d), o => [-(o.w || 300) / 2, (o.w || 300) / 2, o.h || 220]],
+karussell: [(d, o) => szKarussell(o.w || 420, d), o => [-(o.w || 420) * .6, (o.w || 420) * .6, (o.w || 420) * 1.2]],
+bude: [(d, o) => wsBude(o.w || 300, o.h || 380, d, o.ware || 'stern'), o => [-(o.w || 300) / 2 - 34, (o.w || 300) / 2 + 34, (o.h || 380) * 1.22]],
+schwibbogen: [(d, o) => szSchwibbogen(o.w || 600, d), o => [-(o.w || 600) / 2 - 24, (o.w || 600) / 2 + 24, (o.w || 600) / 2 + 140]],
+pyramide: [d => szPyramide(d), () => [-220, 220, 720]],
+lok: [d => wsLok(d), () => [-180, 190, 380]],
+waggon: [(d, o) => wsWaggon(d, o.geschenk ? wsAt(0, -110, 1, szGeschenk(110, 90, d, 'sterne')) : ''), () => [-110, 130, 220]],
+pferd: [d => wsSchaukelpferd(d), () => [-240, 280, 410]],
+schneekugel: [(d, o) => wsSchneekugel(o.r || 200, d), o => [-(o.r || 200), o.r || 200, (o.r || 200) * 2 + 90]],
+lebkuchenhaus: [(d, o) => wsLebkuchenhaus(o.w || 320, o.h || 400, d), o => [-(o.w || 320) / 2 - 80, (o.w || 320) / 2 + 80, o.h || 400]],
+tasse: [(d, o) => wsTasse(o.w || 200, d), o => [-(o.w || 200) * .55, (o.w || 200) * .8, (o.w || 200) * 1.65]],
+wunsch: [d => szWunschzettel(d), () => [-85, 85, 240]],
+wstern: [(d, o) => wsWeihnachtsstern(o.r || 200, d), o => [-(o.r || 200), o.r || 200, (o.r || 200) * 2 + 140]],
+vogelfutter: [d => szVogelhaus(d), () => [-120, 120, 320]],
+noten: [d => szNoten(0, 0, 1), () => [-40, 60, 90]],
+kugel: [(d, o) => wsKugel(o.r || 40, d), o => [-(o.r || 40), o.r || 40, 0]]
+};
+function szBox(it) { const [typ, x, y, s, o = {}] = it, b = SZ_T[typ][1](o), x0 = o.flip ? -b[1] : b[0], x1 = o.flip ? -b[0] : b[1]; return [x + x0 * s, y - b[2] * s, x + x1 * s, y]; }
+const szFrei = (boxes, x, y, r) => !boxes.some(([a, b, c, e]) => x + r > a && x - r < c && y + r > b && y - r < e);
+let SZ_NR = 0;
+const SZ_SKY = [
+{ m: [[610, 130], [130, 140]], w: [[200, 170, 250], [450, 120, 220], [330, 300, 200], [600, 320, 180]], s: [[70, 70, 26], [320, 60, 22], [460, 240, 24], [690, 260, 22], [90, 330, 22], [240, 400, 20], [540, 420, 20], [700, 420, 18], [380, 380, 18], [170, 250, 20]], f: [[220, 300, 42], [560, 250, 40], [80, 200, 38], [440, 420, 34], [300, 180, 36], [680, 520, 34], [140, 480, 34], [620, 120, 30]] },
+{ m: [[130, 130], [600, 150]], w: [[470, 150, 260], [250, 280, 210], [620, 330, 190], [120, 400, 170]], s: [[300, 70, 26], [690, 70, 22], [400, 280, 22], [80, 260, 24], [560, 470, 20], [220, 140, 20], [660, 220, 24], [130, 520, 18], [460, 400, 18], [700, 440, 18]], f: [[230, 160, 40], [580, 260, 42], [100, 330, 36], [360, 380, 38], [680, 400, 34], [450, 60, 30], [250, 470, 32], [540, 520, 30]] },
+{ m: [[380, 120], [620, 150]], w: [[150, 200, 230], [600, 230, 230], [370, 300, 200]], s: [[80, 70, 24], [230, 90, 22], [520, 80, 24], [690, 80, 22], [260, 380, 22], [480, 400, 20], [90, 330, 22], [680, 380, 20], [170, 470, 18], [580, 470, 18]], f: [[110, 160, 38], [600, 120, 34], [240, 270, 40], [500, 300, 36], [680, 300, 32], [360, 440, 34], [80, 430, 34], [620, 520, 30]] },
+{ m: [[600, 140], [140, 150]], w: [[230, 140, 240], [500, 300, 210]], s: [[60, 300, 24], [380, 100, 26], [690, 300, 24], [250, 300, 22], [130, 70, 20], [470, 180, 22], [620, 440, 20], [320, 440, 20], [700, 60, 18], [80, 460, 18]], f: [[150, 210, 44], [420, 220, 40], [640, 230, 38], [300, 360, 38], [100, 380, 36], [540, 410, 36], [700, 460, 30], [380, 500, 32], [220, 470, 30], [600, 60, 28]] }
+];
+function szHimmel(d, boxes, def) {
+const v = SZ_NR, L = SZ_SKY[v % 4], sp = x => Math.floor(v / 4) % 2 ? 736 - x : x, schnee = v % 4 === 3;
+const frei = (x, y, r) => szFrei(boxes, x, y, r) && x - r > 16 && x + r < 720 && y - r > 16, belegt = [];
+const ok = (x, y, r) => frei(x, y, r) && !belegt.some(([a, b, c]) => Math.hypot(a - x, b - y) < c + r + 10);
+let t = '';
+if (def.mond !== false) for (const [x0, y] of L.m) { const x = sp(x0); if (ok(x, y, 104)) { t += szMond(x, y, 96, d); belegt.push([x, y, 100]); break; } }
+if (d < .5) return t;
+let nw = 0; if (!schnee || d < 1) for (const [x0, y, w] of L.w) { const x = sp(x0); if (nw >= (d >= 1 ? 3 : 2)) break; const W2 = w * 1.12; if (ok(x, y - W2 * .22, W2 * .5)) { t += szWolke(x, y, W2, v + nw); belegt.push([x, y - W2 * .22, W2 * .52]); nw++; } }
+let ns = 0; for (const [x0, y, r0] of L.s) { const x = sp(x0), r = r0 * 1.2; if (ns >= (d >= 2 ? 10 : d >= 1 ? (schnee ? 4 : 7) : 3)) break; const gross = d >= 1 && ns % 3 === 0; if (ok(x, y, r * (gross ? 1.9 : 1.2))) { t += gross ? szSternS(x, y, r, d, true) : `<path d="${wsSternD(x, y, r, r * .5)}" stroke-width="${WS_L.m}"/>`; belegt.push([x, y, r * (gross ? 1.85 : 1.15)]); ns++; } }
+if (d >= 1) { let nf = 0; for (const [x0, y, r0] of L.f) { const x = sp(x0), r = r0 * 1.15; if (nf >= (d >= 2 ? 10 : schnee ? 8 : 5)) break; if (ok(x, y, r)) { t += szFlocke(x, y, r, d, (nf * 17) % 30); belegt.push([x, y, r]); nf++; } } }
+return t;
+}
+function szVorne(d, boxes, def) {
+const v = SZ_NR, sp = x => v % 2 ? 736 - x : x;
+const drin = def.bg === 'zimmer', C = drin ? [[70, 955], [660, 955], [200, 958], [540, 958], [368, 960]] : [[60, 955], [680, 952], [170, 958], [560, 958], [300, 960], [440, 960]];
+const teile = drin ? [['geschenk', { w: 90, h: 70, muster: 'sterne' }, 1], ['stange', { h: 120 }, 1], ['geschenk', { w: 80, h: 90, muster: 'punkte' }, 1], ['kugel0', {}, 1], ['geschenk', { w: 70, h: 60, muster: 'herzen' }, 1]]
+: [['stange', { h: 130 }, 1], ['glocken', {}, .55], ['geschenk', { w: 80, h: 64, muster: 'sterne' }, 1], ['stange', { h: 110 }, 1], ['geschenk', { w: 70, h: 80, muster: 'punkte' }, 1], ['glocken', {}, .5]];
+let t = '', k = v % teile.length;
+C.forEach(([x0, y]) => { const x = sp(x0), [typ, o, s] = teile[k % teile.length]; k++;
+if (typ === 'kugel0') { const b = [x - 40, y - 90, x + 40, y]; if (szFrei(boxes, x, y - 45, 42)) { t += wsAt(x, y - 80, 1, wsKugel(34, d)); boxes.push(b); } return; }
+const it = [typ, x, y, s, o], b = szBox(it); if (b[0] < 18 || b[2] > 718) return;
+if (!boxes.some(([a, bb, c, e]) => b[2] > a && b[0] < c && b[3] > bb && b[1] < e)) { t += szTeil(it, d); boxes.push(b); } });
+return t;
+}
+const szTeil = (it, d) => { const [typ, x, y, s, o = {}] = it; return wsAt(x, y, s, SZ_T[typ][0](d, o), o.flip); };
+function szBild(def, d) {
+const items = def.items.filter(it => (it[5] || 0) <= d), boxes = items.map(szBox).concat(def.frei || []);
+let t = '';
+if (def.bg === 'zimmer') t += wsZimmer(d, { boden: def.boden || 760 });
+else if (def.bg !== 'leer') { t += szHimmel(d, boxes, def); t += szBoden(def.boden || 800, d, { v: SZ_NR % 3, huegel: def.huegel }); }
+if (def.vor) t += def.vor(d);
+items.forEach(it => { t += szTeil(it, d); });
+if (def.nach) t += def.nach(d);
+if (d >= 1 && def.vorne !== false) t += szVorne(d, boxes, def);
+return t;
+}
+
+const SZ_H = {
+dorf: v => v ? [['tanne', 70, 770, 1, { h: 290 }, .5], ['haus', 610, 790, .78, { w: 300, h: 300, links: true }, .5], ['tanne', 460, 740, 1, { h: 250 }, .5], ['kirche', 250, 770, .68, { w: 260 }, .5]]
+: [['haus', 140, 790, .78, { w: 300, h: 300 }, .5], ['tanne', 300, 740, 1, { h: 260 }, .5], ['kirche', 520, 770, .64, { w: 260 }, .5], ['tanne', 680, 780, 1, { h: 300 }, .5]],
+wald: v => [['tanne', v ? 640 : 90, 770, 1, { h: 400 }, .5], ['tanne', v ? 520 : 220, 740, 1, { h: 300 }, .5], ['tanne', v ? 90 : 650, 780, 1, { h: 370 }, .5], ['tanne', v ? 230 : 510, 730, 1, { h: 250 }, .5]],
+pol: v => [['eisberg', v ? 620 : 120, 770, 1, { w: 260, h: 220 }, .5], ['eisberg', v ? 470 : 280, 760, 1, { w: 200, h: 140 }, .5], ['iglu', v ? 140 : 600, 790, .7, { w: 300 }, .5]]
+};
+function szKugelMotiv(R, d, motiv) {
+const P = wsStift(1), cy = R * 1.2 + 20, k = wsEl(0, cy, R, R);
+let innen = '';
+if (motiv === 'schneemann') innen += wsAt(0, cy + R * .72, R / 560, WS_FIG.schneemann(Math.min(d, 1)));
+else if (motiv === 'lebkuchen') innen += wsAt(0, cy + R * .62, R / 330, WS_FIG.lebkuchen(Math.min(d, 1)));
+else if (motiv === 'tanne') innen += wsAt(0, cy + R * .7, R / 340, szBaum(260, Math.min(d, 1), { strahlen: false }));
+else if (motiv === 'rentier') innen += wsAt(-R * .1, cy + R * .7, R / 520, SZ_FIG.rentierS(Math.min(d, 1), { stehen: true, ohneGlocke: true }));
+innen += P.f(`M${-R * 1.1} ${wsN(cy + R * .62)} C${-R * .4} ${wsN(cy + R * .5)} ${R * .4} ${wsN(cy + R * .56)} ${R * 1.1} ${wsN(cy + R * .62)} L${R * 1.1} ${wsN(cy + R * 1.1)} L${-R * 1.1} ${wsN(cy + R * 1.1)} Z`, 'm');
+if (d >= 1) [[-.55, -.45], [.5, -.5], [.6, .1], [-.62, .05]].forEach(([fx, fy]) => { innen += wsFlocke(fx * R, cy + fy * R, R * .08); });
+let t = P.rr(-R * .26, 4, R * .26, 30, 6, 'm') + P.l(`M${-R * .12} 4 C${-R * .12} -14 ${R * .12} -14 ${R * .12} 4`, 'm');
+return t + P.clip(k, innen) + P.e(-R * .48, cy - R * .5, R * .14, R * .09, 'f');
+}
+function szBonbon(x, y, s, a, d) {
+const P = wsStift(1);
+let t = P.f('M-40 0 L-70 -24 L-66 0 L-70 24 Z', 'm') + P.f('M40 0 L70 -24 L66 0 L70 24 Z', 'm') + P.e(0, 0, 44, 30);
+if (d >= 1) t += P.l('M-20 -26 Q-6 0 -20 26 M10 -28 Q24 0 10 28', 'f');
+return `<g transform="translate(${wsN(x)} ${wsN(y)}) rotate(${a}) scale(${s})">${t}</g>`;
+}
+const szText = (txt, y, size) => `<text x="368" y="${y}" font-size="${size}" font-weight="900" text-anchor="middle" fill="#fff" stroke="#000" stroke-width="3.4" stroke-linejoin="round" font-family="ui-rounded, 'Arial Rounded MT Bold', system-ui, sans-serif">${txt}</text>`;
+function szBaelle(d, L) { const P = wsStift(1); return L.map(([x, y, r, a]) => P.c(x, y, r) + (d >= .5 ? P.l(`M${wsN(x - Math.cos(a) * r * 1.5)} ${wsN(y - Math.sin(a) * r * 1.5)} L${wsN(x - Math.cos(a) * r * 3)} ${wsN(y - Math.sin(a) * r * 3)} M${wsN(x - Math.cos(a) * r * 1.4 + Math.sin(a) * 12)} ${wsN(y - Math.sin(a) * r * 1.4 - Math.cos(a) * 12)} L${wsN(x - Math.cos(a) * r * 2.4 + Math.sin(a) * 12)} ${wsN(y - Math.sin(a) * r * 2.4 - Math.cos(a) * 12)}`, 'm') : '')).join(''); }
+function szHang(d, rechts = true) { const P = wsStift(1); const p = rechts ? 'M-20 470 C200 520 430 680 760 760 L760 1000 L-20 1000 Z' : 'M756 470 C536 520 306 680 -24 760 L-24 1000 L756 1000 Z'; return P.f(p) + (d >= 1 ? P.l(rechts ? 'M60 640 Q200 680 330 760 M140 780 Q280 820 400 900' : 'M676 640 Q536 680 406 760 M596 780 Q456 820 336 900', 'f') : ''); }
+function szSee(d, cy = 860) { const P = wsStift(1); return P.e(368, cy, 340, 96) + (d >= .5 ? P.l(`M130 ${cy - 10} Q250 ${cy - 40} 370 ${cy - 10} Q490 ${cy + 20} 610 ${cy - 10}`, 'f') : '') + (d >= 1 ? P.l(`M200 ${cy + 40} Q300 ${cy + 20} 400 ${cy + 44} M460 ${cy - 50} Q540 ${cy - 64} 600 ${cy - 46}`, 'f') : ''); }
+function szWasser(d) { const P = wsStift(1); return P.f('M-20 720 C200 700 500 730 760 710 L760 1000 L-20 1000 Z', 'm') + (d >= .5 ? P.l('M40 800 Q100 790 160 800 M480 830 Q560 820 640 830 M220 920 Q300 910 380 920', 'f') : '') + P.f('M70 860 C110 780 640 770 670 850 C640 900 110 910 70 860 Z'); }
+function szRutsch(d, x, y, a, figur, s = .6, g = 1, flip = false) {
+return `<g transform="translate(${x} ${y}) rotate(${a})">${wsAt(0, 0, g, wsAt(0, -70, s, figur) + wsSchlitten(320, d), flip)}</g>`;
+}
+function szZuegel(d, pts) { const P = wsStift(1); return d >= .5 ? P.l(wsGlatt(pts, false), 'm') : ''; }
+Object.assign(SZ_T, {
+teller: [(d, o) => wsTeller(o.w || 260, d, o.kekse || [['stern', -60, -20, 34], ['herz', 10, -30, 34], ['baum', 70, -16, 30], ['rund', -10, 14, 26]]), o => [-(o.w || 260) / 2, (o.w || 260) / 2, (o.w || 260) * .3]],
+kugelM: [(d, o) => szKugelMotiv(o.r || 120, d, o.motiv), o => [-(o.r || 120), o.r || 120, 0]],
+tuer: [d => wsTuer(d), () => [-330, 330, 720]]
+});
+const B = (typ, x, y, s, o, m) => [typ, x, y, s, o || {}, m || 0];
+const KRANZ = n => ({ bg: 'zimmer', boden: 700, vor: d => szFenster(470, 130, 680, 400, d) + (d >= .5 ? wsGirlande(d, 50) : ''), items: [B('tisch', 368, 960, 1, { w: 600 }), B('kranz', 368, 760, 1.2, { n }), ...[[], [B('teller', 620, 760, .8, {}, .5)], [B('tasse', 110, 760, .45, {}, .5)], [B('katze', 110, 760, .42, { schal: true }, .5)], [B('geschenk', 620, 760, 1, { w: 100, h: 80, muster: 'sterne' }, .5)]][n]] });
+const SZ_BILDER = [
+
+['Der Weihnachtsmann winkt', { items: [...SZ_H.dorf(1), B('baum', 170, 870, 1, { h: 560 }, .5), B('santa', 440, 935, 1.04), B('pinguin', 140, 955, 0.6, { muetze: 'strick', schal: true }), B('geschenk', 300, 958, 1, { w: 110, h: 90, muster: 'sterne' }, .5)] }],
+['Der Weihnachtsmann mit dem Sack', { items: [...SZ_H.wald(0), B('haus', 600, 800, .72, { w: 300, h: 300 }, .5), B('santa', 400, 935, 1.04, { arme: 'rechts', sack: true }), B('kind', 640, 958, 0.64, { zoepfe: true, muetze: 'ohr' }, .5)] }],
+['Der Weihnachtsmann fliegt über die Stadt', { boden: 840, items: [B('rentier', 582, 450, 0.46, {}, .5), B('rentier', 480, 510, 0.46), B('santa', 215, 520, 0.56), B('schlitten', 240, 530, 1.2, { w: 320 }), B('tanne', 60, 880, 1, { h: 200 }, .5), B('haus', 180, 930, .7, { w: 280, h: 280 }), B('kirche', 400, 940, .62, { w: 260 }), B('haus', 610, 935, .66, { w: 280, h: 300, links: true })], nach: d => szZuegel(d, [[430, 470], [470, 440], [540, 410], [600, 370]]) }],
+['Der Weihnachtsmann am Schornstein', { boden: 990, huegel: false, vor: d => { const P = wsStift(1); return P.f('M-20 1000 L-20 720 L760 640 L760 1000 Z') + P.f('M-20 740 L-20 690 C120 700 300 660 400 670 C540 650 680 640 760 610 L760 668 C600 690 300 720 -20 740 Z', 'm') + (d >= 1 ? [0, 1, 2, 3].map(k => P.l(`M-20 ${800 + k * 50} L760 ${720 + k * 50}`, 'f')).join('') : ''); },
+items: [B('santa', 380, 690, 0.84), B('rentier', 600, 700, 0.58, { stehen: true, flip: true }, .5), B('geschenk', 130, 760, 1, { w: 110, h: 90, muster: 'streifen' }, .5)],
+nach: d => { const P = wsStift(1); let t = P.rr(290, 560, 470, 800, 6) + P.f(szFellR(276, 536, 484, 576, 7, 1), 'm'); if (d >= 1) for (let y = 610, j = 0; y < 790; y += 40, j++) { t += P.l(`M290 ${y} L470 ${y}`, 'f'); for (let x = 290 + (j % 2) * 30; x < 470; x += 60) t += P.l(`M${x} ${y} L${x} ${y + 40}`, 'f'); } return t; }, frei: [[260, 420, 500, 800]] }],
+['Der Weihnachtsmann schmückt den Baum', { bg: 'zimmer', boden: 760, vor: d => szLichterkette([[10, 70], [200, 120], [368, 80], [540, 120], [730, 70]], d), items: [B('baum', 480, 880, 1, { h: 650 }), B('santa', 190, 940, 0.9, { arme: 'rechts' }), B('wichtel', 640, 958, 0.52, {}, .5), B('geschenk', 400, 955, 1, { w: 110, h: 90, muster: 'sterne' }), B('geschenk', 540, 958, 1, { w: 90, h: 110, muster: 'punkte' }, .5)] }],
+['Der Weihnachtsmann liest den Wunschzettel', { bg: 'zimmer', boden: 800, vor: d => wsKamin(100, 300, 636, 800, d) + (d >= .5 ? wsTeil(wsStrumpf(d), 210, 334, .45) + wsTeil(wsStrumpf(d), 520, 334, .45) : ''), items: [B('santa', 300, 950, 0.95, { arme: 'unten' }), B('wunsch', 470, 920, 1.35), B('katze', 630, 958, 0.56, { muetze: true }, .5)] }],
+['Der Weihnachtsmann und der Schneemann', { items: [...SZ_H.wald(1), B('schneemann', 520, 905, 0.95, { zylinder: true }), B('santa', 210, 935, 0.92, { arme: 'rechts' }), B('vogel', 680, 625, .32, { flip: true }, 1)] }],
+['Der Weihnachtsmann bei den Rentieren', { items: [...SZ_H.wald(0), B('rentier', 115, 935, 0.54, { stehen: true }), B('rentier', 621, 935, 0.54, { stehen: true, flip: true }), B('santa', 368, 945, 0.9, { arme: 'unten' })] }],
+['Der Weihnachtsmann an der Haustür', { boden: 860, items: [B('tanne', 650, 860, 1, { h: 280 }, .5), B('haus', 440, 900, 1.1, { w: 380, h: 400 }), B('santa', 170, 945, 0.9, { arme: 'rechts', sack: true })] }],
+['Der Weihnachtsmann packt Geschenke', { bg: 'zimmer', boden: 760, vor: d => szFenster(90, 120, 330, 380, d), items: [B('santa', 420, 900, 0.88, { arme: 'beide' }), B('tisch', 420, 960, 1, { w: 560 }), B('geschenk', 230, 730, 1, { w: 110, h: 90, muster: 'sterne' }), B('geschenk', 610, 732, 1, { w: 90, h: 120, muster: 'streifen' }, .5), B('wichtel', 100, 958, 0.58, {}, .5)] }],
+['Der Weihnachtsmann tanzt mit den Pinguinen', { items: [...SZ_H.pol(0), B('santa', 368, 935, 0.95), B('pinguin', 120, 958, 0.58, { muetze: 'strick', schal: true }), B('pinguin', 620, 958, 0.58, { muetze: 'ohr', schal: 'links', arme: 'aus' }), B('pinguin', 250, 962, 0.37, { muetze: 'weihnacht' }, .5)] }],
+['Der Weihnachtsmann am Nordpol', { text: true, items: [...SZ_H.pol(1), B('schild', 150, 930, .9, { text: 'Nordpol' }), B('santa', 440, 940, 0.97, { arme: 'rechts' }), B('teddy', 650, 958, 0.49, { eis: true, muetze: true }, .5)] }],
+['Der Weihnachtsmann und die Kinder', { items: [...SZ_H.dorf(0), B('santa', 368, 930, 0.93), B('kind', 110, 958, 0.65, { zoepfe: true, muetze: 'weihnacht' }), B('kind', 630, 958, 0.65, { muetze: 'strick', arme: 'beide' })] }],
+['Der Weihnachtsmann mit dem Schlitten', { items: [...SZ_H.wald(1), B('geschenk', 430, 820, 1, { w: 110, h: 100, muster: 'sterne' }), B('geschenk', 545, 815, 1, { w: 100, h: 130, muster: 'punkte' }), B('schlitten', 480, 935, 1.05, { w: 380 }), B('santa', 170, 940, 0.88, { arme: 'rechts' })] }],
+
+['Das Rentier springt durch den Schnee', { items: [...SZ_H.wald(0), B('rentier', 330, 760, 1.1), B('hase', 620, 958, 0.52, { muetze: true }, .5)] }],
+['Das Rentier mit Lichterkette', { items: [B('haus', 600, 800, .7, { w: 300, h: 300 }, .5), B('tanne', 90, 770, 1, { h: 260 }, .5), B('rentier', 320, 740, 1.1, { lichter: true }), B('kind', 620, 958, 0.6, { arme: 'beide', muetze: 'ohr' }, .5)] }],
+['Zwei Rentiere im Schnee', { items: [B('tanne', 368, 860, 1, { h: 320 }), B('tanne', 680, 780, 1, { h: 220 }, .5), B('tanne', 60, 780, 1, { h: 230 }, .5), B('rentier', 150, 935, 0.62, { stehen: true }), B('rentier', 586, 935, 0.62, { stehen: true, flip: true })] }],
+['Das Rentier zieht den Schlitten', { items: [...SZ_H.dorf(1), B('geschenk', 150, 830, 1, { w: 100, h: 90, muster: 'sterne' }), B('geschenk', 250, 826, 1, { w: 90, h: 110, muster: 'streifen' }, .5), B('schlitten', 200, 935, 1, { w: 340 }), B('rentier', 520, 940, 0.72, { stehen: true })], nach: d => szZuegel(d, [[330, 830], [420, 760], [560, 760]]) }],
+['Das Reh im Winterwald', { items: [...SZ_H.wald(1), B('reh', 330, 935, 0.99, { reh: true, stehen: true, ohneGlocke: true }), B('eichi', 110, 958, 0.49, { schal: true }, .5), B('hase', 640, 958, 0.46, {}, .5)] }],
+['Das Rentier am Weihnachtsbaum', { items: [B('tanne', 680, 780, 1, { h: 240 }, .5), B('baum', 500, 880, 1, { h: 600 }), B('rentierV', 200, 935, 0.99), B('geschenk', 400, 958, 1, { w: 110, h: 90, muster: 'punkte' }, .5)] }],
+['Das Rentier fliegt am Mond vorbei', { mond: false, boden: 860, vor: d => szMond(530, 250, 170, d), items: [B('rentier', 250, 720, 0.86, { lichter: true }), B('haus', 150, 930, .6, { w: 280, h: 280 }, .5), B('tanne', 368, 900, 1, { h: 200 }, .5), B('haus', 600, 935, .62, { w: 280, h: 300, links: true }, .5)], frei: [[270, 100, 680, 500]] }],
+['Rentier und Pinguin', { items: [...SZ_H.pol(1), B('rentier', 230, 935, 0.7, { stehen: true }), B('pinguin', 580, 958, 0.65, { muetze: 'strick', schal: 'links' })] }],
+
+['Die Schneemann-Familie', { items: [...SZ_H.dorf(0).slice(1), B('schneemann', 190, 905, 0.9, { zylinder: true }), B('schneemann', 450, 915, 0.77), B('schneemann', 630, 935, 0.49)] }],
+['Der Schneemann mit den Vögeln', { items: [B('tanne', 90, 780, 1, { h: 280 }, .5), B('vogelhaus', 610, 935, .85), B('schneemann', 340, 905, 1.1), B('vogel', 175, 602, .4), B('vogel', 610, 666, .34, { flip: true }, .5)] }],
+['Der Schneemann wird gebaut', { items: [...SZ_H.dorf(1), B('schneemann', 368, 905, 0.9), B('kind', 120, 958, 0.64, { arme: 'unten', muetze: 'strick' }), B('kind', 620, 958, 0.64, { zoepfe: true, muetze: 'ohr', arme: 'beide' })] }],
+['Der Schneemann mit Laterne', { items: [...SZ_H.wald(1).slice(0, 2), B('schneemann', 280, 915, 1.22, { zylinder: true }), B('laterne', 590, 945, 1, { h: 420 })] }],
+['Der Schneemann und die Pinguine', { items: [...SZ_H.pol(0).slice(0, 2), B('schneemann', 368, 910, 1.15), B('pinguin', 110, 958, 0.58, { muetze: 'strick' }), B('pinguin', 626, 958, 0.58, { muetze: 'ohr', arme: 'aus' })] }],
+['Der Schneemann mit Geschenken', { items: [B('tanne', 680, 780, 1, { h: 250 }, .5), B('schneemann', 250, 915, 1.2, { zylinder: true }), B('geschenk', 560, 950, 1.15, { w: 160, h: 140, muster: 'sterne' }), B('geschenk', 560, 778, 1.1, { w: 110, h: 90, muster: 'punkte' }, .5), B('geschenk', 670, 958, 1, { w: 90, h: 80, muster: 'streifen' }, .5)] }],
+['Der Schneemann im Dorf', { items: [...SZ_H.dorf(0), B('schneemann', 368, 910, 1.07), B('hund', 600, 958, 0.52, { schal: true }, .5)] }],
+['Schneemann und Rentier', { items: [...SZ_H.wald(0).slice(0, 2), B('schneemann', 200, 905, 0.93), B('rentier', 480, 720, 0.72)] }],
+
+['Die Pinguine rodeln', { boden: 1000, huegel: false, vor: d => szHang(d), items: [B('eisberg', 150, 520, 1, { w: 220, h: 160 }, .5), B('pinguin', 640, 958, 0.51, { muetze: 'ohr' }, .5)], nach: d => szRutsch(d, 400, 690, 20, SZ_FIG.pinguinS(d, { muetze: 'strick', arme: 'hoch' }), .62, 1.2), frei: [[160, 260, 620, 760]] }],
+['Die Pinguine schmücken den Baum', { items: [...SZ_H.pol(1).slice(0, 2), B('baum', 368, 880, 1, { h: 600 }), B('pinguin', 120, 958, 0.58, { muetze: 'strick', schal: true }), B('pinguin', 620, 958, 0.58, { muetze: 'weihnacht' })] }],
+['Die Eisbär-Familie', { items: [...SZ_H.pol(0), B('teddy', 240, 935, 0.99, { eis: true, schal: true }), B('teddy', 530, 945, 0.64, { eis: true, muetze: true })] }],
+['Pinguin und Eisbär', { items: [B('iglu', 600, 800, .8, { w: 320 }, .5), B('pinguin', 190, 958, 0.72, { muetze: 'strick', schal: true }), B('teddy', 500, 945, 0.84, { eis: true, muetze: true })] }],
+['Die Schneeballschlacht der Pinguine', { items: [...SZ_H.pol(1).slice(0, 2), B('pinguin', 140, 958, 0.64, { muetze: 'strick', arme: 'hoch' }), B('pinguin', 600, 958, 0.64, { muetze: 'ohr', arme: 'aus', flip: true })], nach: d => szBaelle(d, [[300, 620, 22, 0], [400, 560, 24, -.3], [470, 680, 20, 3.3]]), frei: [[250, 500, 520, 720]] }],
+['Pinguine auf der Eisscholle', { boden: 1000, huegel: false, vor: d => szWasser(d), items: [B('eisberg', 620, 700, 1, { w: 240, h: 200 }, .5), B('baum', 520, 860, 1, { h: 300 }), B('pinguin', 230, 880, 0.65, { muetze: 'strick', schal: true }), B('pinguin', 380, 890, 0.46, { muetze: 'weihnacht' }, .5)] }],
+['Die Pinguine laufen Schlittschuh', { vor: d => szSee(d), items: [...SZ_H.pol(0).slice(0, 2), B('pinguin', 220, 900, 0.7, { muetze: 'strick', arme: 'aus' }), B('pinguin', 520, 910, 0.67, { muetze: 'ohr', schal: true })] }],
+['Das Iglu am Nordpol', { items: [B('eisberg', 620, 760, 1, { w: 240, h: 200 }, .5), B('iglu', 380, 890, 1.2, { w: 380 }), B('pinguin', 640, 958, 0.52, { muetze: 'strick' }), B('teddy', 120, 958, 0.52, { eis: true, muetze: true })] }],
+
+['Die Tiere schmücken den Baum', { items: [...SZ_H.wald(1).slice(0, 2), B('baum', 368, 880, 1, { h: 570 }), B('fuchs', 110, 958, 0.58, { muetze: true }), B('hase', 630, 958, 0.52, { schal: true }), B('igel', 470, 962, 0.42, { muetze: true }, .5)] }],
+['Die Tiere singen Weihnachtslieder', { items: [...SZ_H.wald(0), B('fuchs', 140, 950, 0.64, { muetze: true }), B('hase', 368, 958, 0.64, { schal: true }), B('eule', 600, 950, 0.64, { muetze: true })], nach: d => szNoten(230, 440, 1) + szNoten(470, 380, 1.1) + (d >= .5 ? szNoten(620, 480, .9) : ''), frei: [[180, 300, 680, 500]] }],
+['Fuchs und Hase mit Geschenk', { items: [...SZ_H.wald(1), B('fuchs', 200, 945, 0.81), B('hase', 540, 958, 0.72, { muetze: true }), B('geschenk', 370, 958, 1, { w: 130, h: 110, muster: 'sterne' })] }],
+['Die Eule im Mondschein', { mond: false, vor: d => szMond(520, 230, 150, d) + wsStift(1).rohr([[-20, 720], [300, 700], [760, 730]], 44), items: [B('eule', 330, 712, 1.1, { muetze: true }), B('vogel', 600, 716, .32, { flip: true }, .5)], frei: [[360, 70, 680, 400]] }],
+['Das Eichhörnchen am Vogelhaus', { items: [...SZ_H.wald(0).slice(0, 2), B('vogelhaus', 540, 935, .95), B('vogel', 540, 640, .36, {}, .5), B('eichi', 230, 950, 0.84, { schal: true })] }],
+['Igel und Maus mit Laterne', { items: [...SZ_H.wald(1), B('laterne', 380, 935, 1, { h: 300 }), B('igel', 200, 958, 0.81, { muetze: true }), B('maus', 560, 958, 0.81, { muetze: true })] }],
+['Die Waldtiere am Futterhaus', { items: [B('tanne', 90, 790, 1, { h: 300 }, .5), B('tanne', 660, 790, 1, { h: 280 }, .5), B('vogelhaus', 368, 900, 1.05), B('vogel', 368, 590, .36, {}, .5), B('reh', 130, 945, 0.56, { reh: true, stehen: true, ohneGlocke: true }), B('hase', 600, 958, 0.53, { schal: true })] }],
+['Die Maus am Lebkuchenhaus', { items: [B('tanne', 650, 780, 1, { h: 230 }, .5), B('lebkuchenhaus', 330, 930, .95, { w: 320, h: 400 }), B('maus', 630, 958, 0.58, { muetze: true }), B('lebkuchen', 95, 958, 0.42, {}, .5)] }],
+['Der Fuchs im Winterwald', { items: [...SZ_H.wald(0), B('fuchs', 368, 950, 1.1, { muetze: true, schal: true }), B('vogel', 600, 958, .3, { flip: true }, .5)] }],
+['Der Hase und das Reh', { items: [...SZ_H.wald(1).slice(0, 3), B('reh', 260, 935, 0.77, { reh: true, stehen: true, ohneGlocke: true }), B('hase', 600, 958, 0.65, { muetze: true })] }],
+
+['Kinder schmücken den Baum', { bg: 'zimmer', boden: 760, vor: d => szLichterkette([[10, 60], [200, 110], [368, 70], [540, 110], [730, 60]], d), items: [B('baum', 380, 880, 1, { h: 640 }), B('kind', 110, 958, 0.67, { muetze: 'keine', arme: 'rechts' }), B('kind', 640, 958, 0.65, { zoepfe: true, muetze: 'keine', arme: 'beide' })] }],
+['Kinder fahren Schlitten', { boden: 1000, huegel: false, vor: d => szHang(d, false), items: [B('tanne', 600, 520, 1, { h: 200 }, .5), B('tanne', 680, 560, 1, { h: 160 }, .5), B('kind', 120, 958, 0.58, { muetze: 'ohr', arme: 'beide' }, .5)], nach: d => szRutsch(d, 360, 700, -18, SZ_FIG.kindS(d, { arme: 'beide', muetze: 'strick' }), .62, 1.2, true), frei: [[130, 300, 600, 760]] }],
+['Schneeballschlacht im Dorf', { items: [...SZ_H.dorf(1), B('kind', 140, 958, 0.67, { arme: 'rechts', muetze: 'strick' }), B('kind', 600, 958, 0.67, { zoepfe: true, arme: 'beide', muetze: 'ohr' })], nach: d => szBaelle(d, [[300, 610, 20, 0], [420, 560, 22, -.4], [480, 690, 18, 3.4]]), frei: [[250, 500, 520, 720]] }],
+['Der Wunschzettel', { bg: 'zimmer', boden: 760, vor: d => szFenster(470, 120, 680, 380, d), items: [B('kind', 420, 905, 0.79, { muetze: 'keine', arme: 'rechts' }), B('tisch', 368, 960, 1, { w: 560 }), B('wunsch', 230, 738, .82), B('kerze', 560, 740, 1, { w: 50, h: 120 }, .5), B('katze', 120, 958, 0.49, {}, .5)] }],
+['Wir backen Plätzchen', { bg: 'zimmer', boden: 760, vor: d => d >= .5 ? wsGirlande(d, 60) : '', items: [B('kind', 190, 875, 0.82, { muetze: 'keine', arme: 'rechts' }), B('kind', 548, 875, 0.82, { zoepfe: true, muetze: 'keine', arme: 'unten' }), B('tisch', 368, 960, 1, { w: 640 }), B('teller', 368, 750, .9), B('tasse', 640, 740, .36, {}, .5), B('stange', 110, 740, 1, { h: 110 }, .5)] }],
+['Die Bescherung', { bg: 'zimmer', boden: 760, items: [B('baum', 500, 880, 1, { h: 620 }), B('kind', 170, 958, 0.7, { muetze: 'keine', arme: 'beide' }), B('geschenk', 380, 958, 1, { w: 130, h: 110, muster: 'sterne' }), B('geschenk', 620, 958, 1, { w: 110, h: 90, muster: 'streifen' }, .5), B('teddy', 520, 960, 0.37, {}, .5)] }],
+['Kinder auf dem Eis', { vor: d => szSee(d), items: [...SZ_H.dorf(0), B('kind', 230, 905, 0.7, { muetze: 'strick', arme: 'beide' }), B('kind', 520, 915, 0.7, { zoepfe: true, muetze: 'ohr', arme: 'rechts' })] }],
+['Die Sternsinger', { items: [...SZ_H.dorf(1), B('kind', 160, 950, 0.7, { muetze: 'krone', stern: true }), B('kind', 370, 955, 0.67, { muetze: 'krone', arme: 'unten' }), B('kind', 580, 958, 0.65, { muetze: 'krone', arme: 'unten', zoepfe: true })] }],
+['Kinder singen Weihnachtslieder', { items: [...SZ_H.dorf(0), B('kind', 150, 955, 0.65, { muetze: 'weihnacht', arme: 'unten' }), B('kind', 368, 958, 0.65, { muetze: 'strick', arme: 'beide', zoepfe: true }), B('kind', 590, 955, 0.65, { muetze: 'ohr', arme: 'unten' })], nach: d => szNoten(260, 470, .9) + szNoten(480, 420, 1) + (d >= .5 ? szNoten(640, 500, .8) : '') }],
+['Das Kind und der Hund', { items: [...SZ_H.wald(1), B('kind', 250, 955, 0.81, { muetze: 'ohr', arme: 'rechts' }), B('hund', 530, 958, 0.7, { schal: true, muetze: true })] }],
+
+['Der erste Advent', KRANZ(1)], ['Der zweite Advent', KRANZ(2)], ['Der dritte Advent', KRANZ(3)], ['Der vierte Advent', KRANZ(4)],
+['Am Kamin', { bg: 'zimmer', boden: 800, vor: d => wsKamin(110, 320, 626, 800, d) + (d >= .5 ? [210, 368, 526].map(x => wsTeil(wsStrumpf(d), x, 354, .42)).join('') + wsTeil(wsKerze(40, 100, d), 160, 320, 1) + wsTeil(wsKerze(40, 130, d), 580, 320, 1) : '') + szTeppich(368, 920, 300, 50, d), items: [B('katze', 368, 945, 0.58, { schal: true }), B('geschenk', 110, 958, 1, { w: 90, h: 80, muster: 'sterne' }, .5)] }],
+['Das Weihnachtszimmer', { bg: 'zimmer', boden: 780, vor: d => szFenster(80, 130, 300, 400, d), items: [B('baum', 500, 880, 1, { h: 640 }), B('sessel', 170, 900, .8), B('teddy', 170, 780, 0.39, {}, .5), B('geschenk', 360, 958, 1, { w: 110, h: 90, muster: 'punkte' }), B('geschenk', 640, 958, 1, { w: 90, h: 110, muster: 'sterne' }, .5)] }],
+['Katze und Hund am Kamin', { bg: 'zimmer', boden: 800, vor: d => wsKamin(110, 320, 626, 800, d) + (d >= .5 ? wsTeil(wsStrumpf(d), 250, 354, .45) + wsTeil(wsStrumpf(d), 486, 354, .45) : ''), items: [B('hund', 230, 955, 0.72, { muetze: true }), B('katze', 520, 955, 0.67, { schal: true })] }],
+['Die Katze am Fenster', { bg: 'zimmer', boden: 860, vor: d => szFenster(110, 120, 626, 640, d), items: [B('katze', 420, 676, 0.58, { muetze: true }), B('kerze', 230, 676, 1, { w: 60, h: 150 }), B('wstern', 600, 960, .45, { r: 200 }, .5)] }],
+['Die Spielzeugkiste', { bg: 'zimmer', boden: 760, vor: d => d >= .5 ? wsGirlande(d, 60) : '', items: [B('pferd', 240, 930, .78), B('teddy', 570, 945, 0.7, { muetze: true }), B('lok', 470, 958, .45, {}, .5), B('nussk', 680, 958, 0.52, {}, .5)] }],
+['Der Weihnachtstisch', { bg: 'zimmer', boden: 760, vor: d => szFenster(250, 120, 490, 380, d), items: [B('tisch', 368, 960, 1, { w: 640 }), B('lebkuchenhaus', 368, 738, .5, { w: 320, h: 400 }), B('kerze', 130, 738, 1, { w: 50, h: 140 }), B('kerze', 610, 738, 1, { w: 50, h: 120 }), B('teller', 230, 744, .7, {}, .5), B('tasse', 510, 738, .38, {}, .5)] }],
+
+['Die Wichtelwerkstatt', { bg: 'zimmer', boden: 760, vor: d => d >= .5 ? wsGirlande(d, 60) : '', items: [B('wichtel', 368, 880, 0.82), B('tisch', 368, 960, 1, { w: 600 }), B('lok', 170, 738, .42), B('teddy', 570, 742, 0.34, {}, .5), B('wichtel', 90, 958, 0.52, {}, .5), B('wichtel', 650, 958, 0.52, { flip: true }, .5)] }],
+['Viele Wichtel, viele Geschenke', { bg: 'zimmer', boden: 760, items: [B('geschenk', 368, 958, 1, { w: 180, h: 160, muster: 'sterne' }), B('geschenk', 368, 790, 1, { w: 120, h: 100, muster: 'streifen' }, .5), B('wichtel', 140, 958, 0.7), B('wichtel', 600, 958, 0.7, { flip: true })] }],
+['Die Wichtel beladen den Schlitten', { items: [...SZ_H.wald(1).slice(0, 2), B('geschenk', 440, 820, 1, { w: 100, h: 90, muster: 'punkte' }), B('geschenk', 545, 815, 1, { w: 90, h: 120, muster: 'sterne' }, .5), B('schlitten', 490, 935, 1, { w: 360 }), B('wichtel', 120, 958, 0.64), B('geschenk', 250, 958, 1, { w: 90, h: 80, muster: 'herzen' })] }],
+['Die Wichtel backen', { bg: 'zimmer', boden: 760, items: [B('wichtel', 200, 875, 0.8), B('wichtel', 536, 875, 0.8, { flip: true }), B('tisch', 368, 960, 1, { w: 640 }), B('teller', 368, 750, .9), B('kerze', 650, 742, 1, { w: 44, h: 100 }, .5)] }],
+['Der Wichtel und das Rentier', { items: [...SZ_H.wald(0), B('wichtel', 200, 958, 0.77), B('rentier', 520, 935, 0.65, { stehen: true, flip: true })] }],
+['Wichtel im Schnee', { items: [...SZ_H.dorf(1), B('schneemann', 368, 925, 0.58), B('wichtel', 160, 958, 0.7), B('wichtel', 580, 958, 0.7, { flip: true })] }],
+
+['Der Stall von Bethlehem', { mond: false, boden: 880, items: [B('stall', 368, 900, .98), B('esel', 150, 880, 0.52), B('ochse', 590, 880, 0.52), B('maria', 230, 948, 0.72), B('josef', 510, 950, 0.67), B('krippe', 368, 952, .6)], nach: d => szSternS(368, 200, 50, d) + (d >= .5 ? wsStift(1).l('M410 170 Q520 130 620 150', 'm') : ''), frei: [[280, 110, 640, 300]] }],
+['Maria, Josef und das Kind', { mond: false, boden: 860, items: [B('stall', 368, 880, 1, {}, .5), B('maria', 190, 945, 0.95), B('krippe', 390, 950, .9), B('josef', 590, 948, 0.86)], nach: d => szSternS(368, 150, 46, d) }],
+['Die Hirten auf dem Feld', { mond: false, items: [B('engel', 470, 520, 0.7), B('josef', 170, 940, 0.84, { jung: true, hirte: true }), B('schaf', 450, 950, 0.72), B('schaf', 620, 958, 0.58, { flip: true }, .5)], nach: d => szSternS(200, 160, 40, d) }],
+['Die Heiligen Drei Könige', { mond: false, items: [B('koenig', 150, 945, 0.7, { v: 0 }), B('koenig', 368, 945, 0.7, { v: 1 }), B('koenig', 590, 945, 0.7, { v: 2 })], nach: d => szSternS(500, 170, 56, d) + (d >= .5 ? wsStift(1).l('M452 150 Q340 110 240 130', 'm') : ''), frei: [[200, 80, 620, 260]] }],
+['Ochs und Esel an der Krippe', { mond: false, boden: 860, items: [B('stall', 368, 880, 1, {}, .5), B('esel', 150, 940, 0.84), B('ochse', 590, 940, 0.77), B('krippe', 368, 955, .9)], nach: d => szSternS(368, 150, 44, d) }],
+['Der Engel auf dem Feld', { mond: false, items: [B('engel', 368, 560, 1.04), B('josef', 140, 945, 0.7, { jung: true, hirte: true }), B('schaf', 520, 952, 0.65), B('schaf', 650, 958, 0.46, { flip: true }, .5)] }],
+
+['Der Nikolaus kommt', { items: [...SZ_H.dorf(0), B('niko', 368, 935, 0.95), B('kind', 100, 958, 0.56, { arme: 'beide', muetze: 'strick' }, .5), B('stiefel', 640, 958, .55)] }],
+['Die Nikolausstiefel', { boden: 900, huegel: false, vor: d => wsTeil(wsTuer(d), 368, 900, .95), items: [B('stiefel', 200, 950, .95), B('stiefel', 500, 955, .95)] }],
+['Der Nikolaus mit dem Esel', { items: [...SZ_H.wald(1), B('niko', 250, 935, 0.93), B('esel', 570, 940, 0.7)] }],
+['Der Nikolaus und die Kinder', { items: [...SZ_H.dorf(1), B('niko', 460, 935, 0.93), B('kind', 130, 958, 0.65, { arme: 'beide', muetze: 'strick' })] }],
+
+['Das Karussell', { boden: 880, vor: d => szLichterkette([[10, 300], [200, 360], [368, 330], [540, 360], [730, 300]], d), items: [B('karussell', 368, 940, 1.08, { w: 440 }), B('kind', 90, 958, 0.44, { arme: 'beide', muetze: 'strick' }, .5)] }],
+['Auf dem Weihnachtsmarkt', { boden: 840, items: [B('baum', 368, 800, 1, { h: 460 }, .5), B('bude', 150, 900, 1, { w: 240, h: 330, ware: 'herz' }), B('bude', 590, 900, 1, { w: 240, h: 330, ware: 'kugel' }), B('kind', 368, 958, 0.58, { arme: 'beide', muetze: 'ohr' })] }],
+['Die Lebkuchenbude', { boden: 860, items: [B('bude', 380, 920, 1, { w: 420, h: 500, ware: 'herz' }), B('kind', 90, 958, 0.51, { zoepfe: true, muetze: 'strick' }, .5)] }],
+['Die Pyramide auf dem Markt', { boden: 860, items: [B('bude', 110, 900, .7, { w: 240, h: 330, ware: 'stern' }, .5), B('bude', 630, 900, .7, { w: 240, h: 330, ware: 'kugel' }, .5), B('pyramide', 368, 950, .92)] }],
+['Der Schwibbogen', { bg: 'zimmer', boden: 860, vor: d => (d >= .5 ? wsGirlande(d, 60) : '') + wsStift(1).rr(20, 840, 716, 880, 8), items: [B('schwibbogen', 368, 850, 1.05, { w: 620 }), B('wstern', 620, 960, .3, { r: 200 }, .5)] }],
+
+['Die großen Christbaumkugeln', { bg: 'zimmer', boden: 1000, vor: d => { const P = wsStift(1); return P.rohr([[-20, 40], [368, 70], [760, 40]], 26) + wsStechpalme(368, 64, 1, 0, d) + wsTeil(szKugelMotiv(110, d, 'schneemann'), 160, 52, 1) + wsTeil(szKugelMotiv(140, d, 'lebkuchen'), 368, 70, 1) + wsTeil(szKugelMotiv(110, d, 'tanne'), 576, 52, 1) + (d >= .5 ? wsTeil(szKugelMotiv(90, d, 'rentier'), 260, 560, 1) + wsTeil(szKugelMotiv(80, d, 'tanne'), 500, 600, 1) + P.l('M260 560 L260 80 M500 600 L500 90', 'f') : ''); }, items: [] }],
+['Die Weihnachtsglocken', { bg: 'leer', vor: d => wsTeil(szGlocken(d), 368, 760, 2.4) + (d >= .5 ? szSternS(130, 200, 40, d) + szSternS(610, 220, 36, d) : '') + (d >= 1 ? szFlocke(150, 520, 40, d) + szFlocke(600, 560, 36, d) + szFlocke(368, 120, 34, d) : ''), items: [] }],
+['Das Kerzengesteck', { bg: 'zimmer', boden: 760, vor: d => { const P = wsStift(1); let t = P.e(368, 860, 300, 70) + P.e(368, 852, 240, 46, 'm'); [[230, 830, 220], [368, 810, 300], [506, 830, 220]].forEach(([x, y, h]) => { t += wsTeil(wsKerze(64, h, d), x, y, 1); }); for (let k = 0; k < 9; k++) { const a = Math.PI * (k / 8); t += wsStechpalme(368 + Math.cos(a) * 260, 872 + Math.sin(a) * 40, .7, k * 40, d); } return t + (d >= .5 ? szBonbon(180, 900, .8, 20, d) + szBonbon(560, 905, .8, -20, d) : ''); }, items: [] }],
+['Die Lebkuchenmänner', { items: [B('lebkuchenhaus', 368, 900, .9, { w: 320, h: 400 }), B('lebkuchen', 110, 958, 0.51), B('lebkuchen', 630, 958, 0.51, {}, .5)] }],
+['Die große Schneekugel', { bg: 'zimmer', boden: 820, items: [B('schneekugel', 368, 920, 1, { r: 250 }), B('geschenk', 110, 958, 1, { w: 100, h: 90, muster: 'sterne' }, .5), B('stange', 620, 958, 1, { h: 160 }, .5)] }],
+['Zuckerstangen und Bonbons', { bg: 'leer', vor: d => { let t = szDreh(260, 700, -18, wsZuckerstange(520, d)) + szDreh(470, 700, 18, wsAt(0, 0, 1, wsZuckerstange(520, d), true)) + wsSchleife(368, 380, 1, d); t += szBonbon(150, 860, 1.1, -10, d) + szBonbon(368, 880, 1.2, 8, d) + szBonbon(590, 860, 1.1, -14, d); if (d >= .5) t += szBonbon(130, 300, .9, 30, d) + szBonbon(620, 300, .9, -30, d); if (d >= 1) t += szSternS(368, 140, 34, d) + szFlocke(150, 140, 30, d) + szFlocke(600, 150, 30, d); return t; }, items: [] }],
+['Die Nussknacker-Parade', { bg: 'zimmer', boden: 800, vor: d => d >= .5 ? wsGirlande(d, 60) : '', items: [B('nussk', 140, 950, 0.9), B('nussk', 368, 950, 1.0), B('nussk', 596, 950, 0.9)] }],
+['Der Weihnachtsstern am Fenster', { bg: 'zimmer', boden: 880, vor: d => szFenster(100, 110, 636, 650, d), items: [B('wstern', 368, 690, .8, { r: 220 }), B('kerze', 130, 690, 1, { w: 50, h: 130 }, .5), B('kerze', 606, 690, 1, { w: 50, h: 100 }, .5)] }],
+
+['Frohe Weihnachten mit dem Weihnachtsmann', { text: true, mond: false, frei: [[30, 40, 706, 270]], vor: d => szText('Frohe', 140, 100) + szText('Weihnachten', 250, 96), items: [B('tanne', 90, 780, 1, { h: 240 }, .5), B('tanne', 660, 780, 1, { h: 240 }, .5), B('santa', 368, 940, 0.84), B('geschenk', 130, 958, 1, { w: 120, h: 100, muster: 'sterne' }), B('geschenk', 610, 958, 1, { w: 110, h: 120, muster: 'streifen' })] }],
+['Frohe Weihnachten mit Rentier und Pinguin', { text: true, mond: false, frei: [[30, 40, 706, 270]], vor: d => szText('Frohe', 140, 100) + szText('Weihnachten', 250, 96), items: [B('baum', 368, 860, 1, { h: 520 }), B('rentier', 130, 940, 0.62, { stehen: true }), B('pinguin', 620, 958, 0.62, { muetze: 'strick', schal: true })] }],
+['Frohes Fest', { text: true, mond: false, frei: [[30, 40, 706, 200]], vor: d => szText('Frohes Fest', 160, 104), items: [B('baum', 368, 880, 1, { h: 600 }), B('geschenk', 140, 958, 1, { w: 140, h: 120, muster: 'sterne' }), B('geschenk', 600, 958, 1, { w: 120, h: 140, muster: 'punkte' }), B('geschenk', 470, 958, 1, { w: 90, h: 70, muster: 'herzen' }, .5)] }]
+];
+const szTitel = nr => SZ_BILDER[nr % SZ_BILDER.length][0] + (nr >= SZ_BILDER.length ? ` Nr. ${Math.floor(nr / SZ_BILDER.length) + 1}` : '');
+function szSeite(nr, stufe) {
+const [titel, def] = SZ_BILDER[nr % SZ_BILDER.length], gespiegelt = Math.floor(nr / SZ_BILDER.length) % 2 === 1 && !def.text;
+SZ_NR = nr % SZ_BILDER.length; const innen = szBild(def, stufe);
+return { innen: gespiegelt ? `<g transform="translate(736 0) scale(-1 1)">${innen}</g>` : innen, titel };
+}
+
+AMB_KAT.unshift({ id: 'mkszene', t: 'Weihnachts-Szenen', i: '🎅', spezial: 'mkszene' });
+{ const alt = ambSeite; ambSeite = function (katId, nr, stufe = 1) {
+const K = ambKat(katId); if (K.spezial !== 'mkszene') return alt(katId, nr, stufe);
+const titel = szTitel(nr);
+if (MK_LEICHT) return { svg: `<svg class="amb-svg mk-platz" viewBox="0 0 736 1080" data-mk="${K.id}|${nr}|${stufe}" role="img" aria-label="${esc(titel)}"><rect x="14" y="14" width="708" height="950" rx="26" fill="#fff" stroke="#c8d1e0" stroke-width="6"/><text x="368" y="500" font-size="60" text-anchor="middle" fill="#c8d1e0">🎅</text></svg>`, titel };
+const b = szSeite(nr, stufe); return { svg: mkSvg(b), titel };
+}; }
+
+{ const alt = ambS; ambS = function () { const a = alt(); if (!a.v7260) { a.v7260 = 1; a.kat = 'mkszene'; a.ab = Object.assign({}, a.ab, { mkszene: 0 }); } return a; }; }
 
 /*@@src airhockey470.js@@*/
 
