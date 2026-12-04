@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-q6Ds2skMbKAWLNyckGXO7JVdaev1Z5peIIqmFSkUGxU=' 'sha256-RcYpBWut4x7WfGCdDq4W5es4XKovRro4KSBUMnfiMxs=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Ts6BrgxwDnMwDOnsjirRKXzG7rTkXDWLGP4PWUuWfok=' 'sha256-kigjYie5IYEz7Go1VqIBi27nHaxJPozpEntfT2G0uwE=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -10617,8 +10617,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.29.0';
-var MAP = {"probe":0,"files":[[10607,"fehler_kern.js"],[10896,null],[10898,"data.js"],[11675,"data_more.js"],[12054,"data_su2.js"],[12281,"data_es.js"],[12654,"data_wissen.js"],[12856,"data_v21.js"],[13544,"data_v24.js"],[14035,"data_v25.js"],[14524,"data_v26.js"],[14623,"data_v29.js"],[14935,"data_v30.js"],[15296,"data_v31.js"],[15602,"data_kunst.js"],[15799,"data_v214.js"],[15902,"data_v216.js"],[16195,"schrift.js"],[16499,"eingabe.js"],[16710,"data_k34m.js"],[17231,"data_k34d.js"],[17585,"data_k34s.js"],[18043,"data_v224.js"],[18916,"data_v225w.js"],[19285,"data_v225k.js"],[19729,"data_herz.js"],[20083,"data_fb226.js"],[20226,"data_tf226.js"],[20433,"data_v227a.js"],[21535,"data_v227b.js"],[22489,"data_h28b.js"],[22529,"data_l28a.js"],[23395,"data_l28b.js"],[24575,"data_schaetz.js"],[25057,"data_party8.js"],[25107,"data_alce.js"],[25781,"data_alce2.js"],[26030,"data_alce3.js"],[26445,"data_alce4.js"],[27264,"registry.js"],[27778,"app.js"],[29105,"fun.js"],[29693,"fun2.js"],[30009,"atelier.js"],[30383,"kunst225.js"],[30573,"herz.js"],[30937,"reise.js"],[31239,"iglu.js"],[31405,"offline.js"],[31515,"party.js"],[31999,"meine.js"],[32355,"loeffel.js"],[32526,"trend.js"],[33068,"fun228a.js"],[33929,"fun228b.js"],[34606,"kueche.js"],[35645,"stimme.js"],[35700,"klassen.js"],[35853,"freunde_vorab.js"],[35874,"mut.js"],[36296,"schule.js"],[36785,"fussball226.js"],[37107,"schaetzen.js"],[37538,"party8.js"],[38157,"tiere.js"],[38616,"fussball232.js"],[38831,"party8b.js"],[39133,"weg.js"],[39354,"px.js"],[39779,"px_fein.js"],[39856,"px_data.js"],[40113,"pxwelt.js"],[40197,"px_abenteuer.js"],[41030,"px_abenteuer2.js"],[41785,"px_abenteuer3.js"],[42176,"px_abenteuer4.js"],[42386,"px_baukasten.js"],[42513,"px_abenteuer_fein.js"],[42742,"px_abenteuer_fein2.js"],[43094,"px_abenteuer5.js"],[43501,"px_abenteuer6.js"],[43778,"px_abenteuer7.js"],[44134,"px_level300.js"],[44685,"px_schwach300.js"],[44759,"px_zwei300.js"],[44873,"px_abenteuer8.js"],[45230,"px_abenteuer9.js"],[45584,"px_level660.js"],[45925,"px_abenteuer10.js"],[46074,"px_level730.js"],[46163,"px_abenteuer11.js"],[46317,"px_level740.js"],[46406,"px_geist740.js"],[46502,"px_abenteuer12.js"],[46648,"px_level760.js"],[46737,"px_abenteuer13.js"],[46873,"px_level770.js"],[46962,"px_abenteuer14.js"],[47086,"px_level7130.js"],[47175,"px_abenteuer15.js"],[47342,"px_level7180.js"],[47608,"px_abenteuer16.js"],[47839,"px_level7270.js"],[48013,"lumicheckt300.js"],[48206,"schreiben300.js"],[48420,"rechenkarte300.js"],[48540,"einmaleins730.js"],[48717,"lerncheck300.js"],[48940,"material300.js"],[49270,"lernweg300.js"],[49794,"px_ski.js"],[50436,"px_wurf.js"],[50965,"px_insel.js"],[52166,"px_kicker.js"],[53101,"px_eis.js"],[54087,"px_run.js"],[55302,"px_brk.js"],[56264,"px_pol.js"],[57615,"px_frog.js"],[58875,"px_angel.js"],[60190,"px_golf.js"],[61224,"px_tauch.js"],[62489,"px_hockey.js"],[63445,"px_lab.js"],[64780,"px_plopp.js"],[65986,"px_stadion.js"],[67497,"px_stadion2.js"],[67549,"px_training.js"],[67918,"cm.js"],[68408,"cmwelt.js"],[68464,"cm_baeck.js"],[69257,"cm_bahn.js"],[70021,"cm_detek.js"],[70738,"cm_markt.js"],[71451,"ff.js"],[71608,"ff_mathe.js"],[73598,"ff_deutsch.js"],[75190,"ff_sach_a.js"],[77450,"ff_sach_b.js"],[79680,"ff_sprachen.js"],[82088,"zm.js"],[83001,"tt.js"],[83214,"data_tagebuch.js"],[83257,"data_hoerspiel.js"],[83416,"leseecke.js"],[83743,"kt.js"],[84046,"comicbuch.js"],[84324,"alce.js"],[84487,"alce_aufg.js"],[84678,"formen.js"],[85129,"data_formen.js"],[85370,"data_formen2.js"],[85592,"spielzeit.js"],[85814,"data_faktmeinung.js"],[85933,"data_es248.js"],[86197,"data_en249.js"],[86436,"data_wissen249.js"],[86867,"data_kunst249.js"],[87150,"data_fussball250.js"],[87274,"data_werte252.js"],[87527,"data_lesen252.js"],[87588,"data_k34_252.js"],[87674,"art254.js"],[87792,"data_werte255.js"],[87930,"data_lesen255.js"],[88066,"forscher255.js"],[88214,"zufall250.js"],[88260,"stufe259.js"],[88270,"advent.js"],[88533,"wdh.js"],[88631,"eswarm288.js"],[88682,"abwechslung294.js"],[88757,"bilder293a.js"],[88847,"bilder293b.js"],[88977,"bilder293c.js"],[89075,"bilder293d.js"],[89197,"bilder293e.js"],[89361,"bilder293f.js"],[89442,"bilder292.js"],[89888,"denk.js"],[89925,"data_viaje265.js"],[90068,"klassenarbeit.js"],[90201,"quizduell.js"],[90324,"neu267.js"],[90589,"prog.js"],[90694,"lernstand.js"],[90761,"blatt.js"],[90863,"uebung295.js"],[91185,"schuh296.js"],[91393,"uebung297.js"],[91780,"minus298.js"],[92021,"schrift299.js"],[92149,"data_es271.js"],[92263,"plus269.js"],[92357,"schach.js"],[92589,"schachtaktik.js"],[92841,"schachreise740.js"],[92926,"fun270.js"],[93089,"data_neu274.js"],[93306,"plus272.js"],[93360,"spiele274.js"],[93483,"kasten.js"],[93587,"erklaer.js"],[93700,"apa.js"],[93781,"neu276.js"],[93922,"spiele276.js"],[93972,"neu277.js"],[94151,"spiele277.js"],[94406,"lernen278.js"],[94675,"spiele278.js"],[95018,"lernen279.js"],[95344,"lernen279b.js"],[95753,"spanisch280.js"],[96045,"spanisch283.js"],[96278,"mehr281.js"],[96424,"grafik280.js"],[96803,"tiefsee280.js"],[97081,"abenteuer280.js"],[97293,"abenteuer281.js"],[97405,"design281.js"],[97537,"party281.js"],[97668,"grafik281.js"],[97885,"traumtor292.js"],[98092,"kart293.js"],[98369,"lumi_live.js"],[98485,"sicher.js"],[98669,"stil.js"],[98723,"zurueck287.js"],[98766,"nfbilder300.js"],[98929,"formen300.js"],[99536,"musik300.js"],[99748,"lernweg300b.js"],[99871,"lernweg300c.js"],[100031,"espanol300.js"],[100137,"fabel310_bild.js"],[100388,"fabel310.js"],[100779,"eisbude310.js"],[101005,"turbo310.js"],[101210,"sumo310.js"],[101345,"beifahrer310.js"],[101420,"dreier310.js"],[101536,"ring310.js"],[101645,"loch330.js"],[101995,"reise340.js"],[102065,"fisch340.js"],[102621,"rutsche340.js"],[103032,"knobel340.js"],[103270,"frucht350.js"],[103575,"vulkan350.js"],[103818,"delfin350.js"],[104013,"musik350.js"],[104183,"arcade360.js"],[104299,"strasse360.js"],[104595,"blasen360.js"],[104803,"meer360.js"],[104972,"spirale360.js"],[105136,"sterne360.js"],[105343,"alt360a.js"],[105613,"alt360b.js"],[105806,"alt360c.js"],[106060,"alt360d.js"],[106223,"alt370a.js"],[106420,"alt370b.js"],[106624,"alt370c.js"],[106762,"gl390.js"],[107005,"lauf390.js"],[107514,"ab3_level.js"],[107859,"abenteuer400.js"],[108353,"figuren410.js"],[108448,"kart410.js"],[108801,"show410.js"],[109116,"ball410.js"],[109429,"fussball420.js"],[109854,"farbe420.js"],[110135,"flug430.js"],[110325,"sport430.js"],[110696,"insel440.js"],[110976,"buddel440.js"],[111335,"party450.js"],[111743,"tiere450.js"],[112155,"malbuch460a.js"],[112478,"malbuch460b.js"],[112737,"malbuch460c.js"],[112842,"malkunst590.js"],[113384,"malweihn7180.js"],[113795,"malweihn7230.js"],[114126,"malweich7240.js"],[114670,"malweich7250.js"],[115000,"malszene7260.js"],[115810,"airhockey470.js"],[116087,"zwei480.js"],[116121,"minigolf480.js"],[116398,"schneeball480.js"],[116696,"billard480.js"],[116921,"kissen490.js"],[117267,"gleiter490.js"],[117641,"koch490.js"],[118075,"pxzwei501.js"],[118098,"belohnung311.js"],[118259,"belohnung480.js"],[118342,"einst502.js"],[118383,"pixmal510_bilder.js"],[118695,"pixmal530_bilder.js"],[118817,"pixmal7180_bilder.js"],[118857,"pixmal510.js"],[119459,"druck311.js"],[119641,"zwei580.js"],[119828,"gym550.js"],[120152,"gym550_mathe5.js"],[120420,"gym550_deutsch5.js"],[120622,"gym550_englisch5.js"],[120733,"gym550_nawi5.js"],[120996,"gym550_gesell5.js"],[121230,"gym550_mehr5.js"],[121384,"gym600_mathe6.js"],[121630,"gym600_deutsch6.js"],[121792,"gym600_englisch6.js"],[121945,"gym600_nawi6.js"],[122233,"gym600_gesell6.js"],[122438,"gym630_mathe7.js"],[122719,"gym630_mathe8.js"],[122938,"gym630_deutsch.js"],[123210,"gym630_englisch.js"],[123430,"gym630_nawi7.js"],[123678,"gym630_nawi8.js"],[123918,"gym630_gesell.js"],[124294,"gym630_mehr.js"],[124662,"gym700_5.js"],[125197,"gym700_6a.js"],[125588,"gym700_6b.js"],[125948,"gym720_7a.js"],[126253,"gym720_7b.js"],[126642,"gym720_8a.js"],[126925,"gym720_8b.js"],[127440,"gym730_56.js"],[127657,"gym740_mehr.js"],[127826,"gym740_9.js"],[128212,"gym750_d5.js"],[128341,"gym750_e5.js"],[128547,"gym750_e67.js"],[128642,"gym750_nawi.js"],[128787,"gym750_gesell.js"],[128940,"gym750_mathe.js"],[129211,"gym790_9m.js"],[129523,"gym790_9de.js"],[129962,"gym790_9n.js"],[130375,"gym790_9g.js"],[130762,"gym790_tief.js"],[131056,"gym7100_9.js"],[131234,"gym7130_10m.js"],[131673,"gym7130_10g.js"],[132055,"gym7130_10s.js"],[132274,"k2_610.js"],[132351,"k2_sach610a.js"],[132600,"k2_sach610b.js"],[133095,"k2_deutsch610.js"],[133429,"k2_englisch610.js"],[133594,"k34_650.js"],[133871,"k34_sach650b.js"],[134180,"k34_sach650c.js"],[134609,"k34_deutsch650.js"],[134988,"k34_mehr650.js"],[135660,"lern670.js"],[135736,"werte680.js"],[136158,"kunst680.js"],[136564,"englisch680.js"],[136784,"englisch750.js"],[136982,"kunst690.js"],[137076,"hoeren690.js"],[137218,"werte700.js"],[137488,"kunst700.js"],[137820,"es710.js"],[138275,"mehr710.js"],[138632,"es720.js"],[139144,"mehr730.js"],[139411,"mehr730d.js"],[139515,"mathe740.js"],[139796,"es740.js"],[139880,"es750.js"],[140028,"deutsch740.js"],[140199,"deutsch750.js"],[140415,"spiele760.js"],[140645,"lernen770.js"],[140872,"m4_7100.js"],[141119,"k4_7100.js"],[141482,"musport_7110.js"],[142163,"fit_7130.js"],[142299,"es7130.js"],[142419,"kunst7140.js"],[142463,"lehrplan7140.js"],[142651,"merkblatt7140.js"],[142940,"ratebremse770.js"],[142996,"pixel611.js"],[143032,"px620.js"],[143219,"px_arena.js"],[143612,"px_billard.js"],[143873,"px_koch.js"],[144272,"px_kart.js"],[144632,"px640.js"],[144655,"px_kissen.js"],[145036,"px_autoball.js"],[145331,"px_buddel.js"],[145563,"px_inselab.js"],[145795,"px720.js"],[145914,"px_tennis.js"],[146307,"px_natur.js"],[146864,"px_zweiweg.js"],[147242,"px_takt.js"],[147586,"px_buch.js"],[147960,"px_dorf.js"],[148370,"px_turm770.js"],[148660,"px_schlange770.js"],[148855,"px_bloecke770.js"],[149073,"px_kraft7180.js"],[149524,"px_karriere7180.js"],[149839,"px_tierfreunde7180.js"],[150104,"px_geschichte7180.js"],[150371,"lg800_basis.js"],[150535,"lg800_garten.js"],[150760,"lg800_bahnhof.js"],[150984,"lg800_karte.js"],[151273,"gym800_koord.js"],[151423,"lg810_kombi.js"],[151658,"lg810_buecherei.js"],[151875,"uebung7190.js"],[152161,"uebung7200.js"],[152431,"uebung7210.js"],[152559,"uebung7220.js"],[152861,"uebung7280.js"],[153420,"uebung7281.js"],[153758,"gym7280.js"],[154131,"schlitten7280.js"],[154468,"px_comic7290.js"],[154605,"freunde.js"],[154742,"start.js"],[154752,null],[154762,null]]};
+var VER = '7.30.0';
+var MAP = {"probe":0,"files":[[10607,"fehler_kern.js"],[10896,null],[10898,"data.js"],[11675,"data_more.js"],[12054,"data_su2.js"],[12281,"data_es.js"],[12654,"data_wissen.js"],[12856,"data_v21.js"],[13544,"data_v24.js"],[14035,"data_v25.js"],[14524,"data_v26.js"],[14623,"data_v29.js"],[14935,"data_v30.js"],[15296,"data_v31.js"],[15602,"data_kunst.js"],[15799,"data_v214.js"],[15902,"data_v216.js"],[16195,"schrift.js"],[16499,"eingabe.js"],[16710,"data_k34m.js"],[17231,"data_k34d.js"],[17585,"data_k34s.js"],[18043,"data_v224.js"],[18916,"data_v225w.js"],[19285,"data_v225k.js"],[19729,"data_herz.js"],[20083,"data_fb226.js"],[20226,"data_tf226.js"],[20433,"data_v227a.js"],[21535,"data_v227b.js"],[22489,"data_h28b.js"],[22529,"data_l28a.js"],[23395,"data_l28b.js"],[24575,"data_schaetz.js"],[25057,"data_party8.js"],[25107,"data_alce.js"],[25781,"data_alce2.js"],[26030,"data_alce3.js"],[26445,"data_alce4.js"],[27264,"registry.js"],[27778,"app.js"],[29106,"fun.js"],[29694,"fun2.js"],[30010,"atelier.js"],[30384,"kunst225.js"],[30574,"herz.js"],[30938,"reise.js"],[31240,"iglu.js"],[31406,"offline.js"],[31516,"party.js"],[32000,"meine.js"],[32356,"loeffel.js"],[32527,"trend.js"],[33069,"fun228a.js"],[33930,"fun228b.js"],[34607,"kueche.js"],[35646,"stimme.js"],[35701,"klassen.js"],[35854,"freunde_vorab.js"],[35875,"mut.js"],[36297,"schule.js"],[36786,"fussball226.js"],[37108,"schaetzen.js"],[37539,"party8.js"],[38158,"tiere.js"],[38617,"fussball232.js"],[38832,"party8b.js"],[39134,"weg.js"],[39355,"px.js"],[39780,"px_fein.js"],[39857,"px_data.js"],[40114,"pxwelt.js"],[40198,"px_abenteuer.js"],[41031,"px_abenteuer2.js"],[41786,"px_abenteuer3.js"],[42177,"px_abenteuer4.js"],[42387,"px_baukasten.js"],[42514,"px_abenteuer_fein.js"],[42743,"px_abenteuer_fein2.js"],[43095,"px_abenteuer5.js"],[43502,"px_abenteuer6.js"],[43779,"px_abenteuer7.js"],[44135,"px_level300.js"],[44686,"px_schwach300.js"],[44760,"px_zwei300.js"],[44874,"px_abenteuer8.js"],[45231,"px_abenteuer9.js"],[45585,"px_level660.js"],[45926,"px_abenteuer10.js"],[46075,"px_level730.js"],[46164,"px_abenteuer11.js"],[46318,"px_level740.js"],[46407,"px_geist740.js"],[46503,"px_abenteuer12.js"],[46649,"px_level760.js"],[46738,"px_abenteuer13.js"],[46874,"px_level770.js"],[46963,"px_abenteuer14.js"],[47087,"px_level7130.js"],[47176,"px_abenteuer15.js"],[47343,"px_level7180.js"],[47609,"px_abenteuer16.js"],[47840,"px_level7270.js"],[48014,"lumicheckt300.js"],[48207,"schreiben300.js"],[48421,"rechenkarte300.js"],[48541,"einmaleins730.js"],[48718,"lerncheck300.js"],[48941,"material300.js"],[49271,"lernweg300.js"],[49795,"px_ski.js"],[50437,"px_wurf.js"],[50966,"px_insel.js"],[52167,"px_kicker.js"],[53102,"px_eis.js"],[54088,"px_run.js"],[55303,"px_brk.js"],[56265,"px_pol.js"],[57616,"px_frog.js"],[58876,"px_angel.js"],[60191,"px_golf.js"],[61225,"px_tauch.js"],[62490,"px_hockey.js"],[63446,"px_lab.js"],[64781,"px_plopp.js"],[65987,"px_stadion.js"],[67498,"px_stadion2.js"],[67550,"px_training.js"],[67919,"cm.js"],[68409,"cmwelt.js"],[68465,"cm_baeck.js"],[69258,"cm_bahn.js"],[70022,"cm_detek.js"],[70739,"cm_markt.js"],[71452,"ff.js"],[71609,"ff_mathe.js"],[73599,"ff_deutsch.js"],[75191,"ff_sach_a.js"],[77451,"ff_sach_b.js"],[79681,"ff_sprachen.js"],[82089,"zm.js"],[83002,"tt.js"],[83215,"data_tagebuch.js"],[83258,"data_hoerspiel.js"],[83417,"leseecke.js"],[83744,"kt.js"],[84047,"comicbuch.js"],[84325,"alce.js"],[84488,"alce_aufg.js"],[84679,"formen.js"],[85130,"data_formen.js"],[85371,"data_formen2.js"],[85593,"spielzeit.js"],[85815,"data_faktmeinung.js"],[85934,"data_es248.js"],[86198,"data_en249.js"],[86437,"data_wissen249.js"],[86868,"data_kunst249.js"],[87151,"data_fussball250.js"],[87275,"data_werte252.js"],[87528,"data_lesen252.js"],[87589,"data_k34_252.js"],[87675,"art254.js"],[87793,"data_werte255.js"],[87931,"data_lesen255.js"],[88067,"forscher255.js"],[88215,"zufall250.js"],[88261,"stufe259.js"],[88271,"advent.js"],[88534,"wdh.js"],[88632,"eswarm288.js"],[88683,"abwechslung294.js"],[88758,"bilder293a.js"],[88848,"bilder293b.js"],[88978,"bilder293c.js"],[89076,"bilder293d.js"],[89198,"bilder293e.js"],[89362,"bilder293f.js"],[89443,"bilder292.js"],[89889,"denk.js"],[89926,"data_viaje265.js"],[90069,"klassenarbeit.js"],[90202,"quizduell.js"],[90325,"neu267.js"],[90590,"prog.js"],[90695,"lernstand.js"],[90762,"blatt.js"],[90864,"uebung295.js"],[91186,"schuh296.js"],[91394,"uebung297.js"],[91781,"minus298.js"],[92022,"schrift299.js"],[92150,"data_es271.js"],[92264,"plus269.js"],[92358,"schach.js"],[92590,"schachtaktik.js"],[92842,"schachreise740.js"],[92927,"fun270.js"],[93090,"data_neu274.js"],[93307,"plus272.js"],[93361,"spiele274.js"],[93484,"kasten.js"],[93588,"erklaer.js"],[93701,"apa.js"],[93782,"neu276.js"],[93923,"spiele276.js"],[93973,"neu277.js"],[94152,"spiele277.js"],[94407,"lernen278.js"],[94676,"spiele278.js"],[95019,"lernen279.js"],[95345,"lernen279b.js"],[95754,"spanisch280.js"],[96046,"spanisch283.js"],[96279,"mehr281.js"],[96425,"grafik280.js"],[96804,"tiefsee280.js"],[97082,"abenteuer280.js"],[97294,"abenteuer281.js"],[97406,"design281.js"],[97538,"party281.js"],[97669,"grafik281.js"],[97886,"traumtor292.js"],[98093,"kart293.js"],[98370,"lumi_live.js"],[98486,"sicher.js"],[98670,"stil.js"],[98724,"zurueck287.js"],[98767,"nfbilder300.js"],[98930,"formen300.js"],[99537,"musik300.js"],[99749,"lernweg300b.js"],[99872,"lernweg300c.js"],[100032,"espanol300.js"],[100138,"fabel310_bild.js"],[100389,"fabel310.js"],[100780,"eisbude310.js"],[101006,"turbo310.js"],[101211,"sumo310.js"],[101346,"beifahrer310.js"],[101421,"dreier310.js"],[101537,"ring310.js"],[101646,"loch330.js"],[101996,"reise340.js"],[102066,"fisch340.js"],[102622,"rutsche340.js"],[103033,"knobel340.js"],[103271,"frucht350.js"],[103576,"vulkan350.js"],[103819,"delfin350.js"],[104014,"musik350.js"],[104184,"arcade360.js"],[104300,"strasse360.js"],[104596,"blasen360.js"],[104804,"meer360.js"],[104973,"spirale360.js"],[105137,"sterne360.js"],[105344,"alt360a.js"],[105614,"alt360b.js"],[105807,"alt360c.js"],[106061,"alt360d.js"],[106224,"alt370a.js"],[106421,"alt370b.js"],[106625,"alt370c.js"],[106763,"gl390.js"],[107006,"lauf390.js"],[107515,"ab3_level.js"],[107860,"abenteuer400.js"],[108354,"figuren410.js"],[108449,"kart410.js"],[108802,"show410.js"],[109117,"ball410.js"],[109430,"fussball420.js"],[109855,"farbe420.js"],[110136,"flug430.js"],[110326,"sport430.js"],[110697,"insel440.js"],[110977,"buddel440.js"],[111336,"party450.js"],[111744,"tiere450.js"],[112156,"malbuch460a.js"],[112479,"malbuch460b.js"],[112738,"malbuch460c.js"],[112843,"malkunst590.js"],[113385,"malweihn7180.js"],[113796,"malweihn7230.js"],[114127,"malweich7240.js"],[114671,"malweich7250.js"],[115001,"malszene7260.js"],[115811,"airhockey470.js"],[116088,"zwei480.js"],[116122,"minigolf480.js"],[116399,"schneeball480.js"],[116697,"billard480.js"],[116922,"kissen490.js"],[117268,"gleiter490.js"],[117642,"koch490.js"],[118076,"pxzwei501.js"],[118099,"belohnung311.js"],[118260,"belohnung480.js"],[118343,"einst502.js"],[118384,"pixmal510_bilder.js"],[118696,"pixmal530_bilder.js"],[118818,"pixmal7180_bilder.js"],[118858,"pixmal510.js"],[119460,"druck311.js"],[119642,"zwei580.js"],[119829,"gym550.js"],[120153,"gym550_mathe5.js"],[120421,"gym550_deutsch5.js"],[120623,"gym550_englisch5.js"],[120734,"gym550_nawi5.js"],[120997,"gym550_gesell5.js"],[121231,"gym550_mehr5.js"],[121385,"gym600_mathe6.js"],[121631,"gym600_deutsch6.js"],[121793,"gym600_englisch6.js"],[121946,"gym600_nawi6.js"],[122234,"gym600_gesell6.js"],[122439,"gym630_mathe7.js"],[122720,"gym630_mathe8.js"],[122939,"gym630_deutsch.js"],[123211,"gym630_englisch.js"],[123431,"gym630_nawi7.js"],[123679,"gym630_nawi8.js"],[123919,"gym630_gesell.js"],[124295,"gym630_mehr.js"],[124663,"gym700_5.js"],[125198,"gym700_6a.js"],[125589,"gym700_6b.js"],[125949,"gym720_7a.js"],[126254,"gym720_7b.js"],[126643,"gym720_8a.js"],[126926,"gym720_8b.js"],[127441,"gym730_56.js"],[127658,"gym740_mehr.js"],[127827,"gym740_9.js"],[128213,"gym750_d5.js"],[128342,"gym750_e5.js"],[128548,"gym750_e67.js"],[128643,"gym750_nawi.js"],[128788,"gym750_gesell.js"],[128941,"gym750_mathe.js"],[129212,"gym790_9m.js"],[129524,"gym790_9de.js"],[129963,"gym790_9n.js"],[130376,"gym790_9g.js"],[130763,"gym790_tief.js"],[131057,"gym7100_9.js"],[131235,"gym7130_10m.js"],[131674,"gym7130_10g.js"],[132056,"gym7130_10s.js"],[132275,"k2_610.js"],[132352,"k2_sach610a.js"],[132601,"k2_sach610b.js"],[133096,"k2_deutsch610.js"],[133430,"k2_englisch610.js"],[133595,"k34_650.js"],[133872,"k34_sach650b.js"],[134181,"k34_sach650c.js"],[134610,"k34_deutsch650.js"],[134989,"k34_mehr650.js"],[135661,"lern670.js"],[135737,"werte680.js"],[136159,"kunst680.js"],[136565,"englisch680.js"],[136785,"englisch750.js"],[136983,"kunst690.js"],[137077,"hoeren690.js"],[137219,"werte700.js"],[137489,"kunst700.js"],[137821,"es710.js"],[138276,"mehr710.js"],[138633,"es720.js"],[139145,"mehr730.js"],[139412,"mehr730d.js"],[139516,"mathe740.js"],[139797,"es740.js"],[139881,"es750.js"],[140029,"deutsch740.js"],[140200,"deutsch750.js"],[140416,"spiele760.js"],[140646,"lernen770.js"],[140873,"m4_7100.js"],[141120,"k4_7100.js"],[141483,"musport_7110.js"],[142164,"fit_7130.js"],[142300,"es7130.js"],[142420,"kunst7140.js"],[142464,"lehrplan7140.js"],[142652,"merkblatt7140.js"],[142941,"ratebremse770.js"],[142997,"pixel611.js"],[143033,"px620.js"],[143220,"px_arena.js"],[143613,"px_billard.js"],[143874,"px_koch.js"],[144273,"px_kart.js"],[144633,"px640.js"],[144656,"px_kissen.js"],[145037,"px_autoball.js"],[145332,"px_buddel.js"],[145564,"px_inselab.js"],[145796,"px720.js"],[145915,"px_tennis.js"],[146308,"px_natur.js"],[146865,"px_zweiweg.js"],[147243,"px_takt.js"],[147587,"px_buch.js"],[147961,"px_dorf.js"],[148371,"px_turm770.js"],[148661,"px_schlange770.js"],[148856,"px_bloecke770.js"],[149074,"px_kraft7180.js"],[149525,"px_karriere7180.js"],[149840,"px_tierfreunde7180.js"],[150105,"px_geschichte7180.js"],[150372,"lg800_basis.js"],[150536,"lg800_garten.js"],[150761,"lg800_bahnhof.js"],[150985,"lg800_karte.js"],[151274,"gym800_koord.js"],[151424,"lg810_kombi.js"],[151659,"lg810_buecherei.js"],[151876,"uebung7190.js"],[152162,"uebung7200.js"],[152432,"uebung7210.js"],[152560,"uebung7220.js"],[152862,"uebung7280.js"],[153421,"uebung7281.js"],[153759,"gym7280.js"],[154132,"schlitten7280.js"],[154469,"px_comic7290.js"],[154606,"px_comicfig7300.js"],[154915,"freunde.js"],[155052,"start.js"],[155062,null],[155072,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -27779,9 +27779,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.29.0';
+const APP_VERSION = '7.30.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.30.0", d: "04.12.2026", t: ["Comic-Modus im Pixel-Abenteuer, Etappe 1: Lumi ist jetzt richtig im Zeichentrick-Stil gezeichnet, in allen Haltungen (Stehen, Blinzeln, Laufen, Springen, Fallen, Landen, Klettern und Autsch) und mit den Hüten der Welten. Neu gezeichnet sind auch Fische, Herzen, Sterne, Schilder, Fahnen, ?-Kisten und die Gegner Krabbe, Eidechse, Möwe, Schneekugel, Falke und Feuerkäfer.", "Das gilt, wenn die Grafik auf „🎨 Comic“ steht. Alles andere sieht weiter aus wie im Comic-Filter, Level und Regeln sind unverändert. In dunklen Leveln bleiben Gegner und Sammelsachen in der Dunkelheit versteckt."] },
 { v: "7.29.0", d: "04.12.2026", t: ["Neue Grafik-Stufe „🎨 Comic“ für die ganze Pixel-Welt: Alle 41 Pixel-Spiele und alle 177 Level im Pixel-Abenteuer laufen genau wie bisher, mit denselben Leveln, Regeln und Spielständen, sehen aber aus wie gezeichnet. Treppenstufen werden zu weichen Rundungen und Schrägen, feine Pixelmuster zu ruhigen Flächen, und alles bekommt dunkle Umrisslinien wie im Zeichentrickfilm.", "Einschalten in der Pixel-Welt unter Grafik oder mit dem Grafik-Knopf auf der Weltkarte des Abenteuers (Reihenfolge: Fein, Super fein, Comic, Einfach). Die gewohnte Pixel-Grafik bleibt eingestellt, bis man umschaltet.", "Ski-Abfahrt und Takt-Show: Fahnen und Pinguine zeigen kein pinkes Ersatzbild mehr"] },
 { v: "7.28.0", d: "04.12.2026", t: ["Neues Profi-Training in Mathe, Deutsch, Englisch und Sachunterricht, abgeglichen mit dem Kerncurriculum Niedersachsen. Die neue Gruppe steht in jedem Fach weit oben. Für Klasse 2 gibt es je eine große Übung mit vier Stufen: Grundlagen, sicher, schwer und Übergang in Klasse 3. Dazu viele Aufgabenformen wie auf Arbeitsblättern: Lückentexte, Zuordnen, Sortieren, Wörter antippen, Ordnen, Lesetexte mit Fragen und Hörübungen in Englisch.", "Mathe-Profi Klasse 2: Zehnerstangen lesen, Stellenwerte, Nachbarzehner, Plus und Minus mit Zehnerübergang, Rechenwege, Platzhalter, Ergänzen bis 100, Einmaleins und Teilen mit Rest, Zahlenfolgen, Geld, Uhrzeit und Zeitspannen, Längen, Formen und Körper, Wahrscheinlichkeit, Kombinieren und Knobelaufgaben in mehreren Schritten.", "Deutsch-Profi Klasse 2: Artikel, Mehrzahl, Silben klatschen und trennen, ABC auch mit gleichem Anfangsbuchstaben, Verlängern (d oder t, b oder p, g oder k), ie, ck und tz, Reime, Gegenteile, zusammengesetzte Nomen, Verbformen, Vergangenheit, Steigern, Satzzeichen und Lesetexte mit Verständnisfragen.", "Englisch-Profi Klasse 2: Wörter hören und Bildern zuordnen, Zahlen bis 100, Farben, Uhrzeit, Wochentage und Monate, Mehrzahl (auch mice und children), Sätze bauen, a oder an, am, is und are, have got und has got, can, in, on und under und kleine Lesetexte.", "Sachunterricht-Profi Klasse 2: Tiere und Tierkinder, Winterschlaf, Zugvögel, Pflanzen und Keimung, Sinne, Zähne, Ernährung, Wasser und Eis, Schwimmen und Sinken, Magnete, Thermometer ablesen, Monate und Jahreszeiten, Verkehr und Fahrrad, Mülltrennung, Notruf, Kinderrechte, Streit lösen und Himmelsrichtungen.", "Profi-Training Klasse 3 und 4: die vier Fälle mit den Fragen, Zeitformen umwandeln bis zum Futur, Satzglieder, s, ss oder ß, das oder dass, wörtliche Rede und Nachsilben. In Mathe schriftliches Rechnen bis zur Million, Größen mit Komma, Flächen und Umfang, Zeitspannen, Maßstab und Sachaufgaben. In Englisch there is und there are, what is he doing, half past und quarter to, his und her, likes, Orte in der Stadt und Vergleiche. Im Sachunterricht Wasserkreislauf, Magnetpole, Himmelsrichtungen auf der Karte, Stromkreis, Wald, Nahrungskette, Tiergruppen, toter Winkel, Linksabbiegen, Niedersachsen, Wattenmeer, Planeten und Demokratie.", "Gymnasium Klasse 5 und 6: neue, schwerere Aufgaben in allen Fächern, vor allem als Lückentext, Sortieren, Zuordnen, Ordnen, Markieren und Eintippen. Dazu neue Aufgaben-Generatoren in Mathe: Spannweite, Median, zusammengesetzte Flächen, Rechenreihenfolge und Winkelsumme.", "Neues Spiel im Zeichentrick-Stil: Lumis Schlittenflug. Eine weich gezeichnete Winterwelt mit Umrisslinien und Hintergründen, die sich verschieden schnell bewegen. Finger halten, dann holt Lumi bergab Schwung. Bergauf loslassen, dann fliegt Lumi über die Hügel. Sanfte Landungen geben Punkte, drei hintereinander geben Super-Schwung. 4 Welten mit je 5 Leveln: Winterwald, Bergdorf, Nordlicht und Weihnachtsmarkt."] },
 { v: "7.27.0", d: "04.12.2026", t: ["Lumis Pixel-Abenteuer: zwei neue Profi-Welten mit 12 langen und schweren Leveln. Welt 28 Honigwiese mit Blumenwiese, Pilzwald, Bienenflug, dem Bienenstock mit der Riesenwespe, einem Gewitter mit Gegenwind und dem Honigturm mit dem Hirschkäfer. Welt 29 Drachenburg mit Ritterdorf, Zugbrücken, Drachenflug, dem Kerkerturm mit dem Eisenritter, der dunklen Feuerhöhle und dem Drachenhort mit dem Feuerdrachen. Neue Gegner wie Raupen, Wespen, kleine Ritter und Babydrachen, dazu ein Blumenkranz und ein Ritterhelm für Lumi", "In der Spieleliste haben Lumis Kristall-Abenteuer, Lumis Tierfreunde, Lumis Fußball-Karriere und Lumis Sternenkräfte wieder ihr richtiges Bild"] },
@@ -154601,6 +154602,315 @@ return true;
 } catch (e) { pxComicAus(run); try { console.warn('Comic-Grafik aus:', e && e.message); } catch (x) { } return false; }
 }
 if (typeof pxBlit === 'function') { const altBlit = pxBlit; pxBlit = function (run) { if (pxComicAn() && !run.cgAus && run.k === 1 && pxComicBlit(run)) return; if (run.cg) pxComicAus(run); return altBlit(run); }; }
+
+/*@@src px_comicfig7300.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+const PXCF_K = '#1d2440';
+function pxcfUm(x, lw) { x.lineWidth = lw; x.strokeStyle = PXCF_K; x.lineJoin = 'round'; x.lineCap = 'round'; x.stroke(); }
+function pxcfEll(x, cx, cy, rx, ry, rot, fill, lw) { x.beginPath(); x.ellipse(cx, cy, rx, ry, rot || 0, 0, Math.PI * 2); if (fill) { x.fillStyle = fill; x.fill(); } if (lw) pxcfUm(x, lw); }
+function pxcfVerlauf(x, x0, y0, x1, y1, a, b) { const g = x.createLinearGradient(x0, y0, x1, y1); g.addColorStop(0, a); g.addColorStop(1, b); return g; }
+function pxcfRund(x, x0, y0, w, h, r) { x.beginPath(); x.moveTo(x0 + r, y0); x.arcTo(x0 + w, y0, x0 + w, y0 + h, r); x.arcTo(x0 + w, y0 + h, x0, y0 + h, r); x.arcTo(x0, y0 + h, x0, y0, r); x.arcTo(x0, y0, x0 + w, y0, r); x.closePath(); }
+
+
+function pxcfLumi(x, pose, fr) {
+const L = .85;
+let bob = 0, sx = 1, sy = 1, auge = 'auf', fl = 0, bein = 0, fussY = 19.4;
+if (pose === 'i') { auge = fr === 1 ? 'zu' : 'auf'; bob = fr === 2 ? 1 : 0; }
+else if (pose === 'w') { bob = fr % 2 ? .9 : 0; bein = [1, 0, -1, 0][fr % 4]; fl = [.35, 0, -.35, 0][fr % 4]; }
+else if (pose === 'j') { sx = .93; sy = 1.06; fl = -1.9; fussY = 18.2; }
+else if (pose === 'f') { fl = -1.15; auge = 'gross'; fussY = 18.8; }
+else if (pose === 'l') { sx = 1.17; sy = .8; }
+else if (pose === 'c') { fl = -2.5; fussY = 18.6; }
+else if (pose === 'h') { auge = 'x'; fl = -.7; }
+x.save(); x.translate(10, 20); x.scale(sx, sy); x.translate(-10, -20 + bob);
+
+[[8.2 + bein * 1.3, fussY + .1], [12.4 - bein * 1.3, fussY + .3]].forEach(([fx, fy]) => pxcfEll(x, fx, fy, 2.3, 1.05, 0, '#ff9d2e', L * .8));
+
+x.save(); x.translate(5.3, 10.8); x.rotate(.38 + fl); pxcfEll(x, 0, 3.1, 1.55, 4.1, 0, '#1f4fb8', L * .85); x.restore();
+
+const kg = x.createRadialGradient(7.2, 6.2, .6, 10, 11.5, 9.5); kg.addColorStop(0, '#7fb2ff'); kg.addColorStop(.55, '#3b7cf0'); kg.addColorStop(1, '#2149b0');
+pxcfEll(x, 10, 11.6, 6.45, 7.65, 0, kg);
+x.save(); x.beginPath(); x.ellipse(10, 11.6, 6.45, 7.65, 0, 0, Math.PI * 2); x.clip();
+
+pxcfEll(x, 12.6, 12.4, 4.7, 6.9, .08, '#ffffff'); x.lineWidth = L * .5; x.strokeStyle = 'rgba(29,36,64,.55)'; x.stroke();
+x.fillStyle = 'rgba(160,190,230,.35)'; x.beginPath(); x.ellipse(12.2, 17.2, 3.8, 2.2, 0, 0, Math.PI * 2); x.fill();
+
+x.fillStyle = 'rgba(255,255,255,.38)'; x.beginPath(); x.ellipse(7.1, 6.3, 2.2, 1.2, -.6, 0, Math.PI * 2); x.fill();
+
+x.fillStyle = '#ffd84a'; x.beginPath(); x.moveTo(2, 11.3); x.quadraticCurveTo(10, 12.6, 18, 11.1); x.lineTo(18, 13.6); x.quadraticCurveTo(10, 15.2, 2, 13.9); x.closePath(); x.fill();
+x.fillStyle = '#e2a91f'; x.beginPath(); x.moveTo(2, 12.9); x.quadraticCurveTo(10, 14.3, 18, 12.6); x.lineTo(18, 13.6); x.quadraticCurveTo(10, 15.2, 2, 13.9); x.closePath(); x.fill();
+x.beginPath(); x.moveTo(2, 11.3); x.quadraticCurveTo(10, 12.6, 18, 11.1); x.moveTo(2, 13.9); x.quadraticCurveTo(10, 15.2, 18, 13.6); x.lineWidth = L * .6; x.strokeStyle = PXCF_K; x.stroke();
+x.restore();
+x.beginPath(); x.ellipse(10, 11.6, 6.45, 7.65, 0, 0, Math.PI * 2); pxcfUm(x, L);
+
+x.beginPath(); x.moveTo(4.1, 12.1); x.quadraticCurveTo(2.2, 13.2, 1.6, 15.6); x.lineTo(3.3, 15.4); x.quadraticCurveTo(3.7, 14, 4.6, 13.6); x.closePath(); x.fillStyle = '#ffd84a'; x.fill(); pxcfUm(x, L * .7);
+
+if (auge === 'zu') { x.beginPath(); x.moveTo(11.3, 8.1); x.quadraticCurveTo(12.5, 9, 13.7, 8.1); pxcfUm(x, L * .85); }
+else if (auge === 'x') { x.beginPath(); x.moveTo(11.5, 6.9); x.lineTo(13.5, 8.9); x.moveTo(13.5, 6.9); x.lineTo(11.5, 8.9); pxcfUm(x, L * .9); }
+else { const g = auge === 'gross' ? 1.25 : 1; if (g > 1) pxcfEll(x, 12.5, 7.9, 1.9, 2.2, 0, '#ffffff', L * .5);
+pxcfEll(x, 12.6, 8, 1.2 * g, 1.6 * g, 0, PXCF_K); pxcfEll(x, 13, 7.3, .48, .48, 0, '#ffffff'); }
+
+x.fillStyle = 'rgba(255,120,170,.75)'; x.beginPath(); x.ellipse(11, 10.4, 1.15, .6, 0, 0, Math.PI * 2); x.fill();
+x.beginPath(); x.moveTo(15.9, 8.7); x.quadraticCurveTo(18.6, 8.9, 19.4, 9.7); x.quadraticCurveTo(18.4, 10.5, 15.9, 10.5); x.closePath(); x.fillStyle = '#ff9d2e'; x.fill(); pxcfUm(x, L * .75);
+if (pose === 'h') { x.beginPath(); x.moveTo(16.2, 10.3); x.lineTo(18.5, 10.5); x.lineWidth = L * .5; x.strokeStyle = '#c4481a'; x.stroke(); }
+x.restore();
+}
+
+
+function pxcfFisch(x) {
+const L = .6;
+x.beginPath(); x.moveTo(7.2, 4); x.lineTo(9.7, 1.3); x.quadraticCurveTo(8.9, 4, 9.7, 6.7); x.closePath(); x.fillStyle = '#2f6fe4'; x.fill(); pxcfUm(x, L);
+pxcfEll(x, 4.4, 4, 3.9, 2.9, 0, pxcfVerlauf(x, 0, 1, 0, 7, '#9fd8ff', '#3b7cf0'), L);
+x.fillStyle = 'rgba(255,255,255,.55)'; x.beginPath(); x.ellipse(4.2, 5.3, 2.4, 1, 0, 0, Math.PI * 2); x.fill();
+x.beginPath(); x.moveTo(5.6, 1.8); x.quadraticCurveTo(6.2, 4, 5.6, 6.2); x.lineWidth = .4; x.strokeStyle = 'rgba(29,36,64,.6)'; x.stroke();
+pxcfEll(x, 2.3, 3.3, .95, .95, 0, '#fff', .35); pxcfEll(x, 2.2, 3.35, .5, .55, 0, PXCF_K);
+}
+function pxcfHerzWeg(x) { x.beginPath(); x.moveTo(4.5, 7.5); x.bezierCurveTo(1.4, 5.6, .3, 3.9, .8, 2.2); x.bezierCurveTo(1.3, .5, 3.6, .3, 4.5, 2.1); x.bezierCurveTo(5.4, .3, 7.7, .5, 8.2, 2.2); x.bezierCurveTo(8.7, 3.9, 7.6, 5.6, 4.5, 7.5); x.closePath(); }
+function pxcfHerz(x, leer) {
+pxcfHerzWeg(x); x.fillStyle = leer ? pxcfVerlauf(x, 0, 0, 0, 8, '#f4f7fb', '#b9c7da') : pxcfVerlauf(x, 0, 0, 0, 8, '#ff7a7a', '#d9303a'); x.fill(); pxcfUm(x, .65);
+if (!leer) { x.fillStyle = 'rgba(255,255,255,.7)'; x.beginPath(); x.ellipse(2.6, 2.6, 1, .6, -.6, 0, Math.PI * 2); x.fill(); }
+}
+function pxcfStern(x) {
+x.beginPath(); for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 2.15 : 4.7; x.lineTo(5 + Math.cos(a) * r, 5.4 + Math.sin(a) * r); } x.closePath();
+x.fillStyle = pxcfVerlauf(x, 0, 0, 0, 10, '#fff07a', '#f2a900'); x.fill(); pxcfUm(x, .65);
+x.fillStyle = 'rgba(255,255,255,.75)'; x.beginPath(); x.ellipse(3.9, 4, .9, .55, -.7, 0, Math.PI * 2); x.fill();
+pxcfEll(x, 4.3, 5.6, .32, .45, 0, PXCF_K); pxcfEll(x, 5.9, 5.6, .32, .45, 0, PXCF_K);
+}
+function pxcfSchild(x) {
+const L = .7;
+pxcfRund(x, 6.1, 7.2, 1.9, 8.5, .4); x.fillStyle = '#7a4a2a'; x.fill(); pxcfUm(x, L);
+pxcfRund(x, .6, .8, 12.8, 7.4, 1.2); x.fillStyle = pxcfVerlauf(x, 0, 1, 0, 8, '#c98d55', '#9a6236'); x.fill(); pxcfUm(x, L);
+x.beginPath(); x.moveTo(2, 3.6); x.quadraticCurveTo(7, 3.1, 12, 3.7); x.moveTo(2.4, 5.8); x.quadraticCurveTo(7, 6.3, 11.6, 5.7); x.lineWidth = .35; x.strokeStyle = 'rgba(70,40,20,.55)'; x.stroke();
+x.fillStyle = 'rgba(255,255,255,.25)'; pxcfRund(x, 1.4, 1.4, 11.2, 1.3, .6); x.fill();
+}
+function pxcfFahne(x, oben) {
+const L = .7;
+pxcfRund(x, .7, 29.4, 6, 2.2, .6); x.fillStyle = '#3a4250'; x.fill(); pxcfUm(x, L);
+pxcfRund(x, 2.8, 2.6, 1.5, 27.2, .5); x.fillStyle = pxcfVerlauf(x, 2.8, 0, 4.3, 0, '#c9d3e0', '#7d8ba0'); x.fill(); pxcfUm(x, L);
+pxcfEll(x, 3.55, 2.1, 1.75, 1.75, 0, pxcfVerlauf(x, 0, 0, 0, 4, '#fff07a', '#e0a800'), L);
+const y0 = oben ? 2.8 : 19.8, col = oben ? ['#7be07b', '#2f9a4a'] : ['#ff7a7a', '#c4303a'];
+x.beginPath(); x.moveTo(4.3, y0); x.quadraticCurveTo(8, y0 - 1, 10.5, y0 + .4); x.quadraticCurveTo(13, y0 + 1.6, 15.2, y0 + .6); x.lineTo(15.2, y0 + 5.4); x.quadraticCurveTo(13, y0 + 6.4, 10.5, y0 + 5.2); x.quadraticCurveTo(8, y0 + 4.1, 4.3, y0 + 5.1); x.closePath();
+x.fillStyle = pxcfVerlauf(x, 4, 0, 15, 0, col[0], col[1]); x.fill(); pxcfUm(x, L);
+x.beginPath(); x.moveTo(6, y0 + 1.6); x.quadraticCurveTo(8.5, y0 + 1, 10.4, y0 + 1.7); x.lineWidth = .7; x.strokeStyle = 'rgba(255,255,255,.75)'; x.stroke();
+}
+function pxcfKiste(x, art) {
+const L = .75, leer = art === 'leer';
+pxcfRund(x, .6, .6, 14.8, 14.8, 1.8); x.fillStyle = leer ? pxcfVerlauf(x, 0, 0, 0, 16, '#b98552', '#87582f') : pxcfVerlauf(x, 0, 0, 0, 16, '#ffe680', '#f2b705'); x.fill(); pxcfUm(x, L);
+x.fillStyle = leer ? 'rgba(60,30,10,.25)' : 'rgba(190,120,0,.35)'; pxcfRund(x, 1.6, 12, 12.8, 2.4, 1); x.fill();
+x.fillStyle = 'rgba(255,255,255,.35)'; pxcfRund(x, 2, 1.7, 12, 1.4, .7); x.fill();
+[[3, 3], [13, 3], [3, 13], [13, 13]].forEach(([a, b]) => pxcfEll(x, a, b, .7, .7, 0, leer ? '#5c3a1c' : '#c48a00'));
+if (!leer) { x.save(); x.translate(8, art === 1 ? 7.6 : 8); x.font = '900 9.5px ui-rounded, "SF Pro Rounded", system-ui, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle';
+x.lineWidth = 1.6; x.strokeStyle = PXCF_K; x.lineJoin = 'round'; x.strokeText('?', 0, .4); x.fillStyle = '#fff'; x.fillText('?', 0, .4); x.restore(); }
+}
+
+
+function pxcfAugenpaar(x, pts, r, blick) { pts.forEach(([a, b]) => { pxcfEll(x, a, b, r, r * 1.1, 0, '#fff', .45); pxcfEll(x, a + (blick || 0), b + .1, r * .55, r * .65, 0, PXCF_K); }); }
+function pxcfKrabbe(x, fr) {
+const L = .7, k = fr % 2 ? .6 : -.6;
+x.lineCap = 'round';
+for (let i = 0; i < 3; i++) { x.beginPath(); const yy = 8.5 + i * 1.1; x.moveTo(4.5, yy); x.lineTo(1.2 + i * .3, yy + 2.1 + (i % 2 ? k : -k) * .5); x.moveTo(11.5, yy); x.lineTo(14.8 - i * .3, yy + 2.1 + (i % 2 ? -k : k) * .5); x.lineWidth = .9; x.strokeStyle = PXCF_K; x.stroke(); }
+[[2.3, 3.2 + k * .4, -1], [13.7, 3.2 - k * .4, 1]].forEach(([cx, cy, s]) => { x.beginPath(); x.moveTo(cx + s * 1.1, cy + 2.5); x.quadraticCurveTo(cx + s * 2.6, cy + 4.5, 8 + s * 3, 6.6); x.lineWidth = 1.3; x.strokeStyle = PXCF_K; x.stroke(); x.lineWidth = .7; x.strokeStyle = '#ef4b4b'; x.stroke();
+x.beginPath(); x.arc(cx, cy, 1.9, .2 * s + (s > 0 ? Math.PI : 0) - 1.2, .2 * s + (s > 0 ? Math.PI : 0) + 4.4); x.lineTo(cx, cy); x.closePath(); x.fillStyle = '#ef4b4b'; x.fill(); pxcfUm(x, L); });
+pxcfEll(x, 8, 7.4, 5.7, 3.6, 0, pxcfVerlauf(x, 0, 4, 0, 11, '#ff7a6a', '#c9323a'), L);
+x.fillStyle = 'rgba(255,255,255,.45)'; x.beginPath(); x.ellipse(6.2, 5.6, 1.8, .8, -.2, 0, Math.PI * 2); x.fill();
+[[6.3, 2.6], [9.7, 2.6]].forEach(([a, b]) => { x.beginPath(); x.moveTo(a, 5); x.lineTo(a, b + .8); x.lineWidth = .7; x.strokeStyle = PXCF_K; x.stroke(); });
+pxcfAugenpaar(x, [[6.3, 2.4], [9.7, 2.4]], 1.15, .15);
+x.beginPath(); x.moveTo(6.9, 8.7); x.quadraticCurveTo(8, 9.6, 9.1, 8.7); x.lineWidth = .5; x.strokeStyle = PXCF_K; x.stroke();
+}
+function pxcfEidechse(x, fr) {
+const L = .65, b = fr % 2 ? .7 : -.7;
+x.beginPath(); x.moveTo(12, 5.4); x.quadraticCurveTo(15.5, 5.2, 17.7, 6.6 + b * .3); x.quadraticCurveTo(15.3, 6.9, 12, 7.2); x.closePath(); x.fillStyle = '#4fb34f'; x.fill(); pxcfUm(x, L);
+[[6.2, 1], [11.4, -1]].forEach(([lx, s]) => { x.beginPath(); x.moveTo(lx, 6.6); x.lineTo(lx + b * s, 8.6); x.lineWidth = 1.1; x.strokeStyle = PXCF_K; x.stroke(); x.lineWidth = .55; x.strokeStyle = '#3a9a3a'; x.stroke(); });
+pxcfEll(x, 9, 5.5, 4.6, 2.4, 0, pxcfVerlauf(x, 0, 3, 0, 8, '#7be07b', '#2f8f46'), L);
+[[8, 4.7], [10.4, 5.2], [7.2, 6.1]].forEach(([a, c]) => pxcfEll(x, a, c, .6, .45, 0, '#2a6a32'));
+pxcfEll(x, 3.6, 4.6, 2.9, 2.2, -.1, pxcfVerlauf(x, 0, 2, 0, 7, '#6fd36f', '#2f8f46'), L);
+pxcfEll(x, 2.9, 3.6, .95, 1, 0, '#ffd84a', .4); pxcfEll(x, 2.7, 3.7, .45, .6, 0, PXCF_K);
+x.beginPath(); x.moveTo(1, 5.3); x.quadraticCurveTo(2.2, 6.1, 3.6, 5.6); x.lineWidth = .45; x.strokeStyle = PXCF_K; x.stroke();
+}
+function pxcfMoewe(x, fr) {
+const L = .7, hoch = fr % 2 === 1;
+if (!hoch) { x.beginPath(); x.moveTo(7, 8.2); x.quadraticCurveTo(10, 13.2, 13.4, 9); x.closePath(); x.fillStyle = '#c8d5e6'; x.fill(); pxcfUm(x, L); }
+x.beginPath(); x.moveTo(4.6, 8.4); x.lineTo(.6, 7.2); x.lineTo(1.6, 9.6); x.closePath(); x.fillStyle = '#dfe9f5'; x.fill(); pxcfUm(x, L);
+pxcfEll(x, 10, 8.6, 6.2, 2.9, -.05, pxcfVerlauf(x, 0, 5.5, 0, 11.5, '#ffffff', '#c8d5e6'), L);
+pxcfEll(x, 15.4, 6.9, 2.6, 2.4, 0, '#ffffff', L);
+x.beginPath(); x.moveTo(17.6, 6.6); x.lineTo(19.8, 7.3); x.lineTo(17.6, 8); x.closePath(); x.fillStyle = '#ff9d2e'; x.fill(); pxcfUm(x, L * .7);
+pxcfEll(x, 16.2, 6.3, .5, .6, 0, PXCF_K);
+if (hoch) { x.beginPath(); x.moveTo(7.4, 7.6); x.quadraticCurveTo(9, .6, 12.6, .9); x.quadraticCurveTo(11.8, 4.5, 12.8, 7.4); x.closePath(); x.fillStyle = pxcfVerlauf(x, 0, 1, 0, 8, '#9fb2cc', '#dfe9f5'); x.fill(); pxcfUm(x, L); }
+}
+function pxcfKugel(x, fr) {
+const L = .65;
+pxcfEll(x, 5, 5, 4.4, 4.4, 0, null); const g = x.createRadialGradient(3.6, 3.4, .5, 5, 5, 5); g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#b9cfe8'); x.fillStyle = g; x.fill(); pxcfUm(x, L);
+x.save(); x.translate(5, 5); x.rotate((fr % 4) * Math.PI / 2);
+x.lineWidth = .45; x.strokeStyle = 'rgba(110,140,180,.8)'; x.beginPath(); x.arc(0, 0, 2.4, .3, 1.7); x.stroke(); x.beginPath(); x.arc(1.2, -1.6, .55, 0, Math.PI * 2); x.stroke();
+x.restore();
+}
+function pxcfFalke(x, fr) {
+const L = .7, hoch = fr % 2 === 1;
+if (!hoch) { x.beginPath(); x.moveTo(7, 8); x.quadraticCurveTo(10.5, 13.6, 14.6, 8.6); x.closePath(); x.fillStyle = '#7a4a2a'; x.fill(); pxcfUm(x, L); }
+x.beginPath(); x.moveTo(5, 8.2); x.lineTo(.6, 6.8); x.lineTo(.8, 10.2); x.closePath(); x.fillStyle = '#6b4425'; x.fill(); pxcfUm(x, L);
+pxcfEll(x, 10.5, 8.5, 6.4, 2.9, 0, pxcfVerlauf(x, 0, 5.5, 0, 11.5, '#c48a55', '#7a4a2a'), L);
+pxcfEll(x, 16.6, 6.7, 2.8, 2.5, 0, '#e6c08f', L);
+x.beginPath(); x.moveTo(18.8, 6.2); x.quadraticCurveTo(21.6, 6.3, 21.2, 8.4); x.lineTo(19, 7.6); x.closePath(); x.fillStyle = '#ffd84a'; x.fill(); pxcfUm(x, L * .7);
+pxcfEll(x, 17.6, 6.2, .55, .6, 0, PXCF_K); x.beginPath(); x.moveTo(16.4, 5.3); x.lineTo(18.4, 5.7); x.lineWidth = .5; x.strokeStyle = PXCF_K; x.stroke();
+if (hoch) { x.beginPath(); x.moveTo(7.6, 7.4); x.quadraticCurveTo(9.6, .4, 14.2, .8); x.quadraticCurveTo(12.9, 4.6, 14, 7.3); x.closePath(); x.fillStyle = pxcfVerlauf(x, 0, 1, 0, 8, '#a8693c', '#c48a55'); x.fill(); pxcfUm(x, L); }
+}
+function pxcfFeuerkaefer(x, fr) {
+const L = .7, b = fr % 2 ? .6 : -.6;
+for (let i = 0; i < 3; i++) { x.beginPath(); const lx = 7 + i * 3.4; x.moveTo(lx, 10); x.lineTo(lx + (i % 2 ? b : -b), 12.6); x.lineWidth = .9; x.strokeStyle = PXCF_K; x.stroke(); }
+x.beginPath(); x.moveTo(3.4, 4.6); x.quadraticCurveTo(1.6, 1.4, .6, 1.2); x.moveTo(4.6, 4); x.quadraticCurveTo(4, 1, 2.6, .4); x.lineWidth = .55; x.strokeStyle = PXCF_K; x.stroke();
+const g = x.createRadialGradient(10, 5.5, 1, 11.5, 7, 8); g.addColorStop(0, '#4a4f66'); g.addColorStop(1, '#14182a');
+pxcfEll(x, 11.8, 7, 7.4, 4.6, 0, g, L);
+x.beginPath(); x.moveTo(11.8, 2.6); x.lineTo(11.8, 11.4); x.lineWidth = .4; x.strokeStyle = 'rgba(255,255,255,.25)'; x.stroke();
+const gl = .75 + .25 * (fr % 2);
+[[8.6, 5.5, 1.2], [14.6, 5, 1.1], [10.2, 8.8, 1], [16, 8.4, 1.15], [13.2, 3.6, .7]].forEach(([a, c, r]) => { const gg = x.createRadialGradient(a, c, 0, a, c, r * 1.8); gg.addColorStop(0, `rgba(255,230,120,${gl})`); gg.addColorStop(.5, `rgba(255,140,40,${gl})`); gg.addColorStop(1, 'rgba(255,90,20,0)'); x.fillStyle = gg; x.beginPath(); x.arc(a, c, r * 1.8, 0, Math.PI * 2); x.fill(); });
+pxcfEll(x, 4.2, 6.8, 2.8, 2.6, 0, '#2a2f44', L);
+pxcfEll(x, 3.3, 6.1, .8, .85, 0, '#ffd84a'); pxcfEll(x, 3.1, 6.2, .38, .48, 0, PXCF_K);
+}
+
+
+function pxcfFinde(name) {
+let m;
+if ((m = /^lumi_([a-z])_(\d+)$/.exec(name))) return x => pxcfLumi(x, m[1], Number(m[2]));
+if (name === 'fisch') return pxcfFisch;
+if (name === 'herz') return x => pxcfHerz(x, false);
+if (name === 'herzleer') return x => pxcfHerz(x, true);
+if (name === 'stern') return pxcfStern;
+if (name === 'schild') return pxcfSchild;
+if ((m = /^fahne_a_(\d)$/.exec(name))) return x => pxcfFahne(x, m[1] === '1');
+if ((m = /^kachel_kiste_(\d)$/.exec(name))) return x => pxcfKiste(x, Number(m[1]));
+if (name === 'kachel_kisteleer_0') return x => pxcfKiste(x, 'leer');
+if ((m = /^(krabbe|eidechse|moewe|kugel|falke|feuerkaefer)_a_(\d+)$/.exec(name))) { const f = { krabbe: pxcfKrabbe, eidechse: pxcfEidechse, moewe: pxcfMoewe, kugel: pxcfKugel, falke: pxcfFalke, feuerkaefer: pxcfFeuerkaefer }[m[1]], fr = Number(m[2]); return x => f(x, fr); }
+return null;
+}
+const PXCF_FINDE = new Map();
+function pxcfZeichner(name) { if (!PXCF_FINDE.has(name)) PXCF_FINDE.set(name, pxcfFinde(name)); return PXCF_FINDE.get(name); }
+
+const PXCF_BILD = new Map();
+function pxcfBild(name, w, h, s) {
+const key = name + '|' + s; let b = PXCF_BILD.get(key); if (b) return b;
+if (PXCF_BILD.size > 400) PXCF_BILD.clear();
+const m = 2, f = pxcfZeichner(name), c = document.createElement('canvas'); c.width = Math.ceil((w + 2 * m) * s); c.height = Math.ceil((h + 2 * m) * s);
+const x = c.getContext('2d'); x.scale(s, s); x.translate(m, m);
+try { f(x); } catch (e) { }
+b = { c, m }; PXCF_BILD.set(key, b); return b;
+}
+
+
+function pxcfXbr(src, S) {
+const w = src.width, h = src.height, sd = src.getContext('2d').getImageData(0, 0, w, h).data;
+const Y = new Float32Array(w * h), U = new Float32Array(w * h), V = new Float32Array(w * h), A = new Float32Array(w * h);
+for (let i = 0; i < w * h; i++) { const r = sd[i * 4] / 255, g = sd[i * 4 + 1] / 255, b = sd[i * 4 + 2] / 255, a = sd[i * 4 + 3] / 255; A[i] = a; if (a < .5) { Y[i] = -9; U[i] = 0; V[i] = 0; } else { Y[i] = .299 * r + .587 * g + .114 * b; U[i] = -.169 * r - .331 * g + .499 * b; V[i] = .499 * r - .418 * g - .0813 * b; } }
+const id = (x, y) => Math.max(0, Math.min(h - 1, y)) * w + Math.max(0, Math.min(w - 1, x));
+const d = (i, j) => 48 * Math.abs(Y[i] - Y[j]) + 7 * Math.abs(U[i] - U[j]) + 6 * Math.abs(V[i] - V[j]), eq = (i, j) => d(i, j) < .6;
+const ss = (a, b, t) => { const k = Math.max(0, Math.min(1, (t - a) / (b - a))); return k * k * (3 - 2 * k); };
+const K = .5 / S;
+const ecke = (E, F, H, I, D, B, C, G, F4, I4, H5, I5, fx, fy) => {
+const px = d(E, F) <= d(E, H) ? F : H;
+if (eq(E, F) || eq(E, H)) return [0, px];
+if (!((!eq(F, B) && !eq(H, D)) || (eq(E, I) && !eq(F, I4) && !eq(H, I5)) || eq(E, G) || eq(E, C))) return [0, px];
+const w1 = d(E, C) + d(E, G) + d(I, F4) + d(I, H5) + 4 * d(H, F), w2 = d(H, D) + d(H, I5) + d(F, I4) + d(F, B) + 4 * d(E, I);
+if (!(w1 < w2)) return [0, px];
+let a = ss(1.5 - K, 1.5 + K, fx + fy);
+if (2 * d(F, G) <= d(H, C) && !eq(E, G) && !eq(D, G)) a = Math.max(a, ss(1 - K, 1 + K, fy + .5 * fx));
+if (d(F, G) >= 2 * d(H, C) && !eq(E, C) && !eq(B, C)) a = Math.max(a, ss(2 - 2 * K, 2 + 2 * K, fy + 2 * fx));
+return [a, px];
+};
+const W = w * S, H = h * S, out = document.createElement('canvas'); out.width = W; out.height = H; const og = out.getContext('2d'), od = og.createImageData(W, H), o = od.data;
+for (let oy = 0; oy < H; oy++) for (let ox = 0; ox < W; ox++) {
+const qx = (ox + .5) / S, qy = (oy + .5) / S, x = Math.floor(qx), y = Math.floor(qy), fx = qx - x, fy = qy - y, P = (a, b) => id(x + a, y + b);
+const E = P(0, 0), F = P(1, 0), H2 = P(0, 1), I = P(1, 1), D = P(-1, 0), B = P(0, -1), C = P(1, -1), G = P(-1, 1), A2 = P(-1, -1);
+const F4 = P(2, 0), I4 = P(2, 1), H5 = P(0, 2), I5 = P(1, 2), D0 = P(-2, 0), G0 = P(-2, 1), G5 = P(-1, 2), C4 = P(2, -1), B1 = P(0, -2), C1 = P(1, -2), A0 = P(-2, -1), A1 = P(-1, -2);
+let col = [sd[E * 4], sd[E * 4 + 1], sd[E * 4 + 2], sd[E * 4 + 3]];
+const misch = ([a, px]) => { if (a <= 0) return; for (let k = 0; k < 4; k++) col[k] += (sd[px * 4 + k] - col[k]) * a; };
+misch(ecke(E, F, H2, I, D, B, C, G, F4, I4, H5, I5, fx, fy)); misch(ecke(E, D, H2, G, F, B, A2, I, D0, G0, H5, G5, 1 - fx, fy));
+misch(ecke(E, F, B, C, D, H2, I, A2, F4, C4, B1, C1, fx, 1 - fy)); misch(ecke(E, D, B, A2, F, H2, G, C, D0, A0, B1, A1, 1 - fx, 1 - fy));
+const j = (oy * W + ox) * 4; o[j] = col[0]; o[j + 1] = col[1]; o[j + 2] = col[2]; o[j + 3] = col[3];
+}
+og.putImageData(od, 0, 0); return out;
+}
+const PXCF_HUT = new Map();
+if (typeof pxAHat2 === 'function') {
+const altHut = pxAHat2;
+pxAHat2 = function (g, pose, fr, x, y, flip, style) {
+const R = PXR;
+if (!R || g !== R.g || !R.cfAn || !R.cfLumi) return altHut.apply(this, arguments);
+const key = [pose, fr, flip ? 1 : 0, style || ''].join('|');
+let b = PXCF_HUT.get(key);
+if (!b) { if (PXCF_HUT.size > 200) PXCF_HUT.clear(); const [c, cg] = pxCanvas(44, 40); cg.translate(12 - Math.round(x), 14 - Math.round(y)); try { altHut(cg, pose, fr, x, y, flip, style); } catch (e) { }
+b = { c: pxcfXbr(c, 4) }; PXCF_HUT.set(key, b); }
+const t = g.getTransform(); R.cfCmd.push({ hut: b.c, x: Math.round(x) - 12, y: Math.round(y) - 14, w: 44, h: 40, t: [t.a, t.b, t.c, t.d, t.e, t.f], a: g.globalAlpha });
+};
+}
+
+
+if (typeof pxDraw === 'function') {
+const altDraw = pxDraw;
+pxDraw = function (g, name, x, y, flip, alpha) {
+const R = PXR;
+if (R && g === R.g && R.cfAn) {
+const f = pxcfZeichner(name);
+if (f) {
+const t = g.getTransform(), lumi = name.charCodeAt(0) === 108 && name.startsWith('lumi_');
+if (lumi || !R.cfDunkel || R.cfNachDunkel) {
+const c = pxSpr(name);
+R.cfCmd.push({ name, x, y, w: c.width, h: c.height, flip: !!flip, t: [t.a, t.b, t.c, t.d, t.e, t.f], a: alpha != null && alpha < 1 ? Math.max(0, alpha) * g.globalAlpha : g.globalAlpha });
+if (lumi) R.cfLumi = true;
+return c;
+}
+}
+}
+return altDraw.apply(this, arguments);
+};
+}
+if (typeof pxADraw === 'function') { const altAD = pxADraw; pxADraw = function (run, A, g) { if (run) { run.cfDunkel = !!(A && A.dunkel); run.cfLumi = false; run.cfNachDunkel = false; } return altAD.apply(this, arguments); }; }
+if (typeof pxA6Ueber === 'function') { const altU = pxA6Ueber; pxA6Ueber = function (run) { const r = altU.apply(this, arguments); if (run) run.cfNachDunkel = true; return r; }; }
+
+
+function pxcfEbene(run) {
+const C = run.cg; if (!C) return null;
+if (!C.fig) { const cv = document.createElement('canvas'); cv.className = 'px-comicfig'; Object.assign(cv.style, { position: 'absolute', left: '0', top: C.cv.style.top || '0', display: 'block', pointerEvents: 'none' }); C.cv.after(cv); C.fig = { cv, x: cv.getContext('2d') }; }
+const F = C.fig, st = F.cv.style, gs = C.cv.style;
+if (F.cv.width !== C.w || F.cv.height !== C.h) { F.cv.width = C.w; F.cv.height = C.h; }
+if (st.width !== gs.width) st.width = gs.width; if (st.height !== gs.height) st.height = gs.height; if (st.top !== gs.top) st.top = gs.top;
+return F;
+}
+function pxcfMalen(run) {
+const F = pxcfEbene(run); if (!F) return;
+const x = F.x, sw = run.W * run.k, s = F.cv.width / sw, sr = Math.round(s * 4) / 4;
+x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, F.cv.width, F.cv.height);
+for (const c of run.cfCmd || []) {
+const [a, b, cc, d, e, f] = c.t; x.setTransform(s * a, s * b, s * cc, s * d, s * e, s * f); x.globalAlpha = c.a;
+if (c.hut) { x.imageSmoothingEnabled = true; x.drawImage(c.hut, c.x, c.y, c.w, c.h); continue; }
+const B = pxcfBild(c.name, c.w, c.h, sr), m = B.m;
+if (c.flip) { x.translate(c.x + c.w / 2, 0); x.scale(-1, 1); x.drawImage(B.c, -c.w / 2 - m, c.y - m, c.w + 2 * m, c.h + 2 * m); }
+else x.drawImage(B.c, c.x - m, c.y - m, c.w + 2 * m, c.h + 2 * m);
+}
+x.globalAlpha = 1; x.setTransform(1, 0, 0, 1, 0, 0);
+run.cfCmd = [];
+}
+
+if (typeof pxBlit === 'function') {
+const altBlit2 = pxBlit;
+pxBlit = function (run) {
+const r = altBlit2(run);
+const an = !!(run.cg && !run.cgAus && pxComicAn() && (run.id === 'adv' || run.id === 'advkarte'));
+if (an) pxcfMalen(run); else if (run.cg && run.cg.fig) { run.cg.fig.cv.remove(); run.cg.fig = null; }
+run.cfAn = an; if (!an) run.cfCmd = []; else if (!run.cfCmd) run.cfCmd = [];
+return r;
+};
+}
+if (typeof pxComicAus === 'function') { const altAus = pxComicAus; pxComicAus = function (run) { const C = run && run.cg; if (C && C.fig) { C.fig.cv.remove(); C.fig = null; } if (run) { run.cfAn = false; run.cfCmd = []; } return altAus.apply(this, arguments); }; }
 
 /*@@src freunde.js@@*/
 
