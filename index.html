@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Ts6BrgxwDnMwDOnsjirRKXzG7rTkXDWLGP4PWUuWfok=' 'sha256-kigjYie5IYEz7Go1VqIBi27nHaxJPozpEntfT2G0uwE=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZTDp2E3zuD4ey9D5UZ64JYfdw6b9wz3YSBeEGsABF0A=' 'sha256-ibg1/KJvV2OyUjOObt7C9kilEeOPmnns8eGPfLc3MZ4=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -10617,8 +10617,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.30.0';
-var MAP = {"probe":0,"files":[[10607,"fehler_kern.js"],[10896,null],[10898,"data.js"],[11675,"data_more.js"],[12054,"data_su2.js"],[12281,"data_es.js"],[12654,"data_wissen.js"],[12856,"data_v21.js"],[13544,"data_v24.js"],[14035,"data_v25.js"],[14524,"data_v26.js"],[14623,"data_v29.js"],[14935,"data_v30.js"],[15296,"data_v31.js"],[15602,"data_kunst.js"],[15799,"data_v214.js"],[15902,"data_v216.js"],[16195,"schrift.js"],[16499,"eingabe.js"],[16710,"data_k34m.js"],[17231,"data_k34d.js"],[17585,"data_k34s.js"],[18043,"data_v224.js"],[18916,"data_v225w.js"],[19285,"data_v225k.js"],[19729,"data_herz.js"],[20083,"data_fb226.js"],[20226,"data_tf226.js"],[20433,"data_v227a.js"],[21535,"data_v227b.js"],[22489,"data_h28b.js"],[22529,"data_l28a.js"],[23395,"data_l28b.js"],[24575,"data_schaetz.js"],[25057,"data_party8.js"],[25107,"data_alce.js"],[25781,"data_alce2.js"],[26030,"data_alce3.js"],[26445,"data_alce4.js"],[27264,"registry.js"],[27778,"app.js"],[29106,"fun.js"],[29694,"fun2.js"],[30010,"atelier.js"],[30384,"kunst225.js"],[30574,"herz.js"],[30938,"reise.js"],[31240,"iglu.js"],[31406,"offline.js"],[31516,"party.js"],[32000,"meine.js"],[32356,"loeffel.js"],[32527,"trend.js"],[33069,"fun228a.js"],[33930,"fun228b.js"],[34607,"kueche.js"],[35646,"stimme.js"],[35701,"klassen.js"],[35854,"freunde_vorab.js"],[35875,"mut.js"],[36297,"schule.js"],[36786,"fussball226.js"],[37108,"schaetzen.js"],[37539,"party8.js"],[38158,"tiere.js"],[38617,"fussball232.js"],[38832,"party8b.js"],[39134,"weg.js"],[39355,"px.js"],[39780,"px_fein.js"],[39857,"px_data.js"],[40114,"pxwelt.js"],[40198,"px_abenteuer.js"],[41031,"px_abenteuer2.js"],[41786,"px_abenteuer3.js"],[42177,"px_abenteuer4.js"],[42387,"px_baukasten.js"],[42514,"px_abenteuer_fein.js"],[42743,"px_abenteuer_fein2.js"],[43095,"px_abenteuer5.js"],[43502,"px_abenteuer6.js"],[43779,"px_abenteuer7.js"],[44135,"px_level300.js"],[44686,"px_schwach300.js"],[44760,"px_zwei300.js"],[44874,"px_abenteuer8.js"],[45231,"px_abenteuer9.js"],[45585,"px_level660.js"],[45926,"px_abenteuer10.js"],[46075,"px_level730.js"],[46164,"px_abenteuer11.js"],[46318,"px_level740.js"],[46407,"px_geist740.js"],[46503,"px_abenteuer12.js"],[46649,"px_level760.js"],[46738,"px_abenteuer13.js"],[46874,"px_level770.js"],[46963,"px_abenteuer14.js"],[47087,"px_level7130.js"],[47176,"px_abenteuer15.js"],[47343,"px_level7180.js"],[47609,"px_abenteuer16.js"],[47840,"px_level7270.js"],[48014,"lumicheckt300.js"],[48207,"schreiben300.js"],[48421,"rechenkarte300.js"],[48541,"einmaleins730.js"],[48718,"lerncheck300.js"],[48941,"material300.js"],[49271,"lernweg300.js"],[49795,"px_ski.js"],[50437,"px_wurf.js"],[50966,"px_insel.js"],[52167,"px_kicker.js"],[53102,"px_eis.js"],[54088,"px_run.js"],[55303,"px_brk.js"],[56265,"px_pol.js"],[57616,"px_frog.js"],[58876,"px_angel.js"],[60191,"px_golf.js"],[61225,"px_tauch.js"],[62490,"px_hockey.js"],[63446,"px_lab.js"],[64781,"px_plopp.js"],[65987,"px_stadion.js"],[67498,"px_stadion2.js"],[67550,"px_training.js"],[67919,"cm.js"],[68409,"cmwelt.js"],[68465,"cm_baeck.js"],[69258,"cm_bahn.js"],[70022,"cm_detek.js"],[70739,"cm_markt.js"],[71452,"ff.js"],[71609,"ff_mathe.js"],[73599,"ff_deutsch.js"],[75191,"ff_sach_a.js"],[77451,"ff_sach_b.js"],[79681,"ff_sprachen.js"],[82089,"zm.js"],[83002,"tt.js"],[83215,"data_tagebuch.js"],[83258,"data_hoerspiel.js"],[83417,"leseecke.js"],[83744,"kt.js"],[84047,"comicbuch.js"],[84325,"alce.js"],[84488,"alce_aufg.js"],[84679,"formen.js"],[85130,"data_formen.js"],[85371,"data_formen2.js"],[85593,"spielzeit.js"],[85815,"data_faktmeinung.js"],[85934,"data_es248.js"],[86198,"data_en249.js"],[86437,"data_wissen249.js"],[86868,"data_kunst249.js"],[87151,"data_fussball250.js"],[87275,"data_werte252.js"],[87528,"data_lesen252.js"],[87589,"data_k34_252.js"],[87675,"art254.js"],[87793,"data_werte255.js"],[87931,"data_lesen255.js"],[88067,"forscher255.js"],[88215,"zufall250.js"],[88261,"stufe259.js"],[88271,"advent.js"],[88534,"wdh.js"],[88632,"eswarm288.js"],[88683,"abwechslung294.js"],[88758,"bilder293a.js"],[88848,"bilder293b.js"],[88978,"bilder293c.js"],[89076,"bilder293d.js"],[89198,"bilder293e.js"],[89362,"bilder293f.js"],[89443,"bilder292.js"],[89889,"denk.js"],[89926,"data_viaje265.js"],[90069,"klassenarbeit.js"],[90202,"quizduell.js"],[90325,"neu267.js"],[90590,"prog.js"],[90695,"lernstand.js"],[90762,"blatt.js"],[90864,"uebung295.js"],[91186,"schuh296.js"],[91394,"uebung297.js"],[91781,"minus298.js"],[92022,"schrift299.js"],[92150,"data_es271.js"],[92264,"plus269.js"],[92358,"schach.js"],[92590,"schachtaktik.js"],[92842,"schachreise740.js"],[92927,"fun270.js"],[93090,"data_neu274.js"],[93307,"plus272.js"],[93361,"spiele274.js"],[93484,"kasten.js"],[93588,"erklaer.js"],[93701,"apa.js"],[93782,"neu276.js"],[93923,"spiele276.js"],[93973,"neu277.js"],[94152,"spiele277.js"],[94407,"lernen278.js"],[94676,"spiele278.js"],[95019,"lernen279.js"],[95345,"lernen279b.js"],[95754,"spanisch280.js"],[96046,"spanisch283.js"],[96279,"mehr281.js"],[96425,"grafik280.js"],[96804,"tiefsee280.js"],[97082,"abenteuer280.js"],[97294,"abenteuer281.js"],[97406,"design281.js"],[97538,"party281.js"],[97669,"grafik281.js"],[97886,"traumtor292.js"],[98093,"kart293.js"],[98370,"lumi_live.js"],[98486,"sicher.js"],[98670,"stil.js"],[98724,"zurueck287.js"],[98767,"nfbilder300.js"],[98930,"formen300.js"],[99537,"musik300.js"],[99749,"lernweg300b.js"],[99872,"lernweg300c.js"],[100032,"espanol300.js"],[100138,"fabel310_bild.js"],[100389,"fabel310.js"],[100780,"eisbude310.js"],[101006,"turbo310.js"],[101211,"sumo310.js"],[101346,"beifahrer310.js"],[101421,"dreier310.js"],[101537,"ring310.js"],[101646,"loch330.js"],[101996,"reise340.js"],[102066,"fisch340.js"],[102622,"rutsche340.js"],[103033,"knobel340.js"],[103271,"frucht350.js"],[103576,"vulkan350.js"],[103819,"delfin350.js"],[104014,"musik350.js"],[104184,"arcade360.js"],[104300,"strasse360.js"],[104596,"blasen360.js"],[104804,"meer360.js"],[104973,"spirale360.js"],[105137,"sterne360.js"],[105344,"alt360a.js"],[105614,"alt360b.js"],[105807,"alt360c.js"],[106061,"alt360d.js"],[106224,"alt370a.js"],[106421,"alt370b.js"],[106625,"alt370c.js"],[106763,"gl390.js"],[107006,"lauf390.js"],[107515,"ab3_level.js"],[107860,"abenteuer400.js"],[108354,"figuren410.js"],[108449,"kart410.js"],[108802,"show410.js"],[109117,"ball410.js"],[109430,"fussball420.js"],[109855,"farbe420.js"],[110136,"flug430.js"],[110326,"sport430.js"],[110697,"insel440.js"],[110977,"buddel440.js"],[111336,"party450.js"],[111744,"tiere450.js"],[112156,"malbuch460a.js"],[112479,"malbuch460b.js"],[112738,"malbuch460c.js"],[112843,"malkunst590.js"],[113385,"malweihn7180.js"],[113796,"malweihn7230.js"],[114127,"malweich7240.js"],[114671,"malweich7250.js"],[115001,"malszene7260.js"],[115811,"airhockey470.js"],[116088,"zwei480.js"],[116122,"minigolf480.js"],[116399,"schneeball480.js"],[116697,"billard480.js"],[116922,"kissen490.js"],[117268,"gleiter490.js"],[117642,"koch490.js"],[118076,"pxzwei501.js"],[118099,"belohnung311.js"],[118260,"belohnung480.js"],[118343,"einst502.js"],[118384,"pixmal510_bilder.js"],[118696,"pixmal530_bilder.js"],[118818,"pixmal7180_bilder.js"],[118858,"pixmal510.js"],[119460,"druck311.js"],[119642,"zwei580.js"],[119829,"gym550.js"],[120153,"gym550_mathe5.js"],[120421,"gym550_deutsch5.js"],[120623,"gym550_englisch5.js"],[120734,"gym550_nawi5.js"],[120997,"gym550_gesell5.js"],[121231,"gym550_mehr5.js"],[121385,"gym600_mathe6.js"],[121631,"gym600_deutsch6.js"],[121793,"gym600_englisch6.js"],[121946,"gym600_nawi6.js"],[122234,"gym600_gesell6.js"],[122439,"gym630_mathe7.js"],[122720,"gym630_mathe8.js"],[122939,"gym630_deutsch.js"],[123211,"gym630_englisch.js"],[123431,"gym630_nawi7.js"],[123679,"gym630_nawi8.js"],[123919,"gym630_gesell.js"],[124295,"gym630_mehr.js"],[124663,"gym700_5.js"],[125198,"gym700_6a.js"],[125589,"gym700_6b.js"],[125949,"gym720_7a.js"],[126254,"gym720_7b.js"],[126643,"gym720_8a.js"],[126926,"gym720_8b.js"],[127441,"gym730_56.js"],[127658,"gym740_mehr.js"],[127827,"gym740_9.js"],[128213,"gym750_d5.js"],[128342,"gym750_e5.js"],[128548,"gym750_e67.js"],[128643,"gym750_nawi.js"],[128788,"gym750_gesell.js"],[128941,"gym750_mathe.js"],[129212,"gym790_9m.js"],[129524,"gym790_9de.js"],[129963,"gym790_9n.js"],[130376,"gym790_9g.js"],[130763,"gym790_tief.js"],[131057,"gym7100_9.js"],[131235,"gym7130_10m.js"],[131674,"gym7130_10g.js"],[132056,"gym7130_10s.js"],[132275,"k2_610.js"],[132352,"k2_sach610a.js"],[132601,"k2_sach610b.js"],[133096,"k2_deutsch610.js"],[133430,"k2_englisch610.js"],[133595,"k34_650.js"],[133872,"k34_sach650b.js"],[134181,"k34_sach650c.js"],[134610,"k34_deutsch650.js"],[134989,"k34_mehr650.js"],[135661,"lern670.js"],[135737,"werte680.js"],[136159,"kunst680.js"],[136565,"englisch680.js"],[136785,"englisch750.js"],[136983,"kunst690.js"],[137077,"hoeren690.js"],[137219,"werte700.js"],[137489,"kunst700.js"],[137821,"es710.js"],[138276,"mehr710.js"],[138633,"es720.js"],[139145,"mehr730.js"],[139412,"mehr730d.js"],[139516,"mathe740.js"],[139797,"es740.js"],[139881,"es750.js"],[140029,"deutsch740.js"],[140200,"deutsch750.js"],[140416,"spiele760.js"],[140646,"lernen770.js"],[140873,"m4_7100.js"],[141120,"k4_7100.js"],[141483,"musport_7110.js"],[142164,"fit_7130.js"],[142300,"es7130.js"],[142420,"kunst7140.js"],[142464,"lehrplan7140.js"],[142652,"merkblatt7140.js"],[142941,"ratebremse770.js"],[142997,"pixel611.js"],[143033,"px620.js"],[143220,"px_arena.js"],[143613,"px_billard.js"],[143874,"px_koch.js"],[144273,"px_kart.js"],[144633,"px640.js"],[144656,"px_kissen.js"],[145037,"px_autoball.js"],[145332,"px_buddel.js"],[145564,"px_inselab.js"],[145796,"px720.js"],[145915,"px_tennis.js"],[146308,"px_natur.js"],[146865,"px_zweiweg.js"],[147243,"px_takt.js"],[147587,"px_buch.js"],[147961,"px_dorf.js"],[148371,"px_turm770.js"],[148661,"px_schlange770.js"],[148856,"px_bloecke770.js"],[149074,"px_kraft7180.js"],[149525,"px_karriere7180.js"],[149840,"px_tierfreunde7180.js"],[150105,"px_geschichte7180.js"],[150372,"lg800_basis.js"],[150536,"lg800_garten.js"],[150761,"lg800_bahnhof.js"],[150985,"lg800_karte.js"],[151274,"gym800_koord.js"],[151424,"lg810_kombi.js"],[151659,"lg810_buecherei.js"],[151876,"uebung7190.js"],[152162,"uebung7200.js"],[152432,"uebung7210.js"],[152560,"uebung7220.js"],[152862,"uebung7280.js"],[153421,"uebung7281.js"],[153759,"gym7280.js"],[154132,"schlitten7280.js"],[154469,"px_comic7290.js"],[154606,"px_comicfig7300.js"],[154915,"freunde.js"],[155052,"start.js"],[155062,null],[155072,null]]};
+var VER = '7.31.0';
+var MAP = {"probe":0,"files":[[10607,"fehler_kern.js"],[10896,null],[10898,"data.js"],[11675,"data_more.js"],[12054,"data_su2.js"],[12281,"data_es.js"],[12654,"data_wissen.js"],[12856,"data_v21.js"],[13544,"data_v24.js"],[14035,"data_v25.js"],[14524,"data_v26.js"],[14623,"data_v29.js"],[14935,"data_v30.js"],[15296,"data_v31.js"],[15602,"data_kunst.js"],[15799,"data_v214.js"],[15902,"data_v216.js"],[16195,"schrift.js"],[16499,"eingabe.js"],[16710,"data_k34m.js"],[17231,"data_k34d.js"],[17585,"data_k34s.js"],[18043,"data_v224.js"],[18916,"data_v225w.js"],[19285,"data_v225k.js"],[19729,"data_herz.js"],[20083,"data_fb226.js"],[20226,"data_tf226.js"],[20433,"data_v227a.js"],[21535,"data_v227b.js"],[22489,"data_h28b.js"],[22529,"data_l28a.js"],[23395,"data_l28b.js"],[24575,"data_schaetz.js"],[25057,"data_party8.js"],[25107,"data_alce.js"],[25781,"data_alce2.js"],[26030,"data_alce3.js"],[26445,"data_alce4.js"],[27264,"registry.js"],[27778,"app.js"],[29107,"fun.js"],[29695,"fun2.js"],[30011,"atelier.js"],[30385,"kunst225.js"],[30575,"herz.js"],[30939,"reise.js"],[31241,"iglu.js"],[31407,"offline.js"],[31517,"party.js"],[32001,"meine.js"],[32357,"loeffel.js"],[32528,"trend.js"],[33070,"fun228a.js"],[33931,"fun228b.js"],[34608,"kueche.js"],[35647,"stimme.js"],[35702,"klassen.js"],[35855,"freunde_vorab.js"],[35876,"mut.js"],[36298,"schule.js"],[36787,"fussball226.js"],[37109,"schaetzen.js"],[37540,"party8.js"],[38159,"tiere.js"],[38618,"fussball232.js"],[38833,"party8b.js"],[39135,"weg.js"],[39356,"px.js"],[39781,"px_fein.js"],[39858,"px_data.js"],[40115,"pxwelt.js"],[40199,"px_abenteuer.js"],[41032,"px_abenteuer2.js"],[41787,"px_abenteuer3.js"],[42178,"px_abenteuer4.js"],[42388,"px_baukasten.js"],[42515,"px_abenteuer_fein.js"],[42744,"px_abenteuer_fein2.js"],[43096,"px_abenteuer5.js"],[43503,"px_abenteuer6.js"],[43780,"px_abenteuer7.js"],[44136,"px_level300.js"],[44687,"px_schwach300.js"],[44761,"px_zwei300.js"],[44875,"px_abenteuer8.js"],[45232,"px_abenteuer9.js"],[45586,"px_level660.js"],[45927,"px_abenteuer10.js"],[46076,"px_level730.js"],[46165,"px_abenteuer11.js"],[46319,"px_level740.js"],[46408,"px_geist740.js"],[46504,"px_abenteuer12.js"],[46650,"px_level760.js"],[46739,"px_abenteuer13.js"],[46875,"px_level770.js"],[46964,"px_abenteuer14.js"],[47088,"px_level7130.js"],[47177,"px_abenteuer15.js"],[47344,"px_level7180.js"],[47610,"px_abenteuer16.js"],[47841,"px_level7270.js"],[48015,"lumicheckt300.js"],[48208,"schreiben300.js"],[48422,"rechenkarte300.js"],[48542,"einmaleins730.js"],[48719,"lerncheck300.js"],[48942,"material300.js"],[49272,"lernweg300.js"],[49796,"px_ski.js"],[50438,"px_wurf.js"],[50967,"px_insel.js"],[52168,"px_kicker.js"],[53103,"px_eis.js"],[54089,"px_run.js"],[55304,"px_brk.js"],[56266,"px_pol.js"],[57617,"px_frog.js"],[58877,"px_angel.js"],[60192,"px_golf.js"],[61226,"px_tauch.js"],[62491,"px_hockey.js"],[63447,"px_lab.js"],[64782,"px_plopp.js"],[65988,"px_stadion.js"],[67499,"px_stadion2.js"],[67551,"px_training.js"],[67920,"cm.js"],[68410,"cmwelt.js"],[68466,"cm_baeck.js"],[69259,"cm_bahn.js"],[70023,"cm_detek.js"],[70740,"cm_markt.js"],[71453,"ff.js"],[71610,"ff_mathe.js"],[73600,"ff_deutsch.js"],[75192,"ff_sach_a.js"],[77452,"ff_sach_b.js"],[79682,"ff_sprachen.js"],[82090,"zm.js"],[83003,"tt.js"],[83216,"data_tagebuch.js"],[83259,"data_hoerspiel.js"],[83418,"leseecke.js"],[83745,"kt.js"],[84048,"comicbuch.js"],[84326,"alce.js"],[84489,"alce_aufg.js"],[84680,"formen.js"],[85131,"data_formen.js"],[85372,"data_formen2.js"],[85594,"spielzeit.js"],[85816,"data_faktmeinung.js"],[85935,"data_es248.js"],[86199,"data_en249.js"],[86438,"data_wissen249.js"],[86869,"data_kunst249.js"],[87152,"data_fussball250.js"],[87276,"data_werte252.js"],[87529,"data_lesen252.js"],[87590,"data_k34_252.js"],[87676,"art254.js"],[87794,"data_werte255.js"],[87932,"data_lesen255.js"],[88068,"forscher255.js"],[88216,"zufall250.js"],[88262,"stufe259.js"],[88272,"advent.js"],[88535,"wdh.js"],[88633,"eswarm288.js"],[88684,"abwechslung294.js"],[88759,"bilder293a.js"],[88849,"bilder293b.js"],[88979,"bilder293c.js"],[89077,"bilder293d.js"],[89199,"bilder293e.js"],[89363,"bilder293f.js"],[89444,"bilder292.js"],[89890,"denk.js"],[89927,"data_viaje265.js"],[90070,"klassenarbeit.js"],[90203,"quizduell.js"],[90326,"neu267.js"],[90591,"prog.js"],[90696,"lernstand.js"],[90763,"blatt.js"],[90865,"uebung295.js"],[91187,"schuh296.js"],[91395,"uebung297.js"],[91782,"minus298.js"],[92023,"schrift299.js"],[92151,"data_es271.js"],[92265,"plus269.js"],[92359,"schach.js"],[92591,"schachtaktik.js"],[92843,"schachreise740.js"],[92928,"fun270.js"],[93091,"data_neu274.js"],[93308,"plus272.js"],[93362,"spiele274.js"],[93485,"kasten.js"],[93589,"erklaer.js"],[93702,"apa.js"],[93783,"neu276.js"],[93924,"spiele276.js"],[93974,"neu277.js"],[94153,"spiele277.js"],[94408,"lernen278.js"],[94677,"spiele278.js"],[95020,"lernen279.js"],[95346,"lernen279b.js"],[95755,"spanisch280.js"],[96047,"spanisch283.js"],[96280,"mehr281.js"],[96426,"grafik280.js"],[96805,"tiefsee280.js"],[97083,"abenteuer280.js"],[97295,"abenteuer281.js"],[97407,"design281.js"],[97539,"party281.js"],[97670,"grafik281.js"],[97887,"traumtor292.js"],[98094,"kart293.js"],[98371,"lumi_live.js"],[98487,"sicher.js"],[98671,"stil.js"],[98725,"zurueck287.js"],[98768,"nfbilder300.js"],[98931,"formen300.js"],[99538,"musik300.js"],[99750,"lernweg300b.js"],[99873,"lernweg300c.js"],[100033,"espanol300.js"],[100139,"fabel310_bild.js"],[100390,"fabel310.js"],[100781,"eisbude310.js"],[101007,"turbo310.js"],[101212,"sumo310.js"],[101347,"beifahrer310.js"],[101422,"dreier310.js"],[101538,"ring310.js"],[101647,"loch330.js"],[101997,"reise340.js"],[102067,"fisch340.js"],[102623,"rutsche340.js"],[103034,"knobel340.js"],[103272,"frucht350.js"],[103577,"vulkan350.js"],[103820,"delfin350.js"],[104015,"musik350.js"],[104185,"arcade360.js"],[104301,"strasse360.js"],[104597,"blasen360.js"],[104805,"meer360.js"],[104974,"spirale360.js"],[105138,"sterne360.js"],[105345,"alt360a.js"],[105615,"alt360b.js"],[105808,"alt360c.js"],[106062,"alt360d.js"],[106225,"alt370a.js"],[106422,"alt370b.js"],[106626,"alt370c.js"],[106764,"gl390.js"],[107007,"lauf390.js"],[107516,"ab3_level.js"],[107861,"abenteuer400.js"],[108355,"figuren410.js"],[108450,"kart410.js"],[108803,"show410.js"],[109118,"ball410.js"],[109431,"fussball420.js"],[109856,"farbe420.js"],[110137,"flug430.js"],[110327,"sport430.js"],[110698,"insel440.js"],[110978,"buddel440.js"],[111337,"party450.js"],[111745,"tiere450.js"],[112157,"malbuch460a.js"],[112480,"malbuch460b.js"],[112739,"malbuch460c.js"],[112844,"malkunst590.js"],[113386,"malweihn7180.js"],[113797,"malweihn7230.js"],[114128,"malweich7240.js"],[114672,"malweich7250.js"],[115002,"malszene7260.js"],[115812,"airhockey470.js"],[116089,"zwei480.js"],[116123,"minigolf480.js"],[116400,"schneeball480.js"],[116698,"billard480.js"],[116923,"kissen490.js"],[117269,"gleiter490.js"],[117643,"koch490.js"],[118077,"pxzwei501.js"],[118100,"belohnung311.js"],[118261,"belohnung480.js"],[118344,"einst502.js"],[118385,"pixmal510_bilder.js"],[118697,"pixmal530_bilder.js"],[118819,"pixmal7180_bilder.js"],[118859,"pixmal510.js"],[119461,"druck311.js"],[119643,"zwei580.js"],[119830,"gym550.js"],[120154,"gym550_mathe5.js"],[120422,"gym550_deutsch5.js"],[120624,"gym550_englisch5.js"],[120735,"gym550_nawi5.js"],[120998,"gym550_gesell5.js"],[121232,"gym550_mehr5.js"],[121386,"gym600_mathe6.js"],[121632,"gym600_deutsch6.js"],[121794,"gym600_englisch6.js"],[121947,"gym600_nawi6.js"],[122235,"gym600_gesell6.js"],[122440,"gym630_mathe7.js"],[122721,"gym630_mathe8.js"],[122940,"gym630_deutsch.js"],[123212,"gym630_englisch.js"],[123432,"gym630_nawi7.js"],[123680,"gym630_nawi8.js"],[123920,"gym630_gesell.js"],[124296,"gym630_mehr.js"],[124664,"gym700_5.js"],[125199,"gym700_6a.js"],[125590,"gym700_6b.js"],[125950,"gym720_7a.js"],[126255,"gym720_7b.js"],[126644,"gym720_8a.js"],[126927,"gym720_8b.js"],[127442,"gym730_56.js"],[127659,"gym740_mehr.js"],[127828,"gym740_9.js"],[128214,"gym750_d5.js"],[128343,"gym750_e5.js"],[128549,"gym750_e67.js"],[128644,"gym750_nawi.js"],[128789,"gym750_gesell.js"],[128942,"gym750_mathe.js"],[129213,"gym790_9m.js"],[129525,"gym790_9de.js"],[129964,"gym790_9n.js"],[130377,"gym790_9g.js"],[130764,"gym790_tief.js"],[131058,"gym7100_9.js"],[131236,"gym7130_10m.js"],[131675,"gym7130_10g.js"],[132057,"gym7130_10s.js"],[132276,"k2_610.js"],[132353,"k2_sach610a.js"],[132602,"k2_sach610b.js"],[133097,"k2_deutsch610.js"],[133431,"k2_englisch610.js"],[133596,"k34_650.js"],[133873,"k34_sach650b.js"],[134182,"k34_sach650c.js"],[134611,"k34_deutsch650.js"],[134990,"k34_mehr650.js"],[135662,"lern670.js"],[135738,"werte680.js"],[136160,"kunst680.js"],[136566,"englisch680.js"],[136786,"englisch750.js"],[136984,"kunst690.js"],[137078,"hoeren690.js"],[137220,"werte700.js"],[137490,"kunst700.js"],[137822,"es710.js"],[138277,"mehr710.js"],[138634,"es720.js"],[139146,"mehr730.js"],[139413,"mehr730d.js"],[139517,"mathe740.js"],[139798,"es740.js"],[139882,"es750.js"],[140030,"deutsch740.js"],[140201,"deutsch750.js"],[140417,"spiele760.js"],[140647,"lernen770.js"],[140874,"m4_7100.js"],[141121,"k4_7100.js"],[141484,"musport_7110.js"],[142165,"fit_7130.js"],[142301,"es7130.js"],[142421,"kunst7140.js"],[142465,"lehrplan7140.js"],[142653,"merkblatt7140.js"],[142942,"ratebremse770.js"],[142998,"pixel611.js"],[143034,"px620.js"],[143221,"px_arena.js"],[143614,"px_billard.js"],[143875,"px_koch.js"],[144274,"px_kart.js"],[144634,"px640.js"],[144657,"px_kissen.js"],[145038,"px_autoball.js"],[145333,"px_buddel.js"],[145565,"px_inselab.js"],[145797,"px720.js"],[145916,"px_tennis.js"],[146309,"px_natur.js"],[146866,"px_zweiweg.js"],[147244,"px_takt.js"],[147588,"px_buch.js"],[147962,"px_dorf.js"],[148372,"px_turm770.js"],[148662,"px_schlange770.js"],[148857,"px_bloecke770.js"],[149075,"px_kraft7180.js"],[149526,"px_karriere7180.js"],[149841,"px_tierfreunde7180.js"],[150106,"px_geschichte7180.js"],[150373,"lg800_basis.js"],[150537,"lg800_garten.js"],[150762,"lg800_bahnhof.js"],[150986,"lg800_karte.js"],[151275,"gym800_koord.js"],[151425,"lg810_kombi.js"],[151660,"lg810_buecherei.js"],[151877,"uebung7190.js"],[152163,"uebung7200.js"],[152433,"uebung7210.js"],[152561,"uebung7220.js"],[152863,"uebung7280.js"],[153422,"uebung7281.js"],[153760,"gym7280.js"],[154133,"schlitten7280.js"],[154470,"px_comic7290.js"],[154607,"px_comicfig7300.js"],[154916,"px_comicfig7310.js"],[155706,"freunde.js"],[155843,"start.js"],[155853,null],[155863,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -27779,9 +27779,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.30.0';
+const APP_VERSION = '7.31.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.31.0", d: "04.12.2026", t: ["Comic-Modus im Pixel-Abenteuer, Etappe 2: Alle übrigen Gegner der Welten sind jetzt im Zeichentrick-Stil gezeichnet, insgesamt 85 Figuren. Dazu gehören zum Beispiel Affe, Hund, Ziege, Nashorn, Pirat, Ritter, Kürbis, Krake, Fledermaus, Schneeeule, Bienen, Drachen und Ufos, die kleinen Krabbler wie Käfer, Schnecke und Spinne und alle rollenden Kugeln. Auch Geist, Robbe, Kanone, Stampfer und Schneemann sind neu gezeichnet.", "Das gilt, wenn die Grafik auf „🎨 Comic“ steht, im Level und auf der Weltkarte. Jede Figur ist genau so groß wie vorher und schaut in dieselbe Richtung, Level und Regeln bleiben gleich. In dunklen Leveln bleiben die Gegner weiter in der Dunkelheit versteckt."] },
 { v: "7.30.0", d: "04.12.2026", t: ["Comic-Modus im Pixel-Abenteuer, Etappe 1: Lumi ist jetzt richtig im Zeichentrick-Stil gezeichnet, in allen Haltungen (Stehen, Blinzeln, Laufen, Springen, Fallen, Landen, Klettern und Autsch) und mit den Hüten der Welten. Neu gezeichnet sind auch Fische, Herzen, Sterne, Schilder, Fahnen, ?-Kisten und die Gegner Krabbe, Eidechse, Möwe, Schneekugel, Falke und Feuerkäfer.", "Das gilt, wenn die Grafik auf „🎨 Comic“ steht. Alles andere sieht weiter aus wie im Comic-Filter, Level und Regeln sind unverändert. In dunklen Leveln bleiben Gegner und Sammelsachen in der Dunkelheit versteckt."] },
 { v: "7.29.0", d: "04.12.2026", t: ["Neue Grafik-Stufe „🎨 Comic“ für die ganze Pixel-Welt: Alle 41 Pixel-Spiele und alle 177 Level im Pixel-Abenteuer laufen genau wie bisher, mit denselben Leveln, Regeln und Spielständen, sehen aber aus wie gezeichnet. Treppenstufen werden zu weichen Rundungen und Schrägen, feine Pixelmuster zu ruhigen Flächen, und alles bekommt dunkle Umrisslinien wie im Zeichentrickfilm.", "Einschalten in der Pixel-Welt unter Grafik oder mit dem Grafik-Knopf auf der Weltkarte des Abenteuers (Reihenfolge: Fein, Super fein, Comic, Einfach). Die gewohnte Pixel-Grafik bleibt eingestellt, bis man umschaltet.", "Ski-Abfahrt und Takt-Show: Fahnen und Pinguine zeigen kein pinkes Ersatzbild mehr"] },
 { v: "7.28.0", d: "04.12.2026", t: ["Neues Profi-Training in Mathe, Deutsch, Englisch und Sachunterricht, abgeglichen mit dem Kerncurriculum Niedersachsen. Die neue Gruppe steht in jedem Fach weit oben. Für Klasse 2 gibt es je eine große Übung mit vier Stufen: Grundlagen, sicher, schwer und Übergang in Klasse 3. Dazu viele Aufgabenformen wie auf Arbeitsblättern: Lückentexte, Zuordnen, Sortieren, Wörter antippen, Ordnen, Lesetexte mit Fragen und Hörübungen in Englisch.", "Mathe-Profi Klasse 2: Zehnerstangen lesen, Stellenwerte, Nachbarzehner, Plus und Minus mit Zehnerübergang, Rechenwege, Platzhalter, Ergänzen bis 100, Einmaleins und Teilen mit Rest, Zahlenfolgen, Geld, Uhrzeit und Zeitspannen, Längen, Formen und Körper, Wahrscheinlichkeit, Kombinieren und Knobelaufgaben in mehreren Schritten.", "Deutsch-Profi Klasse 2: Artikel, Mehrzahl, Silben klatschen und trennen, ABC auch mit gleichem Anfangsbuchstaben, Verlängern (d oder t, b oder p, g oder k), ie, ck und tz, Reime, Gegenteile, zusammengesetzte Nomen, Verbformen, Vergangenheit, Steigern, Satzzeichen und Lesetexte mit Verständnisfragen.", "Englisch-Profi Klasse 2: Wörter hören und Bildern zuordnen, Zahlen bis 100, Farben, Uhrzeit, Wochentage und Monate, Mehrzahl (auch mice und children), Sätze bauen, a oder an, am, is und are, have got und has got, can, in, on und under und kleine Lesetexte.", "Sachunterricht-Profi Klasse 2: Tiere und Tierkinder, Winterschlaf, Zugvögel, Pflanzen und Keimung, Sinne, Zähne, Ernährung, Wasser und Eis, Schwimmen und Sinken, Magnete, Thermometer ablesen, Monate und Jahreszeiten, Verkehr und Fahrrad, Mülltrennung, Notruf, Kinderrechte, Streit lösen und Himmelsrichtungen.", "Profi-Training Klasse 3 und 4: die vier Fälle mit den Fragen, Zeitformen umwandeln bis zum Futur, Satzglieder, s, ss oder ß, das oder dass, wörtliche Rede und Nachsilben. In Mathe schriftliches Rechnen bis zur Million, Größen mit Komma, Flächen und Umfang, Zeitspannen, Maßstab und Sachaufgaben. In Englisch there is und there are, what is he doing, half past und quarter to, his und her, likes, Orte in der Stadt und Vergleiche. Im Sachunterricht Wasserkreislauf, Magnetpole, Himmelsrichtungen auf der Karte, Stromkreis, Wald, Nahrungskette, Tiergruppen, toter Winkel, Linksabbiegen, Niedersachsen, Wattenmeer, Planeten und Demokratie.", "Gymnasium Klasse 5 und 6: neue, schwerere Aufgaben in allen Fächern, vor allem als Lückentext, Sortieren, Zuordnen, Ordnen, Markieren und Eintippen. Dazu neue Aufgaben-Generatoren in Mathe: Spannweite, Median, zusammengesetzte Flächen, Rechenreihenfolge und Winkelsumme.", "Neues Spiel im Zeichentrick-Stil: Lumis Schlittenflug. Eine weich gezeichnete Winterwelt mit Umrisslinien und Hintergründen, die sich verschieden schnell bewegen. Finger halten, dann holt Lumi bergab Schwung. Bergauf loslassen, dann fliegt Lumi über die Hügel. Sanfte Landungen geben Punkte, drei hintereinander geben Super-Schwung. 4 Welten mit je 5 Leveln: Winterwald, Bergdorf, Nordlicht und Weihnachtsmarkt."] },
@@ -154911,6 +154912,796 @@ return r;
 };
 }
 if (typeof pxComicAus === 'function') { const altAus = pxComicAus; pxComicAus = function (run) { const C = run && run.cg; if (C && C.fig) { C.fig.cv.remove(); C.fig = null; } if (run) { run.cfAn = false; run.cfCmd = []; } return altAus.apply(this, arguments); }; }
+
+/*@@src px_comicfig7310.js@@*/
+
+
+
+
+
+
+
+
+
+const CF2_K = PXCF_K;
+function cf2Rad(x, cx, cy, r, a, b, c) { const g = x.createRadialGradient(cx - r * .35, cy - r * .45, r * .08, cx, cy, r * 1.05); g.addColorStop(0, a); g.addColorStop(.55, b); g.addColorStop(1, c); return g; }
+function cf2E(x, cx, cy, rx, ry, cols, lw, rot) { pxcfEll(x, cx, cy, rx, ry, rot || 0, Array.isArray(cols) ? cf2Rad(x, cx, cy, Math.max(rx, ry), cols[0], cols[1], cols[2]) : cols, lw == null ? .7 : lw); }
+function cf2Glanz(x, cx, cy, rx, ry, rot, a) { x.fillStyle = 'rgba(255,255,255,' + (a || .5) + ')'; x.beginPath(); x.ellipse(cx, cy, rx, ry, rot || 0, 0, Math.PI * 2); x.fill(); }
+function cf2Lin(x, pts, lw, col) { x.beginPath(); pts.forEach(([a, b], i) => i ? x.lineTo(a, b) : x.moveTo(a, b)); x.lineWidth = lw; x.strokeStyle = col || CF2_K; x.lineCap = 'round'; x.lineJoin = 'round'; x.stroke(); }
+function cf2Strang(x, weg, w, col) { x.beginPath(); weg(x); x.lineCap = 'round'; x.lineJoin = 'round'; x.lineWidth = w + .9; x.strokeStyle = CF2_K; x.stroke(); x.lineWidth = w; x.strokeStyle = col; x.stroke(); }
+function cf2Bein(x, x0, y0, x1, y1, w, col) { cf2Lin(x, [[x0, y0], [x1, y1]], w + .9); if (col) cf2Lin(x, [[x0, y0], [x1, y1]], w, col); }
+function cf2Poly(x, pts, fill, lw) { x.beginPath(); pts.forEach(([a, b], i) => i ? x.lineTo(a, b) : x.moveTo(a, b)); x.closePath(); if (fill) { x.fillStyle = fill; x.fill(); } if (lw) { x.lineJoin = 'round'; pxcfUm(x, lw); } }
+function cf2Auge(x, cx, cy, r, dx, iris) { pxcfEll(x, cx, cy, r, r * 1.1, 0, '#fff', .4); pxcfEll(x, cx + (dx || 0), cy + r * .1, r * .55, r * .65, 0, iris || CF2_K); pxcfEll(x, cx + (dx || 0) + r * .2, cy - r * .22, r * .2, r * .2, 0, '#fff'); }
+function cf2Punkt(x, cx, cy, r) { pxcfEll(x, cx, cy, r, r * 1.15, 0, CF2_K); pxcfEll(x, cx + r * .3, cy - r * .35, r * .35, r * .35, 0, '#fff'); }
+function cf2Mund(x, x0, y0, x1, y1, tief, lw) { x.beginPath(); x.moveTo(x0, y0); x.quadraticCurveTo((x0 + x1) / 2, (y0 + y1) / 2 + tief, x1, y1); x.lineWidth = lw || .5; x.strokeStyle = CF2_K; x.lineCap = 'round'; x.stroke(); }
+function cf2Wange(x, cx, cy, r) { x.fillStyle = 'rgba(255,120,170,.6)'; x.beginPath(); x.ellipse(cx, cy, r || 1, (r || 1) * .6, 0, 0, Math.PI * 2); x.fill(); }
+function cf2Clip(x, weg, malen) { x.save(); x.beginPath(); weg(x); x.clip(); malen(); x.restore(); }
+
+function cf2Puffs(x, kr, cols, lw) {
+const L = lw == null ? .7 : lw; let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+kr.forEach(([a, b, r]) => { x0 = Math.min(x0, a - r); y0 = Math.min(y0, b - r); x1 = Math.max(x1, a + r); y1 = Math.max(y1, b + r); });
+x.fillStyle = CF2_K; kr.forEach(([a, b, r]) => { x.beginPath(); x.arc(a, b, r + L / 2, 0, Math.PI * 2); x.fill(); });
+const g = x.createRadialGradient(x0 + (x1 - x0) * .35, y0 + (y1 - y0) * .3, .5, (x0 + x1) / 2, (y0 + y1) / 2, Math.max(x1 - x0, y1 - y0) * .65);
+g.addColorStop(0, cols[0]); g.addColorStop(.55, cols[1]); g.addColorStop(1, cols[2]);
+x.fillStyle = g; kr.forEach(([a, b, r]) => { x.beginPath(); x.arc(a, b, r - L / 2, 0, Math.PI * 2); x.fill(); });
+x.lineWidth = .35; x.strokeStyle = 'rgba(29,36,64,.22)'; kr.forEach(([a, b, r]) => { x.beginPath(); x.arc(a, b, r * .66, Math.PI * 1.05, Math.PI * 1.6); x.stroke(); });
+}
+
+function cf2Fluegel(x, ax, ay, len, br, ang, fill, lw, federn, spiegel) {
+x.save(); x.translate(ax, ay); x.rotate(ang); if (spiegel) x.scale(1, -1);
+x.beginPath(); x.moveTo(0, -br * .5); x.quadraticCurveTo(len * .55, -br * .95, len, 0); x.quadraticCurveTo(len * .6, br * .55, 0, br * .5); x.closePath();
+x.fillStyle = Array.isArray(fill) ? pxcfVerlauf(x, 0, 0, len, 0, fill[0], fill[1]) : fill; x.fill(); pxcfUm(x, lw == null ? .7 : lw);
+if (federn) { x.beginPath(); for (let i = 1; i <= federn; i++) { const t = .3 + i * .55 / (federn + 1); x.moveTo(len * t, br * .32 * (1 - t)); x.lineTo(len * (t + .14), -br * .08); } x.lineWidth = .35; x.strokeStyle = 'rgba(29,36,64,.5)'; x.stroke(); }
+x.restore();
+}
+function cf2Union(x, el, cols, lw) {
+const L = lw == null ? .7 : lw; let x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9;
+el.forEach(([a, b, rx, ry]) => { x0 = Math.min(x0, a - rx); y0 = Math.min(y0, b - ry); x1 = Math.max(x1, a + rx); y1 = Math.max(y1, b + ry); });
+x.fillStyle = CF2_K; el.forEach(([a, b, rx, ry, r]) => { x.beginPath(); x.ellipse(a, b, rx + L / 2, ry + L / 2, r || 0, 0, Math.PI * 2); x.fill(); });
+x.fillStyle = cf2Rad(x, (x0 + x1) / 2, (y0 + y1) / 2, Math.max(x1 - x0, y1 - y0) / 2, cols[0], cols[1], cols[2]); el.forEach(([a, b, rx, ry, r]) => { x.beginPath(); x.ellipse(a, b, rx - L / 2, ry - L / 2, r || 0, 0, Math.PI * 2); x.fill(); });
+}
+function cf2Fuenfeck(x, cx, cy, r, fill) { const p = []; for (let k = 0; k < 5; k++) { const a = -Math.PI / 2 + k * Math.PI * 2 / 5; p.push([cx + Math.cos(a) * r, cy + Math.sin(a) * r]); } cf2Poly(x, p, fill, 0); }
+
+
+function cf2Affe(x, fr) {
+const b = fr % 2 ? .8 : -.8, fell = ['#d8a06a', '#8a5a2e', '#5c3a1c'];
+cf2Strang(x, x => { x.moveTo(4.6, 8.6); x.quadraticCurveTo(.6, 8.4, 1.2, 4.6); x.quadraticCurveTo(1.6, 1.8, 3.6, 2.8); }, 1, '#8a5a2e');
+[[5, -1], [7.6, 1], [11.6, -1], [14, 1]].forEach(([lx, s]) => cf2Bein(x, lx, 10.4, lx + b * s, 15.3, 1.3, '#7a4a2a'));
+cf2E(x, 9.4, 9.4, 6, 3.7, fell);
+pxcfEll(x, 10, 11, 3.6, 1.5, 0, 'rgba(240,200,154,.9)');
+cf2E(x, 12.5, 3.6, 1.4, 1.4, '#f0c89a', .6);
+cf2E(x, 15.4, 4.6, 3.8, 3.6, fell);
+cf2E(x, 16.6, 5.5, 2.6, 2.3, ['#fff0dc', '#f0c89a', '#c8946a'], .5);
+cf2Punkt(x, 15.8, 4.5, .55); cf2Punkt(x, 17.7, 4.5, .55);
+cf2Mund(x, 15.8, 6.4, 17.8, 6.3, .9);
+cf2Glanz(x, 7.4, 7.2, 2, .8, -.3, .35); cf2Glanz(x, 14, 2.4, 1.2, .5, -.5, .4);
+}
+function cf2Alien(x, fr) {
+const b = fr % 2 ? .5 : -.5;
+pxcfEll(x, 6, 15 + Math.min(0, b), 2.6, 1.15, 0, '#2a2f44', .6); pxcfEll(x, 14, 15 + Math.min(0, -b), 2.6, 1.15, 0, '#2a2f44', .6);
+[[7, 4, 5.4, 1], [13, 4, 14.6, 1]].forEach(([a, c, d, e]) => { cf2Lin(x, [[a, c], [d, e]], .7); cf2E(x, d, e, 1.1, 1.1, ['#fffbd0', '#ffd84a', '#d9a500'], .5); });
+cf2E(x, 10, 8.8, 8.2, 6, ['#c8ffb0', '#4fcf5a', '#21803a']);
+cf2Glanz(x, 6.2, 5.4, 2.2, 1, -.5, .45);
+pxcfEll(x, 10, 8.2, 3.5, 3.3, 0, '#fff', .6); pxcfEll(x, 10.3 + b * .3, 8.4, 1.4, 2, 0, CF2_K); cf2Glanz(x, 10.9, 7.2, .6, .6, 0, .9);
+cf2Mund(x, 8.6, 12.4, 11.4, 12.4, .9);
+}
+function cf2Aufziehmaus(x, fr) {
+const b = fr % 2 ? .6 : -.6, grau = ['#eef1f6', '#a0a8b8', '#5f6678'];
+cf2Strang(x, x => { x.moveTo(19.6, 11); x.quadraticCurveTo(22.2, 11.6, 21.6, 8.8); x.quadraticCurveTo(21, 7.4, 20, 8.4); }, .6, '#f4a0b8');
+pxcfEll(x, 8 + b, 15, 2, 1, 0, '#2a2f44', .5); pxcfEll(x, 15 - b, 15, 2, 1, 0, '#2a2f44', .5);
+cf2Lin(x, [[12.4, 5.8], [12.4, 2.4]], 1.3); cf2Lin(x, [[12.4, 5.8], [12.4, 2.4]], .6, '#ffd84a');
+pxcfEll(x, 12.4, 1.5, fr % 2 ? 1.1 : 2.6, 1.1, 0, pxcfVerlauf(x, 0, .4, 0, 2.6, '#fff07a', '#e0a800'), .55);
+x.beginPath(); x.moveTo(1.4, 10); x.quadraticCurveTo(4, 5.2, 11, 5.4); x.quadraticCurveTo(20.8, 5.6, 20.8, 11.2); x.quadraticCurveTo(20.6, 15, 12, 14.8); x.quadraticCurveTo(4, 14.6, 1.4, 10); x.closePath();
+x.fillStyle = cf2Rad(x, 11, 9.6, 10, grau[0], grau[1], grau[2]); x.fill(); pxcfUm(x, .7);
+cf2Lin(x, [[13.2, 5.8], [13.2, 14.4]], .35, 'rgba(29,36,64,.35)');
+cf2E(x, 7.8, 5.4, 2.4, 2.4, grau); cf2E(x, 7.8, 5.6, 1.3, 1.3, '#f4a0b8', 0);
+cf2E(x, 1.6, 9.8, 1.2, 1.1, '#ff7aa0', .5);
+cf2Punkt(x, 5, 8.6, .65);
+cf2Lin(x, [[3.2, 10.4], [1, 11.6]], .3); cf2Lin(x, [[3.4, 10.9], [1.6, 12.6]], .3);
+cf2Glanz(x, 10, 7.2, 3, .8, -.1, .45);
+}
+function cf2Blechente(x, fr) {
+const gelb = ['#fff7b0', '#ffd84a', '#d9a500'];
+[5.5, 14.5].forEach(wx => { cf2E(x, wx, 16, 1.8, 1.8, ['#ffb0b0', '#ef4b4b', '#a81e2a'], .6); x.save(); x.translate(wx, 16); x.rotate(fr * Math.PI / 4); cf2Lin(x, [[-1.1, 0], [1.1, 0]], .4, '#fff'); x.restore(); pxcfEll(x, wx, 16, .5, .5, 0, '#fff'); });
+cf2Poly(x, [[3, 8.6], [.6, 5.6], [4.8, 7]], '#f2b705', .6);
+cf2E(x, 9.6, 10.4, 8, 4.6, gelb);
+x.beginPath(); x.moveTo(4.8, 9.6); x.quadraticCurveTo(8.5, 7.4, 12.2, 9.4); x.quadraticCurveTo(9, 13.2, 4.8, 9.6); x.fillStyle = '#f2b705'; x.fill(); pxcfUm(x, .5);
+cf2E(x, 14.8, 5.2, 3.8, 3.6, gelb);
+cf2Poly(x, [[17.8, 5.1], [20.4, 6.2], [17.8, 7.3]], '#ff9d2e', .55);
+cf2Punkt(x, 15.8, 4.2, .6);
+[[4, 12.2], [9.4, 14], [14.6, 12.2]].forEach(([a, c]) => pxcfEll(x, a, c, .38, .38, 0, '#b07800'));
+cf2Glanz(x, 13.6, 3.2, 1.4, .6, -.4, .6); cf2Glanz(x, 7, 7.2, 2.2, .7, -.15, .45);
+}
+function cf2Hund(x, fr) {
+const b = fr % 2 ? .8 : -.8, fell = ['#f0c08a', '#c48a52', '#8a5a2e'];
+cf2Strang(x, x => { x.moveTo(4.6, 8.4); x.quadraticCurveTo(2, 6.6, 1.6, 4.2); }, 1.1, '#c48a52');
+[[5.4, -1], [7.8, 1], [13, -1], [15.4, 1]].forEach(([lx, s]) => cf2Bein(x, lx, 10.6, lx + b * s, 15.3, 1.3, '#c48a52'));
+cf2E(x, 10.2, 9.4, 7, 3.6, fell);
+pxcfEll(x, 10.8, 11.3, 4.6, 1.4, 0, '#fff3e0');
+cf2Strang(x, x => { x.moveTo(13.6, 6.8); x.quadraticCurveTo(14.4, 9, 15.8, 9.6); }, 1, '#ef4b4b');
+cf2E(x, 17, 5.2, 3.9, 3.6, fell);
+cf2E(x, 19.4, 7, 2.5, 1.9, '#fff3e0', .6);
+pxcfEll(x, 21.3, 6.2, .8, .65, 0, CF2_K);
+pxcfEll(x, 14.6, 5.6, 1.4, 2.7, .35, '#6b4425', .6);
+cf2Punkt(x, 17.8, 4.3, .6);
+cf2Mund(x, 19, 8.2, 20.6, 8.1, .5);
+cf2Glanz(x, 8, 7.4, 2.6, .8, -.2, .35);
+}
+function cf2Kuerbis(x, fr) {
+const b = fr % 2 ? .5 : -.5, gl = fr % 2 ? .95 : .75;
+pxcfEll(x, 6.4, 17 + Math.min(0, b), 2.3, 1.1, 0, '#2a2f44', .5); pxcfEll(x, 13.6, 17 + Math.min(0, -b), 2.3, 1.1, 0, '#2a2f44', .5);
+cf2Strang(x, x => { x.moveTo(10, 4); x.quadraticCurveTo(9.6, 2, 10.8, .6); }, 1.2, '#3fae55');
+pxcfEll(x, 12.6, 2.2, 1.6, .8, -.4, '#5cc85c', .45);
+const weg = x => x.ellipse(10, 10.3, 9.2, 6.8, 0, 0, Math.PI * 2);
+cf2E(x, 10, 10.3, 9.2, 6.8, ['#ffd08a', '#f28a1a', '#b04f0a']);
+cf2Clip(x, weg, () => { x.lineWidth = .45; x.strokeStyle = 'rgba(150,60,0,.55)'; [4.6, 1.4].forEach(r => { x.beginPath(); x.ellipse(10, 10.3, r, 6.9, 0, 0, Math.PI * 2); x.stroke(); }); });
+[[4.8, 8.4, 6.6, 5.6], [11.6, 8.4, 13.4, 5.6]].forEach(([a, c, d, e]) => { cf2Poly(x, [[a, c + .8], [a + 3.6, c + .8], [d + 1.2, e]], '#3a1a06', .4); cf2Poly(x, [[a + 1, c + .7], [a + 2.8, c + .7], [d + 1.2, e + 1.3]], 'rgba(255,214,70,' + gl + ')', 0); });
+const mund = x => { x.moveTo(4.4, 11.3); x.lineTo(6.2, 12.2); x.lineTo(7.4, 11.4); x.lineTo(8.8, 12.4); x.lineTo(10, 11.5); x.lineTo(11.2, 12.4); x.lineTo(12.6, 11.4); x.lineTo(13.8, 12.2); x.lineTo(15.6, 11.3); x.quadraticCurveTo(14, 15.4, 10, 15.2); x.quadraticCurveTo(6, 15.4, 4.4, 11.3); x.closePath(); };
+x.beginPath(); mund(x); x.fillStyle = '#3a1a06'; x.fill(); pxcfUm(x, .4);
+cf2Clip(x, mund, () => pxcfEll(x, 10, 14.2, 4.2, 1.2, 0, 'rgba(255,214,70,' + gl + ')'));
+cf2Glanz(x, 5.4, 6.2, 2, .9, -.5, .4);
+}
+function cf2Lebkuchen(x, fr) {
+const b = fr % 2 ? .7 : -.7, teig = ['#f0c088', '#c47f3e', '#8a5226'];
+[[6.6, 5.6 + b], [11.4, 12.4 - b]].forEach(([a, c]) => { cf2Bein(x, a, 14, c, 17.4, 2.4, '#c47f3e'); pxcfEll(x, c, 18.2, 1.6, .8, 0, '#2a2f44', .4); cf2Lin(x, [[c - .9, 16.3], [c + .9, 16.3]], .4, '#fff'); });
+cf2Bein(x, 4.6, 10, 1, 9.6 - b * .5, 2.2, '#c47f3e'); cf2Bein(x, 13.4, 10, 17, 9.6 + b * .5, 2.2, '#c47f3e');
+cf2Lin(x, [[1.7, 8.8], [1.9, 10.4]], .45, '#fff'); cf2Lin(x, [[16.3, 8.8], [16.1, 10.4]], .45, '#fff');
+pxcfRund(x, 3.8, 8, 10.4, 7.6, 3); x.fillStyle = cf2Rad(x, 9, 11.8, 6, teig[0], teig[1], teig[2]); x.fill(); pxcfUm(x, .7);
+cf2E(x, 9, 4.6, 4.1, 3.9, teig);
+x.beginPath(); x.moveTo(7.2, 5.8); x.quadraticCurveTo(9, 7.4, 10.8, 5.8); x.lineWidth = .55; x.strokeStyle = '#fff'; x.lineCap = 'round'; x.stroke();
+cf2Punkt(x, 7.6, 3.8, .55); cf2Punkt(x, 10.4, 3.8, .55);
+cf2E(x, 9, 10.4, .9, .9, '#ef4b4b', .4); cf2E(x, 9, 12.8, .9, .9, '#4fbf4f', .4);
+cf2Wange(x, 6.4, 5.4, .8); cf2Wange(x, 11.6, 5.4, .8);
+cf2Glanz(x, 7.2, 2.4, 1.6, .6, -.5, .4);
+}
+function cf2Maulwurf(x, fr) {
+const b = fr % 2 ? .5 : -.5, fell = ['#9a8aaa', '#5a4a6a', '#33283f'];
+x.beginPath(); x.moveTo(1.4, 15); x.quadraticCurveTo(1, 5, 10, 4.6); x.quadraticCurveTo(19, 5, 18.6, 15); x.closePath(); x.fillStyle = cf2Rad(x, 10, 9, 9, fell[0], fell[1], fell[2]); x.fill(); pxcfUm(x, .7);
+cf2E(x, 4.4, 14.8 + Math.min(0, b), 2.2, 1.2, ['#ffe0ea', '#ffb0c8', '#d07090'], .55); cf2E(x, 15.6, 14.8 + Math.min(0, -b), 2.2, 1.2, ['#ffe0ea', '#ffb0c8', '#d07090'], .55);
+x.beginPath(); x.moveTo(4.2, 6.4); x.quadraticCurveTo(4.6, .8, 10, .8); x.quadraticCurveTo(15.4, .8, 15.8, 6.4); x.closePath(); x.fillStyle = pxcfVerlauf(x, 0, .8, 0, 6.4, '#fff07a', '#e0a800'); x.fill(); pxcfUm(x, .6);
+pxcfRund(x, 3.2, 5.4, 13.6, 1.6, .8); x.fillStyle = '#f2b705'; x.fill(); pxcfUm(x, .5);
+cf2E(x, 10, 2.8, 1.4, 1.2, ['#ffffff', '#fffbd0', '#ffd84a'], .5);
+cf2Punkt(x, 7, 8.6, .7); cf2Punkt(x, 13, 8.6, .7);
+cf2E(x, 10, 10.4, 1.7, 1.3, ['#ffe0ea', '#ff8ab0', '#d05a80'], .5);
+cf2Mund(x, 8.8, 12.2, 11.2, 12.2, .7); pxcfRund(x, 9.6, 12.5, .8, .9, .2); x.fillStyle = '#fff'; x.fill();
+cf2Lin(x, [[7.6, 10.6], [5.4, 10.2]], .3, 'rgba(255,255,255,.6)'); cf2Lin(x, [[12.4, 10.6], [14.6, 10.2]], .3, 'rgba(255,255,255,.6)');
+cf2Glanz(x, 7, 1.8, 1.6, .5, -.3, .55);
+}
+function cf2Minidino(x, fr) {
+const b = fr % 2 ? .8 : -.8, gruen = ['#b8f8a8', '#4fbf4f', '#2a8a3a'];
+x.beginPath(); x.moveTo(6, 9.6); x.quadraticCurveTo(2.6, 9.6, .6, 7.4); x.quadraticCurveTo(3, 12.6, 7, 12.6); x.closePath(); x.fillStyle = pxcfVerlauf(x, 0, 7.4, 0, 12.6, '#6fd36f', '#2a8a3a'); x.fill(); pxcfUm(x, .7);
+[[8.4, b], [12.6, -b]].forEach(([lx, s]) => { cf2Bein(x, lx, 13, lx + s, 16.6, 1.8, '#3fae55'); pxcfEll(x, lx + s + .3, 17.1, 1.5, .8, 0, '#2a2f44', .4); });
+[[6.8, 7.6], [9.2, 6.6], [11.6, 6.8]].forEach(([a, c]) => cf2Poly(x, [[a - 1.3, c + 1.4], [a, c - 1.4], [a + 1.3, c + 1.4]], '#ff9d2e', .5));
+cf2E(x, 10.4, 11, 6, 4.4, gruen);
+pxcfEll(x, 11.4, 12.6, 3.6, 2.2, -.2, '#d8f8b0');
+cf2Strang(x, x => { x.moveTo(14.4, 10.6); x.lineTo(15.8, 11.8); }, .8, '#3fae55');
+cf2E(x, 17, 5.4, 4.6, 3.8, gruen);
+cf2Auge(x, 17.8, 4, 1.25, .3);
+pxcfEll(x, 21, 4.8, .3, .3, 0, CF2_K); cf2Mund(x, 17.4, 7.4, 21, 6.6, .5);
+cf2Glanz(x, 15.2, 3, 1.6, .7, -.4, .45);
+}
+function cf2Nashorn(x, fr) {
+const b = fr % 2 ? .8 : -.8, grau = ['#dde3ec', '#8f98aa', '#5d6678'];
+cf2Strang(x, x => { x.moveTo(22.6, 7.6); x.quadraticCurveTo(23.8, 8.6, 23.6, 10.2); }, .5, '#8f98aa'); pxcfEll(x, 23.6, 10.6, .7, .9, 0, '#3a4250');
+[[8, 1], [10.8, -1], [16.4, 1], [19.2, -1]].forEach(([lx, s]) => cf2Bein(x, lx, 11.6, lx + b * s, 16.1, 2, '#7a8496'));
+cf2E(x, 15, 8.6, 8.4, 4.8, grau);
+cf2E(x, 6.4, 9.2, 5, 3.6, grau, .7, .15);
+cf2E(x, 8.8, 4.8, .9, 1.8, grau, .55, .4);
+cf2Poly(x, [[2.2, 7.4], [.8, 1.8], [4.6, 6.4]], '#f4eee0', .6); cf2Poly(x, [[5.2, 6.2], [5.4, 3.8], [6.8, 5.8]], '#f4eee0', .55);
+cf2Punkt(x, 6.2, 7.8, .55);
+pxcfEll(x, 2.2, 9.8, .4, .5, 0, CF2_K); cf2Mund(x, 1.8, 11.2, 4, 11.6, .3);
+cf2Glanz(x, 13, 5.6, 3.4, .9, -.1, .35);
+}
+function cf2Pirat(x, fr) {
+const b = fr % 2 ? .5 : -.5, haut = ['#ffe8d0', '#f6c08a', '#c88a5a'];
+pxcfEll(x, 6.2, 18.8 + Math.min(0, b), 2.4, 1.1, 0, '#2a2f44', .5); pxcfEll(x, 11.8, 18.8 + Math.min(0, -b), 2.4, 1.1, 0, '#2a2f44', .5);
+const hemd = x => pxcfRund(x, 4, 12.6, 10, 6, 2.2);
+hemd(x); x.fillStyle = '#ffffff'; x.fill(); cf2Clip(x, hemd, () => { x.fillStyle = '#2a3a7a'; [13.8, 16.2].forEach(y => x.fillRect(3, y, 12, 1.2)); }); hemd(x); pxcfUm(x, .7);
+const kopf = x => x.ellipse(9, 8.2, 5.4, 5.2, 0, 0, Math.PI * 2);
+cf2E(x, 9, 8.2, 5.4, 5.2, haut);
+cf2Clip(x, kopf, () => { x.fillStyle = pxcfVerlauf(x, 0, 2, 0, 6.6, '#ff7a7a', '#c9303a'); x.beginPath(); x.moveTo(3, 2); x.lineTo(15, 2); x.lineTo(15, 6.4); x.quadraticCurveTo(9, 5, 3, 6.4); x.closePath(); x.fill();
+[[6, 4], [9.4, 3], [12, 4.6]].forEach(([a, c]) => pxcfEll(x, a, c, .45, .45, 0, 'rgba(255,255,255,.85)')); });
+x.beginPath(); x.moveTo(3.7, 6.3); x.quadraticCurveTo(9, 5, 14.3, 6.3); x.lineWidth = .55; x.strokeStyle = CF2_K; x.stroke();
+x.beginPath(); kopf(x); pxcfUm(x, .7);
+cf2Poly(x, [[13.6, 4.4], [16.6, 3.2], [16.2, 5.6]], '#ef4b4b', .5); cf2Poly(x, [[13.8, 5], [16.8, 6.8], [15, 7.4]], '#d9303a', .5);
+cf2Lin(x, [[4.2, 6], [13.6, 9.6]], .5); pxcfEll(x, 6.8, 8.4, 1.6, 1.4, -.2, CF2_K); cf2Punkt(x, 11.4, 8.2, .6);
+pxcfEll(x, 9.6, 9.7, .7, .55, 0, '#e0a070'); cf2Mund(x, 7.6, 11, 10.8, 11, 1);
+}
+function cf2Pudding(x, fr) {
+const w = fr % 2 ? .5 : 0;
+pxcfEll(x, 10, 14.3, 9.4, 1.5, 0, '#e86aa0', .6);
+const weg = x => { x.moveTo(1 - w, 14.2); x.bezierCurveTo(1 - w, 6.2, 4.4, 3.4 + w, 10, 3.4 + w); x.bezierCurveTo(15.6, 3.4 + w, 19 + w, 6.2, 19 + w, 14.2); x.closePath(); };
+x.beginPath(); weg(x); x.fillStyle = cf2Rad(x, 10, 8.4, 9, '#ffe0ee', '#ff9ac8', '#e0609a'); x.fill();
+cf2Clip(x, weg, () => { x.fillStyle = 'rgba(200,60,120,.3)'; x.fillRect(0, 12.4, 20, 2); });
+x.beginPath(); weg(x); pxcfUm(x, .7);
+cf2Strang(x, x => { x.moveTo(10, 2.4 + w); x.quadraticCurveTo(10.4, .8, 11.8, .4); }, .4, '#3fae55');
+cf2E(x, 10, 2.6 + w, 1.9, 1.8, ['#ffc0c0', '#ef4b4b', '#a81e2a'], .55); cf2Glanz(x, 9.4, 1.9 + w, .6, .4, -.5, .8);
+cf2Punkt(x, 7.2, 8.6, .8); cf2Punkt(x, 12.8, 8.6, .8);
+cf2Mund(x, 9, 10.4, 11, 10.4, .7); cf2Wange(x, 5.6, 10.2, 1); cf2Wange(x, 14.4, 10.2, 1);
+cf2Glanz(x, 5.2, 6.4, 1.6, .8, -.7, .6);
+}
+function cf2Raupe(x, fr) {
+const s = fr % 2 ? 1 : -1, gr = ['#c8ffa0', '#5cc85c', '#2f8f46'];
+[[19, 9.6, 3.2, s], [14.6, 9.4, 3.5, -s], [10.2, 9.4, 3.4, s]].forEach(([cx, cy, r, d]) => { pxcfEll(x, cx, 13.1, .9, .6, 0, CF2_K); cf2E(x, cx, cy + .45 * d, r, r, gr); cf2Glanz(x, cx - r * .35, cy - r * .45 + .45 * d, r * .4, r * .2, -.4, .5); pxcfEll(x, cx + r * .2, cy + .45 * d + r * .2, .5, .5, 0, 'rgba(30,90,40,.5)'); });
+cf2Lin(x, [[3.6, 4], [2.4, .9]], .5); cf2Lin(x, [[6, 3.8], [7, .9]], .5);
+cf2E(x, 2.4, .9, .8, .8, '#ffd84a', .45); cf2E(x, 7, .9, .8, .8, '#ffd84a', .45);
+cf2E(x, 4.8, 7.4, 4.2, 4, ['#e0ffb0', '#8fe06a', '#3fae55']);
+cf2Auge(x, 3.6, 6.6, 1.2, -.3); cf2Wange(x, 3, 9.2, 1); cf2Mund(x, 1.4, 9.2, 3.4, 9.8, .3);
+}
+function cf2Ritter(x, fr) {
+const b = fr % 2 ? .5 : -.5, metall = ['#ffffff', '#b4c0d0', '#6b7686'];
+cf2Bein(x, 8.4, 16, 8.4, 19.2 + Math.min(0, b), 1.6, '#3a4250'); cf2Bein(x, 12.4, 16, 12.4, 19.2 + Math.min(0, -b), 1.6, '#3a4250');
+cf2Poly(x, [[17, 13.4], [17, 4], [17.6, 2.6], [18.2, 4], [18.2, 13.4]], pxcfVerlauf(x, 17, 0, 18.2, 0, '#ffffff', '#a8b4c4'), .5);
+cf2Lin(x, [[17.6, 14.4], [17.6, 16]], 1.4); cf2Lin(x, [[17.6, 14.4], [17.6, 16]], .7, '#7a4a2a');
+pxcfRund(x, 15.6, 13, 4, 1.3, .5); x.fillStyle = '#ffd84a'; x.fill(); pxcfUm(x, .5);
+pxcfRund(x, 5.6, 10, 10, 7.2, 2.4); x.fillStyle = cf2Rad(x, 10.6, 13.6, 6, '#9fc4ff', '#3b6fd8', '#1f40a0'); x.fill(); pxcfUm(x, .7);
+cf2Lin(x, [[10.6, 10.6], [10.6, 16.6]], .9, '#ffd84a');
+cf2E(x, 10.6, 1.6, 1.6, 1.3, ['#ffb0b0', '#ef4b4b', '#a81e2a'], .5);
+cf2E(x, 10.6, 6.2, 5, 4.6, metall);
+pxcfRund(x, 6.4, 5, 8.6, 2.4, 1); x.fillStyle = '#2a2f44'; x.fill();
+cf2Lin(x, [[8, 6.2], [9.8, 6.2]], .45, 'rgba(255,255,255,.7)'); cf2Lin(x, [[11.4, 6.2], [13.2, 6.2]], .45, 'rgba(255,255,255,.7)');
+cf2Glanz(x, 8.2, 3.4, 1.6, .7, -.4, .7);
+const schild = x => { x.moveTo(.4, 6.2); x.lineTo(6.6, 6.2); x.lineTo(6.6, 11.6); x.quadraticCurveTo(6.4, 14.4, 3.5, 15.6); x.quadraticCurveTo(.6, 14.4, .4, 11.6); x.closePath(); };
+x.beginPath(); schild(x); x.fillStyle = pxcfVerlauf(x, 0, 6, 0, 15.6, '#ff6a6a', '#b0242e'); x.fill(); pxcfUm(x, .7);
+cf2Lin(x, [[3.5, 7.6], [3.5, 13.6]], 1, '#ffd84a'); cf2Lin(x, [[1.6, 10], [5.4, 10]], 1, '#ffd84a');
+}
+function cf2Schneewicht(x, fr) {
+const b = fr % 2 ? .5 : -.5, schnee = ['#ffffff', '#e8f0fa', '#a8c0dc'];
+cf2Lin(x, [[3, 10.6], [.5, 8.6 + b]], .7, '#7a4a2a'); cf2Lin(x, [[1.4, 9.4], [.9, 10.6]], .5, '#7a4a2a');
+cf2Lin(x, [[15, 10.6], [17.5, 8.6 - b]], .7, '#7a4a2a'); cf2Lin(x, [[16.6, 9.4], [17.1, 10.6]], .5, '#7a4a2a');
+pxcfEll(x, 6.2, 17.2 + Math.min(0, b), 2, .9, 0, '#2a2f44', .45); pxcfEll(x, 11.8, 17.2 + Math.min(0, -b), 2, .9, 0, '#2a2f44', .45);
+cf2E(x, 9, 10.6, 7, 6.6, schnee);
+x.beginPath(); x.moveTo(3.6, 6); x.quadraticCurveTo(4, 1.2, 9, 1.2); x.quadraticCurveTo(14, 1.2, 14.4, 6); x.closePath(); x.fillStyle = pxcfVerlauf(x, 0, 1.2, 0, 6, '#8fc0ff', '#2f6fe4'); x.fill(); pxcfUm(x, .6);
+pxcfRund(x, 3, 5.2, 12, 1.6, .8); x.fillStyle = '#1f4fb8'; x.fill(); pxcfUm(x, .5);
+cf2Glanz(x, 6.6, 2.6, 1.6, .5, -.3, .5);
+cf2Punkt(x, 6.8, 8.6, .6); cf2Punkt(x, 11.2, 8.6, .6);
+cf2Poly(x, [[8.2, 9.8], [9.8, 9.8], [9, 12.2]], '#ff9d2e', .45);
+[[7, 12.8], [8.3, 13.3], [9.7, 13.3], [11, 12.8]].forEach(([a, c]) => pxcfEll(x, a, c, .35, .35, 0, '#5d6678'));
+cf2Wange(x, 5.6, 11, .9); cf2Wange(x, 12.4, 11, .9);
+}
+function cf2Skorpion(x, fr) {
+const b = fr % 2 ? .6 : -.6, or = ['#ffd0a0', '#f07a2a', '#a8501a'];
+for (let i = 0; i < 4; i++) { const lx = 8.8 + i * 2.2; cf2Lin(x, [[lx, 10], [lx - .8 + (i % 2 ? b : -b), 13.4]], .6); }
+cf2Strang(x, x => { x.moveTo(9, 9.4); x.quadraticCurveTo(3, 10.4, 2.4, 6); x.quadraticCurveTo(2.2, 1.8, 5.4, 1.6); }, 1.9, '#f07a2a');
+[[5.2, 9.6], [3, 7.6], [2.6, 4.6]].forEach(([a, c]) => pxcfEll(x, a, c, .35, .35, 0, 'rgba(90,40,10,.6)'));
+cf2Poly(x, [[5, .6], [7.6, 2], [5.2, 2.8]], '#3a2a1a', .45);
+const weg = x => x.ellipse(12.4, 9.2, 5, 2.7, 0, 0, Math.PI * 2);
+cf2E(x, 12.4, 9.2, 5, 2.7, or);
+cf2Clip(x, weg, () => [10.6, 12.4, 14.2].forEach(sx => cf2Lin(x, [[sx, 6.4], [sx, 12]], .35, 'rgba(90,40,10,.55)')));
+cf2Strang(x, x => { x.moveTo(17.6, 8.2); x.quadraticCurveTo(19.6, 7.4, 19.8, 5.8); }, .8, '#f07a2a');
+cf2E(x, 17.2, 8.8, 2.4, 2.1, or);
+cf2E(x, 20.4, 4.6, 1.6, 1, or, .5, -.6); cf2E(x, 21, 5.9, 1.2, .7, or, .5, .3);
+cf2Punkt(x, 17.9, 8, .45);
+cf2Glanz(x, 11, 7.6, 2, .5, 0, .45);
+}
+function cf2Steinkerl(x, fr) {
+const b = fr % 2 ? .6 : -.6, st = ['#e4e8f0', '#8f98aa', '#555e70'];
+[[4.2, b], [11, -b]].forEach(([a, d]) => { pxcfRund(x, a, 16.2 + Math.min(0, d), 4.8, 3.4, 1.2); x.fillStyle = '#3a4250'; x.fill(); pxcfUm(x, .6); });
+cf2E(x, 10, 9, 8.8, 8.4, st);
+[[5.4, 12, 1.4], [14.6, 4.6, 1.1], [15, 12.6, .9]].forEach(([a, c, r]) => pxcfEll(x, a, c, r, r * .8, 0, 'rgba(60,66,80,.3)'));
+cf2Lin(x, [[13.6, 14.4], [14.8, 12.4], [14, 11]], .4, 'rgba(29,36,64,.6)');
+cf2Lin(x, [[5.4, 5.6], [8.4, 6.6]], .9); cf2Lin(x, [[14.6, 5.6], [11.6, 6.6]], .9);
+[7.2, 12.8].forEach(a => { cf2E(x, a, 7.9, 1.1, 1.1, '#ffd84a', .45); pxcfEll(x, a + .1, 8, .5, .6, 0, CF2_K); });
+pxcfRund(x, 6.8, 10.8, 6.4, 1.8, .9); x.fillStyle = '#2a2f44'; x.fill();
+cf2Glanz(x, 6, 3.8, 2.4, 1.2, -.5, .5);
+}
+function cf2Krake(x, fr) {
+const s = fr % 2 ? 1 : -1;
+[[3, -1], [6.4, 1], [10, -1], [13.6, 1], [17, -1]].forEach(([tx, d]) => cf2Strang(x, x => { x.moveTo(tx + (10 - tx) * .3, 9.6); x.quadraticCurveTo(tx + d * s * 1.6, 12.6, tx, 14.8); x.quadraticCurveTo(tx - d * s * .6, 15.6, tx - d * s * 1.3, 14.6); }, 1.1, '#9a5ae0'));
+cf2E(x, 10, 6.8, 7, 5.8, ['#ecd8ff', '#a86ae8', '#6a32b0']);
+[[5.2, 4.8, .8], [14.8, 4.4, .7], [12.6, 2.4, .5]].forEach(([a, c, r]) => pxcfEll(x, a, c, r, r * .8, 0, 'rgba(255,255,255,.3)'));
+cf2Auge(x, 7.4, 7.2, 1.9, .3); cf2Auge(x, 12.6, 7.2, 1.9, .3);
+cf2Mund(x, 9.2, 10.4, 10.8, 10.4, .6);
+cf2Glanz(x, 6.4, 3.4, 2, .9, -.4, .45);
+}
+function cf2Uhrkaefer(x, fr) {
+const b = fr % 2 ? .6 : -.6, gold = ['#fff4c0', '#e0b030', '#9a7010'];
+[6.4, 10.6, 14.8].forEach((lx, i) => cf2Lin(x, [[lx, 14], [lx + (i % 2 ? b : -b), 17.6]], .8));
+cf2Lin(x, [[11, 6.6], [11, 2.6]], 1.4); cf2Lin(x, [[11, 6.6], [11, 2.6]], .7, '#d9a520');
+if (fr % 2) { pxcfRund(x, 7.6, .6, 6.8, 1.6, .8); x.fillStyle = pxcfVerlauf(x, 0, .6, 0, 2.2, '#fff4c0', '#c89010'); x.fill(); pxcfUm(x, .5); }
+else cf2E(x, 11, 1.6, 1.1, 1.4, gold, .5);
+cf2E(x, 2.8, 11.2, 2.4, 2.3, ['#6a7090', '#3a3f56', '#1f2336']);
+const weg = x => x.ellipse(11, 11.4, 8.2, 5.8, 0, 0, Math.PI * 2);
+cf2E(x, 11, 11.4, 8.2, 5.8, gold);
+cf2Clip(x, weg, () => cf2Lin(x, [[11.4, 5.6], [11.4, 17.4]], .45, 'rgba(90,60,0,.7)'));
+cf2E(x, 7.4, 10.8, 2.2, 2.2, '#fffaf0', .45);
+cf2Lin(x, [[7.4, 10.8], [7.4, 9.4]], .35); cf2Lin(x, [[7.4, 10.8], [8.4, 11.2]], .35);
+pxcfEll(x, 2, 10.6, .7, .8, 0, '#fff'); pxcfEll(x, 1.8, 10.7, .35, .45, 0, CF2_K);
+cf2Glanz(x, 14.4, 8, 2.2, 1, -.3, .5);
+}
+function cf2Wolkenschaf(x, fr) {
+const b = fr % 2 ? .6 : -.6;
+[[5.6, 1], [8.6, -1], [12, 1], [15, -1]].forEach(([lx, s]) => cf2Bein(x, lx, 11.6, lx + b * s, 15.3, 1.1, '#3a4250'));
+cf2Puffs(x, [[4.4, 9.6, 3.4], [7.6, 6.2, 3.8], [11.8, 5.4, 3.8], [15.2, 7.6, 3.4], [11, 10.2, 4], [6.6, 10.8, 3.4], [15.2, 10.4, 3]], ['#ffffff', '#eef4fb', '#bcd0e6'], .7);
+cf2E(x, 16.4, 7.6, 1.5, .8, '#6b7486', .5, -.6);
+cf2E(x, 18.4, 9.6, 3.2, 3, ['#b4bccc', '#6b7486', '#3f4656']);
+pxcfEll(x, 19.2, 8.8, .8, .9, 0, '#fff'); pxcfEll(x, 19.4, 8.9, .4, .5, 0, CF2_K);
+pxcfEll(x, 20.8, 11, .7, .5, 0, '#ff9ab8');
+}
+function cf2Wurzelwicht(x, fr) {
+const b = fr % 2 ? .6 : -.6;
+[[6.4, -1], [11.6, 1]].forEach(([a, s]) => { cf2Strang(x, x => { x.moveTo(a, 14.6); x.quadraticCurveTo(a + s * .8 + b * s, 16.6, a + s * 2.4 + b * s, 18.4); }, .7, '#8a5a2e'); cf2Lin(x, [[a + s * 1.2 + b * s * .6, 16.8], [a + s * .2 + b * s, 18.4]], .45, '#6b4425'); });
+cf2Strang(x, x => { x.moveTo(9, 4.6); x.quadraticCurveTo(9.2, 2.6, 10.4, 2); }, .6, '#3fae55');
+cf2E(x, 12.4, 1.8, 2.2, 1.1, ['#c8ffa0', '#5cc85c', '#2f8f46'], .5, -.2); cf2E(x, 7.8, 2.2, 1.6, .9, ['#c8ffa0', '#5cc85c', '#2f8f46'], .5, .4);
+cf2E(x, 9, 10.4, 6.6, 6, ['#d8a878', '#9a6236', '#5c3a1c']);
+cf2Lin(x, [[4.6, 8], [5.2, 12]], .35, 'rgba(60,30,10,.5)'); cf2Lin(x, [[13.4, 9], [12.8, 13.4]], .35, 'rgba(60,30,10,.5)'); cf2Lin(x, [[8.6, 14.6], [9.4, 16]], .35, 'rgba(60,30,10,.5)');
+[6.8, 11.2].forEach(a => { cf2E(x, a, 9.4, 1.1, 1.2, '#ffd84a', .45); pxcfEll(x, a + .1, 9.5, .5, .6, 0, CF2_K); });
+cf2Mund(x, 7.6, 12.4, 10.4, 12.4, .6);
+cf2Glanz(x, 6.4, 6.4, 1.8, .8, -.5, .4);
+}
+function cf2Ziege(x, fr) {
+const b = fr % 2 ? .7 : -.7, weiss = ['#ffffff', '#ece8e0', '#b4aea2'];
+[[9.4, 1], [11.8, -1], [16.4, 1], [19, -1]].forEach(([lx, s]) => cf2Bein(x, lx, 11.4, lx + b * s, 17.2, 1.3, '#3a4250'));
+cf2E(x, 21, 6.4, 1.2, .7, '#fff', .5, -.6);
+cf2Strang(x, x => { x.moveTo(6, 2.6); x.quadraticCurveTo(7.4, .4, 9.4, 1.2); }, .7, '#6b5a48');
+cf2Union(x, [[15, 8.8, 7, 3.8], [8.8, 6.8, 2.4, 3.2, .5], [5, 4.8, 3.6, 2.8, -.15]], weiss);
+cf2E(x, 7.6, 4.2, 1.5, .7, '#e0dacc', .5, .5);
+pxcfEll(x, 1.8, 5.6, .9, .7, 0, '#ffb0c0', .4);
+cf2Poly(x, [[3.6, 7.2], [4.8, 7.2], [3.9, 9.2]], '#ece8e0', .45);
+cf2Punkt(x, 4.4, 4, .55);
+cf2Glanz(x, 13, 6.4, 3, .8, -.1, .5);
+}
+function cf2Zwolke(x, fr) {
+const o = fr % 2 ? .5 : 0;
+cf2Puffs(x, [[5.6, 9.6, 4.2], [10.2, 6.4, 5.2], [15.4, 7.2, 4.4], [18, 10.6, 3.4], [11.2, 11.2, 4.6], [5.2, 12.2, 2.8], [15.4, 12, 3.4]], ['#d4dae4', '#8a93a6', '#555e70'], .7);
+cf2Auge(x, 8.4, 9.2, 1.5, .2); cf2Auge(x, 13.6, 9.2, 1.5, -.2);
+cf2Lin(x, [[6.6, 6.8], [9.6, 7.8]], .8); cf2Lin(x, [[15.4, 6.8], [12.4, 7.8]], .8);
+x.beginPath(); x.moveTo(9.4, 13); x.quadraticCurveTo(11, 11.8, 12.6, 13); x.lineWidth = .6; x.strokeStyle = CF2_K; x.stroke();
+cf2Poly(x, [[8.8 + o, 13.6], [6.8 + o, 15.6], [8.2 + o, 15.6], [7.2 + o, 17.8], [10.2 + o, 14.6], [8.8 + o, 14.6], [9.8 + o, 13.6]], fr % 2 ? '#fff6a0' : '#ffd84a', .5);
+}
+
+
+function cf2Vogel(x, fr, o) {
+const L = .7, hoch = fr % 2 === 1, W = o.wing;
+if (o.tail) cf2Poly(x, o.tail, o.tailF, L * .85);
+cf2E(x, o.body[0], o.body[1], o.body[2], o.body[3], o.cols, L);
+if (o.belly) pxcfEll(x, o.belly[0], o.belly[1], o.belly[2], o.belly[3], o.belly[4] || 0, o.belly[5]);
+if (o.vorKopf) o.vorKopf(x);
+if (o.head) cf2E(x, o.head[0], o.head[1], o.head[2], o.head[3] || o.head[2], o.headCols || o.cols, L);
+if (o.extra) o.extra(x);
+if (o.beak) cf2Poly(x, o.beak, o.beakF || '#ff9d2e', L * .75);
+if (o.eye) cf2Punkt(x, o.eye[0], o.eye[1], o.eye[2]);
+cf2Glanz(x, o.body[0] - o.body[2] * .3, o.body[1] - o.body[3] * .45, o.body[2] * .35, o.body[3] * .2, -.15, .4);
+if (hoch) cf2Fluegel(x, W.ax, W.ay, W.len, W.br, W.up, W.f, L, 2);
+else cf2Fluegel(x, W.ax, W.ay + .4, W.len * (W.lang ? 1 : .8), W.br * .85, W.down, W.f, L, 2);
+}
+function cf2Papagei(x, fr) {
+const hoch = fr % 2 === 1, rot = ['#ffb0a0', '#e8323a', '#a81e2a'];
+cf2Poly(x, [[5.4, 6.6], [.4, 6.4], [.6, 8.4], [5.4, 8.8]], pxcfVerlauf(x, 0, 6, 0, 9, '#8fc0ff', '#2f6fe4'), .6);
+cf2E(x, 9.6, 8, 5.6, 3.1, rot);
+cf2E(x, 15.6, 4.8, 3.3, 3.2, rot);
+cf2E(x, 16.4, 4.6, 1.8, 1.7, '#ffffff', .45); cf2Punkt(x, 16.7, 4.4, .55);
+x.beginPath(); x.moveTo(18.4, 3.6); x.quadraticCurveTo(20.6, 3.6, 20, 6.6); x.quadraticCurveTo(19.2, 5.8, 18.4, 6.2); x.closePath(); x.fillStyle = '#f4d36b'; x.fill(); pxcfUm(x, .55);
+cf2Glanz(x, 7.6, 6.4, 2, .6, -.15, .45);
+if (hoch) cf2Fluegel(x, 9.4, 6.4, 6, 3.4, -2.05, ['#ffd84a', '#4fbf4f'], .6, 2);
+else cf2Fluegel(x, 10, 7.6, 5, 3, 2.7, ['#3b7cf0', '#1f4fb8'], .6, 2);
+}
+function cf2Ufo(x, fr) {
+x.beginPath(); x.ellipse(11, 6.4, 4.6, 4.8, 0, Math.PI, 0); x.closePath(); x.fillStyle = cf2Rad(x, 11, 4, 5, '#ffffff', '#a8e0ff', '#4a9ad8'); x.fill(); pxcfUm(x, .6);
+cf2Glanz(x, 9.2, 3.4, 1.2, .7, -.6, .8);
+cf2E(x, 11, 9, 10.4, 3.2, ['#ecdcff', '#a070e0', '#5a2ea0']);
+x.beginPath(); x.ellipse(11, 8.4, 9.4, 1.3, 0, Math.PI * .05, Math.PI * .95); x.lineWidth = .4; x.strokeStyle = 'rgba(255,255,255,.45)'; x.stroke();
+[5.4, 9, 13, 16.6].forEach((lx, i) => cf2E(x, lx, 9.5, 1, .8, (i + fr) % 2 ? '#ffd84a' : '#ff8fc0', .45));
+}
+function cf2Raute(x, M, T, R, B, Lf, farben) {
+[[T, R], [R, B], [B, Lf], [Lf, T]].forEach(([p, q], i) => cf2Poly(x, [M, p, q], farben[i], 0));
+cf2Poly(x, [M, T, Lf], 'rgba(255,255,255,.22)', 0);
+cf2Lin(x, [T, B], .45, 'rgba(29,36,64,.7)'); cf2Lin(x, [Lf, R], .45, 'rgba(29,36,64,.7)');
+cf2Poly(x, [T, R, B, Lf], null, .7);
+}
+function cf2Zdrache(x, fr) {
+const s = fr % 2 ? 1 : -1;
+cf2Strang(x, x => { x.moveTo(11, 14); x.quadraticCurveTo(11 + s * 1.6, 15.6, 11 - s * .4, 17.6); }, .3, '#3a4250');
+cf2Poly(x, [[9.8 + s * .4, 14.8], [12.2 + s * .4, 16.2], [12.2 + s * .4, 14.8], [9.8 + s * .4, 16.2]], '#ef4b4b', .4);
+cf2Raute(x, [11, 7.2], [11, .4], [17.6, 7.2], [11, 14], [4.4, 7.2], ['#ffd84a', '#4fbf4f', '#3b7cf0', '#ef4b4b']);
+}
+function cf2Papierdrache(x, fr) {
+const s = fr % 2 ? 1 : -1;
+cf2Strang(x, x => { x.moveTo(10, 14.4); x.bezierCurveTo(12, 17 + s, 16, 18.2 - s, 20.6, 13.6 + s); }, .3, '#3a4250');
+[[11.6, 16.2 + s * .3, '#ffd84a'], [14.8, 17.2 - s * .3, '#ef4b4b'], [18.2, 16 - s * .5, '#ffd84a'], [20.4, 13.8 + s, '#ef4b4b']].forEach(([a, c, f]) => cf2Poly(x, [[a - 1, c - .7], [a + 1, c + .7], [a + 1, c - .7], [a - 1, c + .7]], f, .4));
+cf2Raute(x, [10, 7.4], [10, .4], [17, 7.4], [10, 14.4], [3, 7.4], ['#ef4b4b', '#3b7cf0', '#4fbf4f', '#ffd84a']);
+cf2Punkt(x, 8.4, 6.8, .7); cf2Punkt(x, 11.6, 6.8, .7); cf2Mund(x, 8.8, 9.2, 11.2, 9.2, .8, .55);
+}
+function cf2Flieger(x, fr) {
+x.save(); x.translate(11, 6); x.rotate(fr % 2 ? -.05 : .04); x.translate(-11, -6);
+cf2Poly(x, [[21.4, 2], [7.6, 5.6], [10.6, 9.8]], pxcfVerlauf(x, 0, 4, 0, 10, '#d4deec', '#9fb2cc'), .6);
+cf2Poly(x, [[21.4, 2], [1, 2.4], [7.6, 5.6]], pxcfVerlauf(x, 0, 2, 0, 6, '#ffffff', '#e4ecf6'), .6);
+cf2Lin(x, [[20, 2.3], [4, 3.2]], .3, 'rgba(29,36,64,.35)');
+x.restore();
+}
+function cf2Taube(x, fr) {
+cf2Vogel(x, fr, { tail: [[5, 7.4], [.4, 6.8], [.6, 9.4], [5, 9.2]], tailF: '#4a5264', body: [9.6, 8.6, 5.6, 3], cols: ['#eef1f6', '#a0a8b8', '#6b7486'], head: [15.8, 6, 2.9], headCols: ['#d4dae4', '#8f98aa', '#5d6678'],
+beak: [[18.4, 5.6], [20, 6.4], [18.4, 7]], beakF: '#e8a0a8', eye: [16.6, 5.4, .55], wing: { ax: 9.4, ay: 7.2, len: 6, br: 3.4, up: -2.1, down: 2.75, f: ['#d4dae4', '#8f98aa'] },
+vorKopf: x => pxcfEll(x, 14.2, 7.8, 1.8, 1.6, -.4, 'rgba(63,162,124,.85)') });
+}
+function cf2Vogelblau(x, fr) {
+cf2Vogel(x, fr, { tail: [[5, 7.4], [.6, 7], [1, 9.6], [5, 9.2]], tailF: '#1f4fb8', body: [9.6, 8.8, 5.4, 3], cols: ['#a8ccff', '#3b7cf0', '#1f4fb8'], belly: [11.4, 10.2, 3.2, 1.5, -.1, '#ffd8b0'],
+head: [15.6, 5.8, 3], beak: [[18.2, 5.2], [20, 6], [18.2, 6.8]], eye: [16.4, 5.2, .55], wing: { ax: 9.4, ay: 7.4, len: 5.8, br: 3.2, up: -2.1, down: 2.75, f: ['#7fb2ff', '#2f6fe4'] } });
+}
+function cf2Kraehe(x, fr) {
+cf2Vogel(x, fr, { tail: [[6, 7.2], [.6, 6.4], [.8, 9.6], [6, 9.2]], tailF: '#1a1e2e', body: [11, 8.4, 6, 3.2], cols: ['#6a7090', '#2a2f44', '#14182a'], head: [17.4, 6.4, 3],
+beak: [[19.8, 5.6], [22, 6.8], [19.8, 7.6]], beakF: '#9a9a86', wing: { ax: 10.6, ay: 7, len: 7, br: 3.6, up: -2.15, down: 2.75, f: ['#4a4f66', '#14182a'] },
+extra: x => { pxcfEll(x, 18.2, 5.6, .8, .9, 0, '#dfe4ee'); pxcfEll(x, 18.4, 5.7, .4, .5, 0, CF2_K); } });
+}
+function cf2Geier(x, fr) {
+cf2Vogel(x, fr, { tail: [[5.4, 7.4], [.6, 7], [1, 9.4], [5.4, 9.2]], tailF: '#4a3018', body: [11.6, 8.6, 6.2, 3.1], cols: ['#d4a878', '#7a5230', '#4a3018'],
+vorKopf: x => cf2E(x, 16.6, 7.4, 2.6, 2.2, ['#ffffff', '#f0ebe0', '#c8c0b0'], .6), head: [19, 5.6, 2.2], headCols: ['#ffe0e0', '#e8a0a0', '#b06a6a'],
+beak: [[20.8, 4.8], [23.4, 5.6], [22.4, 7.2], [20.8, 6.6]], beakF: '#ffd84a', eye: [19.4, 5, .5], wing: { ax: 11.4, ay: 7.4, len: 10, br: 3.6, up: -2.3, down: Math.PI + .12, lang: 1, f: ['#8a6040', '#4a3018'] } });
+}
+function cf2Rotkehlchen(x, fr) {
+const hoch = fr % 2 === 1, aL = hoch ? -2.5 : Math.PI + .15;
+cf2Fluegel(x, 7.6, 8, 7, 3.4, aL, ['#8a5a2e', '#5c3a1c'], .7, 2);
+cf2Fluegel(x, 14.4, 8, 7, 3.4, Math.PI - aL, ['#8a5a2e', '#5c3a1c'], .7, 2, true);
+cf2E(x, 11, 8.4, 5, 4.6, ['#d4a878', '#8a5a2e', '#5c3a1c']);
+cf2E(x, 11.4, 9.8, 3.6, 3.2, ['#ffd0a0', '#ff8a3a', '#d05a1a'], 0);
+cf2Punkt(x, 9.4, 5.8, .55); cf2Punkt(x, 12.6, 5.8, .55);
+cf2Poly(x, [[10.2, 6.6], [11.8, 6.6], [11, 7.8]], '#ffd84a', .45);
+cf2Glanz(x, 9, 5, 1.6, .6, -.4, .4);
+}
+function cf2Schneeeule(x, fr) {
+const hoch = fr % 2 === 1, aL = hoch ? -2.4 : 2.5;
+cf2Fluegel(x, 7.4, 8.4, 6.6, 3.4, aL, ['#ffffff', '#b9c7da'], .7, 2);
+cf2Fluegel(x, 14.6, 8.4, 6.6, 3.4, Math.PI - aL, ['#ffffff', '#b9c7da'], .7, 2, true);
+cf2Poly(x, [[6.8, 3.8], [6.6, .6], [8.8, 2.6]], '#f4f7fb', .55); cf2Poly(x, [[15.2, 3.8], [15.4, .6], [13.2, 2.6]], '#f4f7fb', .55);
+cf2E(x, 11, 8.6, 5.6, 6.4, ['#ffffff', '#f0f4fa', '#b9c7da']);
+[[8.4, 12], [13.4, 11.4], [11, 13.6], [9.6, 10.4], [12.8, 13.6], [7.6, 9.6]].forEach(([a, c]) => pxcfEll(x, a, c, .45, .3, 0, 'rgba(70,80,110,.6)'));
+[8.9, 13.1].forEach(a => { cf2E(x, a, 6.4, 1.9, 1.9, ['#fffbd0', '#ffd84a', '#e0a800'], .5); pxcfEll(x, a + .15, 6.5, .9, 1, 0, CF2_K); pxcfEll(x, a + .5, 6, .3, .3, 0, '#fff'); });
+cf2Poly(x, [[10.2, 8.2], [11.8, 8.2], [11, 9.8]], '#ff9d2e', .45);
+}
+function cf2Fledermaus(x, fr) {
+const hoch = fr % 2 === 1;
+[-1, 1].forEach(s => { x.save(); x.translate(11, 7); x.scale(s, 1); x.beginPath(); x.moveTo(2, -1.4);
+if (hoch) { x.lineTo(9.6, -6.2); x.quadraticCurveTo(9.4, -2, 10.4, 1.4); x.quadraticCurveTo(8.6, .2, 7.2, 1.4); x.quadraticCurveTo(5.8, .4, 4.4, 2.2); x.quadraticCurveTo(3.2, 1.4, 2, 2.6); }
+else { x.lineTo(10.6, -2.4); x.quadraticCurveTo(10.4, 1, 10.6, 3.4); x.quadraticCurveTo(9, 2.2, 7.6, 3.6); x.quadraticCurveTo(6.2, 2.4, 4.8, 4); x.quadraticCurveTo(3.4, 2.8, 2, 3.6); }
+x.closePath(); x.fillStyle = pxcfVerlauf(x, 0, 0, 10, 0, '#8a6ac8', '#3a2460'); x.fill(); pxcfUm(x, .65);
+x.beginPath(); x.moveTo(2.4, -.6); x.lineTo(hoch ? 7.2 : 7.6, hoch ? 1 : 3.2); x.moveTo(2.4, -.6); x.lineTo(hoch ? 4.4 : 4.8, hoch ? 1.8 : 3.6); x.lineWidth = .3; x.strokeStyle = 'rgba(29,36,64,.55)'; x.stroke(); x.restore(); });
+cf2Poly(x, [[8.8, 4.6], [8.6, 1.4], [10.4, 3.6]], '#6a4aa8', .55); cf2Poly(x, [[13.2, 4.6], [13.4, 1.4], [11.6, 3.6]], '#6a4aa8', .55);
+cf2E(x, 11, 7.2, 3.4, 3.8, ['#c4aaf0', '#6a4aa8', '#3a2460']);
+[9.8, 12.2].forEach(a => { cf2E(x, a, 6.6, .9, 1, '#ffd84a', .4); pxcfEll(x, a, 6.7, .4, .5, 0, CF2_K); });
+cf2Poly(x, [[10.2, 9], [10.8, 9], [10.5, 10.2]], '#fff', .3); cf2Poly(x, [[11.2, 9], [11.8, 9], [11.5, 10.2]], '#fff', .3);
+}
+function cf2Gluehkaefer(x, fr) {
+const gl = fr % 2 ? 1 : .7, dy = fr % 2 ? -.4 : 0;
+const g = x.createRadialGradient(14, 9, .5, 14, 9, 5.8); g.addColorStop(0, 'rgba(230,255,120,' + .6 * gl + ')'); g.addColorStop(1, 'rgba(230,255,120,0)'); x.fillStyle = g; x.beginPath(); x.arc(14, 9, 5.8, 0, Math.PI * 2); x.fill();
+cf2E(x, 8.6, 3.6 + dy, 2.8, 2.2, 'rgba(235,245,255,.9)', .55, -.3); cf2E(x, 11.6, 3 + dy, 2.8, 2.4, 'rgba(235,245,255,.9)', .55, .3);
+[5.4, 7.8].forEach((lx, i) => cf2Lin(x, [[lx, 11.4], [lx + (i ? .6 : -.6), 13.4]], .55));
+cf2E(x, 14, 9, 4.4, 4, ['#ffffe8', gl > .8 ? '#e8ff6a' : '#d4f05a', '#9ac83a']);
+cf2E(x, 6.6, 8.6, 4.6, 3.8, ['#7aaa6a', '#2f5a32', '#183a24']);
+cf2Lin(x, [[2.4, 6.6], [.8, 4]], .4);
+cf2E(x, 2.8, 8.4, 2.2, 2.1, '#2a3a2a', .6); pxcfEll(x, 2.2, 7.9, .7, .8, 0, '#fff'); pxcfEll(x, 2, 8, .35, .45, 0, CF2_K);
+}
+function cf2Flugsaurier(x, fr) {
+const hoch = fr % 2 === 1;
+if (hoch) cf2Fluegel(x, 13.4, 7.6, 7.4, 3, -1.15, ['#a8693c', '#6b4425'], .65);
+cf2Lin(x, [[9, 9], [6, 10.4]], .9); cf2Lin(x, [[9, 9], [6, 10.4]], .4, '#f07a2a');
+cf2E(x, 12.6, 8.6, 4.4, 2.6, ['#ffd0a0', '#f07a2a', '#a8501a']);
+cf2Poly(x, [[16.6, 6.4], [14, 4.6], [17.2, 5.6]], '#3a3f56', .5);
+cf2E(x, 18, 7.4, 2.6, 2, ['#7a80a0', '#3a3f56', '#1f2336']);
+cf2Poly(x, [[20.2, 6.8], [23.8, 7.8], [20.2, 8.6]], '#f4e0b0', .55);
+pxcfEll(x, 18.6, 6.8, .7, .75, 0, '#fff'); pxcfEll(x, 18.8, 6.9, .35, .45, 0, CF2_K);
+x.beginPath(); if (hoch) { x.moveTo(14, 7.6); x.quadraticCurveTo(10, 3, 6.2, .6); x.quadraticCurveTo(8, 5.6, 9.6, 9.4); } else { x.moveTo(14, 8); x.quadraticCurveTo(8, 5, .6, 6.6); x.quadraticCurveTo(5, 9.6, 10, 10.4); } x.closePath();
+x.fillStyle = pxcfVerlauf(x, 14, 8, hoch ? 6 : .6, hoch ? .6 : 6.6, '#c8844a', '#6b4425'); x.fill(); pxcfUm(x, .65);
+x.beginPath(); if (hoch) { x.moveTo(12.6, 7.4); x.lineTo(8.2, 3.6); } else { x.moveTo(12.4, 8); x.lineTo(4.4, 7.4); } x.lineWidth = .35; x.strokeStyle = 'rgba(29,36,64,.5)'; x.stroke();
+}
+function cf2Biene(x, fr, wespe) {
+const hoch = fr % 2 === 1, gelb = wespe ? ['#fff4b0', '#ffc81a', '#d08a00'] : ['#fffbd0', '#ffd84a', '#d9a500'];
+cf2E(x, 8.4, hoch ? 2.4 : 3.4, 2.6, 2, 'rgba(230,242,255,.92)', .55, hoch ? -.5 : -.2); cf2E(x, 11.8, hoch ? 1.8 : 3, 2.8, 2.2, 'rgba(230,242,255,.92)', .55, hoch ? .4 : .15);
+cf2Poly(x, [[3.6, 7.6], [.8, 8.4], [3.6, 9.4]], '#2a2f44', .5);
+const weg = x => x.ellipse(9.6, 8.4, 6.4, 4.4, 0, 0, Math.PI * 2);
+cf2E(x, 9.6, 8.4, 6.4, 4.4, gelb, 0);
+cf2Clip(x, weg, () => { x.fillStyle = '#2a2f44'; [5.6, 8.8, 12].forEach(sx => { x.beginPath(); x.ellipse(sx, 8.4, .95, 5, .12, 0, Math.PI * 2); x.fill(); }); });
+x.beginPath(); weg(x); pxcfUm(x, .7);
+cf2Glanz(x, 8.4, 5.6, 3, .8, -.1, .45);
+if (wespe) { cf2Lin(x, [[18, 5.4], [19.6, 2], [21, 1.4]], .45); }
+else { cf2Lin(x, [[17.6, 5], [18.6, 2]], .45); cf2E(x, 18.6, 1.8, .55, .55, '#2a2f44', 0); }
+cf2E(x, 17, 8, 3.6, 3.4, gelb);
+cf2Punkt(x, 18.2, 7.2, .8); cf2Mund(x, 17.4, 9.6, 19.4, 9.4, .6); cf2Wange(x, 16, 9.2, .8);
+}
+function cf2Drachling(x, fr) {
+const hoch = fr % 2 === 1, gr = ['#c8ffb0', '#4fbf4f', '#21803a'];
+x.beginPath(); x.moveTo(5.6, 10.4); x.quadraticCurveTo(2, 10.8, .6, 8.4); x.quadraticCurveTo(1.6, 12.6, 5.6, 13.6); x.closePath(); x.fillStyle = pxcfVerlauf(x, 0, 8, 0, 14, '#6fd36f', '#21803a'); x.fill(); pxcfUm(x, .7);
+cf2Poly(x, [[.6, 8.4], [1.4, 6.8], [2.2, 9]], '#21803a', .5);
+cf2Bein(x, 8.4, 14, 8.4, 17, 1.6, '#3fae55'); cf2Bein(x, 14, 14, 14, 17, 1.6, '#3fae55');
+[[7, 7.8], [9.6, 7.2], [12.2, 7.4]].forEach(([a, c]) => cf2Poly(x, [[a - 1, c + 1.2], [a, c - 1.2], [a + 1, c + 1.2]], '#21803a', .45));
+cf2E(x, 11, 11.6, 7.4, 4.2, gr);
+pxcfEll(x, 11.6, 13.2, 5.4, 1.8, 0, '#d8f8b0');
+cf2E(x, 16.6, 9.2, 3, 2.6, gr, .7, -.5);
+cf2Poly(x, [[18.6, 3.6], [18, .8], [20, 3.2]], '#f4eee0', .5);
+cf2E(x, 20.4, 6.8, 4.2, 3.8, gr);
+cf2Auge(x, 21.2, 5.6, 1.2, .3); pxcfEll(x, 24, 6.2, .35, .35, 0, CF2_K); cf2Mund(x, 20.4, 8.6, 24, 7.8, .4);
+x.beginPath();
+if (hoch) { x.moveTo(9, 8.6); x.quadraticCurveTo(10, 2, 14.4, .4); x.quadraticCurveTo(13.6, 3.4, 15.4, 4.6); x.quadraticCurveTo(13.4, 5.4, 14, 8); }
+else { x.moveTo(9, 9); x.quadraticCurveTo(5.4, 9.6, 3.6, 5.2); x.quadraticCurveTo(6.4, 6.2, 7.4, 4.8); x.quadraticCurveTo(9.4, 6.4, 13.6, 8.6); }
+x.closePath(); x.fillStyle = hoch ? pxcfVerlauf(x, 0, 0, 0, 9, '#d8ffb8', '#6fd36f') : pxcfVerlauf(x, 0, 4, 0, 10, '#4fbf4f', '#1f6a30'); x.fill(); pxcfUm(x, .65);
+}
+function cf2Blechvogel(x, fr) {
+const me = ['#ffffff', '#b4c0d0', '#6b7686'];
+cf2Poly(x, [[4.6, 9], [.4, 7], [1, 11.2], [4.6, 10.8]], pxcfVerlauf(x, 0, 7, 0, 11, '#ff9a9a', '#c9303a'), .6);
+cf2Lin(x, [[11, 7], [11, 3]], 1.3); cf2Lin(x, [[11, 7], [11, 3]], .6, '#a8b4c4');
+cf2E(x, 11, 10.4, 7.4, 4.4, me);
+cf2Lin(x, [[4.4, 9.8], [17.6, 9.8]], .35, 'rgba(29,36,64,.35)');
+[[7.6, 11.6], [11, 12.4], [14.4, 11.6]].forEach(([a, c]) => pxcfEll(x, a, c, .5, .5, 0, '#5d6878'));
+cf2E(x, 17.2, 8.2, 3, 2.8, me); cf2Punkt(x, 17.8, 7.6, .55);
+cf2Poly(x, [[19.8, 7.8], [22, 8.6], [19.8, 9.6]], '#ffd84a', .55);
+pxcfEll(x, 11, 2.3, fr % 2 ? 5.6 : 1.6, .7, 0, 'rgba(196,206,220,.95)', .5);
+cf2E(x, 11, 2.6, .8, .7, '#3a4250', .4);
+cf2Glanz(x, 8.4, 7.8, 2.6, .8, -.1, .6);
+}
+function cf2Qualle(x, fr) {
+const s = fr % 2 ? 1 : -1;
+[4.6, 7.6, 11, 14.4, 17.4].forEach((tx, i) => cf2Strang(x, x => { x.moveTo(tx, 8.6); x.quadraticCurveTo(tx + s * (i % 2 ? 1 : -1) * 1.2, 11, tx, 13.4); }, .7, '#ffb8dc'));
+const weg = x => { x.moveTo(3, 9); x.bezierCurveTo(2.6, 2, 6.6, .4, 11, .4); x.bezierCurveTo(15.4, .4, 19.4, 2, 19, 9); x.quadraticCurveTo(17.2, 10.4, 15.4, 9); x.quadraticCurveTo(13.2, 10.4, 11, 9); x.quadraticCurveTo(8.8, 10.4, 6.6, 9); x.quadraticCurveTo(4.6, 10.4, 3, 9); x.closePath(); };
+x.beginPath(); weg(x); x.fillStyle = cf2Rad(x, 11, 4.6, 8, '#fff0f8', '#ff9ac8', '#d0508a'); x.fill(); pxcfUm(x, .7);
+cf2Punkt(x, 8.4, 5.2, .75); cf2Punkt(x, 13.6, 5.2, .75); cf2Mund(x, 10.2, 7, 11.8, 7, .6); cf2Wange(x, 6.6, 6.6, .9); cf2Wange(x, 15.4, 6.6, .9);
+cf2Glanz(x, 7, 2.6, 2.2, .8, -.3, .6);
+}
+function cf2Motte(x, fr) {
+const dy = fr % 2 ? -1.5 : 0;
+[-1, 1].forEach(s => {
+cf2E(x, 11 + s * 4.2, 10.4 + dy * .4, 2.8, 2.4, ['#e4d0ff', '#9a6ad8', '#6a3ab0'], .6, s * .3);
+cf2E(x, 11 + s * 5.4, 6.4 + dy, 4.4, 3.8, ['#f0e4ff', '#b48af0', '#7a4ad0'], .7, s * .3);
+cf2E(x, 11 + s * 5.8, 6.4 + dy, 1.4, 1.4, '#ffd84a', .4); pxcfEll(x, 11 + s * 5.8, 6.4 + dy, .55, .55, 0, '#7a4ad0'); });
+cf2Lin(x, [[10.4, 2.4], [8.6, .2]], .45); cf2Lin(x, [[11.6, 2.4], [13.4, .2]], .45);
+cf2E(x, 11, 8, 1.8, 4.8, ['#a898b8', '#5a4a6a', '#3a2e48']);
+cf2E(x, 11, 3.6, 1.7, 1.5, '#5a4a6a', .55); pxcfEll(x, 10.4, 3.4, .45, .5, 0, '#fff'); pxcfEll(x, 11.6, 3.4, .45, .5, 0, '#fff');
+}
+
+
+function cf2Kaefer(x, fr, o) {
+const w = o.w, h = o.h, L = .65, b = fr % 2 ? .5 : -.5, dir = o.links ? -1 : 1;
+const kr = o.kr || h * .24, rx = (w - kr * 1.5) / 2 - .5, ry = h * .4, bx = w / 2 - dir * kr * .7, by = h * .5;
+for (let i = 0; i < 3; i++) { const lx = bx - rx * .55 + i * rx * .55; cf2Lin(x, [[lx, by + ry * .5], [lx + (i % 2 ? b : -b), h - .3]], .75); }
+const kx = bx + dir * (rx + kr * .4), ky = by + .3;
+cf2Lin(x, [[kx + dir * kr * .2, ky - kr * .7], [kx + dir * kr * 1.1, ky - kr * 1.7]], .45);
+if (o.horn) cf2Poly(x, [[kx + dir * kr * .6, ky - kr * .4], [kx + dir * kr * 1.6, ky - kr * 1.4], [kx + dir * kr * .9, ky + kr * .2]], '#2a2f44', .45);
+cf2E(x, kx, ky, kr, kr * .95, o.kopf || ['#6a7090', '#3a3f56', '#1f2336'], L);
+const weg = x => x.ellipse(bx, by, rx, ry, 0, 0, Math.PI * 2);
+cf2E(x, bx, by, rx, ry, o.cols, L);
+cf2Clip(x, weg, () => { cf2Lin(x, [[bx + dir * rx * .1, by - ry], [bx + dir * rx * .1, by + ry]], .45, 'rgba(29,36,64,.55)'); (o.punkte || []).forEach(([a, c, r]) => pxcfEll(x, bx + a * rx, by + c * ry, r, r, 0, '#2a2f44')); });
+cf2Glanz(x, bx - rx * .35, by - ry * .5, rx * .3, ry * .22, -.3, .55);
+cf2Auge(x, kx + dir * kr * .35, ky - kr * .2, kr * .42, dir * kr * .1);
+}
+function cf2Froschlein(x, fr) {
+const sp = fr % 2 === 1, dy = sp ? -.7 : 0, gr = ['#c8ffa0', '#5cc85c', '#2a8a3a'];
+cf2E(x, 2.4, 10.8, sp ? 2.4 : 2.1, 1, '#4fbf4f', .55); cf2E(x, 13.6, 10.8, sp ? 2.4 : 2.1, 1, '#4fbf4f', .55);
+cf2E(x, 8, 8 + dy, 6.2, 3.6, gr);
+pxcfEll(x, 8, 9.4 + dy, 3.8, 2, 0, '#e4fac8');
+[4.8, 11.2].forEach(ex => { cf2E(x, ex, 3.4 + dy, 2.4, 2.3, gr); cf2Auge(x, ex, 3.2 + dy, 1.4, 0); });
+cf2Mund(x, 5.6, 6.6 + dy, 10.4, 6.6 + dy, 1.1, .55); cf2Wange(x, 3.4, 7.4 + dy, .8); cf2Wange(x, 12.6, 7.4 + dy, .8);
+}
+function cf2Kreisel(x, fr) {
+const [a, b] = fr % 2 ? ['#3b7cf0', '#ffd84a'] : ['#ef4b4b', '#ffffff'];
+pxcfRund(x, 6.2, .3, 1.6, 2.6, .6); x.fillStyle = '#7a4a2a'; x.fill(); pxcfUm(x, .5);
+const weg = x => { x.moveTo(.6, 4.6); x.quadraticCurveTo(7, 1, 13.4, 4.6); x.quadraticCurveTo(12.6, 7.2, 7, 11.6); x.quadraticCurveTo(1.4, 7.2, .6, 4.6); x.closePath(); };
+x.beginPath(); weg(x); x.fillStyle = a; x.fill();
+cf2Clip(x, weg, () => { x.fillStyle = b; if (fr % 2) x.fillRect(2.2, 0, 3, 12); else x.fillRect(9, 0, 2.8, 12); x.fillStyle = 'rgba(255,255,255,.35)'; x.fillRect(0, 2.6, 14, 1.4); x.fillStyle = 'rgba(0,0,0,.15)'; x.fillRect(0, 7, 14, 5); });
+x.beginPath(); weg(x); pxcfUm(x, .65);
+cf2Poly(x, [[6.2, 10.6], [7.8, 10.6], [7, 11.9]], '#ffd84a', .45);
+}
+function cf2Aufziehfrosch(x, fr) {
+const b = fr % 2 ? .5 : -.5, gr = ['#c8ffa0', '#4fbf4f', '#2a8a3a'];
+cf2Lin(x, [[4.6, 4.6], [4.6, 2]], 1.1); cf2Lin(x, [[4.6, 4.6], [4.6, 2]], .5, '#ffd84a');
+pxcfEll(x, 4.6, 1.2, fr % 2 ? 1 : 2.4, .9, 0, pxcfVerlauf(x, 0, .3, 0, 2.1, '#fff07a', '#e0a800'), .5);
+cf2E(x, 3.6, 10.4, 2.8, 1.3, '#3fae55', .55);
+cf2Bein(x, 11.6, 9, 12.4 + b, 11.4, 1, '#3fae55');
+cf2E(x, 7.6, 7.6, 6, 3.8, gr);
+cf2Lin(x, [[2.4, 6.2], [10.4, 6.6]], .4, 'rgba(29,36,64,.45)');
+cf2E(x, 12, 4.4, 2.4, 2.2, gr); cf2Auge(x, 12.4, 4.2, 1.4, .3);
+cf2Mund(x, 11.4, 8, 14, 7.6, .6);
+cf2Glanz(x, 6, 5.4, 2.2, .7, -.2, .5);
+}
+function cf2Spinne(x, fr) {
+const b = fr % 2 ? .6 : -.6;
+[-1, 1].forEach(s => { for (let i = 0; i < 4; i++) { const w = (i % 2 ? b : -b) * s; cf2Lin(x, [[8 + s * 2, 4.4 + i * .7], [8 + s * (4.6 + i * .6), 2.4 + i * 1.3 + w * .5], [8 + s * (6.4 + i * .3), Math.min(9.6, 5.6 + i * 1.3 + w)]], .7); } });
+cf2E(x, 8, 5.2, 4, 3.8, ['#a898b8', '#4a3a5a', '#24182e']);
+cf2Auge(x, 6.6, 4.6, 1.1, 0); cf2Auge(x, 9.4, 4.6, 1.1, 0);
+cf2Mund(x, 7.2, 7, 8.8, 7, .5); cf2Glanz(x, 6.4, 2.6, 1.4, .6, -.4, .35);
+}
+function cf2Steinchen(x, fr) {
+const d = fr % 2 ? .3 : 0;
+x.beginPath(); x.moveTo(1, 9.4); x.quadraticCurveTo(.4, 3.4, 5, 2.2 + d); x.quadraticCurveTo(9.6, .8 + d, 12.6, 4.4); x.quadraticCurveTo(14, 7.6, 12.6, 9.4); x.closePath();
+x.fillStyle = cf2Rad(x, 7, 5.6, 6.6, '#e4e8f0', '#8f98aa', '#555e70'); x.fill(); pxcfUm(x, .65);
+pxcfEll(x, 10.6, 7.6, .9, .6, 0, 'rgba(60,66,80,.3)'); pxcfEll(x, 3, 7.8, .6, .5, 0, 'rgba(60,66,80,.3)');
+cf2Punkt(x, 5.4, 5.8, .6); cf2Punkt(x, 8.6, 5.8, .6); cf2Mund(x, 6.2, 7.8, 7.8, 7.8, .4);
+cf2Glanz(x, 4.4, 3.4, 1.6, .6, -.3, .5);
+}
+function cf2Bonbon(x, fr) {
+const f = fr % 2 ? .4 : -.4;
+cf2Poly(x, [[4.4, 5], [.4, 2.4 + f], [1.2, 5], [.4, 7.6 - f]], '#ffd84a', .55);
+const weg = x => x.ellipse(8.4, 5, 4.6, 4.3, 0, 0, Math.PI * 2);
+cf2E(x, 8.4, 5, 4.6, 4.3, ['#d8fff8', '#2fc8b4', '#1a7a6a']);
+cf2Clip(x, weg, () => { x.fillStyle = 'rgba(255,255,255,.9)'; x.beginPath(); x.moveTo(6.2, 0); x.lineTo(7.8, 0); x.lineTo(6.8, 10); x.lineTo(5.2, 10); x.closePath(); x.fill(); });
+x.beginPath(); weg(x); pxcfUm(x, .65);
+cf2Auge(x, 10.4, 4.4, 1.2, .3); cf2Mund(x, 9.6, 6.8, 11.6, 6.6, .4);
+}
+function cf2Einsiedler(x, fr) {
+const b = fr % 2 ? .5 : -.5, rot = ['#ffb0a0', '#e04a3a', '#a02a20'];
+[[3.4, 1], [5.4, -1], [7.2, 1]].forEach(([lx, s]) => { cf2Lin(x, [[lx, 9], [lx - .6 + b * s, 11.6]], 1.1); cf2Lin(x, [[lx, 9], [lx - .6 + b * s, 11.6]], .45, '#e04a3a'); });
+cf2Lin(x, [[3.4, 7.2], [3, 4.6]], .45); cf2E(x, 3, 4.3, .8, .8, '#fff', .35); pxcfEll(x, 2.8, 4.4, .4, .5, 0, CF2_K);
+cf2E(x, 4.4, 8.4, 3, 2.2, rot);
+cf2E(x, 1.5, 9.2, 1.4, 1.1, rot, .55);
+cf2E(x, 10.8, 6, 5, 4.8, ['#fff8e8', '#e8cc9a', '#b0905a']);
+x.beginPath(); for (let t = 0; t <= Math.PI * 3.2; t += .2) { const r = 3.6 * (1 - t / (Math.PI * 3.6)), px = 11 + Math.cos(t + 2.6) * r, py = 6.2 + Math.sin(t + 2.6) * r * .95; t ? x.lineTo(px, py) : x.moveTo(px, py); }
+x.lineWidth = .45; x.strokeStyle = 'rgba(120,80,30,.75)'; x.stroke();
+cf2Glanz(x, 9, 3.4, 1.6, .7, -.4, .55);
+}
+function cf2Seestern(x, fr) {
+x.save(); x.translate(7, 5.6); x.rotate(fr % 2 ? .08 : -.08);
+const p = []; for (let i = 0; i < 10; i++) { const a = -Math.PI / 2 + i * Math.PI / 5, r = i % 2 ? 2.3 : 5; p.push([Math.cos(a) * r, Math.sin(a) * r * .92]); }
+cf2Poly(x, p, cf2Rad(x, 0, 0, 5, '#ffe0a8', '#ff9d2e', '#d05a10'), .65);
+[[-2.6, -.4], [2.6, -.4], [0, -2.8], [-1.6, 2.6], [1.6, 2.6]].forEach(([a, c]) => pxcfEll(x, a * .9, c * .9, .3, .3, 0, 'rgba(255,240,200,.8)'));
+cf2Punkt(x, -1, -.4, .5); cf2Punkt(x, 1, -.4, .5); cf2Mund(x, -.7, .8, .7, .8, .5, .4);
+x.restore();
+}
+function cf2Mutter(x, fr) {
+const p = []; for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3; p.push([7 + Math.cos(a) * 6.4, 6 + Math.sin(a) * 5.6]); }
+cf2Poly(x, p, cf2Rad(x, 7, 6, 6.4, '#f0f4f8', '#a0aaba', '#5d6878'), .65);
+cf2Lin(x, [[3.8, .7], [3.8, 11.3]], .3, 'rgba(29,36,64,.3)'); cf2Lin(x, [[10.2, .7], [10.2, 11.3]], .3, 'rgba(29,36,64,.3)');
+cf2E(x, 7, 7.4, 2, 1.9, ['#6b7486', '#3a4250', '#1f2336'], .5);
+x.beginPath(); x.arc(7, 7.4, 1.3, 0, Math.PI * 2); x.lineWidth = .3; x.strokeStyle = 'rgba(255,255,255,.35)'; x.stroke();
+cf2Punkt(x, 5.2 + (fr % 2) * .2, 3.8, .55); cf2Punkt(x, 8.8 + (fr % 2) * .2, 3.8, .55);
+cf2Glanz(x, 4, 2.4, 1.2, .5, -.4, .6);
+}
+function cf2Schaefchen(x, fr) {
+const b = fr % 2 ? .5 : -.5;
+[[4.4, 1], [6.8, -1], [9.4, 1], [11.4, -1]].forEach(([lx, s]) => cf2Bein(x, lx, 8.6, lx + b * s, 11.3, .9, '#3a4250'));
+cf2Puffs(x, [[3.6, 6.4, 2.8], [6.6, 3.8, 3], [9.8, 4.2, 2.8], [10.8, 7.2, 2.6], [6.8, 7.8, 3.2], [3.2, 8.4, 2]], ['#ffffff', '#eef4fb', '#bcd0e6'], .65);
+cf2E(x, 13.2, 7.6, 2.4, 2.3, ['#b4bccc', '#6b7486', '#3f4656']);
+pxcfEll(x, 13.8, 7, .65, .75, 0, '#fff'); pxcfEll(x, 14, 7.1, .33, .42, 0, CF2_K); pxcfEll(x, 15.2, 8.6, .5, .35, 0, '#ff9ab8');
+}
+function cf2Schnecke(x, fr) {
+const s = fr % 2 ? .5 : -.5;
+cf2Lin(x, [[14.6, 5.4], [15.2 + s, 1.6]], .55); cf2Lin(x, [[16, 5.6], [17.2 + s * .6, 2.6]], .55);
+cf2E(x, 15.2 + s, 1.3, .8, .8, '#fff', .4); pxcfEll(x, 15.4 + s, 1.4, .4, .45, 0, CF2_K);
+cf2E(x, 17.2 + s * .6, 2.3, .7, .7, '#fff', .4); pxcfEll(x, 17.4 + s * .6, 2.4, .35, .4, 0, CF2_K);
+x.beginPath(); x.moveTo(.6, 11.4); x.quadraticCurveTo(2, 9, 6, 9.4); x.lineTo(13, 9.4); x.quadraticCurveTo(13.6, 4.6, 15.6, 4.6); x.quadraticCurveTo(17.8, 4.8, 17.4, 8.6); x.quadraticCurveTo(17.2, 11.6, 14, 11.6); x.lineTo(2, 11.6); x.closePath();
+x.fillStyle = pxcfVerlauf(x, 0, 5, 0, 12, '#fff4e0', '#d8b880'); x.fill(); pxcfUm(x, .65);
+cf2Mund(x, 15.4, 8.6, 17, 8.4, .5, .4); cf2Wange(x, 15, 7.6, .6);
+cf2E(x, 8, 5.8, 5, 4.8, ['#ffe4f2', '#ff7ab8', '#c04a8a']);
+x.beginPath(); for (let t = 0; t <= Math.PI * 3.4; t += .2) { const r = 3.8 * (1 - t / (Math.PI * 3.8)), px = 8.2 + Math.cos(t) * r, py = 6 + Math.sin(t) * r; t ? x.lineTo(px, py) : x.moveTo(px, py); }
+x.lineWidth = .55; x.strokeStyle = 'rgba(140,30,90,.75)'; x.stroke();
+cf2Glanz(x, 6.2, 2.8, 1.6, .7, -.4, .55);
+}
+
+
+function cf2Ball(x, w, fr, cols, muster, schritt) {
+const r = w / 2 - .45, c = w / 2;
+cf2E(x, c, c, r, r, cols, .65);
+x.save(); x.beginPath(); x.arc(c, c, r - .3, 0, Math.PI * 2); x.clip(); x.translate(c, c); x.rotate((fr % 4) * (schritt || Math.PI / 2)); muster(x, r); x.restore();
+x.beginPath(); x.arc(c, c, r, 0, Math.PI * 2); pxcfUm(x, .65);
+cf2Glanz(x, c - r * .38, c - r * .42, r * .32, r * .2, -.6, .6);
+}
+function cf2Fussmuster(x, r) { cf2Fuenfeck(x, 0, 0, r * .4, '#2a2f44'); for (let k = 0; k < 5; k++) { const a = -Math.PI / 2 + k * Math.PI * 2 / 5; cf2Fuenfeck(x, Math.cos(a) * r * 1.02, Math.sin(a) * r * 1.02, r * .36, '#2a2f44'); cf2Lin(x, [[Math.cos(a) * r * .38, Math.sin(a) * r * .38], [Math.cos(a) * r * .7, Math.sin(a) * r * .7]], .3, '#2a2f44'); } }
+function cf2Sektoren(x, r, farben) { const n = farben.length; farben.forEach((f, k) => { x.beginPath(); x.moveTo(0, 0); x.arc(0, 0, r + 1, k * Math.PI * 2 / n, (k + 1) * Math.PI * 2 / n); x.closePath(); x.fillStyle = f; x.fill(); }); x.fillStyle = 'rgba(0,0,0,.12)'; x.beginPath(); x.arc(r * .3, r * .35, r, 0, Math.PI * 2); x.fill(); }
+const CF2_BAELLE = {
+kokos: [10, ['#d8a478', '#8a5a2e', '#4a2e16'], (x, r) => { [[-1.2, -1.4], [1.4, -1], [0, 1.4]].forEach(([a, c]) => pxcfEll(x, a, c, .65, .65, 0, '#3a2210')); cf2Lin(x, [[-3, 1], [-1.6, 2.6]], .3, 'rgba(60,30,10,.6)'); cf2Lin(x, [[2.6, 1.2], [1.4, 3]], .3, 'rgba(60,30,10,.6)'); }],
+felsball: [10, ['#f0d4a0', '#b08a50', '#6a4a20'], (x, r) => { cf2Lin(x, [[-2.8, -.6], [-.4, .2], [1.2, -1.8]], .4, 'rgba(70,40,10,.7)'); pxcfEll(x, 1.6, 2, .9, .6, 0, 'rgba(90,60,20,.45)'); pxcfEll(x, -1.8, 2.2, .6, .5, 0, 'rgba(90,60,20,.45)'); }],
+hagel: [10, ['#ffffff', '#e4f2ff', '#9ac0e8'], (x, r) => { cf2Lin(x, [[1.6, -2.8], [1.6, -.8]], .4, '#fff'); cf2Lin(x, [[.6, -1.8], [2.6, -1.8]], .4, '#fff'); pxcfEll(x, -1.6, 1.6, .7, .7, 0, 'rgba(140,180,225,.6)'); }],
+murmel: [10, ['#f0fbff', '#8fd0ff', '#3a8ad0'], (x, r) => { x.beginPath(); x.moveTo(-3, -1); x.quadraticCurveTo(0, -3.8, 2.8, -.6); x.lineWidth = 1.2; x.strokeStyle = '#ef4b4b'; x.lineCap = 'round'; x.stroke(); }],
+bunterball: [10, ['#ffffff', '#e8e8e8', '#b0b0b0'], (x, r) => cf2Sektoren(x, r, ['#3b7cf0', '#ffd84a', '#ef4b4b', '#4fbf4f'])],
+lavabrocken: [12, ['#a85a38', '#4a2418', '#24100a'], (x, r) => { cf2Lin(x, [[-3.4, -.4], [-.6, .4], [.8, -1.8], [3.4, -1]], 1, 'rgba(255,130,30,.95)'); cf2Lin(x, [[-3.4, -.4], [-.6, .4], [.8, -1.8], [3.4, -1]], .4, '#ffe08a'); cf2Lin(x, [[-.6, .4], [.2, 3.4]], .7, 'rgba(255,130,30,.9)'); pxcfEll(x, -2.6, 2.6, .5, .5, 0, '#ffb040'); }],
+fussball: [10, ['#ffffff', '#eef1f6', '#a8b4c4'], cf2Fussmuster],
+kuerbisk: [10, ['#ffd08a', '#f28a1a', '#b04f0a'], (x, r) => { x.lineWidth = .4; x.strokeStyle = 'rgba(150,60,0,.55)'; [1.8, 3.6].forEach(rr => { x.beginPath(); x.ellipse(0, 0, rr * .5, r, 0, 0, Math.PI * 2); x.stroke(); }); pxcfRund(x, -.7, -r - .2, 1.4, 1.8, .4); x.fillStyle = '#3fae55'; x.fill(); }],
+steinkugel: [12, ['#ecd8b0', '#b0905a', '#6a5030'], (x, r) => { cf2Lin(x, [[-4, .2], [-.6, -.4], [4, .6]], .45, 'rgba(70,45,15,.7)'); cf2Lin(x, [[-.6, -.4], [-.2, 3.8]], .45, 'rgba(70,45,15,.7)'); pxcfEll(x, 2.4, -2.4, .7, .5, 0, 'rgba(90,60,20,.4)'); }],
+fass: [10, ['#d8a470', '#8a5a2e', '#5c3a1c'], (x, r) => { [-2.4, 0, 2.4].forEach(a => cf2Lin(x, [[a, -r], [a, r]], .3, 'rgba(60,30,10,.5)')); x.fillStyle = '#6b7486'; x.fillRect(-r - 1, -.9, 2 * r + 2, 1.8); cf2Lin(x, [[-r, -.9], [r, -.9]], .3); cf2Lin(x, [[-r, .9], [r, .9]], .3); }],
+kirsche: [10, ['#ffc0c0', '#ef4b4b', '#9a1e24'], (x, r) => pxcfEll(x, 1.6, 1.8, .9, .6, 0, 'rgba(255,255,255,.3)')],
+honigtropfen: [10, ['#fff4b0', '#f2a900', '#a86a00'], (x, r) => { pxcfEll(x, 1.4, 1.6, .7, .7, 0, 'rgba(255,240,170,.7)'); pxcfEll(x, -1.8, 1.2, .4, .4, 0, 'rgba(255,240,170,.7)'); }],
+feuerball: [10, ['#ffffe0', '#ffb020', '#e04a10'], (x, r) => { for (let k = 0; k < 6; k++) { x.save(); x.rotate(k * Math.PI / 3); pxcfEll(x, 0, -r * .72, .8, 1.4, 0, 'rgba(255,90,20,.65)'); x.restore(); } pxcfEll(x, -.6, -.6, 1.8, 1.8, 0, 'rgba(255,255,200,.75)'); }],
+strandball: [10, ['#ffffff', '#eeeeee', '#bbbbbb'], (x, r) => cf2Sektoren(x, r, ['#ef4b4b', '#ffffff', '#3b7cf0', '#ffffff', '#ffd84a', '#ffffff'])],
+u9perle: [10, ['#ffffff', '#f2eeff', '#b8acd8'], (x, r) => pxcfEll(x, 1.8, 1.6, .9, .7, 0, 'rgba(180,160,230,.5)')],
+heuballen: [12, ['#fff4b0', '#e0b840', '#a8802a'], (x, r) => { x.beginPath(); for (let t = 0; t <= Math.PI * 5; t += .25) { const rr = r * .9 * t / (Math.PI * 5); t ? x.lineTo(Math.cos(t) * rr, Math.sin(t) * rr) : x.moveTo(0, 0); } x.lineWidth = .4; x.strokeStyle = 'rgba(140,100,20,.7)'; x.stroke(); }]
+};
+function cf2Zahnrad(x, fr) {
+x.save(); x.translate(5, 5); x.rotate((fr % 4) * Math.PI / 8);
+const p = []; for (let k = 0; k < 32; k++) { const a = k * Math.PI * 2 / 32, r = (k % 4 < 2) ? 4.7 : 3.7; p.push([Math.cos(a) * r, Math.sin(a) * r]); }
+cf2Poly(x, p, cf2Rad(x, 0, 0, 4.7, '#fff4c0', '#d9a520', '#8a6a10'), .6);
+cf2E(x, 0, 0, 1.4, 1.4, '#5a4410', .45); x.restore();
+cf2Glanz(x, 3.4, 3.2, 1.2, .5, -.6, .55);
+}
+function cf2Eichel(x, fr) {
+x.save(); x.translate(5, 5); x.rotate((fr % 4) * Math.PI / 2);
+cf2E(x, 0, .9, 3.4, 3.6, ['#f0c890', '#c4884a', '#8a5a2e'], .6);
+x.beginPath(); x.moveTo(-4, -.6); x.quadraticCurveTo(-4, -4.4, 0, -4.4); x.quadraticCurveTo(4, -4.4, 4, -.6); x.quadraticCurveTo(0, .6, -4, -.6); x.closePath(); x.fillStyle = pxcfVerlauf(x, 0, -4.4, 0, 0, '#8a5a2e', '#4a2e16'); x.fill(); pxcfUm(x, .6);
+cf2Lin(x, [[-2.4, -2.6], [2.4, -2.6]], .3, 'rgba(255,220,160,.4)'); cf2Lin(x, [[0, -4.4], [.6, -5]], .7);
+x.restore();
+}
+
+
+function cf2Geist(x, fr, scheu) {
+const xs = [16.6, 12.8, 9, 5.2, 1.4], weg = x => { x.moveTo(1.4, 16.2); x.lineTo(1.4, 8); x.bezierCurveTo(1.4, 2.6, 4.8, .6, 9, .6); x.bezierCurveTo(13.2, .6, 16.6, 2.6, 16.6, 8); x.lineTo(16.6, 16.2);
+for (let i = 0; i < 4; i++) x.quadraticCurveTo((xs[i] + xs[i + 1]) / 2, 16.2 + ((i + fr) % 2 ? -1.8 : 1.6), xs[i + 1], 16.2); x.closePath(); };
+x.beginPath(); weg(x); x.fillStyle = cf2Rad(x, 9, 7, 9, '#ffffff', '#f4f6fc', '#c4cce4'); x.fill(); pxcfUm(x, .7);
+if (!scheu) { [6.4, 11.6].forEach(a => { pxcfEll(x, a, 7.2, 1.3, 1.9, 0, CF2_K); pxcfEll(x, a + .4, 6.4, .45, .5, 0, '#fff'); }); cf2E(x, 9, 11.2, 1, .8, '#ef4b4b', .45); }
+else { [6.4, 11.6].forEach(a => { pxcfEll(x, a, 7.4, 2, 1, 0, 'rgba(190,205,255,.8)'); x.beginPath(); x.moveTo(a - 1.6, 7.4); x.quadraticCurveTo(a, 8.4, a + 1.6, 7.4); x.lineWidth = .55; x.strokeStyle = CF2_K; x.stroke(); }); cf2Wange(x, 5.4, 9.8, 1.1); cf2Wange(x, 12.6, 9.8, 1.1); cf2Mund(x, 8.2, 11.2, 9.8, 11.2, .6); }
+cf2Glanz(x, 5.2, 3.6, 1.8, .9, -.5, .7);
+}
+function cf2Schneemann(x, fr) {
+const hoch = fr % 2 === 1, sch = ['#ffffff', '#e8f0fa', '#a8c0dc'];
+[[4, 1], [14, -1]].forEach(([a, s]) => { const ex = a - s * 3.4, ey = hoch ? 12.2 : 18.6; cf2Lin(x, [[a, 16.6], [ex, ey]], .7, '#7a4a2a'); cf2Lin(x, [[a - s * 2.2, (16.6 + ey) / 2 + (hoch ? 1.2 : 0)], [a - s * 2.8, (16.6 + ey) / 2 - 1.2]], .5, '#7a4a2a'); });
+const bauch = x => x.ellipse(9, 21.2, 7.2, 6.2, 0, 0, Math.PI * 2);
+cf2E(x, 9, 21.2, 7.2, 6.2, sch);
+cf2Clip(x, bauch, () => pxcfEll(x, 9, 26.4, 7, 2.6, 0, 'rgba(150,180,220,.35)'));
+[18.4, 21.2, 24].forEach(by => pxcfEll(x, 9, by, .6, .6, 0, '#2a2f44'));
+cf2E(x, 9, 9.4, 4.4, 4.2, sch);
+cf2Poly(x, [[11.2, 12.6], [13.4, 13.2], [13, 17.4], [11, 16.8]], '#2f6fe4', .55);
+pxcfRund(x, 4.4, 12, 9.2, 2.2, 1); x.fillStyle = pxcfVerlauf(x, 0, 12, 0, 14.2, '#7fb2ff', '#2f6fe4'); x.fill(); pxcfUm(x, .6);
+pxcfRund(x, 3.6, 4.6, 10.8, 1.6, .6); x.fillStyle = '#2a2f44'; x.fill(); pxcfUm(x, .5);
+pxcfRund(x, 5.6, .4, 6.8, 4.6, 1); x.fillStyle = '#2a2f44'; x.fill(); pxcfUm(x, .5);
+x.fillStyle = '#ef4b4b'; x.fillRect(5.6, 2.8, 6.8, 1.2);
+cf2Punkt(x, 7.6, 8.6, .55); cf2Punkt(x, 10.4, 8.6, .55);
+cf2Poly(x, [[8.4, 9.6], [9.6, 9.6], [12.4, 10.6], [9.4, 10.8]], '#ff9d2e', .45);
+[[7.2, 11.4], [8.4, 11.9], [9.8, 11.9], [11, 11.4]].forEach(([a, c]) => pxcfEll(x, a, c, .3, .3, 0, '#5d6678'));
+cf2Wange(x, 6.4, 10.4, .8);
+}
+function cf2Kanone(x, fr) {
+const puff = fr % 2 === 1;
+pxcfRund(x, 15.6, 9.2, 5.8, 3.2, .8); x.fillStyle = pxcfVerlauf(x, 0, 9, 0, 12.4, '#c8945a', '#6b4425'); x.fill(); pxcfUm(x, .6);
+x.beginPath(); x.moveTo(1.6, 2); x.lineTo(12.6, 2.8); x.quadraticCurveTo(16.6, 5, 12.6, 8.2); x.lineTo(1.6, 8.4); x.closePath(); x.fillStyle = pxcfVerlauf(x, 0, 2, 0, 8.4, '#8a94a8', '#24283a'); x.fill(); pxcfUm(x, .7);
+cf2Lin(x, [[3, 3.4], [11.6, 3.9]], .6, 'rgba(255,255,255,.4)');
+pxcfRund(x, .4, 1.2, 2.6, 7.8, .9); x.fillStyle = '#3a4250'; x.fill(); pxcfUm(x, .6);
+if (puff) cf2E(x, .9, 5.1, 1.5, 3, ['#ffffff', '#fff07a', '#ffb020'], .5);
+cf2E(x, 12.2, 10, 3.4, 3.4, ['#e0b07a', '#8a5a2e', '#5c3a1c']);
+x.save(); x.translate(12.2, 10); x.rotate(fr * Math.PI / 4); [0, Math.PI / 2].forEach(a => cf2Lin(x, [[Math.cos(a) * -2.6, Math.sin(a) * -2.6], [Math.cos(a) * 2.6, Math.sin(a) * 2.6]], .45, 'rgba(60,30,10,.8)')); x.restore();
+cf2E(x, 12.2, 10, .8, .8, '#3a4250', .4);
+}
+function cf2Robbe(x, fr, mampf) {
+const w = fr % 2 ? .5 : -.5, gr = ['#e4eaf6', '#8f9cbc', '#5d6a8a'];
+cf2Poly(x, [[3.8, 13.4], [.4, 11.2 + w], [1, 16 - w]], '#6b7896', .6);
+cf2Union(x, [[12.4, 12.6, 9.8, 4.4, -.12], [18, 10.2, 3.8, 3.4, -.7], [20.6, 7, 4, 3.8]], gr);
+pxcfEll(x, 13, 14.4, 6.4, 1.9, -.05, '#f0f4fa');
+cf2E(x, 14.2, 16.2, 2.6, 1, '#5d6a8a', .55, .3);
+cf2E(x, 23.4, 8.2, 1.9, 1.5, '#d4dbe8', .5);
+pxcfEll(x, 25, 7.6, .55, .45, 0, CF2_K);
+cf2Punkt(x, 21.4, 5.8, .7);
+cf2Lin(x, [[23.4, 8.6], [25.6, 9.4]], .25); cf2Lin(x, [[23, 8.8], [24.8, 10.2]], .25);
+if (mampf) { cf2E(x, 23.4, 10, 1.6, 1.2, '#2a2f44', .4); pxcfEll(x, 23.6, 10.4, .8, .45, 0, '#ef4b4b'); }
+else cf2Mund(x, 22.4, 9.6, 24.4, 9.4, .4, .4);
+cf2Glanz(x, 9, 9.4, 3.6, .9, -.15, .45); cf2Glanz(x, 19.2, 4.6, 1.4, .6, -.5, .5);
+}
+function cf2Stampfer(x, fr, braun) {
+const c = braun ? ['#e0c49a', '#8a6a4a', '#5a3e24'] : ['#e4eaf0', '#7a8698', '#4a5464'];
+pxcfRund(x, .6, .6, 26.8, 23.8, 2.4); x.fillStyle = cf2Rad(x, 14, 11, 15, c[0], c[1], c[2]); x.fill(); pxcfUm(x, .8);
+pxcfRund(x, 2, 1.6, 24, 2, 1); x.fillStyle = 'rgba(255,255,255,.35)'; x.fill();
+[[5, 5.6], [23, 5.6], [5, 19.2], [23, 19.2]].forEach(([a, b]) => cf2E(x, a, b, 1.1, 1.1, ['#f4f7fb', '#8a96a8', '#3a4250'], .45));
+pxcfRund(x, 10.4, 8.8, 7.2, 7.2, 1.4); x.fillStyle = '#3a4250'; x.fill(); pxcfUm(x, .6);
+if (fr % 2) { const g = x.createRadialGradient(14, 12.4, .5, 14, 12.4, 6); g.addColorStop(0, 'rgba(255,90,90,.6)'); g.addColorStop(1, 'rgba(255,90,90,0)'); x.fillStyle = g; x.beginPath(); x.arc(14, 12.4, 6, 0, Math.PI * 2); x.fill(); }
+cf2E(x, 14, 12.4, 2.6, 2.6, fr % 2 ? ['#ffe0e0', '#ef4b4b', '#a81e2a'] : ['#fffbd0', '#ffd84a', '#d9a500'], .5);
+pxcfRund(x, .6, 24, 26.8, 3.4, .8); x.fillStyle = '#ffd84a'; x.fill();
+for (let i = 0; i < 7; i++) cf2Poly(x, [[1.6 + i * 3.8, 24.2], [3.5 + i * 3.8, 27.2], [5.4 + i * 3.8, 24.2]], '#3a4250', 0);
+pxcfRund(x, .6, 24, 26.8, 3.4, .8); pxcfUm(x, .7);
+}
+
+
+const CF2_F = {
+affe: cf2Affe, alien: cf2Alien, aufziehmaus: cf2Aufziehmaus, blechente: cf2Blechente, hund: cf2Hund, kuerbis: cf2Kuerbis, lebkuchenmann: cf2Lebkuchen, maulwurf: cf2Maulwurf,
+minidino: cf2Minidino, nashorn: cf2Nashorn, pirat: cf2Pirat, pudding: cf2Pudding, raupe: cf2Raupe, ritterchen: cf2Ritter, schneewicht: cf2Schneewicht, skorpion: cf2Skorpion,
+steinkerl: cf2Steinkerl, u9krake: cf2Krake, uhrkaefer: cf2Uhrkaefer, wolkenschaf: cf2Wolkenschaf, wurzelwicht: cf2Wurzelwicht, ziege: cf2Ziege, zwolke: cf2Zwolke,
+strandkrabbe: (x, fr) => { x.save(); x.scale(20 / 16, 13 / 12); pxcfKrabbe(x, fr); x.restore(); },
+papagei: cf2Papagei, ufo: cf2Ufo, zdrache: cf2Zdrache, papierflieger: cf2Flieger, papierdrache: cf2Papierdrache, taube: cf2Taube, fledermaus: cf2Fledermaus, rotkehlchen: cf2Rotkehlchen,
+gluehkaefer: cf2Gluehkaefer, flugsaurier: cf2Flugsaurier, geier: cf2Geier, zuckerbiene: (x, fr) => cf2Biene(x, fr, false), wespe: (x, fr) => { x.save(); x.scale(24 / 22, 16 / 14); cf2Biene(x, fr, true); x.restore(); },
+drachling: cf2Drachling, schneeeule: cf2Schneeeule, silbermoewe: (x, fr) => { x.save(); x.scale(22 / 20, 1); pxcfMoewe(x, fr); x.restore(); }, u9qualle: cf2Qualle, blechvogel: cf2Blechvogel,
+vogel: cf2Vogelblau, motte: cf2Motte, kraehe: cf2Kraehe,
+froschlein: cf2Froschlein, kreisel: cf2Kreisel, aufziehfrosch: cf2Aufziehfrosch, spinne: cf2Spinne, steinchen: cf2Steinchen, bonbon: cf2Bonbon, einsiedler: cf2Einsiedler,
+u9seestern: cf2Seestern, mutter: cf2Mutter, schaefchen: cf2Schaefchen, schnecke: cf2Schnecke,
+rollball: (x, fr) => cf2Ball(x, 12, fr, ['#ffffff', '#eef1f6', '#a8b4c4'], cf2Fussmuster, Math.PI / 4),
+mondkaefer: (x, fr) => cf2Kaefer(x, fr, { w: 14, h: 10, cols: ['#e0ccff', '#8a5ae0', '#4a2890'] }),
+eiskaefer: (x, fr) => cf2Kaefer(x, fr, { w: 16, h: 11, cols: ['#ffffff', '#a8dcff', '#4a9ad8'], kopf: ['#d4f0ff', '#7fc0f0', '#3a7ab8'] }),
+kaefer: (x, fr) => cf2Kaefer(x, fr, { w: 16, h: 12, cols: ['#a8d0ff', '#2f6fc8', '#1a3e80'] }),
+marienkaefer: (x, fr) => cf2Kaefer(x, fr, { w: 16, h: 12, links: true, cols: ['#ffb0a8', '#e8323a', '#a01a24'], punkte: [[-.5, -.35, 1], [.45, -.45, .9], [-.25, .45, .9], [.55, .35, .8]] }),
+mistkaefer: (x, fr) => cf2Kaefer(x, fr, { w: 16, h: 11, links: true, horn: true, cols: ['#7aba8a', '#2f6a40', '#183a24'] }),
+zahnradk: cf2Zahnrad, eichel: cf2Eichel, schneemann: cf2Schneemann, kanone: cf2Kanone
+};
+function cf2Finde(name) {
+const m = /^([a-z0-9]+)_([a-z])_(\d+)$/.exec(name); if (!m) return null;
+const n = m[1], v = m[2], fr = Number(m[3]);
+if (v === 'a' && CF2_F[n]) { const f = CF2_F[n]; return x => f(x, fr); }
+if (v === 'a' && CF2_BAELLE[n]) { const [w, cols, mu] = CF2_BAELLE[n]; return x => cf2Ball(x, w, fr, cols, mu); }
+if (n === 'geist' && (v === 'a' || v === 'b')) return x => cf2Geist(x, fr, v === 'b');
+if (n === 'robbe' && (v === 'a' || v === 'm')) return x => cf2Robbe(x, fr, v === 'm');
+if (n === 'stampfer' && (v === 'a' || v === 'b')) return x => cf2Stampfer(x, fr, v === 'b');
+return null;
+}
+if (typeof pxcfFinde === 'function') { const altFinde = pxcfFinde; pxcfFinde = function (name) { return altFinde(name) || cf2Finde(name); }; }
 
 /*@@src freunde.js@@*/
 
