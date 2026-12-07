@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-uvasVU82ctjxEV/OfOg2W8KmvBjOJN77EdIdGy+A+cw=' 'sha256-X94W16a3bbvCtkHAwsgbP+8lfLqR5twjoRcKT2m5sUM=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-03V5y27HLBw0nqCqhWVkJDpJJKjescubzXSQde2gqeI=' 'sha256-gfOlr1H2wGBMxpi23N9+9uE+s8S4STv83TslSTtQzyM=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -10617,8 +10617,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.32.0';
-var MAP = {"probe":0,"files":[[10607,"fehler_kern.js"],[10896,null],[10898,"data.js"],[11675,"data_more.js"],[12054,"data_su2.js"],[12281,"data_es.js"],[12654,"data_wissen.js"],[12856,"data_v21.js"],[13544,"data_v24.js"],[14035,"data_v25.js"],[14524,"data_v26.js"],[14623,"data_v29.js"],[14935,"data_v30.js"],[15296,"data_v31.js"],[15602,"data_kunst.js"],[15799,"data_v214.js"],[15902,"data_v216.js"],[16195,"schrift.js"],[16499,"eingabe.js"],[16710,"data_k34m.js"],[17231,"data_k34d.js"],[17585,"data_k34s.js"],[18043,"data_v224.js"],[18916,"data_v225w.js"],[19285,"data_v225k.js"],[19729,"data_herz.js"],[20083,"data_fb226.js"],[20226,"data_tf226.js"],[20433,"data_v227a.js"],[21535,"data_v227b.js"],[22489,"data_h28b.js"],[22529,"data_l28a.js"],[23395,"data_l28b.js"],[24575,"data_schaetz.js"],[25057,"data_party8.js"],[25107,"data_alce.js"],[25781,"data_alce2.js"],[26030,"data_alce3.js"],[26445,"data_alce4.js"],[27264,"registry.js"],[27778,"app.js"],[29108,"fun.js"],[29696,"fun2.js"],[30012,"atelier.js"],[30386,"kunst225.js"],[30576,"herz.js"],[30940,"reise.js"],[31242,"iglu.js"],[31408,"offline.js"],[31518,"party.js"],[32002,"meine.js"],[32358,"loeffel.js"],[32529,"trend.js"],[33071,"fun228a.js"],[33932,"fun228b.js"],[34609,"kueche.js"],[35648,"stimme.js"],[35703,"klassen.js"],[35856,"freunde_vorab.js"],[35877,"mut.js"],[36299,"schule.js"],[36788,"fussball226.js"],[37110,"schaetzen.js"],[37541,"party8.js"],[38160,"tiere.js"],[38619,"fussball232.js"],[38834,"party8b.js"],[39136,"weg.js"],[39357,"px.js"],[39782,"px_fein.js"],[39859,"px_data.js"],[40116,"pxwelt.js"],[40200,"px_abenteuer.js"],[41033,"px_abenteuer2.js"],[41788,"px_abenteuer3.js"],[42179,"px_abenteuer4.js"],[42389,"px_baukasten.js"],[42516,"px_abenteuer_fein.js"],[42745,"px_abenteuer_fein2.js"],[43097,"px_abenteuer5.js"],[43504,"px_abenteuer6.js"],[43781,"px_abenteuer7.js"],[44137,"px_level300.js"],[44688,"px_schwach300.js"],[44762,"px_zwei300.js"],[44876,"px_abenteuer8.js"],[45233,"px_abenteuer9.js"],[45587,"px_level660.js"],[45928,"px_abenteuer10.js"],[46077,"px_level730.js"],[46166,"px_abenteuer11.js"],[46320,"px_level740.js"],[46409,"px_geist740.js"],[46505,"px_abenteuer12.js"],[46651,"px_level760.js"],[46740,"px_abenteuer13.js"],[46876,"px_level770.js"],[46965,"px_abenteuer14.js"],[47089,"px_level7130.js"],[47178,"px_abenteuer15.js"],[47345,"px_level7180.js"],[47611,"px_abenteuer16.js"],[47842,"px_level7270.js"],[48016,"lumicheckt300.js"],[48209,"schreiben300.js"],[48423,"rechenkarte300.js"],[48543,"einmaleins730.js"],[48720,"lerncheck300.js"],[48943,"material300.js"],[49273,"lernweg300.js"],[49797,"px_ski.js"],[50439,"px_wurf.js"],[50968,"px_insel.js"],[52169,"px_kicker.js"],[53104,"px_eis.js"],[54090,"px_run.js"],[55305,"px_brk.js"],[56267,"px_pol.js"],[57618,"px_frog.js"],[58878,"px_angel.js"],[60193,"px_golf.js"],[61227,"px_tauch.js"],[62492,"px_hockey.js"],[63448,"px_lab.js"],[64783,"px_plopp.js"],[65989,"px_stadion.js"],[67500,"px_stadion2.js"],[67552,"px_training.js"],[67921,"cm.js"],[68411,"cmwelt.js"],[68467,"cm_baeck.js"],[69260,"cm_bahn.js"],[70024,"cm_detek.js"],[70741,"cm_markt.js"],[71454,"ff.js"],[71611,"ff_mathe.js"],[73601,"ff_deutsch.js"],[75193,"ff_sach_a.js"],[77453,"ff_sach_b.js"],[79683,"ff_sprachen.js"],[82091,"zm.js"],[83004,"tt.js"],[83217,"data_tagebuch.js"],[83260,"data_hoerspiel.js"],[83419,"leseecke.js"],[83746,"kt.js"],[84049,"comicbuch.js"],[84327,"alce.js"],[84490,"alce_aufg.js"],[84681,"formen.js"],[85132,"data_formen.js"],[85373,"data_formen2.js"],[85595,"spielzeit.js"],[85817,"data_faktmeinung.js"],[85936,"data_es248.js"],[86200,"data_en249.js"],[86439,"data_wissen249.js"],[86870,"data_kunst249.js"],[87153,"data_fussball250.js"],[87277,"data_werte252.js"],[87530,"data_lesen252.js"],[87591,"data_k34_252.js"],[87677,"art254.js"],[87795,"data_werte255.js"],[87933,"data_lesen255.js"],[88069,"forscher255.js"],[88217,"zufall250.js"],[88263,"stufe259.js"],[88273,"advent.js"],[88536,"wdh.js"],[88634,"eswarm288.js"],[88685,"abwechslung294.js"],[88760,"bilder293a.js"],[88850,"bilder293b.js"],[88980,"bilder293c.js"],[89078,"bilder293d.js"],[89200,"bilder293e.js"],[89364,"bilder293f.js"],[89445,"bilder292.js"],[89891,"denk.js"],[89928,"data_viaje265.js"],[90071,"klassenarbeit.js"],[90204,"quizduell.js"],[90327,"neu267.js"],[90592,"prog.js"],[90697,"lernstand.js"],[90764,"blatt.js"],[90866,"uebung295.js"],[91188,"schuh296.js"],[91396,"uebung297.js"],[91783,"minus298.js"],[92024,"schrift299.js"],[92152,"data_es271.js"],[92266,"plus269.js"],[92360,"schach.js"],[92592,"schachtaktik.js"],[92844,"schachreise740.js"],[92929,"fun270.js"],[93092,"data_neu274.js"],[93309,"plus272.js"],[93363,"spiele274.js"],[93486,"kasten.js"],[93590,"erklaer.js"],[93703,"apa.js"],[93784,"neu276.js"],[93925,"spiele276.js"],[93975,"neu277.js"],[94154,"spiele277.js"],[94409,"lernen278.js"],[94678,"spiele278.js"],[95021,"lernen279.js"],[95347,"lernen279b.js"],[95756,"spanisch280.js"],[96048,"spanisch283.js"],[96281,"mehr281.js"],[96427,"grafik280.js"],[96806,"tiefsee280.js"],[97084,"abenteuer280.js"],[97296,"abenteuer281.js"],[97408,"design281.js"],[97540,"party281.js"],[97671,"grafik281.js"],[97888,"traumtor292.js"],[98095,"kart293.js"],[98372,"lumi_live.js"],[98488,"sicher.js"],[98672,"stil.js"],[98726,"zurueck287.js"],[98769,"nfbilder300.js"],[98932,"formen300.js"],[99539,"musik300.js"],[99751,"lernweg300b.js"],[99874,"lernweg300c.js"],[100034,"espanol300.js"],[100140,"fabel310_bild.js"],[100391,"fabel310.js"],[100782,"eisbude310.js"],[101008,"turbo310.js"],[101213,"sumo310.js"],[101348,"beifahrer310.js"],[101423,"dreier310.js"],[101539,"ring310.js"],[101648,"loch330.js"],[101998,"reise340.js"],[102068,"fisch340.js"],[102624,"rutsche340.js"],[103035,"knobel340.js"],[103273,"frucht350.js"],[103578,"vulkan350.js"],[103821,"delfin350.js"],[104016,"musik350.js"],[104186,"arcade360.js"],[104302,"strasse360.js"],[104598,"blasen360.js"],[104806,"meer360.js"],[104975,"spirale360.js"],[105139,"sterne360.js"],[105346,"alt360a.js"],[105616,"alt360b.js"],[105809,"alt360c.js"],[106063,"alt360d.js"],[106226,"alt370a.js"],[106423,"alt370b.js"],[106627,"alt370c.js"],[106765,"gl390.js"],[107008,"lauf390.js"],[107517,"ab3_level.js"],[107862,"abenteuer400.js"],[108356,"figuren410.js"],[108451,"kart410.js"],[108804,"show410.js"],[109119,"ball410.js"],[109432,"fussball420.js"],[109857,"farbe420.js"],[110138,"flug430.js"],[110328,"sport430.js"],[110699,"insel440.js"],[110979,"buddel440.js"],[111338,"party450.js"],[111746,"tiere450.js"],[112158,"malbuch460a.js"],[112481,"malbuch460b.js"],[112740,"malbuch460c.js"],[112845,"malkunst590.js"],[113387,"malweihn7180.js"],[113798,"malweihn7230.js"],[114129,"malweich7240.js"],[114673,"malweich7250.js"],[115003,"malszene7260.js"],[115813,"airhockey470.js"],[116090,"zwei480.js"],[116124,"minigolf480.js"],[116401,"schneeball480.js"],[116699,"billard480.js"],[116924,"kissen490.js"],[117270,"gleiter490.js"],[117644,"koch490.js"],[118078,"pxzwei501.js"],[118101,"belohnung311.js"],[118262,"belohnung480.js"],[118345,"einst502.js"],[118386,"pixmal510_bilder.js"],[118698,"pixmal530_bilder.js"],[118820,"pixmal7180_bilder.js"],[118860,"pixmal510.js"],[119462,"druck311.js"],[119644,"zwei580.js"],[119831,"gym550.js"],[120155,"gym550_mathe5.js"],[120423,"gym550_deutsch5.js"],[120625,"gym550_englisch5.js"],[120736,"gym550_nawi5.js"],[120999,"gym550_gesell5.js"],[121233,"gym550_mehr5.js"],[121387,"gym600_mathe6.js"],[121633,"gym600_deutsch6.js"],[121795,"gym600_englisch6.js"],[121948,"gym600_nawi6.js"],[122236,"gym600_gesell6.js"],[122441,"gym630_mathe7.js"],[122722,"gym630_mathe8.js"],[122941,"gym630_deutsch.js"],[123213,"gym630_englisch.js"],[123433,"gym630_nawi7.js"],[123681,"gym630_nawi8.js"],[123921,"gym630_gesell.js"],[124297,"gym630_mehr.js"],[124665,"gym700_5.js"],[125200,"gym700_6a.js"],[125591,"gym700_6b.js"],[125951,"gym720_7a.js"],[126256,"gym720_7b.js"],[126645,"gym720_8a.js"],[126928,"gym720_8b.js"],[127443,"gym730_56.js"],[127660,"gym740_mehr.js"],[127829,"gym740_9.js"],[128215,"gym750_d5.js"],[128344,"gym750_e5.js"],[128550,"gym750_e67.js"],[128645,"gym750_nawi.js"],[128790,"gym750_gesell.js"],[128943,"gym750_mathe.js"],[129214,"gym790_9m.js"],[129526,"gym790_9de.js"],[129965,"gym790_9n.js"],[130378,"gym790_9g.js"],[130765,"gym790_tief.js"],[131059,"gym7100_9.js"],[131237,"gym7130_10m.js"],[131676,"gym7130_10g.js"],[132058,"gym7130_10s.js"],[132277,"k2_610.js"],[132354,"k2_sach610a.js"],[132603,"k2_sach610b.js"],[133098,"k2_deutsch610.js"],[133432,"k2_englisch610.js"],[133597,"k34_650.js"],[133874,"k34_sach650b.js"],[134183,"k34_sach650c.js"],[134612,"k34_deutsch650.js"],[134991,"k34_mehr650.js"],[135663,"lern670.js"],[135739,"werte680.js"],[136161,"kunst680.js"],[136567,"englisch680.js"],[136787,"englisch750.js"],[136985,"kunst690.js"],[137079,"hoeren690.js"],[137221,"werte700.js"],[137491,"kunst700.js"],[137823,"es710.js"],[138278,"mehr710.js"],[138635,"es720.js"],[139147,"mehr730.js"],[139414,"mehr730d.js"],[139518,"mathe740.js"],[139799,"es740.js"],[139883,"es750.js"],[140031,"deutsch740.js"],[140202,"deutsch750.js"],[140418,"spiele760.js"],[140648,"lernen770.js"],[140875,"m4_7100.js"],[141122,"k4_7100.js"],[141485,"musport_7110.js"],[142166,"fit_7130.js"],[142302,"es7130.js"],[142422,"kunst7140.js"],[142466,"lehrplan7140.js"],[142654,"merkblatt7140.js"],[142943,"ratebremse770.js"],[142999,"pixel611.js"],[143035,"px620.js"],[143222,"px_arena.js"],[143615,"px_billard.js"],[143876,"px_koch.js"],[144275,"px_kart.js"],[144635,"px640.js"],[144658,"px_kissen.js"],[145039,"px_autoball.js"],[145334,"px_buddel.js"],[145566,"px_inselab.js"],[145798,"px720.js"],[145917,"px_tennis.js"],[146310,"px_natur.js"],[146867,"px_zweiweg.js"],[147245,"px_takt.js"],[147589,"px_buch.js"],[147963,"px_dorf.js"],[148373,"px_turm770.js"],[148663,"px_schlange770.js"],[148858,"px_bloecke770.js"],[149076,"px_kraft7180.js"],[149527,"px_karriere7180.js"],[149842,"px_tierfreunde7180.js"],[150107,"px_geschichte7180.js"],[150374,"lg800_basis.js"],[150538,"lg800_garten.js"],[150763,"lg800_bahnhof.js"],[150987,"lg800_karte.js"],[151276,"gym800_koord.js"],[151426,"lg810_kombi.js"],[151661,"lg810_buecherei.js"],[151878,"uebung7190.js"],[152164,"uebung7200.js"],[152434,"uebung7210.js"],[152562,"uebung7220.js"],[152864,"uebung7280.js"],[153423,"uebung7281.js"],[153761,"klasse7320.js"],[154279,"klasse7321.js"],[154735,"klasse7322.js"],[155051,"gym7280.js"],[155424,"schlitten7280.js"],[155761,"px_comic7290.js"],[155898,"px_comicfig7300.js"],[156207,"px_comicfig7310.js"],[156997,"px_comicfig7320.js"],[157683,"freunde.js"],[157820,"start.js"],[157830,null],[157840,null]]};
+var VER = '7.33.0';
+var MAP = {"probe":0,"files":[[10607,"fehler_kern.js"],[10896,null],[10898,"data.js"],[11675,"data_more.js"],[12054,"data_su2.js"],[12281,"data_es.js"],[12654,"data_wissen.js"],[12856,"data_v21.js"],[13544,"data_v24.js"],[14035,"data_v25.js"],[14524,"data_v26.js"],[14623,"data_v29.js"],[14935,"data_v30.js"],[15296,"data_v31.js"],[15602,"data_kunst.js"],[15799,"data_v214.js"],[15902,"data_v216.js"],[16195,"schrift.js"],[16499,"eingabe.js"],[16710,"data_k34m.js"],[17231,"data_k34d.js"],[17585,"data_k34s.js"],[18043,"data_v224.js"],[18916,"data_v225w.js"],[19285,"data_v225k.js"],[19729,"data_herz.js"],[20083,"data_fb226.js"],[20226,"data_tf226.js"],[20433,"data_v227a.js"],[21535,"data_v227b.js"],[22489,"data_h28b.js"],[22529,"data_l28a.js"],[23395,"data_l28b.js"],[24575,"data_schaetz.js"],[25057,"data_party8.js"],[25107,"data_alce.js"],[25781,"data_alce2.js"],[26030,"data_alce3.js"],[26445,"data_alce4.js"],[27264,"registry.js"],[27778,"app.js"],[29109,"fun.js"],[29697,"fun2.js"],[30013,"atelier.js"],[30387,"kunst225.js"],[30577,"herz.js"],[30941,"reise.js"],[31243,"iglu.js"],[31409,"offline.js"],[31519,"party.js"],[32003,"meine.js"],[32359,"loeffel.js"],[32530,"trend.js"],[33072,"fun228a.js"],[33933,"fun228b.js"],[34610,"kueche.js"],[35649,"stimme.js"],[35704,"klassen.js"],[35857,"freunde_vorab.js"],[35878,"mut.js"],[36300,"schule.js"],[36789,"fussball226.js"],[37111,"schaetzen.js"],[37542,"party8.js"],[38161,"tiere.js"],[38620,"fussball232.js"],[38835,"party8b.js"],[39137,"weg.js"],[39358,"px.js"],[39783,"px_fein.js"],[39860,"px_data.js"],[40117,"pxwelt.js"],[40201,"px_abenteuer.js"],[41034,"px_abenteuer2.js"],[41789,"px_abenteuer3.js"],[42180,"px_abenteuer4.js"],[42390,"px_baukasten.js"],[42517,"px_abenteuer_fein.js"],[42746,"px_abenteuer_fein2.js"],[43098,"px_abenteuer5.js"],[43505,"px_abenteuer6.js"],[43782,"px_abenteuer7.js"],[44138,"px_level300.js"],[44689,"px_schwach300.js"],[44763,"px_zwei300.js"],[44877,"px_abenteuer8.js"],[45234,"px_abenteuer9.js"],[45588,"px_level660.js"],[45929,"px_abenteuer10.js"],[46078,"px_level730.js"],[46167,"px_abenteuer11.js"],[46321,"px_level740.js"],[46410,"px_geist740.js"],[46506,"px_abenteuer12.js"],[46652,"px_level760.js"],[46741,"px_abenteuer13.js"],[46877,"px_level770.js"],[46966,"px_abenteuer14.js"],[47090,"px_level7130.js"],[47179,"px_abenteuer15.js"],[47346,"px_level7180.js"],[47612,"px_abenteuer16.js"],[47843,"px_level7270.js"],[48017,"lumicheckt300.js"],[48210,"schreiben300.js"],[48424,"rechenkarte300.js"],[48544,"einmaleins730.js"],[48721,"lerncheck300.js"],[48944,"material300.js"],[49274,"lernweg300.js"],[49798,"px_ski.js"],[50440,"px_wurf.js"],[50969,"px_insel.js"],[52170,"px_kicker.js"],[53105,"px_eis.js"],[54091,"px_run.js"],[55306,"px_brk.js"],[56268,"px_pol.js"],[57619,"px_frog.js"],[58879,"px_angel.js"],[60194,"px_golf.js"],[61228,"px_tauch.js"],[62493,"px_hockey.js"],[63449,"px_lab.js"],[64784,"px_plopp.js"],[65990,"px_stadion.js"],[67501,"px_stadion2.js"],[67553,"px_training.js"],[67922,"cm.js"],[68412,"cmwelt.js"],[68468,"cm_baeck.js"],[69261,"cm_bahn.js"],[70025,"cm_detek.js"],[70742,"cm_markt.js"],[71455,"ff.js"],[71612,"ff_mathe.js"],[73602,"ff_deutsch.js"],[75194,"ff_sach_a.js"],[77454,"ff_sach_b.js"],[79684,"ff_sprachen.js"],[82092,"zm.js"],[83005,"tt.js"],[83218,"data_tagebuch.js"],[83261,"data_hoerspiel.js"],[83420,"leseecke.js"],[83747,"kt.js"],[84050,"comicbuch.js"],[84328,"alce.js"],[84491,"alce_aufg.js"],[84682,"formen.js"],[85133,"data_formen.js"],[85374,"data_formen2.js"],[85596,"spielzeit.js"],[85818,"data_faktmeinung.js"],[85937,"data_es248.js"],[86201,"data_en249.js"],[86440,"data_wissen249.js"],[86871,"data_kunst249.js"],[87154,"data_fussball250.js"],[87278,"data_werte252.js"],[87531,"data_lesen252.js"],[87592,"data_k34_252.js"],[87678,"art254.js"],[87796,"data_werte255.js"],[87934,"data_lesen255.js"],[88070,"forscher255.js"],[88218,"zufall250.js"],[88264,"stufe259.js"],[88274,"advent.js"],[88537,"wdh.js"],[88635,"eswarm288.js"],[88686,"abwechslung294.js"],[88761,"bilder293a.js"],[88851,"bilder293b.js"],[88981,"bilder293c.js"],[89079,"bilder293d.js"],[89201,"bilder293e.js"],[89365,"bilder293f.js"],[89446,"bilder292.js"],[89892,"denk.js"],[89929,"data_viaje265.js"],[90072,"klassenarbeit.js"],[90205,"quizduell.js"],[90328,"neu267.js"],[90593,"prog.js"],[90698,"lernstand.js"],[90765,"blatt.js"],[90867,"uebung295.js"],[91189,"schuh296.js"],[91397,"uebung297.js"],[91784,"minus298.js"],[92025,"schrift299.js"],[92153,"data_es271.js"],[92267,"plus269.js"],[92361,"schach.js"],[92593,"schachtaktik.js"],[92845,"schachreise740.js"],[92930,"fun270.js"],[93093,"data_neu274.js"],[93310,"plus272.js"],[93364,"spiele274.js"],[93487,"kasten.js"],[93591,"erklaer.js"],[93704,"apa.js"],[93785,"neu276.js"],[93926,"spiele276.js"],[93976,"neu277.js"],[94155,"spiele277.js"],[94410,"lernen278.js"],[94679,"spiele278.js"],[95022,"lernen279.js"],[95348,"lernen279b.js"],[95757,"spanisch280.js"],[96049,"spanisch283.js"],[96282,"mehr281.js"],[96428,"grafik280.js"],[96807,"tiefsee280.js"],[97085,"abenteuer280.js"],[97297,"abenteuer281.js"],[97409,"design281.js"],[97541,"party281.js"],[97672,"grafik281.js"],[97889,"traumtor292.js"],[98096,"kart293.js"],[98373,"lumi_live.js"],[98489,"sicher.js"],[98673,"stil.js"],[98727,"zurueck287.js"],[98770,"nfbilder300.js"],[98933,"formen300.js"],[99540,"musik300.js"],[99752,"lernweg300b.js"],[99875,"lernweg300c.js"],[100035,"espanol300.js"],[100141,"fabel310_bild.js"],[100392,"fabel310.js"],[100783,"eisbude310.js"],[101009,"turbo310.js"],[101214,"sumo310.js"],[101349,"beifahrer310.js"],[101424,"dreier310.js"],[101540,"ring310.js"],[101649,"loch330.js"],[101999,"reise340.js"],[102069,"fisch340.js"],[102625,"rutsche340.js"],[103036,"knobel340.js"],[103274,"frucht350.js"],[103579,"vulkan350.js"],[103822,"delfin350.js"],[104017,"musik350.js"],[104187,"arcade360.js"],[104303,"strasse360.js"],[104599,"blasen360.js"],[104807,"meer360.js"],[104976,"spirale360.js"],[105140,"sterne360.js"],[105347,"alt360a.js"],[105617,"alt360b.js"],[105810,"alt360c.js"],[106064,"alt360d.js"],[106227,"alt370a.js"],[106424,"alt370b.js"],[106628,"alt370c.js"],[106766,"gl390.js"],[107009,"lauf390.js"],[107518,"ab3_level.js"],[107863,"abenteuer400.js"],[108357,"figuren410.js"],[108452,"kart410.js"],[108805,"show410.js"],[109120,"ball410.js"],[109433,"fussball420.js"],[109858,"farbe420.js"],[110139,"flug430.js"],[110329,"sport430.js"],[110700,"insel440.js"],[110980,"buddel440.js"],[111339,"party450.js"],[111747,"tiere450.js"],[112159,"malbuch460a.js"],[112482,"malbuch460b.js"],[112741,"malbuch460c.js"],[112846,"malkunst590.js"],[113388,"malweihn7180.js"],[113799,"malweihn7230.js"],[114130,"malweich7240.js"],[114674,"malweich7250.js"],[115004,"malszene7260.js"],[115814,"airhockey470.js"],[116091,"zwei480.js"],[116125,"minigolf480.js"],[116402,"schneeball480.js"],[116700,"billard480.js"],[116925,"kissen490.js"],[117271,"gleiter490.js"],[117645,"koch490.js"],[118079,"pxzwei501.js"],[118102,"belohnung311.js"],[118263,"belohnung480.js"],[118346,"einst502.js"],[118387,"pixmal510_bilder.js"],[118699,"pixmal530_bilder.js"],[118821,"pixmal7180_bilder.js"],[118861,"pixmal510.js"],[119463,"druck311.js"],[119645,"zwei580.js"],[119832,"gym550.js"],[120156,"gym550_mathe5.js"],[120424,"gym550_deutsch5.js"],[120626,"gym550_englisch5.js"],[120737,"gym550_nawi5.js"],[121000,"gym550_gesell5.js"],[121234,"gym550_mehr5.js"],[121388,"gym600_mathe6.js"],[121634,"gym600_deutsch6.js"],[121796,"gym600_englisch6.js"],[121949,"gym600_nawi6.js"],[122237,"gym600_gesell6.js"],[122442,"gym630_mathe7.js"],[122723,"gym630_mathe8.js"],[122942,"gym630_deutsch.js"],[123214,"gym630_englisch.js"],[123434,"gym630_nawi7.js"],[123682,"gym630_nawi8.js"],[123922,"gym630_gesell.js"],[124298,"gym630_mehr.js"],[124666,"gym700_5.js"],[125201,"gym700_6a.js"],[125592,"gym700_6b.js"],[125952,"gym720_7a.js"],[126257,"gym720_7b.js"],[126646,"gym720_8a.js"],[126929,"gym720_8b.js"],[127444,"gym730_56.js"],[127661,"gym740_mehr.js"],[127830,"gym740_9.js"],[128216,"gym750_d5.js"],[128345,"gym750_e5.js"],[128551,"gym750_e67.js"],[128646,"gym750_nawi.js"],[128791,"gym750_gesell.js"],[128944,"gym750_mathe.js"],[129215,"gym790_9m.js"],[129527,"gym790_9de.js"],[129966,"gym790_9n.js"],[130379,"gym790_9g.js"],[130766,"gym790_tief.js"],[131060,"gym7100_9.js"],[131238,"gym7130_10m.js"],[131677,"gym7130_10g.js"],[132059,"gym7130_10s.js"],[132278,"k2_610.js"],[132355,"k2_sach610a.js"],[132604,"k2_sach610b.js"],[133099,"k2_deutsch610.js"],[133433,"k2_englisch610.js"],[133598,"k34_650.js"],[133875,"k34_sach650b.js"],[134184,"k34_sach650c.js"],[134613,"k34_deutsch650.js"],[134992,"k34_mehr650.js"],[135664,"lern670.js"],[135740,"werte680.js"],[136162,"kunst680.js"],[136568,"englisch680.js"],[136788,"englisch750.js"],[136986,"kunst690.js"],[137080,"hoeren690.js"],[137222,"werte700.js"],[137492,"kunst700.js"],[137824,"es710.js"],[138279,"mehr710.js"],[138636,"es720.js"],[139148,"mehr730.js"],[139415,"mehr730d.js"],[139519,"mathe740.js"],[139800,"es740.js"],[139884,"es750.js"],[140032,"deutsch740.js"],[140203,"deutsch750.js"],[140419,"spiele760.js"],[140649,"lernen770.js"],[140876,"m4_7100.js"],[141123,"k4_7100.js"],[141486,"musport_7110.js"],[142167,"fit_7130.js"],[142303,"es7130.js"],[142423,"kunst7140.js"],[142467,"lehrplan7140.js"],[142655,"merkblatt7140.js"],[142944,"ratebremse770.js"],[143000,"pixel611.js"],[143036,"px620.js"],[143223,"px_arena.js"],[143616,"px_billard.js"],[143877,"px_koch.js"],[144276,"px_kart.js"],[144636,"px640.js"],[144659,"px_kissen.js"],[145040,"px_autoball.js"],[145335,"px_buddel.js"],[145567,"px_inselab.js"],[145799,"px720.js"],[145918,"px_tennis.js"],[146311,"px_natur.js"],[146868,"px_zweiweg.js"],[147246,"px_takt.js"],[147590,"px_buch.js"],[147964,"px_dorf.js"],[148374,"px_turm770.js"],[148664,"px_schlange770.js"],[148859,"px_bloecke770.js"],[149077,"px_kraft7180.js"],[149528,"px_karriere7180.js"],[149843,"px_tierfreunde7180.js"],[150108,"px_geschichte7180.js"],[150375,"lg800_basis.js"],[150539,"lg800_garten.js"],[150764,"lg800_bahnhof.js"],[150988,"lg800_karte.js"],[151277,"gym800_koord.js"],[151427,"lg810_kombi.js"],[151662,"lg810_buecherei.js"],[151879,"uebung7190.js"],[152165,"uebung7200.js"],[152435,"uebung7210.js"],[152563,"uebung7220.js"],[152865,"uebung7280.js"],[153424,"uebung7281.js"],[153762,"klasse7320.js"],[154280,"klasse7321.js"],[154736,"klasse7322.js"],[155052,"klasse7330.js"],[155350,"klasse7331.js"],[155600,"klasse7332.js"],[155837,"gym7280.js"],[156210,"schlitten7280.js"],[156547,"px_comic7290.js"],[156684,"px_comicfig7300.js"],[156993,"px_comicfig7310.js"],[157783,"px_comicfig7320.js"],[158469,"freunde.js"],[158606,"start.js"],[158616,null],[158626,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -27779,9 +27779,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.32.0';
+const APP_VERSION = '7.33.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.33.0", d: "07.12.2026", t: ["Klasse 4 ist jetzt stärker: 17 neue große Übungen mit zusammen 487 festen Aufgaben und 66 Aufgaben-Bausteinen, die immer neue Zahlen erzeugen. Sie schließen die Lücken, die der Abgleich mit dem Kerncurriculum für Klasse 4 gezeigt hat. Die Aufgaben sind wieder abwechslungsreich wie auf Arbeitsblättern.", "Mathe (5 Übungen): Geld-Profi mit Euro und Cent, Flohmarkt, Rückgeld, Überschlag und Preis pro Stück. Größen-Mix mit km und m, kg und g, l und ml in gemischter Schreibweise, mit Komma und mit Bruchteilen. Größen schätzen mit Stützpunkten wie Tafel Schokolade, Tür und Eimer. Fahrplan und Zeitspannen mit einem Busfahrplan zum Ablesen und Umsteigen. Körper-Profi mit Ecken, Kanten, Flächen, Netzen und Kippen.", "Deutsch (3 Übungen): s, ss oder ß für Klasse 4 mit Verlängern, Wortfamilien und Formen wie aß und wusste. Rechtschreib-Werkstatt mit Dehnung, Schärfung, Fremdwörtern, Silbentrennung und Großschreibung. Lese-Profi mit Sachtexten, einer Tabelle, einem Gedicht, Meinung oder Tatsache und Tipps zum Vortragen.", "Sachunterricht: Forscher-Labor mit Wärme leiten und dämmen, Stoffe trennen und lösen, Luft, Licht und Boden. Kunst: Kunst-Profi mit Raum und Perspektive, Farbkontrasten, Drucken, Plastik und Bilder beschreiben. Sport: Sport-Profi mit Spielregeln, Leichtathletik, Turnen, Hilfestellung, Puls und Fair Play.", "Englisch: neue Gruppe „Klasse 4 und 5“ mit 6 Übungen (My day, Questions, Right now, Yesterday, Shopping and food, Town and travel). Mit der Einstellung „Englisch schon ab Klasse 2“ gab es in Klasse 4 bisher nichts Neues. Jetzt kommen simple present mit -s, Fragen mit do und does, die -ing-Form, was und were, die ersten Vergangenheitsformen, some und any, Wegbeschreibungen und Vergleiche dazu, mit Lesetexten und Hörübungen.", "Alle neuen Übungen stehen im Lernweg Klasse 4 im passenden Kapitel. Eine Klasse vorher erscheinen sie schon als Vorsprung."] },
 { v: "7.32.0", d: "07.12.2026", t: ["Neues Klassen-Training für Klasse 2 bis 4 in Sachunterricht, Englisch, Werte und Normen und Kunst: 28 große Übungen mit zusammen 1171 Aufgaben. Jede Übung hat eine Stufe für Klasse 2, eine für Klasse 3 und eine für Klasse 4 und startet passend zur eingestellten Klasse. Die Aufgaben sind abwechslungsreich wie auf Arbeitsblättern: Auswahl, richtig oder falsch, Lückentexte, Zuordnen, Sortieren, Wörter antippen, Reihenfolgen, Lesetexte und in Englisch Hörübungen.", "Sachunterricht (11 Übungen): Tiere, Pflanzen und Wald, Mein Körper, Wasser, Luft und Wetter, Magnet, Strom, Licht und Schall, Feuer, Energie und Umwelt, Orientierung und Karten, Sicher im Verkehr, Zeit und Geschichte, Zusammenleben und Mitbestimmen, Technik und Bauen. Englisch (10): Hello and me, At school, Animals, Food and drinks, Clothes and weather, My body, My home, Free time and time, In town, Festivals and stories. Werte und Normen (4): Ich und meine Gefühle, Miteinander leben, Religionen und Feste, Natur, Verantwortung und große Fragen. Kunst (3): Farben, Form, Raum und Techniken, Künstlerinnen und Künstler.", "Alle Aufgaben noch einmal geprüft: 883 Auswahl-Aufgaben (vor allem im Gymnasium-Bereich) haben jetzt eine Erklärung, die nach dem Antworten erscheint. Bei 131 Aufgaben verriet die Frage oder die Form die richtige Antwort, zum Beispiel weil nur sie ein Wort aus der Frage enthielt oder als einzige großgeschrieben war. Diese Fragen und Antworten sind umformuliert. Die Aufgabenprüfung findet jetzt keine einzige Auffälligkeit mehr.", "Comic-Modus im Pixel-Abenteuer, Etappe 3: Jetzt sind auch die Dinge der Welten gezeichnet: Truhen, Geschenkkisten, der große Pokal, Türen, Schloss und Schlüssel, Laternen, Schalter und Schalterblöcke, Uhrblöcke und Uhrknöpfe, Taktblöcke, Rätseltore, Sprungfedern, Holzstege, Wackelblöcke, Förderbänder, Loren, der Zug, die Riesenrad-Gondeln, Luftballons, Seifenblasen, Seilhaken, Funken und Funkel.", "Dazu alle 19 Endgegner der Burgen (doppelt so groß und mit Krone), der Verfolger-Dino in Welt 15 und die Oberflächen von Wasser, Lava, Honig und allen anderen Flüssigkeiten. Der Boden bekommt im Comic-Modus eine dunkle Umrisslinie und runde Ecken. Level und Regeln bleiben gleich.", "Pixel-Abenteuer: Die Laterne zum Einsammeln in dunklen Leveln ist wieder die kleine Handlaterne. Seit Welt 21 wurde dort aus Versehen eine große Straßenlaterne gemalt."] },
 { v: "7.31.0", d: "04.12.2026", t: ["Comic-Modus im Pixel-Abenteuer, Etappe 2: Alle übrigen Gegner der Welten sind jetzt im Zeichentrick-Stil gezeichnet, insgesamt 85 Figuren. Dazu gehören zum Beispiel Affe, Hund, Ziege, Nashorn, Pirat, Ritter, Kürbis, Krake, Fledermaus, Schneeeule, Bienen, Drachen und Ufos, die kleinen Krabbler wie Käfer, Schnecke und Spinne und alle rollenden Kugeln. Auch Geist, Robbe, Kanone, Stampfer und Schneemann sind neu gezeichnet.", "Das gilt, wenn die Grafik auf „🎨 Comic“ steht, im Level und auf der Weltkarte. Jede Figur ist genau so groß wie vorher und schaut in dieselbe Richtung, Level und Regeln bleiben gleich. In dunklen Leveln bleiben die Gegner weiter in der Dunkelheit versteckt."] },
 { v: "7.30.0", d: "04.12.2026", t: ["Comic-Modus im Pixel-Abenteuer, Etappe 1: Lumi ist jetzt richtig im Zeichentrick-Stil gezeichnet, in allen Haltungen (Stehen, Blinzeln, Laufen, Springen, Fallen, Landen, Klettern und Autsch) und mit den Hüten der Welten. Neu gezeichnet sind auch Fische, Herzen, Sterne, Schilder, Fahnen, ?-Kisten und die Gegner Krabbe, Eidechse, Möwe, Schneekugel, Falke und Feuerkäfer.", "Das gilt, wenn die Grafik auf „🎨 Comic“ steht. Alles andere sieht weiter aus wie im Comic-Filter, Level und Regeln sind unverändert. In dunklen Leveln bleiben Gegner und Sammelsachen in der Dunkelheit versteckt."] },
@@ -155047,6 +155048,791 @@ k32Spiel('k32k_kunst', 'kunst', 'k-klasse', 'Künstlerinnen und Künstler', 'Bek
 ['rf', 'Die Mona Lisa hängt im Louvre in Paris.', true, 'Leonardo da Vinci hat sie gemalt.'],
 ['e', 'Van Gogh malte die Sternennacht 1889. Wie viele Jahre ist das 2026 her?', 137, 'Rechne 2026 minus 1889 = 137.', 'Jahre']]
 ]);
+
+/*@@src klasse7330.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+function k4Spiel(id, w, g, t, d, i, S, lang) {
+GAMES[id] = { id, w, g, t, d, i, gen: u8Gen({ 1: S[0], 2: S[1], 3: S[2], 4: S[2] }, lang), max: 3, start: [1, 1, 1, 1], klv: [4, 4, 4] };
+}
+const k4Wahl = (prompt, answer, wrong, explain, key, visual) => mkChoice({ prompt, answer, wrong: [...new Set(wrong.filter(w => w !== answer))].slice(0, 3), explain, key, visual: visual || '' });
+const k4Em = e => bigEmoji(e, 'sm');
+
+
+const K4_SACHEN = [['ein Buch', '📕'], ['ein Puzzle', '🧩'], ['ein Kuscheltier', '🧸'], ['eine Kappe', '🧢'], ['ein Ball', '⚽'], ['ein Brettspiel', '🎲'], ['eine Tasse', '☕'], ['ein Comicheft', '📗'], ['eine Taschenlampe', '🔦'], ['ein Rucksack', '🎒']];
+function k4GeldUmrechnen() {
+const c = R.int(105, 4995); if (c % 100 === 0 || c % 100 < 5) return k4GeldUmrechnen();
+const e = Math.floor(c / 100), r = c % 100;
+if (R.chance(.5)) return mkNumber({ prompt: `Wie viel Cent sind ${u8Euro(c)}?`, answer: c, unit: 'ct', explain: `1 € = 100 ct. ${e} € sind ${e * 100} ct, dazu ${r} ct: ${fmtN(c)} ct.`, key: 'k4gu' + c });
+const tausch = e * 100 + (r % 10) * 10 + Math.floor(r / 10);
+return k4Wahl(`Wie viel Euro sind ${fmtN(c)} ct?`, u8Euro(c), [u8Euro(c * 10), u8Euro(Math.floor(c / 10)), u8Euro(tausch), u8Euro(c + 100)], `100 ct = 1 €. ${fmtN(c)} ct sind ${e} € und ${r} ct, also ${u8Euro(c)}.`, 'k4gu2' + c);
+}
+function k4GeldVergleich() {
+const e = R.int(3, 40), pool = R.shuffle([e * 100 + 90, e * 100 + 9, e * 100 + 99, (e + 1) * 100 + 5, e * 100 + 50, (e + 1) * 100]).slice(0, 4), gross = R.chance(.5);
+const a = gross ? Math.max(...pool) : Math.min(...pool);
+return k4Wahl(gross ? 'Welcher Betrag ist am größten?' : 'Welcher Betrag ist am kleinsten?', u8Euro(a), pool.filter(x => x !== a).map(u8Euro), `Erst die Euro vergleichen, dann die Cent. ${pool.slice().sort((x, y) => x - y).map(u8Euro).join(' < ')}.`, 'k4gv' + pool.join('-'));
+}
+function k4Einkauf(lv) {
+const n = lv >= 2 ? 3 : 2, S = R.shuffle(K4_SACHEN).slice(0, n), P = S.map(() => R.int(lv >= 2 ? 150 : 100, lv >= 2 ? 1490 : 990) - 0);
+P.forEach((p, i) => { P[i] = Math.round(p / 5) * 5; if (P[i] % 100 === 0) P[i] += 45; });
+const sum = P.reduce((a, b) => a + b, 0), liste = S.map((s, i) => `${s[0]} für ${u8Euro(P[i])}`).join(', '), vis = k4Em(S.map(s => s[1]).join(''));
+if (lv >= 2 && R.chance(.5)) {
+const b = sum < 2000 ? 2000 : sum < 5000 ? 5000 : 10000;
+return k4Wahl(`Auf dem Flohmarkt kaufst du ${liste}. Du bezahlst mit ${u8Euro(b)}. Wie viel Geld bekommst du zurück?`, u8Euro(b - sum), [u8Euro(b - sum + 100), u8Euro(b - sum - 10), u8Euro(b - sum + 10), u8Euro(Math.abs(b - sum - 100))],
+`Zusammen kostet alles ${u8Euro(sum)}. ${u8Euro(b)} − ${u8Euro(sum)} = ${u8Euro(b - sum)}. Tipp: Ergänze erst bis zum nächsten Euro, dann bis ${u8Euro(b)}.`, 'k4gr' + P.join('-') + b, vis);
+}
+return k4Wahl(`Auf dem Flohmarkt kaufst du ${liste}. Wie viel kostet alles zusammen?`, u8Euro(sum), [u8Euro(sum + 100), u8Euro(sum - 10), u8Euro(sum + 10), u8Euro(sum - 100)],
+`Erst die Euro: ${P.map(p => Math.floor(p / 100)).join(' + ')} = ${P.reduce((a, p) => a + Math.floor(p / 100), 0)} €. Dann die Cent: ${P.map(p => p % 100).join(' + ')} = ${P.reduce((a, p) => a + p % 100, 0)} ct. Zusammen ${u8Euro(sum)}.`, 'k4gs' + P.join('-'), vis);
+}
+const K4_MEHR = [['Bücher', '📕'], ['Puzzles', '🧩'], ['Kuscheltiere', '🧸'], ['Kappen', '🧢'], ['Bälle', '⚽'], ['Brettspiele', '🎲'], ['Tassen', '☕'], ['Comichefte', '📗']];
+function k4Flohmarkt() {
+const [ding, em] = R.pick(K4_MEHR), n = R.int(3, 9), p = R.pick([50, 75, 120, 150, 180, 250, 350]), t = n * p;
+return k4Wahl(`Du verkaufst auf dem Flohmarkt ${n} ${ding} zu je ${u8Euro(p)}. Wie viel Geld nimmst du ein?`, u8Euro(t), [u8Euro(t + p), u8Euro(t - p), u8Euro(t + 100), u8Euro(n * 100 + p)],
+`${n} · ${u8Euro(p)} = ${u8Euro(t)}. Tipp: ${n} · ${Math.floor(p / 100)} € = ${n * Math.floor(p / 100)} € und ${n} · ${p % 100} ct = ${n * (p % 100)} ct.`, 'k4gf' + n + '-' + p, k4Em(em));
+}
+function k4Ueberschlag() {
+const n = R.int(2, 5), p = R.pick([195, 295, 395, 495, 595, 695, 795, 990, 1250]), sum = n * p, geld = R.pick([1000, 2000, 2000, 5000]);
+if (sum === geld) return k4Ueberschlag();
+const ok = sum <= geld, rund = Math.round(p / 100);
+return k4Wahl(`Du hast ${u8Euro(geld)}. Du möchtest ${n} Sachen zu je ${u8Euro(p)} kaufen. Reicht dein Geld?`, ok ? 'Ja, das reicht.' : 'Nein, das reicht nicht.', [ok ? 'Nein, das reicht nicht.' : 'Ja, das reicht.'],
+`Überschlag: ${u8Euro(p)} sind etwa ${rund} €. ${n} · ${rund} € = ${n * rund} €. Genau sind es ${u8Euro(sum)}, das ist ${ok ? 'nicht mehr' : 'mehr'} als ${u8Euro(geld)}.`, 'k4gü' + n + '-' + p + '-' + geld, k4Em('💶'));
+}
+function k4Stueckpreis() {
+const [s, em] = R.pick([['Hefte', '📒'], ['Stifte', '✏️'], ['Brötchen', '🥐'], ['Äpfel', '🍎'], ['Kerzen', '🕯️'], ['Postkarten', '💌']]), n = R.int(2, 6), p = R.int(7, 50) * 5, t = n * p;
+return mkNumber({ prompt: `${n} ${s} kosten zusammen ${u8Euro(t)}. Wie viel Cent kostet ein Stück?`, answer: p, unit: 'ct', visual: k4Em(em), explain: `${u8Euro(t)} = ${fmtN(t)} ct. ${fmtN(t)} : ${n} = ${p} ct.`, key: 'k4gp' + n + '-' + p });
+}
+function k4Guenstiger() {
+const n = R.pick([4, 5, 6, 8, 10]), einzel = R.pick([35, 40, 45, 50, 60]), stueck = einzel + R.pick([-10, -5, 5, 10]), pack = n * stueck;
+const besser = stueck < einzel ? 'die Packung' : 'einzeln kaufen';
+return k4Wahl(`Eine Packung mit ${n} Brötchen kostet ${u8Euro(pack)}. Ein einzelnes Brötchen kostet ${einzel} ct. Was ist pro Brötchen günstiger?`, besser, [besser === 'die Packung' ? 'einzeln kaufen' : 'die Packung', 'beides kostet gleich viel'],
+`In der Packung kostet ein Brötchen ${fmtN(pack)} ct : ${n} = ${stueck} ct. Einzeln kostet es ${einzel} ct. Also ist ${besser === 'die Packung' ? 'die Packung' : 'einzeln kaufen'} günstiger.`, 'k4gg' + n + '-' + einzel + '-' + stueck, k4Em('🥐'));
+}
+function k4Sparen() {
+const w = R.pick([150, 200, 250, 300, 350, 400, 450, 500]), n = R.int(3, 10), ziel = w * n;
+return mkNumber({ prompt: `Du sparst jede Woche ${u8Euro(w)}. Nach wie vielen Wochen hast du ${u8Euro(ziel)}?`, answer: n, unit: 'Wochen', visual: k4Em('🐷'), explain: `${u8Euro(ziel)} : ${u8Euro(w)} = ${n}. Probe: ${n} · ${u8Euro(w)} = ${u8Euro(ziel)}.`, key: 'k4gsp' + w + '-' + n });
+}
+k4Spiel('geld4', 'mathe', 'm-groessen', 'Geld-Profi Klasse 4', 'Euro und Cent, Flohmarkt, Rückgeld, Überschlag und Preis pro Stück', '💶', [
+[k4GeldUmrechnen, k4GeldUmrechnen, k4GeldVergleich, k4GeldVergleich, () => k4Einkauf(1), () => k4Einkauf(1), k4Flohmarkt,
+['w', 'Wie schreibt man 7 Euro und 5 Cent mit Komma?', '7,05 €', ['7,5 €', '7,50 €', '75 €'], 'Die Cent stehen immer mit zwei Stellen hinter dem Komma: 5 ct werden zu ,05.'],
+['w', 'Wie viele Cent sind 1 €?', '100 ct', ['10 ct', '1000 ct', '50 ct'], '1 € = 100 ct.'],
+['rf', '3,50 € und 350 ct sind gleich viel Geld.', true, '3 € = 300 ct, dazu 50 ct: 350 ct.'],
+['rf', '0,99 € ist mehr als 1 €.', false, '0,99 € sind 99 ct. 1 € sind 100 ct. 1 € ist also mehr.']],
+[() => k4Einkauf(2), () => k4Einkauf(2), () => k4Einkauf(2), k4Flohmarkt, k4Flohmarkt, k4Ueberschlag, k4Ueberschlag, k4GeldUmrechnen,
+['w', 'Du willst wissen, ob 20 € für 4 Bücher zu je 4,95 € reichen. Wie rechnest du schnell?', '4 · 5 € = 20 €', ['4 + 5 € = 9 €', '4 · 4 € = 16 €', '20 € : 2 = 10 €'], '4,95 € sind fast 5 €. Überschlag: 4 · 5 € = 20 €. Genau kostet es etwas weniger, 19,80 €.'],
+['l', 'Fülle die Lücken.', 'Auf dem Flohmarkt schreibe ich {Preise|Namen} an die Sachen. Wer mit einem großen Schein bezahlt, bekommt {Rückgeld|Taschengeld} von mir.', 'Preise zeigen, was etwas kostet. Rückgeld bekommt man, wenn man mit einem größeren Schein bezahlt.'],
+['e', 'Ein Kuchenstück kostet 1,20 €. Wie viel Cent kosten 5 Stück?', 600, '5 · 120 ct = 600 ct = 6 €.', 'ct']],
+[k4Stueckpreis, k4Stueckpreis, k4Guenstiger, k4Guenstiger, k4Sparen, k4Sparen, k4Ueberschlag, () => k4Einkauf(3),
+['e', 'Du hast 50 €. Du kaufst ein Spiel für 23,50 € und ein Buch für 12,75 €. Wie viel Cent bleiben dir?', 1375, '23,50 € + 12,75 € = 36,25 €. 50 € − 36,25 € = 13,75 € = 1375 ct.', 'ct'],
+['e', 'Drei Freunde teilen sich eine Pizza für 13,50 €. Wie viel Cent zahlt jeder?', 450, '13,50 € = 1350 ct. 1350 : 3 = 450 ct = 4,50 €.', 'ct'],
+['w', 'Ein Saft kostet im Laden 1,29 €. Wie viel kosten etwa 10 Säfte?', 'etwa 13 €', ['etwa 1 €', 'etwa 130 €', 'etwa 3 €'], '1,29 € sind fast 1,30 €. 10 · 1,30 € = 13 €.']]
+]);
+
+
+const K4_EINH = [['km', 'm', 1000, 'lang', 'Meter'], ['kg', 'g', 1000, 'schwer', 'Gramm'], ['l', 'ml', 1000, 'viel', 'Milliliter'], ['m', 'cm', 100, 'lang', 'Zentimeter'], ['t', 'kg', 1000, 'schwer', 'Kilogramm'], ['cm', 'mm', 10, 'lang', 'Millimeter']];
+const k4Komma = (n, f) => { const g = Math.floor(n / f), r = n % f; if (!r) return String(g); const st = f === 1000 ? 3 : f === 100 ? 2 : 1; return g + ',' + String(r).padStart(st, '0').replace(/0+$/, ''); };
+const k4Gem = (n, E) => { const g = Math.floor(n / E[2]), r = n % E[2]; return g && r ? `${g} ${E[0]} ${r} ${E[1]}` : g ? `${g} ${E[0]}` : `${r} ${E[1]}`; };
+function k4Kleiner(E) { return E[2] === 1000 ? R.pick([50, 100, 125, 200, 250, 300, 400, 500, 600, 750, 800, 900, 5, 25]) : E[2] === 100 ? R.int(1, 99) : R.int(1, 9); }
+function k4Gemischt() {
+const E = R.pick(K4_EINH), g = R.int(1, 9), r = k4Kleiner(E), n = g * E[2] + r;
+if (R.chance(.55)) return mkNumber({ prompt: `${g} ${E[0]} ${r} ${E[1]} = ? ${E[1]}`, answer: n, unit: E[1], explain: `1 ${E[0]} = ${fmtN(E[2])} ${E[1]}. ${g} ${E[0]} = ${fmtN(g * E[2])} ${E[1]}, dazu ${r} ${E[1]}: ${fmtN(n)} ${E[1]}.`, key: 'k4mg' + E[0] + n });
+const z = E[2] / 10, g2 = Math.floor(n / z), r2 = n % z;
+const falsch = [r2 ? `${g2} ${E[0]} ${r2} ${E[1]}` : `${g2} ${E[0]}`, E[2] > 10 && r * 10 < E[2] ? `${g} ${E[0]} ${r * 10} ${E[1]}` : `${g} ${E[0]} ${(r + 1) % E[2]} ${E[1]}`, `${g + 1} ${E[0]} ${r} ${E[1]}`, `${Math.max(1, g - 1)} ${E[0]} ${r} ${E[1]}`];
+return k4Wahl(`Wie schreibt man ${fmtN(n)} ${E[1]} anders?`, k4Gem(n, E), falsch, `${fmtN(E[2])} ${E[1]} = 1 ${E[0]}. In ${fmtN(n)} ${E[1]} stecken ${g} ${E[0]} und ${r} ${E[1]}.`, 'k4mg2' + E[0] + n);
+}
+function k4KommaAufgabe() {
+const E = R.pick(K4_EINH.slice(0, 4)), g = R.int(0, 9), r = E[2] === 1000 ? R.pick([500, 250, 750, 200, 100, 50, 600, 800]) : R.pick([25, 50, 75, 5, 10, 35, 80, 99]), n = g * E[2] + r;
+if (!g && !r) return k4KommaAufgabe();
+return mkNumber({ prompt: `${k4Komma(n, E[2])} ${E[0]} = ? ${E[1]}`, answer: n, unit: E[1], explain: `Vor dem Komma stehen ganze ${E[0]}, dahinter die ${E[4]}. ${k4Komma(n, E[2])} ${E[0]} = ${g} ${E[0]} ${r} ${E[1]} = ${fmtN(n)} ${E[1]}.`, key: 'k4mk' + E[0] + n });
+}
+const K4_BRUCH = [['½ kg', 500, 'g', 'Die Hälfte von 1000 g'], ['¼ kg', 250, 'g', 'Ein Viertel von 1000 g'], ['¾ kg', 750, 'g', 'Drei Viertel von 1000 g'], ['½ l', 500, 'ml', 'Die Hälfte von 1000 ml'],
+['¼ l', 250, 'ml', 'Ein Viertel von 1000 ml'], ['¾ l', 750, 'ml', 'Drei Viertel von 1000 ml'], ['½ km', 500, 'm', 'Die Hälfte von 1000 m'], ['¾ km', 750, 'm', 'Drei Viertel von 1000 m'], ['½ h', 30, 'min', 'Die Hälfte von 60 min'],
+['¼ h', 15, 'min', 'Ein Viertel von 60 min'], ['¾ h', 45, 'min', 'Drei Viertel von 60 min'], ['½ m', 50, 'cm', 'Die Hälfte von 100 cm'], ['¼ m', 25, 'cm', 'Ein Viertel von 100 cm'], ['1½ h', 90, 'min', '60 min und die Hälfte von 60 min'],
+['2½ kg', 2500, 'g', '2000 g und die Hälfte von 1000 g'], ['1¼ l', 1250, 'ml', '1000 ml und ein Viertel von 1000 ml']];
+function k4BruchGroesse() { const [a, n, u, e] = R.pick(K4_BRUCH); return mkNumber({ prompt: `${a} = ? ${u}`, answer: n, unit: u, explain: `${e}: ${fmtN(n)} ${u}.`, key: 'k4mb' + a }); }
+function k4Ordnen() {
+const E = R.pick(K4_EINH.slice(0, 4)), f = E[2], g = R.int(1, 4), set = new Set();
+while (set.size < 4) set.add(g * f + R.pick(f === 1000 ? [0, 50, 200, 250, 500, 750, 20, 700, 75] : [0, 5, 20, 25, 50, 75, 2, 70]));
+const W = [...set], gross = R.chance(.6), a = gross ? Math.max(...W) : Math.min(...W);
+const zeig = n => { const t = R.int(0, 2); return t === 0 ? `${fmtN(n)} ${E[1]}` : t === 1 && n % f ? `${k4Komma(n, f)} ${E[0]}` : k4Gem(n, E); };
+const L = W.map(n => [n, zeig(n)]), adj = { lang: ['am längsten', 'am kürzesten'], schwer: ['am schwersten', 'am leichtesten'], viel: ['am meisten', 'am wenigsten'] }[E[3]][gross ? 0 : 1];
+return k4Wahl(`Was ist ${adj}?`, L.find(x => x[0] === a)[1], L.filter(x => x[0] !== a).map(x => x[1]), `Alles in ${E[1]} umrechnen: ${L.slice().sort((x, y) => x[0] - y[0]).map(x => `${x[1]} = ${fmtN(x[0])} ${E[1]}`).join(', ')}.`, 'k4mo' + W.join('-'));
+}
+function k4GroesseRechnen() {
+const t = R.int(0, 3);
+if (t === 0) { const a = R.int(1, 3) * 1000 + R.pick([200, 400, 650, 800]), b = R.int(1, 2) * 1000 + R.pick([300, 450, 600, 900]);
+return mkNumber({ prompt: `Ein Paket wiegt ${k4Gem(a, K4_EINH[1])}, ein zweites ${k4Gem(b, K4_EINH[1])}. Wie viel Gramm wiegen beide zusammen?`, answer: a + b, unit: 'g', visual: k4Em('📦📦'), explain: `${fmtN(a)} g + ${fmtN(b)} g = ${fmtN(a + b)} g = ${k4Gem(a + b, K4_EINH[1])}.`, key: 'k4mr0' + a + '-' + b }); }
+if (t === 1) { const a = R.int(2, 19) * 50; return mkNumber({ prompt: `Du bist schon ${a} m gelaufen. Wie viele Meter fehlen noch bis zu 1 km?`, answer: 1000 - a, unit: 'm', visual: k4Em('🏃'), explain: `1 km = 1000 m. 1000 m − ${a} m = ${1000 - a} m.`, key: 'k4mr1' + a }); }
+if (t === 2) { const fl = R.pick([1000, 1500, 2000]), gl = R.pick([200, 250]), n = R.int(2, Math.floor(fl / gl) - 1);
+return mkNumber({ prompt: `Eine Flasche hat ${k4Komma(fl, 1000)} l. Du füllst ${n} Gläser mit je ${gl} ml. Wie viele Milliliter bleiben in der Flasche?`, answer: fl - n * gl, unit: 'ml', visual: k4Em('🧃'), explain: `${k4Komma(fl, 1000)} l = ${fmtN(fl)} ml. ${n} · ${gl} ml = ${n * gl} ml. ${fmtN(fl)} ml − ${n * gl} ml = ${fl - n * gl} ml.`, key: 'k4mr2' + fl + '-' + gl + '-' + n }); }
+const s = R.pick([20, 25, 40, 50]), m = R.int(3, 8);
+return mkNumber({ prompt: `Ein Regal ist ${m} m lang. Jedes Buch ist ${s} mm dick. Wie viele Bücher passen in eine Reihe?`, answer: m * 1000 / s, unit: 'Bücher', visual: k4Em('📚'), explain: `${m} m = ${fmtN(m * 1000)} mm. ${fmtN(m * 1000)} : ${s} = ${m * 1000 / s}.`, key: 'k4mr3' + m + '-' + s });
+}
+k4Spiel('groessen4', 'mathe', 'm-groessen', 'Größen-Mix Klasse 4', 'km und m, kg und g, l und ml: gemischt, mit Komma, Bruchteile, ordnen und rechnen', '⚖️', [
+[k4Gemischt, k4Gemischt, k4Gemischt, k4Gemischt, k4BruchGroesse, k4BruchGroesse,
+['w', 'Wie viele Meter hat ein Kilometer?', '1000 m', ['100 m', '10 m', '10.000 m'], '1 km = 1000 m.'],
+['w', 'Wie viele Milliliter hat ein Liter?', '1000 ml', ['100 ml', '10 ml', '500 ml'], '1 l = 1000 ml.'],
+['w', 'Wie viele Kilogramm hat eine Tonne?', '1000 kg', ['100 kg', '10 kg', '500 kg'], '1 t = 1000 kg.'],
+['w', 'Wie viele Millimeter hat ein Zentimeter?', '10 mm', ['100 mm', '1000 mm', '5 mm'], '1 cm = 10 mm.'],
+['rf', '4 m 5 cm sind 405 cm.', true, '4 m = 400 cm, dazu 5 cm: 405 cm. Achtung, nicht 450 cm!'],
+['rf', '3 kg 50 g sind 3500 g.', false, '3 kg = 3000 g, dazu 50 g: 3050 g.']],
+[k4KommaAufgabe, k4KommaAufgabe, k4KommaAufgabe, k4BruchGroesse, k4BruchGroesse, k4Gemischt, k4Ordnen,
+['w', 'Was bedeutet 2,5 km?', '2 km 500 m', ['2 km 5 m', '25 km', '2 km 50 m'], 'Hinter dem Komma stehen bei km die Meter. 0,5 km sind 500 m.'],
+['w', 'Was bedeutet 1,05 m?', '1 m 5 cm', ['1 m 50 cm', '105 m', '10 m 5 cm'], 'Bei Metern stehen hinter dem Komma zwei Stellen für die Zentimeter: ,05 sind 5 cm.'],
+['k', 'Sortiere: Was ist ein halber Liter?', [['ein halber Liter', ['½ l', '0,5 l', '500 ml']], ['etwas anderes', ['5 l', '50 ml', '0,05 l']]], 'Ein halber Liter ist ½ l = 0,5 l = 500 ml.'],
+['z', 'Was ist gleich viel?', [['1,5 kg', '1500 g'], ['0,25 kg', '250 g'], ['2 kg 50 g', '2050 g'], ['¾ kg', '750 g']], 'Bei kg stehen hinter dem Komma die Gramm, mit drei Stellen.']],
+[k4Ordnen, k4Ordnen, k4Ordnen, k4GroesseRechnen, k4GroesseRechnen, k4GroesseRechnen, k4GroesseRechnen, k4KommaAufgabe,
+['o', 'Ordne von kurz nach lang.', ['850 m', '1 km 20 m', '1,2 km', '1250 m', '1½ km'], 'Alles in Meter: 850 m, 1020 m, 1200 m, 1250 m, 1500 m.'],
+['o', 'Ordne von leicht nach schwer.', ['250 g', '½ kg', '0,75 kg', '1 kg 10 g', '1,1 kg'], 'Alles in Gramm: 250 g, 500 g, 750 g, 1010 g, 1100 g.'],
+['e', 'Ein Lastwagen darf 7,5 t wiegen. Wie viele Kilogramm sind das?', 7500, '1 t = 1000 kg. 7,5 t = 7 t 500 kg = 7500 kg.', 'kg']]
+]);
+
+
+k4Spiel('schaetzen4', 'mathe', 'm-groessen', 'Größen schätzen', 'Mit Stützpunkten: Tafel Schokolade 100 g, Tür 2 m, Eimer 10 l', '🤔', [
+[['w', 'Wie schwer ist eine Tafel Schokolade?', '100 g', ['10 g', '1 kg', '500 g'], 'Eine Tafel Schokolade wiegt meist 100 g. Das ist ein guter Stützpunkt für 100 g.', '🍫'],
+['w', 'Wie schwer ist ein Liter Wasser?', '1 kg', ['100 g', '10 kg', '500 g'], 'Ein Liter Wasser wiegt 1 kg.', '💧'],
+['w', 'Wie hoch ist eine Zimmertür ungefähr?', '2 m', ['1 m', '5 m', '50 cm'], 'Eine Tür ist etwa 2 m hoch, damit Erwachsene gut hindurchgehen.', '🚪'],
+['w', 'Wie lang ist ein Fußballfeld ungefähr?', '100 m', ['10 m', '1 km', '30 m'], 'Ein großes Fußballfeld ist ungefähr 100 m lang.', '⚽'],
+['w', 'Wie viel Wasser passt in einen Eimer?', '10 l', ['1 l', '100 l', '100 ml'], 'In einen normalen Eimer passen etwa 10 l.', '🪣'],
+['w', 'Wie viel passt auf einen Teelöffel?', '5 ml', ['50 ml', '1 l', '500 ml'], 'Ein Teelöffel fasst ungefähr 5 ml.', '🥄'],
+['w', 'Wie lange dauert eine Schulstunde?', '45 min', ['15 min', '2 h', '450 s'], 'Eine Schulstunde dauert 45 Minuten.', '🏫'],
+['w', 'Wie schwer ist ein Auto ungefähr?', '1 t', ['100 kg', '10 t', '10 kg'], 'Ein kleines Auto wiegt ungefähr 1 t, also 1000 kg.', '🚗'],
+['w', 'Wie dick ist eine Euromünze ungefähr?', '2 mm', ['2 cm', '20 cm', '2 m'], 'Eine Münze ist nur wenige Millimeter dick.', '🪙'],
+['w', 'Wie breit ist dein kleiner Finger ungefähr?', '1 cm', ['1 mm', '10 cm', '1 m'], 'Ein Kinderfinger ist etwa 1 cm breit. Ein guter Stützpunkt für 1 cm.', '🤚'],
+['w', 'Wie viel Saft ist in einem Trinkpäckchen?', '200 ml', ['2 l', '20 ml', '2 ml'], 'Ein kleines Trinkpäckchen hat meist 200 ml.', '🧃'],
+['w', 'Welche Einheit passt? Ein Elefant wiegt 5 …', 't', ['kg', 'g', 'km'], 'Ein Elefant wiegt etwa 5 Tonnen, also 5000 kg.', '🐘'],
+['w', 'Welche Einheit passt? Ein Radiergummi wiegt 20 …', 'g', ['kg', 't', 'l'], 'Ein Radiergummi ist leicht: etwa 20 g.', '🧽'],
+['w', 'Welche Einheit passt? Von Hamburg nach Hannover sind es 150 …', 'km', ['m', 'cm', 'mm'], 'Lange Wege zwischen Städten misst man in Kilometern.', '🛣️']],
+[['w', 'Wie lange brauchst du ungefähr, um 1 km zu gehen?', '15 min', ['1 min', '2 h', '50 s'], 'Zu Fuß schafft man etwa 4 bis 5 km in einer Stunde. Für 1 km braucht man also etwa 15 Minuten.', '🚶'],
+['w', 'Wie viele Schritte gehst du ungefähr für 100 m?', '150', ['15', '1500', '50'], 'Ein Kinderschritt ist etwa 65 cm lang. Für 100 m sind das ungefähr 150 Schritte.', '👣'],
+['w', 'Wie viel Wasser passt in eine Badewanne ungefähr?', '150 l', ['15 l', '1500 l', '15 ml'], 'Eine volle Badewanne hat etwa 150 l.', '🛁'],
+['w', 'Wie schwer ist ein voller Schulranzen ungefähr?', '4 kg', ['400 g', '40 kg', '40 g'], 'Ein gepackter Schulranzen wiegt etwa 3 bis 5 kg.', '🎒'],
+['w', 'Wie hoch ist ein Haus mit drei Stockwerken ungefähr?', '10 m', ['3 m', '100 m', '1 km'], 'Ein Stockwerk ist etwa 3 m hoch. Drei Stockwerke mit Dach sind ungefähr 10 m.', '🏠'],
+['w', 'Wie viel wiegt eine Banane ungefähr?', '150 g', ['15 g', '1,5 kg', '15 kg'], 'Eine Banane wiegt etwa 150 g.', '🍌'],
+['rf', 'Ein Apfel wiegt ungefähr 1 kg.', false, 'Ein Apfel wiegt etwa 150 bis 200 g. Für 1 kg brauchst du ungefähr 5 bis 6 Äpfel.', '🍎'],
+['rf', 'Ein Bleistift ist ungefähr 17 cm lang.', true, 'Ein neuer Bleistift ist etwa 17 cm lang.', '✏️'],
+['k', 'Sortiere: Was wiegt eher 1 kg, was eher 1 g?', [['etwa 1 kg', ['Paket Mehl', 'Liter Milch', 'Ananas']], ['etwa 1 g', ['Büroklammer', 'Erbse', 'Reißzwecke']]], 'Mehl und Milch gibt es oft in 1-kg- und 1-l-Packungen. Eine Büroklammer wiegt etwa 1 g.'],
+['z', 'Was dauert ungefähr so lange?', [['Zähne putzen', '3 min'], ['ein Fußballspiel', '90 min'], ['ein Lidschlag', 'unter 1 s'], ['die Sommerferien', '6 Wochen']], 'Zähne putzen etwa 3 Minuten, ein Fußballspiel 2 · 45 Minuten, die Sommerferien etwa 6 Wochen.'],
+['o', 'Ordne von leicht nach schwer.', ['Feder', 'Apfel', 'Schulranzen', 'Fahrrad', 'Auto'], 'Feder wenige Gramm, Apfel etwa 150 g, Ranzen etwa 4 kg, Fahrrad etwa 12 kg, Auto etwa 1 t.'],
+['o', 'Ordne von kurz nach lang.', ['Ameise', 'Bleistift', 'Tisch', 'Bus', 'Fußballfeld'], 'Ameise wenige mm, Bleistift 17 cm, Tisch etwa 1 m, Bus etwa 12 m, Fußballfeld etwa 100 m.']],
+[['w', 'Lena sagt: „Mein Hund wiegt 20 g.“ Was meint sie wohl?', '20 kg', ['20 t', '2 g', '200 g'], '20 g wäre so leicht wie ein Radiergummi. Ein Hund wiegt eher 20 kg.', '🐕'],
+['w', 'Im Brief steht: „Die Klassenfahrt dauert 3 Minuten.“ Was ist wohl gemeint?', '3 Tage', ['3 Sekunden', '3 Stunden', '30 Minuten'], 'Eine Klassenfahrt dauert meist ein paar Tage.', '🚌'],
+['rf', 'Ein Schulbus kann 50 t wiegen.', false, 'Ein Bus wiegt ungefähr 12 bis 18 t. 50 t wäre viel zu schwer.', '🚌'],
+['w', 'Wie viel sollte ein Kind ungefähr an einem Tag trinken?', '1 l', ['10 l', '10 ml', '100 l'], 'Kinder sollten etwa 1 l am Tag trinken, am besten Wasser.', '🥤'],
+['w', 'Wie weit kommt ein Kind ungefähr in 1 Stunde mit dem Fahrrad?', '12 km', ['1 km', '120 km', '200 m'], 'Mit dem Fahrrad schafft man etwa 10 bis 15 km in einer Stunde.', '🚲'],
+['w', 'Wie viele Blätter Papier sind ungefähr in einem Stapel, der 1 cm hoch ist?', '100', ['10', '1000', '3'], 'Ein Blatt ist etwa 0,1 mm dick. 100 Blätter sind ungefähr 1 cm.', '📄'],
+['e', 'Eine Packung hat 500 g Nudeln. Für eine Portion nimmt man 125 g. Für wie viele Portionen reicht die Packung?', 4, '500 g : 125 g = 4.', 'Portionen'],
+['e', 'Für 1 km macht ein Kind ungefähr 1500 Schritte. Wie viele Schritte sind es für 3 km?', 4500, '3 · 1500 = 4500.', 'Schritte'],
+['e', 'Ein Wasserhahn tropft. In einer Stunde kommen 2 l zusammen. Wie viele Liter sind es an einem ganzen Tag?', 48, 'Ein Tag hat 24 Stunden. 24 · 2 l = 48 l.', 'l'],
+['k', 'Was ist realistisch, was nicht?', [['realistisch', ['Tür 2 m hoch', 'Katze 4 kg', 'Glas 200 ml']], ['nicht realistisch', ['Katze 4 t', 'Tür 2 km hoch', 'Glas 200 l']]], 'Vergleiche mit deinen Stützpunkten: Eine Tür ist 2 m hoch, ein Glas fasst etwa 200 ml.'],
+['o', 'Ordne vom kleinsten zum größten Rauminhalt.', ['Teelöffel', 'Tasse', 'Flasche', 'Eimer', 'Badewanne'], 'Teelöffel 5 ml, Tasse 200 ml, Flasche 1 l, Eimer 10 l, Badewanne 150 l.'],
+['w', 'Ein Mann sagt: „Mein Zimmer ist 4 km lang.“ Welche Einheit passt besser?', '4 m', ['4 cm', '4 mm', '40 km'], 'Ein Zimmer ist ein paar Meter lang, nicht Kilometer.', '🛏️']]
+]);
+
+
+const K4_HALT = [['Hafen', 'Markt', 'Schule', 'Bahnhof', 'Zoo'], ['Waldweg', 'Rathaus', 'Bad', 'Bücherei', 'Sportplatz'], ['Dorfplatz', 'Mühle', 'Kirche', 'Post', 'Freibad']];
+const k4Zeit = m => u8Uhr(Math.floor(m / 60) % 24, m % 60);
+function k4Plan() {
+const H = R.pick(K4_HALT), d = [R.int(3, 9), R.int(4, 11), R.int(3, 8), R.int(5, 12)], takt = R.pick([20, 30, 60]), s0 = R.int(6, 15) * 60 + R.pick([0, 5, 10, 15, 20, 25, 35, 40, 45]);
+const fahrten = [0, 1, 2].map(k => { let t = s0 + k * takt; const z = [t]; d.forEach(x => { t += x; z.push(t); }); return z; });
+const td = 'padding:4px 9px;border-bottom:1px solid rgba(128,128,128,.35)';
+const html = `<div class="q-text" style="overflow-x:auto"><table style="margin:0 auto;border-collapse:collapse;font-size:clamp(14px,2.1vw,18px);font-variant-numeric:tabular-nums">` +
+`<tr><th style="${td};text-align:left">Haltestelle</th>${fahrten.map((_, k) => `<th style="${td}">Bus ${k + 1}</th>`).join('')}</tr>` +
+H.map((h, i) => `<tr><td style="${td};text-align:left">${h}</td>${fahrten.map(f => `<td style="${td};text-align:center">${String(Math.floor(f[i] / 60) % 24).padStart(2, '0')}:${String(f[i] % 60).padStart(2, '0')}</td>`).join('')}</tr>`).join('') + `</table></div>`;
+return { H, d, takt, fahrten, html };
+}
+function k4Fahrplan(lv) {
+const P = k4Plan(), t = R.int(0, lv >= 3 ? 3 : 2), a = R.int(0, 2), b = R.int(a + 2, 4), f = P.fahrten[R.int(0, 2)];
+if (t === 0) return mkNumber({ prompt: `Wie viele Minuten fährt der Bus von der Haltestelle ${P.H[a]} bis zur Haltestelle ${P.H[b]}?`, visual: P.html, answer: f[b] - f[a], unit: 'min', explain: `Abfahrt ${k4Zeit(f[a])}, Ankunft ${k4Zeit(f[b])}. Dazwischen liegen ${f[b] - f[a]} Minuten.`, key: 'k4fp0' + f.join('-') + a + b });
+if (t === 1) { const ziel = P.fahrten[R.int(0, 1)][4] + R.int(1, P.takt - 1), ok = P.fahrten.filter(x => x[4] <= ziel).pop();
+return k4Wahl(`Du willst spätestens um ${k4Zeit(ziel)} an der Haltestelle ${P.H[4]} sein. Welchen Bus nimmst du an der Haltestelle ${P.H[0]}?`, `den Bus um ${k4Zeit(ok[0])}`, P.fahrten.filter(x => x !== ok).map(x => `den Bus um ${k4Zeit(x[0])}`),
+`Der Bus um ${k4Zeit(ok[0])} kommt um ${k4Zeit(ok[4])} an der Haltestelle ${P.H[4]} an. Das ist früh genug.${P.fahrten.indexOf(ok) < 2 ? ` Der nächste käme erst um ${k4Zeit(P.fahrten[P.fahrten.indexOf(ok) + 1][4])}.` : ''}`, 'k4fp1' + ok.join('-') + ziel, P.html); }
+if (t === 2) { const halt = R.int(1, 3), da = P.fahrten[0][halt] + R.int(1, P.takt - 1), naechst = P.fahrten.find(x => x[halt] >= da);
+if (!naechst) return k4Fahrplan(lv);
+return mkNumber({ prompt: `Du kommst um ${k4Zeit(da)} an der Haltestelle ${P.H[halt]} an. Wie viele Minuten musst du auf den nächsten Bus warten?`, visual: P.html, answer: naechst[halt] - da, unit: 'min', explain: `Der nächste Bus fährt dort um ${k4Zeit(naechst[halt])}. Von ${k4Zeit(da)} bis ${k4Zeit(naechst[halt])} sind es ${naechst[halt] - da} Minuten.`, key: 'k4fp2' + naechst.join('-') + da }); }
+const zug = R.int(15, 50), warte = R.int(3, 12), ab = f[3] + warte;
+return k4Wahl(`Du fährst mit dem Bus um ${k4Zeit(f[0])} von der Haltestelle ${P.H[0]} bis zur Haltestelle ${P.H[3]}. Dort steigst du in eine andere Buslinie um. Sie fährt ${warte} Minuten nach deiner Ankunft ab und ist ${zug} Minuten unterwegs. Wann kommst du an?`, k4Zeit(ab + zug), [k4Zeit(ab + zug + 10), k4Zeit(ab + zug - warte), k4Zeit(f[3] + zug), k4Zeit(ab + zug + 60)],
+`Ankunft an der Haltestelle ${P.H[3]}: ${k4Zeit(f[3])}. Der andere Bus fährt um ${k4Zeit(ab)}. Plus ${zug} Minuten: ${k4Zeit(ab + zug)}.`, 'k4fp3' + f.join('-') + warte + zug, P.html);
+}
+function k4Spanne(lv) {
+const t = R.int(0, lv >= 2 ? 3 : 2);
+if (t === 0) { const h = R.int(1, 4), m = R.int(1, 11) * 5; return mkNumber({ prompt: `Wie viele Minuten sind ${h} h ${m} min?`, answer: h * 60 + m, unit: 'min', explain: `1 h = 60 min. ${h} · 60 min = ${h * 60} min, dazu ${m} min: ${h * 60 + m} min.`, key: 'k4zs0' + h + m }); }
+if (t === 1) { const n = R.int(61, 299); if (n % 60 === 0) return k4Spanne(lv); const h = Math.floor(n / 60), m = n % 60;
+return k4Wahl(`Wie viel ist ${n} min?`, `${h} h ${m} min`, [`${Math.floor(n / 100)} h ${n % 100} min`, `${h + 1} h ${m} min`, `${h} h ${(m + 10) % 60} min`], `${h} · 60 min = ${h * 60} min. ${n} − ${h * 60} = ${m}. Also ${h} h ${m} min.`, 'k4zs1' + n); }
+if (t === 2) { const m = R.int(1, 5), s = R.int(1, 11) * 5; return mkNumber({ prompt: `Wie viele Sekunden sind ${m} min ${s} s?`, answer: m * 60 + s, unit: 's', explain: `1 min = 60 s. ${m} · 60 s = ${m * 60} s, dazu ${s} s: ${m * 60 + s} s.`, key: 'k4zs2' + m + s }); }
+const b = R.int(14, 20) * 60 + R.pick([10, 25, 40, 45, 50]), d = R.int(1, 2) * 60 + R.pick([15, 20, 35, 50]), e = b + d;
+return k4Wahl(`Ein Film beginnt um ${k4Zeit(b)} und dauert ${Math.floor(d / 60)} h ${d % 60} min. Wann ist er zu Ende?`, k4Zeit(e), [k4Zeit(e - 60), k4Zeit(e + 10), k4Zeit(e - 10), k4Zeit(e + 30)],
+`${k4Zeit(b)} plus ${Math.floor(d / 60)} h ist ${k4Zeit(b + Math.floor(d / 60) * 60)}. Plus ${d % 60} min: ${k4Zeit(e)}.`, 'k4zs3' + b + '-' + d, k4Em('🎬'));
+}
+k4Spiel('fahrplan4', 'mathe', 'm-groessen', 'Fahrplan und Zeitspannen', 'Sekunden, Minuten und Stunden umrechnen, Fahrplan lesen und umsteigen', '🚌', [
+[() => k4Spanne(1), () => k4Spanne(1), () => k4Spanne(1), () => k4Spanne(1), () => k4Fahrplan(1),
+['w', 'Wie viele Sekunden hat eine Minute?', '60 s', ['100 s', '30 s', '10 s'], '1 min = 60 s.'],
+['w', 'Wie viele Stunden hat ein Tag?', '24 h', ['12 h', '60 h', '100 h'], 'Ein Tag hat 24 Stunden.'],
+['w', 'Wie viele Minuten ist eine Viertelstunde?', '15 min', ['25 min', '4 min', '45 min'], 'Ein Viertel von 60 min sind 15 min.'],
+['rf', '90 Minuten sind 1 h 30 min.', true, '60 min = 1 h, dazu 30 min.'],
+['rf', '100 Minuten sind 1 Stunde.', false, 'Eine Stunde hat 60 Minuten, nicht 100.']],
+[() => k4Fahrplan(2), () => k4Fahrplan(2), () => k4Fahrplan(2), () => k4Fahrplan(2), () => k4Spanne(2), () => k4Spanne(2), () => k4Spanne(2),
+['e', 'Wie viele Minuten sind 2½ Stunden?', 150, '2 h = 120 min, dazu eine halbe Stunde = 30 min: 150 min.', 'min'],
+['e', 'Ein Hörspiel dauert 1 h 25 min. Wie viele Minuten sind das?', 85, '60 min + 25 min = 85 min.', 'min']],
+[() => k4Fahrplan(3), () => k4Fahrplan(3), () => k4Fahrplan(3), () => k4Fahrplan(3), () => k4Spanne(3), () => k4Spanne(3),
+['e', 'Von Montag 18 Uhr bis Mittwoch 6 Uhr: Wie viele Stunden sind das?', 36, 'Montag 18 Uhr bis Dienstag 18 Uhr sind 24 h. Bis Mittwoch 6 Uhr kommen noch 12 h dazu: 36 h.', 'h'],
+['e', 'Ein Läufer braucht für eine Runde 1 min 45 s. Wie viele Sekunden braucht er für 2 Runden?', 210, '1 min 45 s = 105 s. 2 · 105 s = 210 s.', 's'],
+['w', 'Die Ferien gehen vom 3. Juli bis zum 13. August. Wie lange sind das ungefähr?', 'etwa 6 Wochen', ['etwa 2 Wochen', 'etwa 10 Wochen', 'etwa 3 Monate'], 'Juli hat 31 Tage. Vom 3. Juli bis 13. August sind es 42 Tage, also 6 Wochen.']]
+]);
+
+
+function k4Quader() {
+const a = R.int(2, 6), b = R.int(2, 4), c = R.int(2, 4), t = R.int(0, 1);
+if (t === 0) return mkNumber({ prompt: `Ein Quader ist aus kleinen Würfeln gebaut: ${a} lang, ${b} breit und ${c} hoch. Wie viele Würfel sind es?`, answer: a * b * c, unit: 'Würfel', visual: k4Em('🧊'), explain: `Eine Schicht hat ${a} · ${b} = ${a * b} Würfel. ${c} Schichten: ${a * b} · ${c} = ${a * b * c}.`, key: 'k4kq' + a + b + c });
+const n = R.int(2, 4), voll = n * n * n, da = voll - R.int(2, n * n);
+return mkNumber({ prompt: `Du willst einen großen Würfel bauen, ${n} kleine Würfel lang, breit und hoch. ${da} kleine Würfel hast du schon verbaut. Wie viele fehlen noch?`, answer: voll - da, unit: 'Würfel', visual: k4Em('🎲'), explain: `Der große Würfel braucht ${n} · ${n} · ${n} = ${voll} kleine Würfel. ${voll} − ${da} = ${voll - da}.`, key: 'k4kw' + n + '-' + da });
+}
+k4Spiel('koerper4', 'mathe', 'm-geo', 'Körper-Profi Klasse 4', 'Würfel, Quader, Kugel, Zylinder, Kegel und Pyramide: Ecken, Kanten, Flächen, Netze und Kantenmodelle', '🧊', [
+[['w', 'Welcher Körper hat 6 gleich große quadratische Flächen?', 'der Würfel', ['der Quader', 'die Pyramide', 'der Zylinder'], 'Beim Würfel sind alle 6 Flächen gleich große Quadrate.', '🎲'],
+['w', 'Welche Form hat eine Konservendose?', 'Zylinder', ['Kegel', 'Quader', 'Kugel'], 'Eine Dose hat oben und unten einen Kreis und dazwischen eine gebogene Fläche: ein Zylinder.', '🥫'],
+['w', 'Welche Form hat ein Schuhkarton?', 'Quader', ['Würfel', 'Zylinder', 'Pyramide'], 'Ein Schuhkarton hat 6 rechteckige Flächen: ein Quader.', '📦'],
+['w', 'Welcher Körper kann in jede Richtung rollen?', 'die Kugel', ['der Zylinder', 'der Kegel', 'der Würfel'], 'Die Kugel ist überall rund. Ein Zylinder rollt nur geradeaus, ein Kegel im Kreis.', '⚽'],
+['w', 'Welche Form hat eine Eistüte?', 'Kegel', ['Zylinder', 'Pyramide', 'Kugel'], 'Eine Eistüte hat eine runde Öffnung und unten eine Spitze: ein Kegel.', '🍦'],
+['k', 'Sortiere: Kann der Körper rollen?', [['rollt', ['Kugel', 'Zylinder', 'Kegel']], ['rollt nicht', ['Würfel', 'Quader', 'Pyramide']]], 'Nur Körper mit gebogenen Flächen können rollen.'],
+['z', 'Was gehört zusammen?', [['Würfel', 'Spielwürfel'], ['Kugel', 'Fußball'], ['Zylinder', 'Konservendose'], ['Quader', 'Ziegelstein'], ['Pyramide', 'Grabmal in Ägypten']], 'Viele Dinge im Alltag haben die Form eines Körpers.'],
+['rf', 'Ein Würfel ist ein besonderer Quader.', true, 'Ein Würfel hat wie ein Quader 6 Flächen, 8 Ecken und 12 Kanten. Bei ihm sind alle Kanten gleich lang.'],
+['rf', 'Eine Kugel hat eine Ecke.', false, 'Eine Kugel hat keine Ecken und keine Kanten, nur eine gebogene Fläche.'],
+['e', 'Wie viele Ecken hat ein Würfel?', 8, 'Oben 4 Ecken und unten 4 Ecken: 8.', 'Ecken'],
+['e', 'Wie viele Flächen hat ein Quader?', 6, 'Oben, unten, vorne, hinten, links und rechts: 6 Flächen.', 'Flächen'],
+['w', 'Welche Fläche hat ein Zylinder oben und unten?', 'einen Kreis', ['ein Quadrat', 'ein Dreieck', 'ein Rechteck'], 'Oben und unten ist ein Zylinder rund: zwei Kreise.', '🥫'],
+['w', 'Welcher Körper hat eine Spitze und eine runde Grundfläche?', 'der Kegel', ['die Pyramide', 'der Zylinder', 'die Kugel'], 'Der Kegel hat unten einen Kreis und oben eine Spitze. Die Pyramide hat eine eckige Grundfläche.', '🍦'],
+['m', 'Tippe alle Körper mit Ecken an.', '*Würfel* Kugel *Quader* Zylinder *Pyramide*', 'Würfel, Quader und Pyramide haben Ecken. Kugel und Zylinder haben keine.']],
+[['e', 'Wie viele Kanten hat ein Würfel?', 12, 'Oben 4, unten 4 und 4 senkrechte Kanten: 12.', 'Kanten'],
+['e', 'Eine Pyramide hat ein Quadrat als Grundfläche. Wie viele Ecken hat sie?', 5, 'Unten 4 Ecken und oben die Spitze: 5.', 'Ecken'],
+['e', 'Eine Pyramide hat ein Quadrat als Grundfläche. Wie viele Kanten hat sie?', 8, 'Unten 4 Kanten und 4 Kanten hoch zur Spitze: 8.', 'Kanten'],
+['e', 'Eine Pyramide hat ein Quadrat als Grundfläche. Wie viele Flächen hat sie?', 5, 'Das Quadrat unten und 4 Dreiecke: 5 Flächen.', 'Flächen'],
+['e', 'Für ein Kantenmodell vom Würfel steckst du Stäbe in Knetkugeln. Wie viele Stäbe brauchst du?', 12, 'Jede Kante ist ein Stab. Ein Würfel hat 12 Kanten.', 'Stäbe'],
+['e', 'Für ein Kantenmodell vom Würfel steckst du Stäbe in Knetkugeln. Wie viele Knetkugeln brauchst du?', 8, 'An jede Ecke kommt eine Knetkugel. Ein Würfel hat 8 Ecken.', 'Knetkugeln'],
+['e', 'Aus wie vielen Quadraten besteht ein Würfelnetz?', 6, 'Ein Würfel hat 6 Flächen, also hat sein Netz 6 Quadrate.', 'Quadrate'],
+['rf', 'Bei einem Quader sind gegenüberliegende Flächen gleich groß.', true, 'Oben und unten, vorne und hinten, links und rechts sind jeweils gleich groß.'],
+['rf', 'Ein Zylinder hat zwei Kanten.', true, 'Die Kanten sind die beiden Kreisränder oben und unten.'],
+['w', 'Ein Körper hat 2 Kreise und eine gebogene Fläche. Welcher ist es?', 'der Zylinder', ['der Kegel', 'die Kugel', 'der Quader'], 'Zwei Kreise als Deckel und Boden, dazu eine gebogene Fläche: der Zylinder.'],
+['w', 'Wie sieht ein Zylinder genau von oben aus?', 'wie ein Kreis', ['wie ein Rechteck', 'wie ein Dreieck', 'wie ein Sechseck'], 'Von oben siehst du nur den runden Deckel.'],
+['w', 'Wie sieht ein Kegel von der Seite aus?', 'wie ein Dreieck', ['wie ein Kreis', 'wie ein Rechteck', 'wie ein Sechseck'], 'Von der Seite läuft der Kegel zur Spitze zusammen.'],
+['z', 'Wie viele Ecken hat der Körper?', [['Würfel', '8 Ecken'], ['quadratische Pyramide', '5 Ecken'], ['Kugel', 'keine Ecken'], ['Kegel', 'eine Spitze']], 'Würfel 8, Pyramide 4 unten und die Spitze, Kugel keine. Beim Kegel sagt man Spitze.'],
+k4Quader],
+[k4Quader, k4Quader, k4Quader,
+['e', 'Ein großer Würfel ist aus kleinen Würfeln gebaut, 3 lang, 3 breit und 3 hoch. Wie viele kleine Würfel sind es?', 27, '3 · 3 = 9 in einer Schicht, 3 Schichten: 27.', 'Würfel'],
+['rf', 'Auf einem Spielwürfel ergeben gegenüberliegende Seiten zusammen 7.', true, '1 und 6, 2 und 5, 3 und 4.', '🎲'],
+['e', 'Auf einem Spielwürfel liegt die 2 oben. Welche Zahl liegt unten?', 5, 'Gegenüberliegende Seiten ergeben zusammen 7: 7 − 2 = 5.', '', '🎲'],
+['w', 'Du kippst einen Würfel einmal zu dir hin über die vordere Kante. Wo ist jetzt die Fläche, die vorher oben war?', 'vorne', ['oben', 'hinten', 'unten'], 'Beim Kippen zu dir hin rollt die obere Fläche nach vorne, zu dir.', '🎲'],
+['w', 'Ein Körper hat 6 Flächen, 8 Ecken und 12 Kanten. Seine Flächen sind Rechtecke, aber nicht alle gleich groß. Welcher Körper ist es?', 'ein Quader', ['ein Würfel', 'eine Pyramide', 'ein Zylinder'], 'Ein Würfel hätte lauter gleich große Quadrate. Mit unterschiedlichen Rechtecken ist es ein Quader.'],
+['k', 'Sortiere nach der Grundfläche.', [['rund', ['Zylinder', 'Kegel']], ['eckig', ['Würfel', 'Quader', 'Pyramide']]], 'Zylinder und Kegel stehen auf einem Kreis, die anderen auf einem Vieleck.'],
+['e', 'Ein Aquarium ist 5 Würfel lang, 2 Würfel breit und 3 Würfel hoch. In jeden Würfel passt 1 l. Wie viele Liter passen hinein?', 30, '5 · 2 = 10 Würfel in einer Schicht, 3 Schichten: 30 Würfel, also 30 l.', 'l'],
+['rf', 'Aus 4 Quadraten in einer Reihe und je einem Quadrat oben und unten am zweiten Quadrat kann man einen Würfel falten.', true, 'Das ist das bekannte Kreuz-Netz. Die 4 Quadrate werden der Mantel, die beiden anderen Deckel und Boden.'],
+['rf', 'Aus 6 Quadraten in einer langen Reihe kann man einen Würfel falten.', false, 'Dann überlappen sich zwei Quadrate, und oben und unten bleiben offen.'],
+['e', 'Ein Turm aus 4 Würfeln steht auf dem Tisch. Wie viele Würfelflächen kannst du von außen sehen, wenn du rundherum gehst und von oben schaust?', 17, '4 Seiten mit je 4 Flächen sind 16, dazu oben 1: 17. Die Fläche unten steht auf dem Tisch.', 'Flächen']]
+]);
+
+
+(function k4Lernweg() {
+try {
+const dazu = (f, kl, id, refs) => { const K = ((typeof KP_KAP !== 'undefined' && KP_KAP[f]) || {})[kl]; const k = K && K.find(x => x.id === id); if (k) k.sp = (k.sp || []).concat(refs.filter(r => GAMES[r.split(':')[0]] && !(k.sp || []).includes(r))); return !!k; };
+dazu('mathe', 4, 'm4groessen', ['geld4', 'groessen4', 'schaetzen4', 'fahrplan4']);
+dazu('mathe', 4, 'm4geo', ['koerper4']);
+} catch (e) {   }
+})();
+
+/*@@src klasse7331.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+k4Spiel('slaute4', 'deutsch', 'd-tricks', 's, ss oder ß? Klasse 4', 'Lang oder kurz, verlängern, Wortfamilien und Verbformen wie aß, wusste und schloss', '🐍', [
+[['w', 'Welches Wort ist richtig geschrieben?', 'der Fuß', ['der Fuss', 'der Fus', 'der Fuhs'], 'Das u in Fuß ist lang, das s klingt scharf: ß. Verlängern hilft: Füße.', '🦶'],
+['w', 'Welches Wort ist richtig geschrieben?', 'der Fluss', ['der Fluß', 'der Flus', 'der Fluhs'], 'Das u in Fluss ist kurz. Nach einem kurzen Selbstlaut schreibt man ss.', '🏞️'],
+['w', 'Welches Wort ist richtig geschrieben?', 'groß', ['gross', 'gros', 'grohs'], 'Das o ist lang: groß, größer.', '🦒'],
+['w', 'Welches Wort ist richtig geschrieben?', 'das Schloss', ['das Schloß', 'das Schlos', 'das Schlohs'], 'Das o ist kurz: Schloss, Schlösser.', '🏰'],
+['w', 'Welches Wort ist richtig geschrieben?', 'heiß', ['heiss', 'heis', 'heihs'], 'Nach ei, au und eu steht ß, wenn das s scharf klingt: heiß, heißer.', '🔥'],
+['w', 'Welches Wort ist richtig geschrieben?', 'die Nuss', ['die Nuß', 'die Nus', 'die Nuhs'], 'Das u ist kurz: Nuss, Nüsse.', '🌰'],
+['w', 'Welches Wort ist richtig geschrieben?', 'draußen', ['draussen', 'drausen', 'drauhsen'], 'Nach au schreibt man ß, wenn das s scharf klingt.', '🌳'],
+['w', 'Welches Wort ist richtig geschrieben?', 'die Straße', ['die Strasse', 'die Strase', 'die Strahse'], 'Das a in Straße ist lang, das s klingt scharf: ß.', '🛣️'],
+['w', 'Welches Wort ist richtig geschrieben?', 'essen', ['eßen', 'esen', 'ehsen'], 'Das e in essen ist kurz: ss.', '🍽️'],
+['k', 'Sortiere: ss nach kurzem oder ß nach langem Selbstlaut?', [['ss', ['Kuss', 'Klasse', 'Tasse', 'Wasser']], ['ß', ['Gruß', 'Straße', 'Spaß', 'süß']]], 'Kurzer Selbstlaut: ss. Langer Selbstlaut oder ei, au, eu: ß.'],
+['rf', 'Nach einem kurzen Selbstlaut schreibt man ss.', true, 'Kuss, Tasse, Wasser: Der Selbstlaut davor ist kurz.'],
+['rf', 'Nach au und ei schreibt man ss.', false, 'Nach au, ei und eu steht ß, wenn das s scharf klingt: draußen, heißen, beißen.'],
+['z', 'Was gehört zusammen?', [['Gras', 'Gräser'], ['Fuß', 'Füße'], ['Fluss', 'Flüsse'], ['Haus', 'Häuser']], 'Verlängern hilft: In der Mehrzahl hörst du, ob es s, ss oder ß ist.'],
+['m', 'Tippe die Wörter mit ss an.', 'Die *Klasse* trinkt *Wasser* aus einer *Tasse* auf der Straße.', 'Klasse, Wasser und Tasse haben einen kurzen Selbstlaut vor dem ss. Straße hat ein langes a und ß.']],
+[['w', 'Wie schreibt man das Wort richtig? Verlängere: die Gräser.', 'das Gras', ['das Graß', 'das Grass', 'das Grahs'], 'In Gräser hörst du ein weiches, summendes s. Darum: Gras mit s.', '🌱'],
+['w', 'Wie schreibt man das Wort richtig? Verlängere: die Preise.', 'der Preis', ['der Preiß', 'der Preiss', 'der Preihs'], 'In Preise klingt das s weich und summend. Darum: Preis mit s.', '🏷️'],
+['w', 'Wie schreibt man das Wort richtig? Verlängere: süßer.', 'süß', ['süs', 'süss', 'sühs'], 'In süßer klingt das s scharf und zischend, das ü ist lang: ß.', '🍬'],
+['w', 'Wie schreibt man das Wort richtig? Verlängere: die Klöße.', 'der Kloß', ['der Klos', 'der Kloss', 'der Klohs'], 'In Klöße klingt das s scharf, das ö ist lang: ß.', '🥟'],
+['w', 'Wie schreibt man das Wort richtig? Verlängere: die Gläser.', 'das Glas', ['das Glaß', 'das Glass', 'das Glahs'], 'In Gläser klingt das s weich und summend: Glas mit s.', '🥛'],
+['w', 'Wie schreibt man das Wort richtig? Verlängere: die Sträuße.', 'der Strauß', ['der Straus', 'der Strauss', 'der Strauhs'], 'In Sträuße klingt das s scharf, und davor steht au: ß.', '💐'],
+['k', 'Sortiere: Beim Verlängern summend (s) oder zischend (ß)?', [['mit s', ['Haus', 'Maus', 'Gras', 'Preis']], ['mit ß', ['Fuß', 'Gruß', 'Kloß', 'Strauß']]], 'Häuser, Mäuse, Gräser, Preise klingen summend. Füße, Grüße, Klöße, Sträuße klingen zischend.'],
+['z', 'Welche Wörter gehören zur selben Wortfamilie?', [['fließen', 'der Fluss'], ['schießen', 'der Schuss'], ['gießen', 'der Guss'], ['beißen', 'der Biss']], 'In einer Wortfamilie kann der Selbstlaut lang oder kurz sein. Dann wechseln ß und ss: fließen, aber Fluss.'],
+['rf', 'Wenn der Selbstlaut lang ist und das s summend klingt, schreibt man s.', true, 'Rasen, Hose, lesen: lang und summend, also s.'],
+['l', 'Setze ein.', 'Ich {weiß|weis|weiss}, dass wir das {wissen|wisen|wißen} müssen. {Weißt|Weist|Weisst} du das auch?', 'ich weiß, du weißt mit langem ei und ß. Aber wir wissen mit kurzem i und ss.'],
+['w', 'Welches Wort passt nicht zu den anderen?', 'die Masse', ['das Maß', 'messen', 'der Messbecher'], 'Maß, messen und Messbecher gehören zur Wortfamilie messen. Masse ist ein anderes Wort.'],
+['m', 'Tippe die Wörter mit ß an.', 'Im Sommer ist es *heiß* und wir *genießen* den *Spaß* im Wasser.', 'heiß, genießen und Spaß haben ß. Sommer und Wasser schreibt man mit Doppel-Mitlaut.']],
+[['w', 'Welche Vergangenheitsform von „essen“ ist richtig?', 'er aß', ['er ass', 'er as', 'er ahs'], 'Im Präteritum ist das a lang: aß. Beim kurzen e in essen steht ss.'],
+['w', 'Welche Vergangenheitsform von „wissen“ ist richtig?', 'sie wusste', ['sie wußte', 'sie wuste', 'sie wuhste'], 'Das u in wusste ist kurz: ss.'],
+['w', 'Welche Vergangenheitsform von „schließen“ ist richtig?', 'er schloss', ['er schloß', 'er schlos', 'er schließte'], 'schließen hat ein langes ie und ß. In schloss ist das o kurz: ss.'],
+['w', 'Welche Vergangenheitsform von „fließen“ ist richtig?', 'es floss', ['es floß', 'es flos', 'es fließte'], 'floss hat ein kurzes o: ss.'],
+['w', 'Welche Vergangenheitsform von „heißen“ ist richtig?', 'er hieß', ['er hies', 'er hiess', 'er heißte'], 'hieß hat ein langes ie, das s klingt scharf: ß.'],
+['w', 'Welche Vergangenheitsform von „lassen“ ist richtig?', 'sie ließ', ['sie lies', 'sie liess', 'sie lasste'], 'ließ hat ein langes ie und ein scharfes s: ß.'],
+['w', 'Welche Form von „beißen“ passt? Der Hund hat ihn …', 'gebissen', ['gebißen', 'gebisen', 'gebeißt'], 'gebissen hat ein kurzes i: ss.'],
+['w', 'Welche Form von „vergessen“ passt? Gestern … ich mein Heft.', 'vergaß', ['vergass', 'vergas', 'vergesste'], 'vergaß hat ein langes a, das s klingt scharf: ß.'],
+['l', 'Setze ein.', 'Der Bach {fließt|fliest|fliesst} in den {Fluss|Fluß|Flus}, und wir {gießen|giesen|gissen} die Blumen.', 'fließen und gießen: langes ie, ß. Fluss: kurzes u, ss.'],
+['k', 'Sortiere die Wörter der Wortfamilie „schließen“.', [['mit ß', ['schließen', 'du schließt', 'das Schließfach']], ['mit ss', ['er schloss', 'geschlossen', 'das Schloss']]], 'Langer Selbstlaut: ß. Kurzer Selbstlaut: ss.'],
+['m', 'Tippe die zwei Fehler an.', 'Draußen auf der *Strasse* steht eine große *Taße* mit heißem Tee.', 'Richtig ist Straße mit langem a und ß und Tasse mit kurzem a und ss.'],
+['rf', 'Bei „Schloss“ und „schließen“ wechseln ss und ß, weil der Selbstlaut einmal kurz und einmal lang ist.', true, 'Schloss: kurzes o. schließen: langes ie.'],
+['w', 'In welchem Satz ist alles richtig geschrieben?', 'Wir aßen draußen Nüsse.', ['Wir assen draußen Nüße.', 'Wir aßen drausen Nüsse.', 'Wir asen draussen Nüsse.'], 'aßen: langes a. draußen: nach au. Nüsse: kurzes ü.']]
+]);
+
+
+k4Spiel('rswerk4', 'deutsch', 'd-tricks', 'Rechtschreib-Werkstatt Klasse 4', 'Dehnung und Schärfung, Fremdwörter, Silbentrennung und Großschreibung', '🛠️', [
+[['w', 'Welches Wort ist richtig geschrieben?', 'die Uhr', ['die Ur', 'die Uhrr', 'die Uur'], 'Uhr ist ein Merkwort mit Dehnungs-h.', '⏰'],
+['w', 'Welches Wort ist richtig geschrieben?', 'das Boot', ['das Bot', 'das Boht', 'das Bott'], 'Boot schreibt man mit oo. Das musst du dir merken.', '⛵'],
+['w', 'Welches Wort ist richtig geschrieben?', 'die Katze', ['die Kaze', 'die Kazze', 'die Katse'], 'Nach kurzem Selbstlaut schreibt man tz.', '🐈'],
+['w', 'Welches Wort ist richtig geschrieben?', 'der Zucker', ['der Zuker', 'der Zukker', 'der Zuckker'], 'Nach kurzem Selbstlaut schreibt man ck.', '🍬'],
+['w', 'Welches Wort ist richtig geschrieben?', 'die Biene', ['die Bine', 'die Bihne', 'die Bienne'], 'Ein langes i schreibt man meistens ie.', '🐝'],
+['w', 'Welches Wort ist richtig geschrieben?', 'fahren', ['faren', 'farren', 'faaren'], 'fahren hat ein Dehnungs-h, wie Fahrrad und Fahrt.', '🚲'],
+['k', 'Sortiere: lang oder kurz gesprochen?', [['lang', ['Biene', 'Boot', 'Zahl', 'Mehl']], ['kurz', ['Katze', 'Zucker', 'Hütte', 'Ball']]], 'Nach einem kurzen Selbstlaut folgen meist zwei Mitlaute: tz, ck, tt, ll.'],
+['k', 'Sortiere: ck oder k?', [['ck', ['Decke', 'Glück', 'Jacke']], ['k', ['Haken', 'Schaukel', 'Ekel']]], 'ck steht nur nach kurzem Selbstlaut. Nach langem Selbstlaut oder nach au steht k.'],
+['rf', 'Nach einem kurzen Selbstlaut folgen meistens zwei Mitlaute.', true, 'Ball, Tasse, Katze, Zucker: Nach dem kurzen Selbstlaut stehen zwei Mitlaute.'],
+['z', 'Welche Regel hilft?', [['Biene', 'langes i: ie'], ['Ball', 'kurzer Selbstlaut: doppelt'], ['Uhr', 'Merkwort mit h'], ['Katze', 'kurzer Selbstlaut: tz']], 'Erst sprechen: lang oder kurz? Dann die passende Regel nehmen.'],
+['m', 'Tippe die Wörter mit Dehnungs-h an.', 'Die *Kuh* steht neben der *Bahn* und frisst *Stroh*.', 'Kuh, Bahn und Stroh haben ein Dehnungs-h. Das musst du dir merken.'],
+['w', 'Welches Wort hat ein Dehnungs-h?', 'die Zahl', ['der Tag', 'die Tür', 'der Ball'], 'Zahl schreibt man mit h. Tag und Tür haben kein h, Ball hat einen kurzen Selbstlaut.']],
+[['w', 'Welches Wort ist richtig geschrieben?', 'der Computer', ['der Kompjuter', 'der Kompüter', 'der Computa'], 'Computer kommt aus dem Englischen und wird englisch geschrieben.', '💻'],
+['w', 'Welches Wort ist richtig geschrieben?', 'das Baby', ['das Bebi', 'das Bäbi', 'das Babie'], 'Baby kommt aus dem Englischen: mit a und y.', '👶'],
+['w', 'Welches Wort ist richtig geschrieben?', 'die Pizza', ['die Pitza', 'die Piza', 'die Pizzah'], 'Pizza kommt aus dem Italienischen und hat zz.', '🍕'],
+['w', 'Welches Wort ist richtig geschrieben?', 'das Theater', ['das Teater', 'das Theather', 'das Tehater'], 'Theater schreibt man mit th. Das Wort kommt aus dem Griechischen.', '🎭'],
+['w', 'Welches Wort ist richtig geschrieben?', 'die Information', ['die Informazion', 'die Informatsion', 'die Imformation'], 'Wörter auf -tion spricht man wie „zion“, schreibt sie aber mit t.', 'ℹ️'],
+['w', 'Wie trennt man „Zucker“ richtig?', 'Zu-cker', ['Zuc-ker', 'Zuck-er', 'Z-ucker'], 'ck wird nicht getrennt. Es kommt ganz auf die neue Zeile: Zu-cker.'],
+['w', 'Wie trennt man „Fenster“ richtig?', 'Fens-ter', ['Fen-ster', 'Fenst-er', 'F-enster'], 'Bei mehreren Mitlauten kommt nur der letzte auf die neue Zeile: Fens-ter.'],
+['w', 'Wie trennt man „Wasser“ richtig?', 'Was-ser', ['Wass-er', 'Wa-sser', 'W-asser'], 'Bei doppelten Mitlauten trennt man zwischen den beiden: Was-ser.'],
+['k', 'Sortiere: Woher kommt das Wort?', [['aus dem Englischen', ['Computer', 'Baby', 'Team']], ['aus dem Italienischen', ['Pizza', 'Spaghetti', 'Konto']]], 'Viele Wörter kommen aus anderen Sprachen. Sie behalten oft ihre Schreibweise.'],
+['rf', 'Bei Wörtern aus anderen Sprachen hilft das Mitsprechen oft nicht.', true, 'Computer spricht man anders, als man es schreibt. Solche Wörter merkt man sich oder schlägt sie nach.'],
+['z', 'Was gehört zusammen?', [['th', 'Theater'], ['y', 'Baby'], ['-tion', 'Station'], ['zz', 'Pizza']], 'Diese Buchstaben zeigen oft, dass ein Wort aus einer anderen Sprache kommt.'],
+['m', 'Tippe die Wörter aus anderen Sprachen an.', 'Das *Team* isst nach dem Spiel *Pizza* und schaut ein *Video*.', 'Team kommt aus dem Englischen, Pizza aus dem Italienischen und Video aus dem Lateinischen.']],
+[['w', 'In welchem Satz ist alles richtig?', 'Beim Lesen vergesse ich die Zeit.', ['Beim lesen vergesse ich die Zeit.', 'Beim Lesen vergesse ich die zeit.', 'beim Lesen vergesse ich die Zeit.'], 'Nach „beim“ wird das Verb zum Nomen: das Lesen. Zeit ist ein Nomen.'],
+['w', 'Welches Wort passt? „Zum ___ brauche ich einen Pinsel.“', 'Malen', ['malen', 'Male', 'malt'], 'Nach „zum“ steht ein Nomen: das Malen, großgeschrieben.'],
+['m', 'Tippe die drei Fehler an.', 'Am *montag* gehen wir zum *schwimmen* und essen danach *Leckeres* Eis.', 'Montag ist ein Nomen. „zum Schwimmen“: Nach zum wird das Verb zum Nomen. Vor einem Nomen bleibt das Adjektiv klein: leckeres Eis.'],
+['w', 'Welche Nachsilbe macht aus „frei“ ein Nomen?', '-heit', ['-ig', '-lich', '-en'], 'frei + heit = die Freiheit. Wörter mit -heit, -keit, -ung und -nis sind Nomen.'],
+['w', 'Welches Wort gehört nicht zur Wortfamilie „fahren“?', 'die Farbe', ['der Fahrer', 'das Fahrrad', 'die Abfahrt'], 'Farbe hat kein h und gehört zu färben. Fahrer, Fahrrad und Abfahrt haben den Stamm fahr.'],
+['l', 'Setze ein.', 'Wir {fahren|faren|farren} mit dem {Fahrrad|Farrad|Fahrad} zum {Theater|Teater|Theather}.', 'fahren und Fahrrad mit Dehnungs-h, Theater mit th.'],
+['w', 'Welches Wort ist falsch geschrieben?', 'Schifffart', ['Schifffahrt', 'Fahrrad', 'Abfahrt'], 'Richtig ist Schifffahrt: Schiff und Fahrt, mit drei f und mit h.'],
+['k', 'Welche Strategie hilft hier?', [['verlängern', ['Hund', 'Zwerg', 'Kind']], ['ableiten', ['Bäume', 'Häuser', 'Räder']], ['merken', ['Vogel', 'Vase', 'Uhr']]], 'Hund wird zu Hunde, Bäume kommt von Baum, Vogel muss man sich merken.'],
+['rf', 'Adjektive schreibt man groß, wenn sie vor einem Nomen stehen.', false, 'Vor einem Nomen bleiben Adjektive klein: das leckere Eis. Groß werden sie als Nomen: etwas Leckeres.'],
+['w', 'Welcher Satz ist richtig?', 'Ich wünsche dir alles Gute.', ['Ich wünsche dir alles gute.', 'Ich Wünsche dir alles Gute.', 'ich wünsche dir alles Gute.'], 'Nach „alles“ wird das Adjektiv zum Nomen: alles Gute.'],
+['w', 'Wie trennt man „Brücke“ richtig?', 'Brü-cke', ['Brüc-ke', 'Brück-e', 'B-rücke'], 'ck bleibt zusammen und kommt auf die neue Zeile.'],
+['o', 'So prüfst du ein schwieriges Wort. Bringe in eine gute Reihenfolge.', ['deutlich mitsprechen', 'verlängern oder ableiten', 'im Wörterbuch nachschlagen', 'richtig abschreiben'], 'Erst sprechen, dann eine Strategie nutzen, bei Zweifel nachschlagen und richtig aufschreiben.']]
+]);
+
+
+const K4_IGEL = 'Der Igel ist ein Säugetier. Er frisst Käfer, Würmer und Schnecken. Im Herbst frisst er sich ein dickes Fettpolster an. Von November bis März hält er Winterschlaf in einem Laubhaufen. Dabei schlägt sein Herz ganz langsam.';
+const K4_BIENE = 'Bienen leben in einem Volk. Eine Königin legt die Eier. Die Arbeiterinnen sammeln Nektar und Pollen. Aus dem Nektar machen sie Honig. Die Drohnen sind die männlichen Bienen. Im Winter bleiben die Bienen eng zusammen und wärmen sich gegenseitig.';
+const K4_WEG = 'Die Klasse 4a hat gezählt, wie die Kinder zur Schule kommen. Zu Fuß: 9 Kinder. Mit dem Rad: 7 Kinder. Mit dem Bus: 6 Kinder. Mit dem Auto: 3 Kinder.';
+const K4_GEDICHT = 'Der Herbstwind pfeift ums alte Haus, / er bläst die letzten Blätter raus. / Die Bäume stehen kahl und still, / weil jetzt der Winter kommen will.';
+const K4_LICHT = 'Früher gab es kein Licht aus der Steckdose. Die Menschen benutzten Kerzen und Öllampen. Im Jahr 1879 baute Thomas Edison eine Glühbirne, die lange leuchtete. Heute sparen LED-Lampen viel Strom, weil sie kaum warm werden.';
+const K4_FERIEN = 'Liebe Oma, wir sind seit Montag an der See. Jeden Morgen gehen wir zum Strand. Gestern haben wir eine Wattwanderung gemacht und Krebse gesehen. Am Freitag fahren wir mit der Fähre auf eine Insel. Viele Grüße, deine Mia';
+k4Spiel('lesen4', 'deutsch', 'd-lesen', 'Lese-Profi Klasse 4', 'Sachtexte, Tabellen und Gedichte verstehen, Meinung oder Tatsache, gut vortragen', '📖', [
+[['t', K4_IGEL, 'Wovon lebt der Igel im Winter?', 'von seinem Fettpolster', ['von Käfern und Würmern', 'von Laub und Ästen', 'von Äpfeln und Birnen'], 'Im Herbst frisst sich der Igel ein Fettpolster an. Davon lebt er im Winterschlaf.'],
+['t', K4_IGEL, 'Wie lange hält der Igel Winterschlaf?', 'von November bis März', ['von März bis November', 'den ganzen Herbst', 'von Dezember bis Januar'], 'Im Text steht: Von November bis März hält er Winterschlaf.'],
+['t', K4_IGEL, 'Was passiert mit dem Herz des Igels im Winterschlaf?', 'Es schlägt ganz langsam.', ['Es schlägt sehr schnell.', 'Es hört ganz auf zu schlagen.', 'Es wird größer.'], 'Der letzte Satz sagt: Dabei schlägt sein Herz ganz langsam.'],
+['t', K4_BIENE, 'Wer legt die Eier?', 'die Königin', ['die Arbeiterinnen', 'die Drohnen', 'der Imker'], 'Im Text steht: Eine Königin legt die Eier.'],
+['t', K4_BIENE, 'Was machen die Bienen aus dem Nektar?', 'Honig', ['Wachs', 'Pollen', 'Eier'], 'Aus dem Nektar machen sie Honig.'],
+['t', K4_BIENE, 'Wie überstehen die Bienen den Winter?', 'Sie bleiben eng zusammen und wärmen sich.', ['Sie fliegen in den Süden.', 'Sie schlafen einzeln in Blüten.', 'Sie graben sich in die Erde ein.'], 'Im letzten Satz steht: Sie bleiben eng zusammen und wärmen sich gegenseitig.'],
+['w', 'Was machst du vor dem Lesen eines Sachtextes zuerst?', 'die Überschrift und die Bilder anschauen', ['die Wörter im ersten Satz zählen', 'den ganzen Text ins Heft abschreiben', 'die Seitenzahlen der Reihe nach anschauen'], 'Überschrift und Bilder verraten, worum es geht. So liest du gezielter.'],
+['w', 'Wozu markierst du Schlüsselwörter?', 'damit du das Wichtigste schnell findest', ['damit der Text schöner aussieht', 'damit du keine Fragen stellen musst', 'damit du das Buch behalten darfst'], 'Schlüsselwörter tragen die wichtigsten Informationen. Markiert findest du sie schnell wieder.'],
+['o', 'Bringe die Lesestrategie in eine gute Reihenfolge.', ['Überschrift lesen', 'Text genau lesen', 'Schlüsselwörter markieren', 'Fragen beantworten'], 'Erst einen Überblick holen, dann genau lesen, Wichtiges markieren und danach die Fragen beantworten.'],
+['rf', 'Wenn du ein Wort nicht kennst, kannst du im Text davor und danach nach Hinweisen suchen.', true, 'Oft erklärt der Text ein schweres Wort selbst. Sonst hilft das Wörterbuch.']],
+[['t', K4_WEG, 'Wie kommen die meisten Kinder zur Schule?', 'zu Fuß', ['mit dem Rad', 'mit dem Bus', 'mit dem Auto'], '9 Kinder kommen zu Fuß. Das ist die größte Zahl.'],
+['t', K4_WEG, 'Wie viele Kinder sind es zusammen?', '25', ['22', '26', '9'], '9 + 7 + 6 + 3 = 25.'],
+['t', K4_WEG, 'Wie viele Kinder kommen mit dem Rad oder zu Fuß?', '16', ['7', '9', '13'], '9 + 7 = 16.'],
+['t', K4_GEDICHT, 'Welche Wörter reimen sich?', 'Haus und raus', ['Haus und still', 'Bäume und Blätter', 'kahl und will'], 'Haus und raus klingen am Ende gleich, genauso still und will.'],
+['t', K4_GEDICHT, 'Wie viele Verse hat das Gedicht?', '4', ['2', '1', '8'], 'Jede Zeile ist ein Vers. Die Schrägstriche trennen die 4 Verse.'],
+['t', K4_GEDICHT, 'Welche Jahreszeit beschreibt das Gedicht?', 'den Herbst', ['den Sommer', 'den Frühling', 'den Winter'], 'Der Herbstwind bläst die letzten Blätter weg. Der Winter kommt erst noch.'],
+['w', 'Welcher Satz ist eine Meinung?', 'Fußball ist die schönste Sportart.', ['Ein Fußballspiel dauert zweimal 45 Minuten.', 'Beim Fußball gibt es zwei Tore.', 'Eine Mannschaft hat elf Spieler.'], 'Ob etwas das Schönste ist, findet jeder anders. Das ist eine Meinung. Die anderen Sätze kann man nachprüfen.'],
+['w', 'Welcher Satz ist eine Tatsache?', 'Der Rhein ist ein Fluss.', ['Der Rhein ist der schönste Fluss.', 'Am Rhein ist es langweilig.', 'Der Rhein riecht komisch.'], 'Dass der Rhein ein Fluss ist, kann man nachprüfen. Schön oder langweilig ist eine Meinung.'],
+['k', 'Sortiere: Tatsache oder Meinung?', [['Tatsache', ['Ein Jahr hat zwölf Monate.', 'Eis ist kalt.']], ['Meinung', ['Mathe ist das beste Fach.', 'Regen ist doof.']]], 'Tatsachen kann man prüfen. Meinungen sagen, was jemand findet.'],
+['t', K4_FERIEN, 'Was für ein Text ist das?', 'eine Postkarte', ['ein Rezept', 'ein Märchen', 'eine Anleitung'], 'Anrede, Erlebnisse und Grüße: So schreibt man eine Karte oder einen kurzen Brief.']],
+[['t', K4_LICHT, 'Welche Überschrift passt am besten?', 'Vom Kerzenlicht zur LED', ['Wie man Kerzen bastelt', 'Der Strom in der Steckdose', 'Thomas Edison als Kind'], 'Der Text erzählt, wie sich das Licht vom Kerzenlicht bis zur LED verändert hat.'],
+['t', K4_LICHT, 'Was ist die Hauptaussage des Textes?', 'Das Licht im Haus hat sich im Lauf der Zeit verändert.', ['Kerzen sind heute verboten und werden nicht mehr verkauft.', 'Thomas Edison hat als Erster die Kerze erfunden.', 'LED-Lampen brauchen mehr Strom als Glühbirnen.'], 'Alle Sätze zusammen zeigen: Früher Kerzen, dann die Glühbirne, heute LED.'],
+['t', K4_LICHT, 'Warum sparen LED-Lampen Strom?', 'weil sie kaum warm werden', ['weil sie sehr hell sind', 'weil sie aus Glas sind', 'weil sie Edison gebaut hat'], 'Im letzten Satz steht: Sie sparen Strom, weil sie kaum warm werden.'],
+['t', K4_FERIEN, 'Was macht Mia am Freitag?', 'Sie fährt mit der Fähre auf eine Insel.', ['Sie macht eine Wattwanderung.', 'Sie fährt nach Hause.', 'Sie geht zum Strand.'], 'Im Text steht: Am Freitag fahren wir mit der Fähre auf eine Insel.'],
+['w', 'Was gehört zu einem guten Vortrag?', 'laut und deutlich sprechen', ['so schnell wie möglich reden', 'die ganze Zeit auf das Blatt schauen', 'leise in eine Ecke sprechen'], 'Laut, deutlich und zum Publikum gewandt: So verstehen dich alle.'],
+['o', 'Wie bereitest du ein Referat vor?', ['Thema wählen', 'Informationen sammeln', 'Stichwörter auf Karten schreiben', 'Vortrag üben', 'vor der Klasse vortragen'], 'Erst Thema und Informationen, dann Stichwortkarten, üben und am Ende vortragen.'],
+['w', 'Was schreibst du auf Stichwortkarten?', 'die wichtigsten Wörter', ['den ganzen Text Wort für Wort', 'die Seitenzahlen', 'deinen Namen auf jede Zeile'], 'Stichwörter erinnern dich beim Vortrag. Ganze Sätze würdest du nur ablesen.'],
+['rf', 'Bei einer Diskussion lässt man andere ausreden.', true, 'Wer zuhört und andere ausreden lässt, kann gut auf ihre Gründe antworten.'],
+['z', 'Welcher Text ist das?', [['Es war einmal …', 'Märchen'], ['Man nehme 200 g Mehl …', 'Rezept'], ['Am Montag gegen 8 Uhr …', 'Bericht'], ['Der Fuchs und der Rabe …', 'Fabel']], 'Typische Anfänge verraten die Textsorte.'],
+['w', 'Was gehört in einen Bericht?', 'die W-Fragen: wer, was, wann, wo', ['spannende Gefühle und Ausrufe', 'eine Moral wie bei einer Fabel', 'Reime am Ende jeder Zeile'], 'Ein Bericht informiert sachlich: Wer, was, wann, wo, wie und warum.']]
+]);
+
+
+k4Spiel('forscher4', 'sach', 'su-forschen', 'Forscher-Labor Klasse 4', 'Wärme leiten und dämmen, Stoffe trennen und lösen, Luft, Licht und Boden', '🔬', [
+[['w', 'Welcher Löffel wird in heißem Tee am schnellsten warm?', 'der Metalllöffel', ['der Holzlöffel', 'der Kunststofflöffel', 'der Löffel aus Porzellan'], 'Metall leitet Wärme gut. Holz, Kunststoff und Porzellan leiten Wärme schlecht.', '🥄'],
+['w', 'Warum hat ein Kochtopf oft Griffe aus Kunststoff?', 'Kunststoff leitet Wärme schlecht.', ['Kunststoff ist schwerer als Metall.', 'Kunststoff macht das Essen heißer.', 'Kunststoff glänzt schöner.'], 'So wird der Griff nicht heiß und du verbrennst dich nicht.', '🍲'],
+['k', 'Sortiere: Was leitet Wärme gut, was schlecht?', [['leitet gut', ['Eisen', 'Kupfer', 'Aluminium']], ['leitet schlecht', ['Holz', 'Wolle', 'Kork']]], 'Metalle leiten Wärme gut. Holz, Wolle und Kork halten Wärme zurück.'],
+['rf', 'Eine dicke Jacke hält warm, weil die Luft zwischen den Fasern die Wärme schlecht leitet.', true, 'Eingeschlossene Luft ist ein guter Wärmedämmer.'],
+['rf', 'Ein Wollpullover macht selbst Wärme.', false, 'Der Pullover macht keine Wärme. Er hält die Wärme deines Körpers fest.'],
+['w', 'Was passiert mit warmer Luft?', 'Sie steigt nach oben.', ['Sie sinkt nach unten.', 'Sie bleibt am Boden liegen.', 'Sie wird zu Wasser.'], 'Warme Luft ist leichter als kalte Luft und steigt auf. Darum fliegen Heißluftballons.', '🎈'],
+['w', 'Warum dämmt man Häuser?', 'damit weniger Wärme verloren geht', ['damit das Haus schneller trocknet', 'damit die Fenster größer werden', 'damit mehr Licht hereinkommt'], 'Gedämmte Wände halten die Wärme drinnen. So braucht man weniger Heizung.', '🏠'],
+['z', 'Was gehört zusammen?', [['Thermoskanne', 'hält Tee lange warm'], ['Kühltasche', 'hält Essen kühl'], ['Topflappen', 'schützt vor Hitze'], ['Wollmütze', 'hält den Kopf warm']], 'Alle diese Dinge leiten Wärme schlecht.'],
+['w', 'Womit misst du, wie warm Wasser ist?', 'mit einem Thermometer', ['mit einem Lineal', 'mit einer Waage', 'mit einem Kompass'], 'Ein Thermometer zeigt die Temperatur in Grad Celsius.', '🌡️'],
+['o', 'So machst du einen Versuch. Bringe in eine gute Reihenfolge.', ['Frage stellen', 'Vermutung aufschreiben', 'Versuch durchführen', 'beobachten und messen', 'Ergebnis aufschreiben'], 'So arbeiten Forscherinnen und Forscher: fragen, vermuten, prüfen, beobachten, festhalten.']],
+[['w', 'Wie trennst du Sand und Erbsen am einfachsten?', 'mit einem Sieb', ['mit einem Magneten', 'mit Wasser', 'durch Verdunsten'], 'Die Erbsen bleiben im Sieb, der feine Sand fällt durch.'],
+['w', 'Wie trennst du Eisenspäne und Sand?', 'mit einem Magneten', ['mit einem Sieb', 'durch Filtern', 'durch Schütteln'], 'Eisen wird vom Magneten angezogen, Sand nicht.', '🧲'],
+['w', 'Wie bekommst du das Salz aus Salzwasser zurück?', 'das Wasser verdunsten lassen', ['das Wasser durch einen Kaffeefilter gießen', 'einen Magneten ins Wasser halten', 'das Wasser schütteln'], 'Beim Verdunsten geht das Wasser in die Luft, das Salz bleibt zurück.', '🧂'],
+['w', 'Wie bekommst du Sand aus schmutzigem Wasser?', 'mit einem Filter', ['mit einem Magneten', 'durch Umrühren', 'durch Erwärmen'], 'Ein Filter, zum Beispiel aus Papier, hält den Sand zurück. Das Wasser läuft durch.'],
+['k', 'Sortiere: Löst sich der Stoff in Wasser auf?', [['löst sich', ['Salz', 'Zucker', 'Brausepulver']], ['löst sich nicht', ['Sand', 'Öl', 'Kies']]], 'Salz und Zucker verschwinden im Wasser. Sand sinkt nach unten, Öl schwimmt oben.'],
+['rf', 'Zucker löst sich in warmem Wasser schneller als in kaltem.', true, 'Wärme beschleunigt das Lösen. Probiere es mit zwei Gläsern aus.'],
+['rf', 'Wenn sich Salz im Wasser auflöst, ist das Salz weg.', false, 'Das Salz ist noch da, du kannst es schmecken. Es ist nur in winzige Teilchen zerfallen.'],
+['o', 'So trennst du ein Gemisch aus Salz und Sand.', ['Wasser dazugeben und umrühren', 'durch einen Filter gießen', 'das Salzwasser auffangen', 'das Wasser verdunsten lassen'], 'Das Salz löst sich, der Sand bleibt im Filter. Beim Verdunsten bleibt das Salz übrig.'],
+['w', 'Was ist ein Gemisch?', 'mehrere Stoffe, die zusammen sind', ['ein einziger, ganz reiner Stoff', 'ein Stoff, der in der Sonne schmilzt', 'Wasser, in dem kein Salz ist'], 'Müsli, Salzwasser und Erde sind Gemische aus mehreren Stoffen.'],
+['z', 'Was trennt welches Gemisch?', [['Sieb', 'Erbsen und Mehl'], ['Magnet', 'Nägel und Sägespäne'], ['Filter', 'Sand und Wasser'], ['Sonne', 'Salz und Wasser']], 'Jedes Gemisch braucht eine passende Trennmethode.']],
+[['w', 'Warum steigt ein Heißluftballon?', 'Warme Luft ist leichter als kalte Luft.', ['Der Korb ist mit Gas gefüllt.', 'Der Wind drückt ihn von unten hoch.', 'Der Ballon ist aus Papier.'], 'Der Brenner erwärmt die Luft im Ballon. Warme Luft steigt und nimmt den Ballon mit.', '🎈'],
+['rf', 'Luft braucht Platz.', true, 'Drückst du ein umgedrehtes Glas ins Wasser, bleibt innen Luft. Das Wasser kommt nicht ganz hinein.'],
+['w', 'Du drückst ein umgedrehtes Glas senkrecht ins Wasser. Was passiert?', 'Im Glas bleibt Luft.', ['Das Glas füllt sich ganz mit Wasser.', 'Das Glas zerbricht.', 'Die Luft wird zu Wasser.'], 'Die Luft kann nicht entweichen und hält das Wasser zurück.'],
+['w', 'Was macht ein Spiegel mit dem Licht?', 'Er wirft es zurück.', ['Er schluckt es.', 'Er färbt es rot.', 'Er macht es wärmer.'], 'Ein Spiegel wirft das Licht zurück. Darum siehst du dich darin.', '🪞'],
+['w', 'Was macht eine Lupe?', 'Sie lässt Dinge größer aussehen.', ['Sie macht Dinge schwerer.', 'Sie macht Dinge kälter.', 'Sie lässt Dinge verschwinden.'], 'Das gebogene Glas der Lupe lenkt das Licht so, dass alles größer wirkt.', '🔍'],
+['w', 'Wann entsteht ein Schatten?', 'wenn ein Gegenstand das Licht abhält', ['wenn es regnet', 'wenn das Licht durch Glas scheint', 'wenn die Sonne hinter Wolken verschwindet'], 'Hinter einem Gegenstand, der kein Licht durchlässt, bleibt es dunkler: der Schatten.'],
+['k', 'Sortiere: Lässt der Stoff Licht durch?', [['lässt Licht durch', ['Glas', 'Wasser', 'Klarsichtfolie']], ['lässt kein Licht durch', ['Holz', 'Pappe', 'Metall']]], 'Durchsichtige Stoffe lassen Licht durch. Undurchsichtige werfen einen Schatten.'],
+['w', 'Wer hilft im Boden, aus Laub Erde zu machen?', 'der Regenwurm', ['der Maulwurf', 'die Amsel', 'der Igel'], 'Regenwürmer fressen Laub und machen daraus fruchtbare Erde.', '🪱'],
+['o', 'Wie entsteht Kompost? Bringe in die richtige Reihenfolge.', ['Pflanzenreste sammeln', 'auf den Komposthaufen legen', 'kleine Tiere zersetzen die Reste', 'nach Monaten ist Erde entstanden'], 'Würmer, Asseln und winzige Lebewesen machen aus Resten neue Erde.'],
+['rf', 'Plastik verrottet auf dem Komposthaufen in wenigen Wochen.', false, 'Plastik verrottet kaum. Es gehört in den gelben Sack oder in die Wertstofftonne.'],
+['w', 'Was liegt im Boden ganz oben?', 'dunkler Humus', ['festes Gestein', 'das Grundwasser', 'grober Kies'], 'Oben liegt dunkler Humus mit vielen Lebewesen. Weiter unten kommen Sand, Lehm und Gestein.']]
+]);
+
+
+k4Spiel('kunst4', 'kunst', 'k-sehen', 'Kunst-Profi Klasse 4', 'Raum und Perspektive, Farbkontraste, Drucken, Plastik und Bilder beschreiben', '🖼️', [
+[['w', 'Wie zeichnest du einen Baum, der weit weg ist?', 'klein und weiter oben im Bild', ['groß und ganz unten im Bild', 'besonders bunt und dick umrandet', 'genauso groß wie die Bäume vorne'], 'Was weit weg ist, erscheint kleiner. Im Bild steht es höher, näher am Horizont.', '🌳'],
+['w', 'Wie heißt der Teil eines Bildes, der ganz nah beim Betrachter ist?', 'der Vordergrund', ['der Hintergrund', 'der Mittelgrund', 'der Horizont'], 'Vorne ist der Vordergrund, dahinter der Mittelgrund, ganz hinten der Hintergrund.'],
+['rf', 'Dinge im Hintergrund malt man oft heller und blasser.', true, 'Weit entfernte Berge wirken bläulich und blass. So entsteht Tiefe im Bild.'],
+['w', 'Welche Farbe ist die Komplementärfarbe zu Rot?', 'Grün', ['Orange', 'Gelb', 'Rosa'], 'Rot und Grün liegen im Farbkreis gegenüber. Nebeneinander leuchten sie besonders stark.'],
+['w', 'Welche Farbe ist die Komplementärfarbe zu Blau?', 'Orange', ['Grün', 'Lila', 'Türkis'], 'Blau und Orange liegen im Farbkreis gegenüber.'],
+['z', 'Was gehört zusammen?', [['Gelb', 'Violett'], ['Rot', 'Grün'], ['Blau', 'Orange']], 'Komplementärfarben liegen sich im Farbkreis gegenüber.'],
+['k', 'Sortiere: warme oder kalte Farben?', [['warm', ['Rot', 'Orange', 'Gelb']], ['kalt', ['Blau', 'Türkis', 'Blaugrün']]], 'Warme Farben erinnern an Feuer und Sonne, kalte an Wasser und Eis.'],
+['w', 'Woran merkst du, dass sich Dinge im Bild überdecken?', 'Das vordere verdeckt einen Teil vom hinteren.', ['Beide sind genau gleich groß gemalt.', 'Beide haben genau dieselbe helle Farbe.', 'Sie stehen ganz weit auseinander.'], 'Überdecken zeigt, was vorne und was hinten ist.'],
+['w', 'Wie nennt man die Linie, an der Himmel und Erde sich treffen?', 'Horizont', ['Rahmen', 'Umriss', 'Schatten'], 'Der Horizont ist die Linie, an der Himmel und Land oder Meer zusammenstoßen.'],
+['rf', 'Mit einem Fluchtpunkt kann man Straßen zeichnen, die nach hinten schmaler werden.', true, 'Alle Linien laufen in einem Punkt am Horizont zusammen. So wirkt die Straße tief.']],
+[['w', 'Wie entsteht ein Kartoffeldruck?', 'Man schneidet ein Muster hinein und stempelt.', ['Man malt mit der Kartoffel wie mit einem Pinsel.', 'Man kocht die Kartoffel in Farbe.', 'Man reibt die Kartoffel über das Papier.'], 'Beim Hochdruck druckt nur das, was stehen bleibt und Farbe bekommt.'],
+['rf', 'Beim Drucken erscheint das Motiv spiegelverkehrt.', true, 'Was auf dem Stempel links ist, ist auf dem Papier rechts. Buchstaben muss man spiegelverkehrt schneiden.'],
+['w', 'Was ist eine Collage?', 'ein Bild aus aufgeklebten Papierstücken', ['ein Bild, das mit Bleistift gezeichnet ist', 'eine Figur, die aus Ton geformt ist', 'ein Foto, das schwarz-weiß ist'], 'Collage kommt vom französischen Wort für kleben.'],
+['w', 'Was macht man mit Ton beim Aufbauen?', 'Man setzt Teile zusammen und fügt sie an.', ['Man schneidet Teile mit der Schere ab.', 'Man malt mit nassem Ton auf ein Papier.', 'Man gießt Ton in Wasser.'], 'Beim Aufbauen fügt man Ton hinzu. Beim Abtragen nimmt man etwas weg, wie beim Schnitzen.'],
+['k', 'Sortiere: Fläche oder Raum?', [['Fläche', ['Zeichnung', 'Gemälde', 'Druck']], ['Raum', ['Skulptur', 'Tonfigur', 'Bauwerk']]], 'Bilder sind flach. Plastiken und Bauwerke kann man umrunden.'],
+['w', 'Wie nennt man eine Figur, die aus Stein gehauen wird?', 'Skulptur', ['Aquarell', 'Collage', 'Mosaik'], 'Bei einer Skulptur wird Material weggenommen, zum Beispiel von einem Steinblock.'],
+['w', 'Was ist ein Mosaik?', 'ein Bild aus vielen kleinen Steinchen', ['ein Bild, gemalt mit Wasserfarbe', 'eine Figur, gebogen aus Draht', 'ein Muster, gewebt aus Fäden'], 'Schon die Römer legten Mosaike aus kleinen bunten Steinen.'],
+['o', 'So machst du einen Linoldruck. Bringe in eine gute Reihenfolge.', ['Motiv vorzeichnen', 'Linien herausschneiden', 'Farbe aufrollen', 'Papier auflegen und andrücken', 'Papier abziehen'], 'Zum Schneiden nimmt man ein Linolmesser und arbeitet vom Körper weg.'],
+['rf', 'Beim Schneiden mit Linolmessern arbeitet man vom Körper weg.', true, 'So rutscht man nicht in die eigene Hand.'],
+['z', 'Welche Technik passt?', [['Wasserfarbe auf nassem Papier', 'Nass-in-Nass'], ['Papierstücke kleben', 'Collage'], ['Farbe mit Stempeln', 'Druck'], ['Ton formen', 'Plastik']], 'Jede Technik hat ihr Material und ihre Wirkung.']],
+[['w', 'Was beschreibst du bei einer Bildbeschreibung zuerst?', 'was man auf den ersten Blick sieht', ['wie viel das Bild gekostet hat', 'wo das Bild heute hängt', 'was du zum Frühstück gegessen hast'], 'Erst der erste Eindruck, dann Einzelheiten, Farben, Formen und zum Schluss deine Meinung.'],
+['o', 'Bringe die Bildbeschreibung in eine gute Reihenfolge.', ['Titel und Künstler nennen', 'Was sieht man?', 'Farben und Formen beschreiben', 'Wirkung und eigene Meinung'], 'Vom Allgemeinen zum Besonderen und am Ende deine Meinung.'],
+['w', 'Wer malte die Sonnenblumen in einer Vase?', 'Vincent van Gogh', ['Albrecht Dürer', 'Claude Monet', 'Paul Klee'], 'Van Gogh malte um 1888 mehrere Bilder mit Sonnenblumen in kräftigem Gelb.', '🌻'],
+['w', 'Wer malte den berühmten Feldhasen mit Wasserfarben?', 'Albrecht Dürer', ['Vincent van Gogh', 'Claude Monet', 'Paul Klee'], 'Dürer malte den Feldhasen im Jahr 1502 so genau, dass man fast jedes Haar sieht.', '🐇'],
+['w', 'Wer malte viele Bilder von Seerosen in seinem Garten?', 'Claude Monet', ['Albrecht Dürer', 'Vincent van Gogh', 'Paul Klee'], 'Monet malte seinen Seerosenteich immer wieder, bei verschiedenem Licht.', '🪷'],
+['rf', 'Ein Architekt plant Gebäude.', true, 'Architektinnen und Architekten entwerfen Häuser, Brücken und Plätze.'],
+['w', 'Was ist bei einem Plakat besonders wichtig?', 'Man erkennt die Botschaft schon von Weitem.', ['Es hat möglichst viel kleinen Text.', 'Es ist ganz in Grau und Braun gehalten.', 'Es hängt an der Zimmerdecke.'], 'Große Schrift, klare Bilder und starke Farben machen ein Plakat gut sichtbar.'],
+['k', 'Sortiere: Was gestaltet eine Designerin, was ein Architekt?', [['Design', ['Stuhl', 'Lampe', 'Tasse']], ['Architektur', ['Haus', 'Brücke', 'Turm']]], 'Design gestaltet Gegenstände, Architektur gestaltet Bauwerke.'],
+['w', 'Welche Wirkung haben viele kalte Farben in einem Bild?', 'Das Bild wirkt ruhig oder kühl.', ['Das Bild wirkt heiß und laut.', 'Das Bild wird kleiner.', 'Das Bild wird schwerer.'], 'Blau und Grün wirken ruhig und kühl, Rot und Orange warm und lebhaft.'],
+['l', 'Setze ein.', 'Im {Vordergrund|Hintergrund} sind die Dinge groß und deutlich, im {Hintergrund|Vordergrund} klein und blass.', 'Mit Größe und Farbe zeigt ein Bild Nähe und Ferne.']]
+]);
+
+
+k4Spiel('sport4', 'sport', 'sp-bewegen', 'Sport-Profi Klasse 4', 'Mannschaftsspiele und Regeln, Leichtathletik, Turnen und Helfen, fit und fair', '🏅', [
+[['w', 'Warum wärmt man sich vor dem Sport auf?', 'damit Muskeln und Gelenke bereit sind', ['damit man schneller müde wird', 'damit man nicht schwitzen muss', 'damit das Spiel kürzer dauert'], 'Aufwärmen macht die Muskeln warm und schützt vor Verletzungen.', '🤸'],
+['w', 'Was bedeutet Fair Play?', 'sich an die Regeln halten und andere achten', ['so laut wie möglich jubeln und die anderen auslachen', 'gewinnen wollen, egal mit welchen Mitteln', 'den Pfiff des Schiedsrichters überhören'], 'Fair ist, wer Regeln einhält, Gegner achtet und Fehler zugibt.'],
+['rf', 'Nach einem Spiel gibt man der anderen Mannschaft die Hand oder klatscht ab.', true, 'Das zeigt Respekt, egal wer gewonnen hat.'],
+['w', 'Wie viele Spielerinnen und Spieler hat eine Fußballmannschaft auf dem Feld?', '11', ['7', '5', '6'], 'Beim Fußball spielen 11 gegen 11, mit Torwart.', '⚽'],
+['w', 'Wie viele Spielerinnen und Spieler hat eine Basketballmannschaft auf dem Feld?', '5', ['11', '7', '6'], 'Beim Basketball spielen 5 gegen 5.', '🏀'],
+['w', 'Wie viele Spielerinnen und Spieler hat eine Handballmannschaft auf dem Feld?', '7', ['11', '5', '6'], 'Beim Handball spielen 6 Feldspieler und 1 Torwart.', '🤾'],
+['k', 'Sortiere: mit der Hand oder mit dem Fuß gespielt?', [['Hand', ['Handball', 'Basketball', 'Volleyball']], ['Fuß', ['Fußball', 'Fußtennis']]], 'Beim Fußball darf nur der Torwart den Ball in die Hand nehmen.'],
+['rf', 'Beim Sport sollte man zwischendurch Wasser trinken.', true, 'Beim Schwitzen verliert der Körper Wasser.'],
+['w', 'Was machst du, wenn sich jemand beim Spielen wehtut?', 'das Spiel stoppen und einen Erwachsenen holen', ['einfach weiterspielen, als wäre nichts passiert', 'die Person auslachen und weiterrennen', 'schnell nach Hause gehen und schweigen'], 'Erst helfen, dann weiterspielen. Bei Verletzungen sagt man sofort einer Lehrkraft Bescheid.'],
+['z', 'Was gehört zusammen?', [['Basketball', 'Korb'], ['Fußball', 'Tor'], ['Volleyball', 'Netz'], ['Tennis', 'Schläger']], 'Jede Sportart hat ihre eigenen Geräte.']],
+[['w', 'Worauf musst du beim Staffellauf achten?', 'den Stab in der Wechselzone übergeben', ['den Stab ins Ziel werfen', 'auf derselben Stelle stehen bleiben', 'den Stab hinter dem Rücken halten'], 'Der Wechsel muss in der Wechselzone passieren, sonst zählt der Lauf nicht.'],
+['w', 'Was ist beim Weitsprung wichtig?', 'vor dem Balken abspringen', ['hinter der Sandgrube abspringen', 'rückwärts in die Grube springen', 'mit beiden Füßen stehen bleiben'], 'Wer über den Absprungbalken tritt, macht einen Fehlversuch.'],
+['w', 'Wo misst man beim Weitsprung die Weite?', 'vom Balken bis zum nächsten Abdruck im Sand', ['vom Start des Anlaufs bis zum Balken', 'bis zur Fußspitze beim Stehen', 'vom Balken bis zum Ende der Sandgrube'], 'Gemessen wird bis zum Abdruck, der dem Balken am nächsten ist.'],
+['rf', 'Beim Sprint startet man oft aus der Hocke.', true, 'Der Tiefstart hilft, schnell loszulaufen.'],
+['w', 'Wie misst du deinen Puls?', 'mit zwei Fingern am Handgelenk oder Hals', ['mit dem Daumen am Handgelenk oder Hals', 'mit der ganzen Hand auf dem Kopf', 'mit einem Lineal am Arm'], 'Nimm nicht den Daumen, er hat einen eigenen Puls. Zähle die Schläge 15 Sekunden lang und nimm sie mal 4.'],
+['e', 'Du zählst 30 Pulsschläge in 15 Sekunden. Wie viele sind es in einer Minute?', 120, '1 Minute = 4 · 15 Sekunden. 30 · 4 = 120.', 'Schläge'],
+['o', 'Ordne den Ablauf beim Ballwurf.', ['Anlauf nehmen', 'Arm weit nach hinten', 'Stemmschritt', 'Ball schräg nach oben abwerfen'], 'Anlauf, Ausholen, Stemmschritt und Abwurf schräg nach oben.'],
+['k', 'Sortiere: Ausdauer oder Schnelligkeit?', [['Ausdauer', ['langer Waldlauf', 'Fahrradtour', 'Schwimmen über 400 m']], ['Schnelligkeit', ['50-m-Sprint', 'Fangen spielen', 'Staffellauf']]], 'Ausdauer brauchst du lange, Schnelligkeit für kurze schnelle Strecken.'],
+['rf', 'Nach dem Sport ist es gut, sich langsam auszulaufen und zu dehnen.', true, 'So beruhigen sich Herz und Muskeln langsam.'],
+['w', 'Warum schlägt das Herz beim Rennen schneller?', 'Die Muskeln brauchen mehr Sauerstoff.', ['Das Herz wird beim Rennen kleiner.', 'Die Beine werden beim Laufen kälter.', 'Die Lunge schläft ein.'], 'Das Herz pumpt mehr Blut, damit die Muskeln genug Sauerstoff bekommen.']],
+[['w', 'Was ist bei der Hilfestellung beim Turnen wichtig?', 'genau zuschauen und rechtzeitig sichern', ['wegschauen, damit es nicht peinlich ist', 'das Kind so fest wie möglich nach oben schubsen', 'sich auf die Matte setzen'], 'Wer Hilfe gibt, steht sicher, schaut genau hin und greift rechtzeitig zu.'],
+['w', 'Wie geht die Rolle vorwärts richtig?', 'Kinn auf die Brust und rund machen', ['Kopf in den Nacken legen', 'mit gestreckten Armen landen', 'auf den Kopf stellen und warten'], 'Rund wie eine Kugel: Kinn zur Brust, Hände aufsetzen, über den Rücken rollen.'],
+['rf', 'Matten legt man unter Geräte, von denen man fallen kann.', true, 'Matten fangen Stürze ab.'],
+['w', 'Beim Volleyball darf eine Mannschaft den Ball höchstens wie oft berühren, bevor er über das Netz muss?', '3-mal', ['5-mal', '1-mal', '10-mal'], 'Drei Ballkontakte: annehmen, zuspielen, angreifen.', '🏐'],
+['w', 'Was passiert beim Handball, wenn jemand mit dem Ball mehr als drei Schritte macht?', 'Die andere Mannschaft bekommt den Ball.', ['Es gibt einen Siebenmeter für die eigene Mannschaft.', 'Das Spiel ist für beide zu Ende.', 'Der Spieler bekommt einen Extrapunkt.'], 'Mehr als drei Schritte ohne Prellen sind ein Schrittfehler.'],
+['k', 'Sortiere: faires oder unfaires Verhalten?', [['fair', ['Fehler zugeben', 'Gegner aufhelfen', 'Regeln einhalten']], ['unfair', ['schubsen', 'schummeln', 'beleidigen']]], 'Fair Play macht das Spiel für alle schön.'],
+['w', 'Was trainierst du beim Balancieren auf der Bank?', 'das Gleichgewicht', ['die Ausdauer', 'die Schnelligkeit', 'die Wurfkraft'], 'Balancieren schult das Gleichgewicht und die Körperspannung.'],
+['e', 'Ein Kind läuft 4 Runden zu je 400 m. Wie viele Meter sind das?', 1600, '4 · 400 m = 1600 m.', 'm'],
+['z', 'Welche Disziplin gehört zu welcher Sportart?', [['Weitsprung', 'Leichtathletik'], ['Rolle am Boden', 'Turnen'], ['Brustschwimmen', 'Schwimmen'], ['Torwurf', 'Handball']], 'Leichtathletik, Turnen und Schwimmen sind die großen Grundsportarten.'],
+['rf', 'Wer verliert, hat auch etwas gelernt.', true, 'Aus Fehlern lernt man für das nächste Spiel.']]
+]);
+
+
+(function k4LernwegB() {
+try {
+const dazu = (f, kl, id, refs) => { const K = ((typeof KP_KAP !== 'undefined' && KP_KAP[f]) || {})[kl]; const k = K && K.find(x => x.id === id); if (k) k.sp = (k.sp || []).concat(refs.filter(r => GAMES[r.split(':')[0]] && !(k.sp || []).includes(r))); return !!k; };
+dazu('deutsch', 4, 'd4recht', ['slaute4', 'rswerk4']);
+dazu('deutsch', 4, 'd4lesen', ['lesen4']);
+dazu('sach', 4, 's4technik', ['forscher4']);
+} catch (e) {   }
+})();
+
+/*@@src klasse7332.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+(function k45Gruppe() {
+const g = 'e-kl45', w = 'englisch';
+if (GROUPS[g]) return;
+const ks = Object.keys(GROUPS), nach = ks.indexOf('e-klasse') >= 0 ? ks.indexOf('e-klasse') : ks.findIndex(k => GROUPS[k].w === w), rest = nach < 0 ? [] : ks.slice(nach + 1).map(k => [k, GROUPS[k]]);
+rest.forEach(([k]) => delete GROUPS[k]); GROUPS[g] = { w, t: 'Klasse 4 und 5' }; rest.forEach(([k, v]) => { GROUPS[k] = v; });
+GROUP_ICON[g] = '🚀';
+})();
+function k45Spiel(id, t, d, i, S) {
+GAMES[id] = { id, w: 'englisch', g: 'e-kl45', t, d, i, gen: u8Gen({ 1: S[0], 2: S[1], 3: S[2], 4: S[2] }, 'en-GB'), max: 3, start: [1, 1, 1, 1], klv: [4, 5, 5] };
+}
+const K45_SAM = 'Sam gets up at seven. He has toast and milk for breakfast. At eight he takes the bus to school. School finishes at one. In the afternoon he plays football with his friends.';
+const K45_LUCY = 'Lucy lives in a small town near the sea. Every Saturday she visits her grandma. They bake a cake together. On Sundays Lucy and her dad go to the beach with their dog Max.';
+const K45_PARK = 'It is Saturday afternoon. The sun is shining. Tom is reading a comic under a tree. His sister Ella is skating. Two boys are playing football and a dog is running after the ball.';
+const K45_DIARY = 'Monday: Yesterday was my birthday. I had a party with six friends. We played games and ate pizza. Mum made a chocolate cake. I got a new bike. It was a great day!';
+const K45_SHOP = 'Shop assistant: Hello! Can I help you? Anna: Yes, please. I’d like two apples and a bottle of water. Shop assistant: Here you are. That’s two pounds fifty. Anna: Here you are. Thank you! Shop assistant: Thank you. Bye!';
+const K45_MAP = 'Go straight on and turn left at the church. The library is next to the bank. The park is opposite the station. The café is between the library and the cinema.';
+k45Spiel('e45_day', 'My day', 'He gets up, she goes: simple present mit -s, Uhrzeit und Tagesablauf', '⏰', [
+[['w', 'Choose: Every morning she ___ up at seven.', 'gets', ['get', 'getting', 'to get'], 'he, she, it: Das Verb bekommt ein -s. She gets up.'],
+['w', 'Choose: My brother ___ to school by bus.', 'goes', ['go', 'going', 'gos'], 'go wird bei he, she, it zu goes.'],
+['w', 'Choose: We ___ breakfast at half past seven.', 'have', ['has', 'having', 'haves'], 'Bei we gibt es kein -s.'],
+['h', 'I brush my teeth.', '🪥', ['🛏️', '🚿', '🍳'], 'brush my teeth = Zähne putzen.'],
+['h', 'She takes a shower.', '🚿', ['🪥', '🛏️', '🍽️'], 'take a shower = duschen.'],
+['h', 'He goes to bed at nine.', '🛏️', ['🚌', '🪥', '⚽'], 'go to bed = ins Bett gehen.'],
+['w', 'What time is it? 7:30', 'It’s half past seven.', ['It’s half past six.', 'It’s seven o’clock.', 'It’s a quarter to seven.'], 'half past seven = halb acht, 7:30.'],
+['w', 'What time is it? 8:15', 'It’s a quarter past eight.', ['It’s a quarter to eight.', 'It’s half past eight.', 'It’s eight o’clock.'], 'quarter past eight = Viertel nach acht.'],
+['w', 'What time is it? 9:45', 'It’s a quarter to ten.', ['It’s a quarter past nine.', 'It’s half past nine.', 'It’s ten o’clock.'], 'quarter to ten = Viertel vor zehn.'],
+['o', 'Put the morning in order.', ['Tom wakes up.', 'He gets up.', 'He has breakfast.', 'He goes to school.'], 'Erst aufwachen, dann aufstehen, frühstücken und zur Schule gehen.'],
+['z', 'Match.', [['get up', 'aufstehen'], ['have lunch', 'zu Mittag essen'], ['go to bed', 'ins Bett gehen'], ['brush your teeth', 'Zähne putzen']], 'Diese Wendungen brauchst du für deinen Tagesablauf.'],
+['l', 'Fill in.', 'Lisa {gets|get|getting} up early. She {walks|walk|walking} to school.', 'Bei she kommt an das Verb ein -s.']],
+[['w', 'Choose: My dad ___ coffee every morning.', 'drinks', ['drink', 'drinking', 'drinkes'], 'he, she, it: drink + s = drinks.'],
+['w', 'Choose: She ___ her homework after lunch.', 'does', ['do', 'dos', 'doing'], 'do wird bei he, she, it zu does.'],
+['w', 'Choose: He ___ TV in the evening.', 'watches', ['watchs', 'watch', 'watching'], 'Nach ch, sh, s und x kommt -es: watches.'],
+['w', 'Choose: The baby ___ a lot.', 'cries', ['crys', 'cry', 'cryes'], 'Mitlaut + y wird zu -ies: cry wird zu cries.'],
+['m', 'Tap the verbs with -s.', 'Ben *plays* football and Mia *reads* books.', 'plays und reads haben ein -s, weil Ben und Mia he und she sind.'],
+['k', 'Sort: he, she, it or I, you, we, they?', [['he, she, it', ['goes', 'watches', 'has']], ['I, you, we, they', ['go', 'watch', 'have']]], 'Nur bei he, she, it bekommt das Verb ein -s. have wird zu has.'],
+['t', K45_SAM, 'When does school finish?', 'at one o’clock', ['at eight o’clock', 'at seven o’clock', 'in the evening'], 'Im Text steht: School finishes at one.'],
+['t', K45_SAM, 'What does Sam have for breakfast?', 'toast and milk', ['cereal and juice', 'eggs and tea', 'pizza and lemonade'], 'He has toast and milk for breakfast.'],
+['t', K45_SAM, 'How does Sam go to school?', 'by bus', ['by bike', 'on foot', 'by car'], 'At eight he takes the bus to school.'],
+['rf', 'In English you say: “She go to school.”', false, 'Richtig ist: She goes to school.'],
+['e', 'Write the word: Frühstück', 'breakfast', 'Frühstück heißt breakfast.']],
+[['w', 'Choose: Lucy ___ her grandma every Saturday.', 'visits', ['visit', 'is visiting', 'visites'], 'every Saturday = jeden Samstag. Dafür nimmst du das simple present, mit -s bei she.'],
+['t', K45_LUCY, 'Where does Lucy live?', 'in a small town near the sea', ['in a big city', 'on a farm in the mountains', 'with her grandma'], 'Lucy lives in a small town near the sea.'],
+['t', K45_LUCY, 'What does Lucy do with her grandma?', 'They bake a cake.', ['They go to the beach.', 'They play football.', 'They walk the dog.'], 'They bake a cake together.'],
+['t', K45_LUCY, 'Who goes to the beach on Sundays?', 'Lucy, her dad and the dog', ['Lucy and her grandma', 'Lucy and her friends', 'her mum and the dog'], 'On Sundays Lucy and her dad go to the beach with their dog Max.'],
+['w', 'Choose: My grandparents ___ in Scotland.', 'live', ['lives', 'living', 'is live'], 'they, also kein -s: they live.'],
+['w', 'Choose: Our cat always ___ on my bed.', 'sleeps', ['sleep', 'sleeping', 'sleepes'], 'Our cat ist it: sleeps.'],
+['h', 'He plays the guitar every evening.', '🎸', ['🎹', '⚽', '📚'], 'play the guitar = Gitarre spielen.'],
+['h', 'She feeds her rabbit after school.', '🐇', ['🐈', '🐕', '🐟'], 'feed = füttern, rabbit = Kaninchen.'],
+['o', 'Make a sentence.', ['My', 'sister', 'reads', 'a', 'book', 'every', 'night.'], 'Wer, tut was, was, wann: My sister reads a book every night.', true],
+['l', 'Fill in.', 'On Mondays my mum {works|work|working} late, so my dad {cooks|cook|cooking} dinner.', 'mum und dad sind she und he: works, cooks.']]
+]);
+k45Spiel('e45_ask', 'Questions', 'Do you …? Does she …? Kurzantworten, Fragewörter, don’t und doesn’t', '❓', [
+[['w', 'Choose: ___ you like pizza?', 'Do', ['Does', 'Is', 'Are'], 'Fragen mit I, you, we, they beginnen mit Do.'],
+['w', 'Choose: ___ she like cats?', 'Does', ['Do', 'Is', 'Are'], 'Fragen mit he, she, it beginnen mit Does.'],
+['w', 'Answer: Do you like pizza? Yes, …', 'I do.', ['I like.', 'I does.', 'I am.'], 'Kurzantwort: Yes, I do. No, I don’t.'],
+['w', 'Answer: Does Tom play tennis? No, …', 'he doesn’t.', ['he don’t.', 'he isn’t.', 'he not.'], 'Bei he, she, it: No, he doesn’t.'],
+['z', 'Match the question word.', [['Where', 'wo'], ['When', 'wann'], ['Who', 'wer'], ['Why', 'warum']], 'Fragewörter beginnen oft mit Wh.'],
+['w', 'Which question asks for a place?', 'Where do you live?', ['When do you get up?', 'Who is your teacher?', 'Why are you sad?'], 'Where fragt nach dem Ort.'],
+['w', 'Which question asks for a time?', 'When does the film start?', ['Where is the cinema?', 'Who is in the film?', 'What is the film about?'], 'When fragt nach der Zeit.'],
+['h', 'Where is the cat? It’s under the table.', '🐈', ['🐕', '🐦', '🐟'], 'Die Katze ist unter dem Tisch.'],
+['rf', 'You can ask: “Do she like ice cream?”', false, 'Richtig ist: Does she like ice cream?'],
+['k', 'Sort: Do or Does?', [['Do', ['you', 'we', 'they']], ['Does', ['he', 'she', 'it']]], 'Does nur bei he, she, it.']],
+[['w', 'Which sentence is right?', 'He doesn’t like fish.', ['He don’t like fish.', 'He doesn’t likes fish.', 'He not like fish.'], 'he, she, it: doesn’t + Grundform ohne -s.'],
+['w', 'Which question is right?', 'Does she play the piano?', ['Do she play the piano?', 'Does she plays the piano?', 'She plays the piano?'], 'Does + Grundform: Does she play …?'],
+['w', 'Choose: I ___ like spiders.', 'don’t', ['doesn’t', 'not', 'isn’t'], 'Bei I heißt es don’t.'],
+['w', 'Choose: My dog ___ like the rain.', 'doesn’t', ['don’t', 'not', 'aren’t'], 'my dog ist it: doesn’t.'],
+['l', 'Fill in.', '{Does|Do|Is} your sister {like|likes|liking} cats? Yes, she {does|do|is}.', 'Does + Grundform, und die Kurzantwort mit does.'],
+['o', 'Make a question.', ['Does', 'your', 'brother', 'play', 'football?'], 'Does + wer + Grundform: Does your brother play football?', true],
+['o', 'Make a question.', ['Where', 'do', 'your', 'grandparents', 'live?'], 'Fragewort + do + wer + Grundform.', true],
+['w', 'Choose the question: “I get up at seven.”', 'When do you get up?', ['Where do you get up?', 'Who gets up?', 'Why do you get up?'], 'Die Antwort nennt eine Uhrzeit. Also fragt man mit When.'],
+['w', 'Choose the question: “My favourite colour is green.”', 'What is your favourite colour?', ['Where is your favourite colour?', 'Who is green?', 'When is your favourite colour?'], 'Nach einer Sache fragt man mit What.'],
+['m', 'Tap the question words.', '*Who* is that? *Where* does she live? *Why* is she here?', 'Who, Where und Why sind Fragewörter.']],
+[['w', 'Choose the question: “She goes to school by bike.”', 'How does she go to school?', ['Where does she go to school?', 'Who goes to school?', 'When does she go to school?'], 'Nach dem Wie fragt man mit How.'],
+['w', 'Choose the question: “I have got two brothers.”', 'How many brothers have you got?', ['How much brothers have you got?', 'Where are your brothers?', 'Who are your brothers?'], 'Bei Dingen, die man zählen kann, fragt man How many.'],
+['w', 'Choose: How ___ is the T-shirt? It’s ten pounds.', 'much', ['many', 'old', 'big'], 'Nach dem Preis fragt man: How much is it?'],
+['w', 'Choose: How ___ are you? I’m ten.', 'old', ['much', 'many', 'big'], 'Nach dem Alter fragt man: How old are you?'],
+['z', 'Match question and answer.', [['How old is your sister?', 'She’s eight.'], ['Where is your school?', 'Near the park.'], ['What time is it?', 'It’s six o’clock.'], ['Who is your best friend?', 'My friend Leo.']], 'Fragewort und Antwort müssen zusammenpassen.'],
+['k', 'Sort: question or answer?', [['question', ['Do you swim?', 'Is it cold?', 'Who is he?']], ['answer', ['Yes, I do.', 'No, it isn’t.', 'He is my uncle.']]], 'Fragen enden mit einem Fragezeichen.'],
+['t', K45_LUCY, 'Does Lucy live in a big city?', 'No, she doesn’t.', ['Yes, she does.', 'No, she isn’t.', 'Yes, she lives.'], 'Sie wohnt in einer kleinen Stadt: No, she doesn’t.'],
+['t', K45_LUCY, 'What is the name of the dog?', 'Max', ['Sam', 'Ben', 'Tom'], 'with their dog Max'],
+['h', 'Do you want an ice cream?', '🍦', ['🍕', '🍎', '🥤'], 'ice cream = Eis.'],
+['rf', '“How many apples?” is right. “How much apples?” is wrong.', true, 'Äpfel kann man zählen: How many.']]
+]);
+k45Spiel('e45_now', 'Right now', 'I am reading, she is swimming: was gerade passiert, und was man immer tut', '🎬', [
+[['w', 'Choose: Look! The dog ___ running.', 'is', ['are', 'am', 'be'], 'the dog = it: is running.'],
+['w', 'Choose: I ___ reading a book.', 'am', ['is', 'are', 'be'], 'I am, you are, he is.'],
+['w', 'Choose: They ___ playing football.', 'are', ['is', 'am', 'be'], 'they are.'],
+['h', 'She is swimming.', '🏊', ['🚴', '📖', '🎨'], 'swim = schwimmen. is swimming = schwimmt gerade.'],
+['h', 'He is painting a picture.', '🎨', ['📖', '🏊', '⚽'], 'paint = malen.'],
+['h', 'They are eating pizza.', '🍕', ['🍦', '🥗', '🍎'], 'eat = essen.'],
+['w', 'Choose: What are you doing? I’m ___.', 'singing', ['sing', 'sings', 'to sing'], 'am / is / are + Verb mit -ing.'],
+['k', 'Sort: am, is or are?', [['am', ['I']], ['is', ['he', 'she', 'it']], ['are', ['you', 'we', 'they']]], 'I am, he is, they are.'],
+['t', K45_PARK, 'What is Tom doing?', 'He is reading a comic.', ['He is skating.', 'He is playing football.', 'He is sleeping.'], 'Tom is reading a comic under a tree.'],
+['t', K45_PARK, 'Who is skating?', 'Ella', ['Tom', 'the dog', 'two boys'], 'His sister Ella is skating.']],
+[['w', 'Choose: run + ing =', 'running', ['runing', 'runnin', 'runeing'], 'Nach kurzem Selbstlaut wird der Mitlaut verdoppelt: running.'],
+['w', 'Choose: make + ing =', 'making', ['makeing', 'makking', 'makin'], 'Das stumme e fällt weg: making.'],
+['w', 'Choose: swim + ing =', 'swimming', ['swiming', 'swimeing', 'swimmming'], 'swim: kurzer Selbstlaut, also mm: swimming.'],
+['w', 'Which question is right?', 'Are you listening?', ['Do you listening?', 'You are listening?', 'Is you listening?'], 'Frage: Are + you + Verb mit -ing.'],
+['w', 'Answer: Is it raining? No, …', 'it isn’t.', ['it doesn’t.', 'it not.', 'it don’t.'], 'Kurzantwort zu Is it …?: Yes, it is. No, it isn’t.'],
+['l', 'Fill in.', 'Mum {is|are|am} cooking and my brothers {are|is|am} watching TV.', 'Mum ist she: is. my brothers sind they: are.'],
+['t', K45_PARK, 'What is the dog doing?', 'It is running after the ball.', ['It is sleeping under the tree.', 'It is eating a sandwich.', 'It is swimming in a lake.'], 'a dog is running after the ball'],
+['t', K45_PARK, 'What is the weather like?', 'The sun is shining.', ['It is raining.', 'It is snowing.', 'It is windy and cold.'], 'The sun is shining.'],
+['o', 'Make a sentence.', ['My', 'friends', 'are', 'playing', 'in', 'the', 'garden.'], 'Wer + are + Verb mit -ing + wo.', true],
+['m', 'Tap the -ing words.', 'Lea is *dancing* and Ben is *jumping* in the garden.', 'dancing und jumping enden auf -ing.']],
+[['w', 'Choose: Every day I ___ to school.', 'walk', ['am walking', 'walking', 'walks'], 'every day = jeden Tag: simple present.'],
+['w', 'Choose: Look! Mum ___ a cake.', 'is making', ['makes', 'make', 'making'], 'Look! zeigt: Es passiert gerade. Dann: is making.'],
+['w', 'Choose: She usually ___ milk, but today she is drinking juice.', 'drinks', ['is drinking', 'drink', 'drinking'], 'usually = normalerweise: simple present.'],
+['w', 'Choose: Be quiet! The baby ___.', 'is sleeping', ['sleeps', 'sleep', 'sleeping'], 'Gerade jetzt: is sleeping.'],
+['k', 'Sort the signal words.', [['now', ['Look!', 'at the moment', 'Listen!']], ['always', ['every day', 'usually', 'on Mondays']]], 'Signalwörter zeigen, welche Zeitform passt.'],
+['l', 'Fill in.', 'On Saturdays Tom {plays|is playing|play} tennis. Today he {is visiting|visits|visit} his aunt.', 'On Saturdays: immer wieder, simple present. Today: gerade, -ing.'],
+['rf', 'At the moment you use the -ing form.', true, 'at the moment = gerade jetzt.'],
+['h', 'At the moment the children are building a snowman.', '⛄', ['🏖️', '🏰', '🌧️'], 'build a snowman = einen Schneemann bauen.'],
+['w', 'Which sentence is right?', 'I am wearing a red jacket today.', ['I wearing a red jacket today.', 'I am wear a red jacket today.', 'I is wearing a red jacket today.'], 'I am + Verb mit -ing.'],
+['t', 'Hi Grandpa! I am writing to you from the zoo. We are standing next to the elephants. One elephant is washing itself with its trunk. My brother is eating an ice cream. See you soon, Lena', 'Where is Lena?', 'at the zoo', ['at school', 'at home', 'at the beach'], 'I am writing to you from the zoo.']]
+]);
+k45Spiel('e45_past', 'Yesterday', 'was und were, played und watched, went, had, saw und ate', '📅', [
+[['w', 'Choose: Yesterday I ___ at home.', 'was', ['were', 'am', 'is'], 'Vergangenheit von am: was.'],
+['w', 'Choose: Yesterday we ___ at the beach.', 'were', ['was', 'are', 'is'], 'Bei we, you, they: were.'],
+['w', 'Choose: Last week it ___ very cold.', 'was', ['were', 'is', 'are'], 'it war: it was.'],
+['k', 'Sort: was or were?', [['was', ['I', 'he', 'she', 'it']], ['were', ['you', 'we', 'they']]], 'I, he, she, it: was. you, we, they: were.'],
+['z', 'Match.', [['yesterday', 'gestern'], ['last week', 'letzte Woche'], ['two days ago', 'vor zwei Tagen'], ['last year', 'letztes Jahr']], 'Diese Wörter zeigen die Vergangenheit.'],
+['w', 'Choose: play in the past', 'played', ['plaied', 'playd', 'plays'], 'Regelmäßige Verben bekommen -ed: played.'],
+['w', 'Choose: watch in the past', 'watched', ['watcht', 'watchd', 'watches'], 'watch + ed = watched.'],
+['h', 'Yesterday I played football.', '⚽', ['🎸', '📚', '🏊'], 'played = spielte.'],
+['h', 'Last week we visited the zoo.', '🦁', ['🏖️', '🏰', '🎡'], 'visited = besuchten.'],
+['rf', 'Yesterday is a past word.', true, 'yesterday = gestern, also Vergangenheit.']],
+[['w', 'Choose: go in the past', 'went', ['goed', 'gone', 'goes'], 'go ist unregelmäßig: went.'],
+['w', 'Choose: have in the past', 'had', ['haved', 'has', 'hads'], 'have ist unregelmäßig: had.'],
+['w', 'Choose: see in the past', 'saw', ['seed', 'seen', 'sees'], 'see ist unregelmäßig: saw.'],
+['w', 'Choose: eat in the past', 'ate', ['eated', 'eaten', 'eats'], 'eat ist unregelmäßig: ate.'],
+['z', 'Match the past forms.', [['go', 'went'], ['have', 'had'], ['see', 'saw'], ['get', 'got']], 'Diese Verben sind unregelmäßig. Man lernt sie auswendig.'],
+['k', 'Sort: regular or irregular?', [['regular -ed', ['played', 'jumped', 'watched']], ['irregular', ['went', 'ate', 'saw']]], 'Regelmäßige Verben haben -ed, unregelmäßige eine eigene Form.'],
+['t', K45_DIARY, 'What did the child get?', 'a new bike', ['a chocolate cake', 'a pizza', 'a new dog'], 'I got a new bike.'],
+['t', K45_DIARY, 'Who made the cake?', 'Mum', ['Dad', 'the friends', 'Grandma'], 'Mum made a chocolate cake.'],
+['t', K45_DIARY, 'How many friends were at the party?', 'six', ['two', 'ten', 'four'], 'I had a party with six friends.'],
+['l', 'Fill in.', 'Last Sunday we {went|go|goed} to the park and {had|have|haved} a picnic.', 'went und had sind die Vergangenheit von go und have.']],
+[['w', 'Which question is right?', 'Did you see the film?', ['Did you saw the film?', 'Do you saw the film?', 'You did see the film?'], 'Fragen in der Vergangenheit: Did + Grundform.'],
+['w', 'Answer: Did you like the party? Yes, …', 'I did.', ['I liked.', 'I was.', 'I do.'], 'Kurzantwort: Yes, I did. No, I didn’t.'],
+['w', 'Which sentence is right?', 'I didn’t go to school yesterday.', ['I didn’t went to school yesterday.', 'I not went to school yesterday.', 'I don’t went to school yesterday.'], 'Verneinung: didn’t + Grundform.'],
+['w', 'Choose: Where ___ you last summer?', 'were', ['was', 'did', 'are'], 'Bei you: were. Where were you?'],
+['o', 'Make a question.', ['What', 'did', 'you', 'eat', 'for', 'lunch?'], 'Fragewort + did + wer + Grundform.', true],
+['l', 'Fill in.', 'Yesterday Ben {was|were|is} tired. He {didn’t|doesn’t|not} play football.', 'Ben ist he: was. Verneinung in der Vergangenheit: didn’t.'],
+['t', 'Last summer my family went to Wales. We stayed in a small house near a castle. Every day we walked on the beach. One day we saw dolphins in the sea! On the last evening we ate fish and chips.', 'What did the family see in the sea?', 'dolphins', ['a castle', 'fish and chips', 'a small house'], 'One day we saw dolphins in the sea!'],
+['t', 'Last summer my family went to Wales. We stayed in a small house near a castle. Every day we walked on the beach. One day we saw dolphins in the sea! On the last evening we ate fish and chips.', 'Where did the family stay?', 'in a small house near a castle', ['in a big hotel in London', 'in a tent on the beach', 'in a castle in Wales'], 'We stayed in a small house near a castle.'],
+['h', 'Last night I read a book in bed.', '📖', ['📺', '🎮', '🎨'], 'read in the past is read, gesprochen wie red.'],
+['k', 'Sort: now or in the past?', [['now', ['I am', 'she goes', 'we have']], ['in the past', ['I was', 'she went', 'we had']]], 'was, went und had sind Vergangenheit.']]
+]);
+k45Spiel('e45_shop', 'Shopping and food', 'How much is it? some und any, I’d like, Preise und Gespräche im Laden', '🛒', [
+[['w', 'What do you say in a shop?', 'I’d like an apple, please.', ['Give me an apple now.', 'An apple. Quick, quick!', 'I am an apple, please.'], 'Höflich bestellt man mit I’d like … please.'],
+['w', 'How do you ask for the price?', 'How much is it?', ['How many is it?', 'What time is it?', 'How old is it?'], 'Nach dem Preis fragt man: How much is it?'],
+['h', 'A bottle of water, please.', '💧', ['🧃', '🥛', '☕'], 'a bottle of water = eine Flasche Wasser.'],
+['h', 'Can I have a banana, please?', '🍌', ['🍎', '🍐', '🍇'], 'banana = Banane.'],
+['h', 'I’d like a cheese sandwich.', '🥪', ['🍕', '🌭', '🍔'], 'cheese sandwich = Käsebrot.'],
+['z', 'Match.', [['a loaf of', 'bread'], ['a bottle of', 'juice'], ['a bar of', 'chocolate'], ['a bowl of', 'soup']], 'So sagt man, wie viel man möchte.'],
+['w', 'Choose: That’s ___ pounds.', 'two', ['too', 'to', 'tow'], 'two = zwei. too = auch oder zu, to = zu.'],
+['k', 'Sort: food or drink?', [['food', ['bread', 'cheese', 'apple']], ['drink', ['milk', 'water', 'juice']]], 'Essen oder Trinken?'],
+['t', K45_SHOP, 'What does Anna buy?', 'two apples and a bottle of water', ['a cake and some milk', 'two bananas and juice', 'bread and cheese'], 'I’d like two apples and a bottle of water.'],
+['t', K45_SHOP, 'How much does it cost?', 'two pounds fifty', ['two pounds', 'fifty pounds', 'five pounds twenty'], 'That’s two pounds fifty.']],
+[['w', 'Choose: There are ___ apples in the bowl.', 'some', ['any', 'a', 'much'], 'In bejahten Sätzen steht some.'],
+['w', 'Choose: Have you got ___ milk?', 'any', ['some', 'a', 'many'], 'In Fragen steht meist any.'],
+['w', 'Choose: There isn’t ___ bread left.', 'any', ['some', 'a', 'many'], 'In verneinten Sätzen steht any.'],
+['l', 'Fill in.', 'We need {some|any|a} eggs, but we don’t need {any|some|a} sugar.', 'some im bejahten Satz, any im verneinten Satz.'],
+['w', 'The shop assistant says: “Can I help you?” You answer:', 'Yes, please. I’m looking for a T-shirt.', ['Yes, please. I am a big T-shirt.', 'No, sorry, I can’t help you today.', 'Help is good.'], 'So beginnt ein Gespräch im Laden.'],
+['o', 'Put the dialogue in order.', ['Hello! Can I help you?', 'Yes, I’d like a cake, please.', 'Here you are. That’s three pounds.', 'Thank you. Bye!'], 'Begrüßung, Wunsch, Preis, Dank.'],
+['w', 'Choose: These shoes are ___ big for me.', 'too', ['two', 'to', 'tow'], 'too big = zu groß.'],
+['h', 'The strawberries are one pound.', '🍓', ['🍒', '🍋', '🍉'], 'strawberries = Erdbeeren.'],
+['k', 'Sort: some or any?', [['some', ['There are … cakes.', 'I’d like … tea.']], ['any', ['Are there … cakes?', 'I haven’t got … tea.']]], 'some bejaht, any in Fragen und Verneinungen.'],
+['rf', 'In England you pay with pounds.', true, 'In Großbritannien zahlt man mit Pfund, das Zeichen ist £.']],
+[['w', 'Choose: How ___ apples do you want?', 'many', ['much', 'any', 'some'], 'Äpfel kann man zählen: How many.'],
+['w', 'Choose: How ___ water do you need?', 'much', ['many', 'any', 'some'], 'Wasser kann man nicht zählen: How much.'],
+['k', 'Sort: can you count it?', [['How many …?', ['apples', 'eggs', 'bananas']], ['How much …?', ['water', 'milk', 'rice']]], 'Zählbares mit many, Nicht-Zählbares mit much.'],
+['t', 'Recipe: Fruit salad for four people. You need two apples, one banana, a bowl of grapes and some orange juice. Cut the fruit into small pieces. Put everything in a big bowl and add the juice. Enjoy!', 'How many people is the fruit salad for?', 'four', ['two', 'one', 'six'], 'Fruit salad for four people.'],
+['t', 'Recipe: Fruit salad for four people. You need two apples, one banana, a bowl of grapes and some orange juice. Cut the fruit into small pieces. Put everything in a big bowl and add the juice. Enjoy!', 'What do you add at the end?', 'the orange juice', ['the grapes', 'the banana', 'some sugar'], 'Put everything in a big bowl and add the juice.'],
+['o', 'Make a sentence.', ['Could', 'I', 'have', 'a', 'glass', 'of', 'water,', 'please?'], 'Could I have …, please? ist besonders höflich.', true],
+['w', 'What does a waiter ask?', 'What would you like to drink?', ['What would you like to wear?', 'Where would you like to live?', 'When is your birthday?'], 'Im Restaurant fragt die Bedienung nach Essen und Getränken.'],
+['l', 'Fill in.', 'I’m {hungry|thirsty|tired}. Can I have a sandwich? And I’m {thirsty|hungry|tired}. Can I have some water?', 'hungry = hungrig, thirsty = durstig.'],
+['h', 'Would you like chips or salad?', '🍟', ['🍕', '🍰', '🍦'], 'chips sind in England Pommes frites.'],
+['rf', 'In England “chips” are what we call Pommes frites.', true, 'Die dünnen Kartoffelscheiben aus der Tüte heißen in England crisps.']]
+]);
+k45Spiel('e45_town', 'Town and travel', 'Wege beschreiben, next to und opposite, bigger und the biggest, Lesetexte', '🗺️', [
+[['w', 'What does “turn left” mean?', 'links abbiegen', ['rechts abbiegen', 'geradeaus gehen', 'umdrehen'], 'left = links, right = rechts.'],
+['w', 'What does “go straight on” mean?', 'geradeaus gehen', ['links abbiegen', 'stehen bleiben', 'zurückgehen'], 'straight on = geradeaus.'],
+['z', 'Match the places.', [['library', 'Bücherei'], ['station', 'Bahnhof'], ['church', 'Kirche'], ['hospital', 'Krankenhaus']], 'Orte in der Stadt.'],
+['h', 'The bakery is next to the bank.', '🥐', ['🏦', '🏥', '⛪'], 'bakery = Bäckerei.'],
+['h', 'Where is the train station?', '🚉', ['🏥', '🏫', '🏟️'], 'train station = Bahnhof.'],
+['w', 'Choose: The cat is ___ the box.', 'in', ['on', 'under', 'between'], 'in = in, on = auf, under = unter.', '📦'],
+['k', 'Sort: place or direction?', [['place', ['school', 'park', 'shop']], ['direction', ['left', 'right', 'straight on']]], 'Orte und Richtungen brauchst du für Wegbeschreibungen.'],
+['t', K45_MAP, 'Where is the library?', 'next to the bank', ['opposite the station', 'behind the church', 'in the park'], 'The library is next to the bank.'],
+['t', K45_MAP, 'What is opposite the station?', 'the park', ['the bank', 'the café', 'the church'], 'The park is opposite the station.'],
+['rf', '“opposite” means gegenüber.', true, 'opposite = gegenüber.']],
+[['w', 'Choose: The café is ___ the library and the cinema.', 'between', ['next', 'opposite', 'behind of'], 'between = zwischen.'],
+['w', 'Choose: A bike is ___ than a car.', 'slower', ['slow', 'slowest', 'more slow'], 'Vergleich mit -er + than: slower than.'],
+['w', 'Choose: London is ___ than Oxford.', 'bigger', ['biger', 'big', 'biggest'], 'big wird zu bigger: Der Mitlaut wird verdoppelt.'],
+['w', 'Choose: The blue whale is the ___ animal in the world.', 'biggest', ['bigger', 'big', 'most big'], 'the + -est: the biggest.'],
+['z', 'Match.', [['tall', 'taller'], ['happy', 'happier'], ['good', 'better'], ['bad', 'worse']], 'good und bad sind unregelmäßig.'],
+['l', 'Fill in.', 'My sister is {older|old|oldest} than me, but my brother is the {oldest|older|old}.', 'older than = älter als. the oldest = am ältesten.'],
+['o', 'Make a sentence.', ['The', 'train', 'is', 'faster', 'than', 'the', 'bus.'], 'Vergleich: faster than.', true],
+['w', 'You want to go to the museum. What do you ask?', 'Excuse me, how do I get to the museum?', ['Excuse me, where is your museum from?', 'Hello, who is the museum in this town?', 'Sorry, when is the museum?'], 'Höflich nach dem Weg fragen: Excuse me, how do I get to …?'],
+['h', 'Take the bus number five.', '🚌', ['🚂', '🚲', '✈️'], 'Nimm den Bus Nummer fünf.'],
+['rf', 'In Britain cars drive on the left.', true, 'In Großbritannien fährt man auf der linken Straßenseite.']],
+[['t', 'Hi Leo! Welcome to our town. Here is the way from the station to my house. Go out of the station and turn right. Walk past the supermarket. At the traffic lights turn left. My house is the third house on the right. It has a green door. See you soon! Emma', 'What colour is Emma’s door?', 'green', ['red', 'blue', 'yellow'], 'It has a green door.'],
+['t', 'Hi Leo! Welcome to our town. Here is the way from the station to my house. Go out of the station and turn right. Walk past the supermarket. At the traffic lights turn left. My house is the third house on the right. It has a green door. See you soon! Emma', 'What does Leo do at the traffic lights?', 'He turns left.', ['He turns right.', 'He goes straight on.', 'He waits for Emma.'], 'At the traffic lights turn left.'],
+['t', 'Hi Leo! Welcome to our town. Here is the way from the station to my house. Go out of the station and turn right. Walk past the supermarket. At the traffic lights turn left. My house is the third house on the right. It has a green door. See you soon! Emma', 'Which house is Emma’s?', 'the third house on the right', ['the first house on the left', 'the house next to the station', 'the supermarket'], 'My house is the third house on the right.'],
+['w', 'Choose: This is the ___ day of my life!', 'best', ['better', 'good', 'goodest'], 'good, better, the best.'],
+['w', 'Choose: The test was ___ than I thought.', 'easier', ['easyer', 'more easy', 'easiest'], 'easy wird zu easier: y wird zu i.'],
+['w', 'Choose: Football is ___ popular than tennis in my class.', 'more', ['most', 'much', 'many'], 'Bei langen Adjektiven: more popular than.'],
+['k', 'Sort: -er or more?', [['-er', ['small', 'fast', 'cold']], ['more', ['beautiful', 'interesting', 'expensive']]], 'Kurze Adjektive mit -er, lange mit more.'],
+['o', 'Put the directions in order.', ['Leave the school.', 'Turn left.', 'Go straight on.', 'Cross the bridge.', 'The park is on your right.'], 'Eine Wegbeschreibung geht Schritt für Schritt.'],
+['h', 'We are flying to London tomorrow.', '✈️', ['🚢', '🚂', '🚗'], 'fly = fliegen.'],
+['rf', '“The cheapest” means am billigsten.', true, 'cheap = billig, cheaper = billiger, the cheapest = am billigsten.']]
+]);
+
+
+(function k45Lernweg() {
+try {
+const dazu = (f, kl, id, refs) => { const K = ((typeof KP_KAP !== 'undefined' && KP_KAP[f]) || {})[kl]; const k = K && K.find(x => x.id === id); if (k) k.sp = (k.sp || []).concat(refs.filter(r => GAMES[r.split(':')[0]] && !(k.sp || []).includes(r))); return !!k; };
+dazu('englisch', 4, 'e4day', ['e45_day']);
+dazu('englisch', 4, 'e4questions', ['e45_ask']);
+dazu('englisch', 4, 'e4doing', ['e45_now']);
+dazu('englisch', 4, 'e4read', ['e45_past', 'e45_town']);
+dazu('englisch', 4, 'e4free', ['e45_shop']);
+} catch (e) {   }
+})();
 
 /*@@src gym7280.js@@*/
 
