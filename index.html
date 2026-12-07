@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-hWLA8tkqf0Vyu6vd4Zo8kLYLWzTYp23qNB2rLsdhxB0=' 'sha256-zDhSUM88daRHIG5p5MLKHjFitQgWLYjtKAIQvhubKkI=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-eEVkG7+I5ifze+4uM6eWNq1YSCsNbdmIRRGZChDliLk=' 'sha256-BiLYNFQ9i3nTbyHmdAlcfK9iUFm0Z33RaPu5aONhT20=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -6101,6 +6101,40 @@ body { background: #fff !important; }
 .hp-star { width: 50px; height: 50px; }
 .kt-ta { font-size: 20px; }
 }
+.nx-satzbox .nx-satzzeile { width: min(100%, 860px); margin: 6px auto 2px; }
+.cz-gap.nx-satz { display: flex; justify-content: flex-start; width: 100%; min-height: 62px; margin: 0; padding: 8px 18px; text-align: left; white-space: pre-wrap; overflow-wrap: anywhere; font-size: clamp(20px, 2.7vw, 30px); font-weight: 700; line-height: 1.3; border-radius: 16px; }
+.cz-gap.nx-satz:not(.filled):not(.lock) { background: #f4f7ff; box-shadow: inset 0 0 0 2px #b9c7e6; }
+.cz-gap.nx-satz.sel { box-shadow: inset 0 0 0 3px #3b7cf0; }
+.nx-delw { min-width: 4.4em; }
+.ks-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 12px; margin: 4px auto 2px; max-width: 880px; }
+.ks-chip { display: inline-block; padding: 8px 16px; border-radius: 12px; background: #fff; box-shadow: 0 2px 0 #d5dcea, inset 0 0 0 2px #d5dcea; font-size: clamp(20px, 2.6vw, 28px); font-weight: 700; color: #1d2533; }
+.ks-bild { display: inline-flex; align-items: center; justify-content: center; min-width: 2.2em; font-size: clamp(30px, 4vw, 44px); line-height: 1.1; }
+.ks-farbe { display: inline-block; width: 1.9em; height: 1.3em; border-radius: 40% 55% 45% 60%; box-shadow: inset 0 0 0 2px rgba(0, 0, 0, .12); vertical-align: middle; }
+.ks-bild svg { width: 1.6em; height: 1.3em; }
+.ks-hoer { display: flex; justify-content: center; margin: 2px 0 6px; }
+.ks-regel { margin: 2px auto 0; max-width: 760px; font-size: 15px; color: #4a5568; text-align: center; }
+.nxp-zeile { min-height: 9mm; border-bottom: .35mm solid #8a97ad; margin: 3mm 0 1mm; padding: 0 1mm; color: #c62828; font-weight: 800; font-size: 1.15em; line-height: 9mm; }
+.nxp .ks-chip, .ub-blatt .ks-chip, .ab-print .ks-chip { padding: 1mm 2.5mm; font-size: 1em; box-shadow: inset 0 0 0 .3mm #8a97ad; }
+.ub-blatt .ks-chips, .ab-print .ks-chips { gap: 1.5mm 2mm; justify-content: flex-start; }
+.ub-blatt .ks-bild, .ab-print .ks-bild { font-size: 1.6em; }
+@media print { .ks-farbe { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+.ks-svg { display: inline-flex; width: 1.25em; height: 1.25em; vertical-align: middle; }
+.ks-svg svg { width: 100%; height: 100%; }
+.ks-gap { display: inline-block; min-width: 1.1em; margin: 0 2px; border-bottom: 3px solid #3b7cf0; color: #3b7cf0; text-align: center; }
+.ks-uhr { width: clamp(120px, 18vw, 170px); height: auto; display: block; margin: 0 auto; }
+.ks-uhrbox .ks-uhr { width: 84px; }
+.mt-i .ks-bild { font-size: 34px; }
+.ks-kiste { position: relative; width: min(100%, 360px); margin: 6px auto 0; }
+.ks-kiste-deckel { height: 34px; border-radius: 40px 40px 6px 6px; background: linear-gradient(#8a4b22, #6b3517); border: 4px solid #e0a63a; border-bottom-width: 2px; }
+.ks-kiste-in { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px 14px; min-height: 96px; padding: 12px 14px; border-radius: 0 0 12px 12px;
+background: radial-gradient(ellipse at 50% 25%, #5a2c12, #3b1a08); border: 4px solid #e0a63a; border-top: 0; }
+.ks-kiste-in .ks-bild { font-size: clamp(30px, 4vw, 40px); filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .4)); }
+.ubg-vis .ks-uhr, .ab-v .ks-uhr { width: 28mm; }
+.nxp-kv { margin: .5mm 0 1mm; }
+.ub-blatt .nxp-kv .ks-chips { justify-content: flex-start; gap: 1.5mm 2mm; margin: 0; max-width: none; }
+.ub-blatt .nxp-kv .ks-chip { font-size: 11pt; padding: .8mm 2.2mm; }
+.ub-blatt .ks-regel, .ab-print .ks-regel { font-size: 8.5pt; text-align: left; margin: 1mm 0 0; max-width: none; }
+.nx-text br + * { margin-top: 0; }
 .l28a { --l28a-free: var(--surface); --l28a-un: #E3EAF0; --l28a-no: #7F909E; --l28a-no-deep: #63737F; --l28a-bc: #1B2B3C; --l28a-tc: rgba(18, 50, 74, .22); --l28a-x: rgba(18, 50, 74, .5);
 --l28a-r0: #9CCBFF; --l28a-r1: #FFB3BF; --l28a-r2: #B9E89A; --l28a-r3: #FFE08A; --l28a-r4: #D5BDFF; --l28a-r5: #9FE5DD; --l28a-r6: #FFC99E; }
 @media (prefers-color-scheme: dark) {
@@ -10729,8 +10763,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.36.0';
-var MAP = {"probe":0,"files":[[10719,"fehler_kern.js"],[11008,null],[11010,"data.js"],[11788,"data_more.js"],[12167,"data_su2.js"],[12397,"data_es.js"],[12770,"data_wissen.js"],[12972,"data_v21.js"],[13661,"data_v24.js"],[14152,"data_v25.js"],[14641,"data_v26.js"],[14740,"data_v29.js"],[15052,"data_v30.js"],[15413,"data_v31.js"],[15719,"data_kunst.js"],[15916,"data_v214.js"],[16019,"data_v216.js"],[16312,"schrift.js"],[16616,"eingabe.js"],[16827,"data_k34m.js"],[17348,"data_k34d.js"],[17702,"data_k34s.js"],[18160,"data_v224.js"],[19033,"data_v225w.js"],[19402,"data_v225k.js"],[19846,"data_herz.js"],[20200,"data_fb226.js"],[20343,"data_tf226.js"],[20550,"data_v227a.js"],[21655,"data_v227b.js"],[22609,"data_h28b.js"],[22649,"data_l28a.js"],[23515,"data_l28b.js"],[24695,"data_schaetz.js"],[25177,"data_party8.js"],[25227,"data_alce.js"],[25902,"data_alce2.js"],[26151,"data_alce3.js"],[26568,"data_alce4.js"],[27394,"registry.js"],[27908,"app.js"],[29242,"fun.js"],[29830,"fun2.js"],[30146,"atelier.js"],[30520,"kunst225.js"],[30710,"herz.js"],[31074,"reise.js"],[31376,"iglu.js"],[31542,"offline.js"],[31652,"party.js"],[32136,"meine.js"],[32492,"loeffel.js"],[32663,"trend.js"],[33205,"fun228a.js"],[34066,"fun228b.js"],[34743,"kueche.js"],[35782,"stimme.js"],[35837,"klassen.js"],[35990,"freunde_vorab.js"],[36011,"mut.js"],[36433,"schule.js"],[36922,"fussball226.js"],[37244,"schaetzen.js"],[37675,"party8.js"],[38294,"tiere.js"],[38753,"fussball232.js"],[38968,"party8b.js"],[39270,"weg.js"],[39491,"px.js"],[39916,"px_fein.js"],[39993,"px_data.js"],[40250,"pxwelt.js"],[40334,"px_abenteuer.js"],[41167,"px_abenteuer2.js"],[41922,"px_abenteuer3.js"],[42313,"px_abenteuer4.js"],[42523,"px_baukasten.js"],[42650,"px_abenteuer_fein.js"],[42879,"px_abenteuer_fein2.js"],[43231,"px_abenteuer5.js"],[43638,"px_abenteuer6.js"],[43915,"px_abenteuer7.js"],[44271,"px_level300.js"],[44822,"px_schwach300.js"],[44896,"px_zwei300.js"],[45010,"px_abenteuer8.js"],[45367,"px_abenteuer9.js"],[45721,"px_level660.js"],[46062,"px_abenteuer10.js"],[46211,"px_level730.js"],[46300,"px_abenteuer11.js"],[46454,"px_level740.js"],[46543,"px_geist740.js"],[46639,"px_abenteuer12.js"],[46785,"px_level760.js"],[46874,"px_abenteuer13.js"],[47010,"px_level770.js"],[47099,"px_abenteuer14.js"],[47223,"px_level7130.js"],[47312,"px_abenteuer15.js"],[47479,"px_level7180.js"],[47745,"px_abenteuer16.js"],[47976,"px_level7270.js"],[48150,"lumicheckt300.js"],[48343,"schreiben300.js"],[48557,"rechenkarte300.js"],[48677,"einmaleins730.js"],[48854,"lerncheck300.js"],[49077,"material300.js"],[49407,"lernweg300.js"],[49931,"px_ski.js"],[50573,"px_wurf.js"],[51102,"px_insel.js"],[52303,"px_kicker.js"],[53238,"px_eis.js"],[54224,"px_run.js"],[55439,"px_brk.js"],[56401,"px_pol.js"],[57752,"px_frog.js"],[59012,"px_angel.js"],[60327,"px_golf.js"],[61361,"px_tauch.js"],[62626,"px_hockey.js"],[63582,"px_lab.js"],[64917,"px_plopp.js"],[66123,"px_stadion.js"],[67634,"px_stadion2.js"],[67686,"px_training.js"],[68055,"cm.js"],[68545,"cmwelt.js"],[68601,"cm_baeck.js"],[69394,"cm_bahn.js"],[70158,"cm_detek.js"],[70875,"cm_markt.js"],[71588,"ff.js"],[71745,"ff_mathe.js"],[73735,"ff_deutsch.js"],[75327,"ff_sach_a.js"],[77587,"ff_sach_b.js"],[79817,"ff_sprachen.js"],[82229,"zm.js"],[83142,"tt.js"],[83355,"data_tagebuch.js"],[83398,"data_hoerspiel.js"],[83557,"leseecke.js"],[83884,"kt.js"],[84187,"comicbuch.js"],[84465,"alce.js"],[84628,"alce_aufg.js"],[84819,"formen.js"],[85270,"data_formen.js"],[85511,"data_formen2.js"],[85733,"spielzeit.js"],[85955,"data_faktmeinung.js"],[86074,"data_es248.js"],[86361,"data_en249.js"],[86600,"data_wissen249.js"],[87031,"data_kunst249.js"],[87314,"data_fussball250.js"],[87439,"data_werte252.js"],[87692,"data_lesen252.js"],[87753,"data_k34_252.js"],[87839,"art254.js"],[87957,"data_werte255.js"],[88095,"data_lesen255.js"],[88231,"forscher255.js"],[88379,"zufall250.js"],[88425,"stufe259.js"],[88435,"advent.js"],[88698,"wdh.js"],[88796,"eswarm288.js"],[88847,"abwechslung294.js"],[88922,"bilder293a.js"],[89012,"bilder293b.js"],[89142,"bilder293c.js"],[89240,"bilder293d.js"],[89362,"bilder293e.js"],[89526,"bilder293f.js"],[89607,"bilder292.js"],[90053,"denk.js"],[90090,"data_viaje265.js"],[90233,"klassenarbeit.js"],[90366,"quizduell.js"],[90489,"neu267.js"],[90754,"prog.js"],[90859,"lernstand.js"],[90926,"blatt.js"],[91028,"uebung295.js"],[91350,"schuh296.js"],[91558,"uebung297.js"],[91945,"minus298.js"],[92186,"schrift299.js"],[92314,"data_es271.js"],[92428,"plus269.js"],[92522,"schach.js"],[92754,"schachtaktik.js"],[93006,"schachreise740.js"],[93091,"fun270.js"],[93254,"data_neu274.js"],[93471,"plus272.js"],[93525,"spiele274.js"],[93648,"kasten.js"],[93752,"erklaer.js"],[93865,"apa.js"],[93946,"neu276.js"],[94087,"spiele276.js"],[94137,"neu277.js"],[94316,"spiele277.js"],[94571,"lernen278.js"],[94840,"spiele278.js"],[95183,"lernen279.js"],[95509,"lernen279b.js"],[95918,"spanisch280.js"],[96210,"spanisch283.js"],[96443,"mehr281.js"],[96589,"grafik280.js"],[96968,"tiefsee280.js"],[97246,"abenteuer280.js"],[97458,"abenteuer281.js"],[97570,"design281.js"],[97702,"party281.js"],[97833,"grafik281.js"],[98050,"traumtor292.js"],[98257,"kart293.js"],[98534,"lumi_live.js"],[98650,"sicher.js"],[98834,"stil.js"],[98888,"zurueck287.js"],[98931,"nfbilder300.js"],[99094,"formen300.js"],[99701,"musik300.js"],[99913,"lernweg300b.js"],[100036,"lernweg300c.js"],[100196,"espanol300.js"],[100302,"fabel310_bild.js"],[100553,"fabel310.js"],[100944,"eisbude310.js"],[101170,"turbo310.js"],[101375,"sumo310.js"],[101510,"beifahrer310.js"],[101585,"dreier310.js"],[101701,"ring310.js"],[101810,"loch330.js"],[102160,"reise340.js"],[102230,"fisch340.js"],[102786,"rutsche340.js"],[103197,"knobel340.js"],[103435,"frucht350.js"],[103740,"vulkan350.js"],[103983,"delfin350.js"],[104178,"musik350.js"],[104348,"arcade360.js"],[104464,"strasse360.js"],[104760,"blasen360.js"],[104968,"meer360.js"],[105137,"spirale360.js"],[105301,"sterne360.js"],[105508,"alt360a.js"],[105778,"alt360b.js"],[105971,"alt360c.js"],[106225,"alt360d.js"],[106388,"alt370a.js"],[106585,"alt370b.js"],[106789,"alt370c.js"],[106927,"gl390.js"],[107170,"lauf390.js"],[107679,"ab3_level.js"],[108024,"abenteuer400.js"],[108518,"figuren410.js"],[108613,"kart410.js"],[108966,"show410.js"],[109281,"ball410.js"],[109594,"fussball420.js"],[110019,"farbe420.js"],[110300,"flug430.js"],[110490,"sport430.js"],[110861,"insel440.js"],[111141,"buddel440.js"],[111500,"party450.js"],[111908,"tiere450.js"],[112320,"malbuch460a.js"],[112643,"malbuch460b.js"],[112902,"malbuch460c.js"],[113007,"malkunst590.js"],[113549,"malweihn7180.js"],[113960,"malweihn7230.js"],[114291,"malweich7240.js"],[114835,"malweich7250.js"],[115165,"malszene7260.js"],[115975,"airhockey470.js"],[116252,"zwei480.js"],[116286,"minigolf480.js"],[116563,"schneeball480.js"],[116861,"billard480.js"],[117086,"kissen490.js"],[117432,"gleiter490.js"],[117806,"koch490.js"],[118240,"pxzwei501.js"],[118263,"belohnung311.js"],[118424,"belohnung480.js"],[118507,"einst502.js"],[118548,"pixmal510_bilder.js"],[118860,"pixmal530_bilder.js"],[118982,"pixmal7180_bilder.js"],[119022,"pixmal510.js"],[119624,"druck311.js"],[119806,"zwei580.js"],[119993,"gym550.js"],[120317,"gym550_mathe5.js"],[120585,"gym550_deutsch5.js"],[120787,"gym550_englisch5.js"],[120898,"gym550_nawi5.js"],[121161,"gym550_gesell5.js"],[121395,"gym550_mehr5.js"],[121549,"gym600_mathe6.js"],[121795,"gym600_deutsch6.js"],[121957,"gym600_englisch6.js"],[122110,"gym600_nawi6.js"],[122398,"gym600_gesell6.js"],[122603,"gym630_mathe7.js"],[122884,"gym630_mathe8.js"],[123103,"gym630_deutsch.js"],[123375,"gym630_englisch.js"],[123595,"gym630_nawi7.js"],[123843,"gym630_nawi8.js"],[124083,"gym630_gesell.js"],[124459,"gym630_mehr.js"],[124827,"gym700_5.js"],[125362,"gym700_6a.js"],[125753,"gym700_6b.js"],[126113,"gym720_7a.js"],[126418,"gym720_7b.js"],[126807,"gym720_8a.js"],[127090,"gym720_8b.js"],[127605,"gym730_56.js"],[127822,"gym740_mehr.js"],[127991,"gym740_9.js"],[128377,"gym750_d5.js"],[128506,"gym750_e5.js"],[128712,"gym750_e67.js"],[128807,"gym750_nawi.js"],[128952,"gym750_gesell.js"],[129105,"gym750_mathe.js"],[129376,"gym790_9m.js"],[129688,"gym790_9de.js"],[130127,"gym790_9n.js"],[130540,"gym790_9g.js"],[130927,"gym790_tief.js"],[131221,"gym7100_9.js"],[131399,"gym7130_10m.js"],[131838,"gym7130_10g.js"],[132220,"gym7130_10s.js"],[132439,"k2_610.js"],[132516,"k2_sach610a.js"],[132765,"k2_sach610b.js"],[133260,"k2_deutsch610.js"],[133594,"k2_englisch610.js"],[133759,"k34_650.js"],[134036,"k34_sach650b.js"],[134345,"k34_sach650c.js"],[134774,"k34_deutsch650.js"],[135153,"k34_mehr650.js"],[135825,"lern670.js"],[135901,"werte680.js"],[136323,"kunst680.js"],[136729,"englisch680.js"],[136949,"englisch750.js"],[137147,"kunst690.js"],[137241,"hoeren690.js"],[137383,"werte700.js"],[137653,"kunst700.js"],[137985,"es710.js"],[138440,"mehr710.js"],[138797,"es720.js"],[139309,"mehr730.js"],[139576,"mehr730d.js"],[139680,"mathe740.js"],[139961,"es740.js"],[140045,"es750.js"],[140193,"deutsch740.js"],[140364,"deutsch750.js"],[140580,"spiele760.js"],[140810,"lernen770.js"],[141037,"m4_7100.js"],[141284,"k4_7100.js"],[141647,"musport_7110.js"],[142328,"fit_7130.js"],[142464,"es7130.js"],[142584,"kunst7140.js"],[142628,"lehrplan7140.js"],[142816,"merkblatt7140.js"],[143105,"ratebremse770.js"],[143161,"pixel611.js"],[143197,"px620.js"],[143384,"px_arena.js"],[143777,"px_billard.js"],[144038,"px_koch.js"],[144437,"px_kart.js"],[144797,"px640.js"],[144820,"px_kissen.js"],[145201,"px_autoball.js"],[145496,"px_buddel.js"],[145728,"px_inselab.js"],[145960,"px720.js"],[146079,"px_tennis.js"],[146472,"px_natur.js"],[147029,"px_zweiweg.js"],[147407,"px_takt.js"],[147751,"px_buch.js"],[148125,"px_dorf.js"],[148535,"px_turm770.js"],[148825,"px_schlange770.js"],[149020,"px_bloecke770.js"],[149238,"px_kraft7180.js"],[149689,"px_karriere7180.js"],[150004,"px_tierfreunde7180.js"],[150269,"px_geschichte7180.js"],[150536,"lg800_basis.js"],[150700,"lg800_garten.js"],[150925,"lg800_bahnhof.js"],[151149,"lg800_karte.js"],[151438,"gym800_koord.js"],[151588,"lg810_kombi.js"],[151823,"lg810_buecherei.js"],[152040,"uebung7190.js"],[152326,"uebung7200.js"],[152596,"uebung7210.js"],[152724,"uebung7220.js"],[153026,"uebung7280.js"],[153586,"uebung7281.js"],[153924,"klasse7320.js"],[154442,"klasse7321.js"],[154898,"klasse7322.js"],[155214,"klasse7330.js"],[155512,"klasse7331.js"],[155762,"klasse7332.js"],[155999,"aufg7340.js"],[156397,"neu7340a.js"],[156611,"neu7340b.js"],[156718,"neu7340c.js"],[156860,"lernweg7350.js"],[156956,"lernweg7351.js"],[157110,"lernweg7360.js"],[157269,"gym7280.js"],[157642,"gym7340.js"],[157789,"gym7341.js"],[157966,"schlitten7280.js"],[158303,"px_comic7290.js"],[158440,"px_comicfig7300.js"],[158749,"px_comicfig7310.js"],[159539,"px_comicfig7320.js"],[160225,"druck7360.js"],[160337,"freunde.js"],[160474,"start.js"],[160484,null],[160494,null]]};
+var VER = '7.37.0';
+var MAP = {"probe":0,"files":[[10753,"fehler_kern.js"],[11042,null],[11044,"data.js"],[11822,"data_more.js"],[12201,"data_su2.js"],[12431,"data_es.js"],[12804,"data_wissen.js"],[13006,"data_v21.js"],[13695,"data_v24.js"],[14186,"data_v25.js"],[14675,"data_v26.js"],[14774,"data_v29.js"],[15086,"data_v30.js"],[15447,"data_v31.js"],[15753,"data_kunst.js"],[15950,"data_v214.js"],[16053,"data_v216.js"],[16346,"schrift.js"],[16650,"eingabe.js"],[16861,"data_k34m.js"],[17382,"data_k34d.js"],[17736,"data_k34s.js"],[18194,"data_v224.js"],[19067,"data_v225w.js"],[19436,"data_v225k.js"],[19880,"data_herz.js"],[20234,"data_fb226.js"],[20377,"data_tf226.js"],[20584,"data_v227a.js"],[21689,"data_v227b.js"],[22643,"data_h28b.js"],[22683,"data_l28a.js"],[23549,"data_l28b.js"],[24729,"data_schaetz.js"],[25211,"data_party8.js"],[25261,"data_alce.js"],[25936,"data_alce2.js"],[26185,"data_alce3.js"],[26602,"data_alce4.js"],[27428,"registry.js"],[27942,"app.js"],[29277,"fun.js"],[29865,"fun2.js"],[30181,"atelier.js"],[30555,"kunst225.js"],[30745,"herz.js"],[31109,"reise.js"],[31411,"iglu.js"],[31577,"offline.js"],[31687,"party.js"],[32171,"meine.js"],[32527,"loeffel.js"],[32698,"trend.js"],[33240,"fun228a.js"],[34101,"fun228b.js"],[34778,"kueche.js"],[35817,"stimme.js"],[35872,"klassen.js"],[36025,"freunde_vorab.js"],[36046,"mut.js"],[36468,"schule.js"],[36957,"fussball226.js"],[37279,"schaetzen.js"],[37710,"party8.js"],[38329,"tiere.js"],[38788,"fussball232.js"],[39003,"party8b.js"],[39305,"weg.js"],[39526,"px.js"],[39951,"px_fein.js"],[40028,"px_data.js"],[40285,"pxwelt.js"],[40369,"px_abenteuer.js"],[41202,"px_abenteuer2.js"],[41957,"px_abenteuer3.js"],[42348,"px_abenteuer4.js"],[42558,"px_baukasten.js"],[42685,"px_abenteuer_fein.js"],[42914,"px_abenteuer_fein2.js"],[43266,"px_abenteuer5.js"],[43673,"px_abenteuer6.js"],[43950,"px_abenteuer7.js"],[44306,"px_level300.js"],[44857,"px_schwach300.js"],[44931,"px_zwei300.js"],[45045,"px_abenteuer8.js"],[45402,"px_abenteuer9.js"],[45756,"px_level660.js"],[46097,"px_abenteuer10.js"],[46246,"px_level730.js"],[46335,"px_abenteuer11.js"],[46489,"px_level740.js"],[46578,"px_geist740.js"],[46674,"px_abenteuer12.js"],[46820,"px_level760.js"],[46909,"px_abenteuer13.js"],[47045,"px_level770.js"],[47134,"px_abenteuer14.js"],[47258,"px_level7130.js"],[47347,"px_abenteuer15.js"],[47514,"px_level7180.js"],[47780,"px_abenteuer16.js"],[48011,"px_level7270.js"],[48185,"lumicheckt300.js"],[48378,"schreiben300.js"],[48592,"rechenkarte300.js"],[48712,"einmaleins730.js"],[48889,"lerncheck300.js"],[49112,"material300.js"],[49442,"lernweg300.js"],[49966,"px_ski.js"],[50608,"px_wurf.js"],[51137,"px_insel.js"],[52338,"px_kicker.js"],[53273,"px_eis.js"],[54259,"px_run.js"],[55474,"px_brk.js"],[56436,"px_pol.js"],[57787,"px_frog.js"],[59047,"px_angel.js"],[60362,"px_golf.js"],[61396,"px_tauch.js"],[62661,"px_hockey.js"],[63617,"px_lab.js"],[64952,"px_plopp.js"],[66158,"px_stadion.js"],[67669,"px_stadion2.js"],[67721,"px_training.js"],[68090,"cm.js"],[68580,"cmwelt.js"],[68636,"cm_baeck.js"],[69429,"cm_bahn.js"],[70193,"cm_detek.js"],[70910,"cm_markt.js"],[71623,"ff.js"],[71780,"ff_mathe.js"],[73770,"ff_deutsch.js"],[75362,"ff_sach_a.js"],[77622,"ff_sach_b.js"],[79852,"ff_sprachen.js"],[82264,"zm.js"],[83177,"tt.js"],[83390,"data_tagebuch.js"],[83433,"data_hoerspiel.js"],[83592,"leseecke.js"],[83919,"kt.js"],[84222,"comicbuch.js"],[84500,"alce.js"],[84663,"alce_aufg.js"],[84854,"formen.js"],[85305,"data_formen.js"],[85546,"data_formen2.js"],[85768,"spielzeit.js"],[85990,"data_faktmeinung.js"],[86109,"data_es248.js"],[86396,"data_en249.js"],[86635,"data_wissen249.js"],[87066,"data_kunst249.js"],[87349,"data_fussball250.js"],[87474,"data_werte252.js"],[87727,"data_lesen252.js"],[87788,"data_k34_252.js"],[87874,"art254.js"],[87992,"data_werte255.js"],[88130,"data_lesen255.js"],[88266,"forscher255.js"],[88414,"zufall250.js"],[88460,"stufe259.js"],[88470,"advent.js"],[88733,"wdh.js"],[88831,"eswarm288.js"],[88882,"abwechslung294.js"],[88957,"bilder293a.js"],[89047,"bilder293b.js"],[89177,"bilder293c.js"],[89275,"bilder293d.js"],[89397,"bilder293e.js"],[89561,"bilder293f.js"],[89642,"bilder292.js"],[90088,"denk.js"],[90125,"data_viaje265.js"],[90268,"klassenarbeit.js"],[90401,"quizduell.js"],[90524,"neu267.js"],[90789,"prog.js"],[90894,"lernstand.js"],[90961,"blatt.js"],[91063,"uebung295.js"],[91385,"schuh296.js"],[91593,"uebung297.js"],[91980,"minus298.js"],[92221,"schrift299.js"],[92349,"data_es271.js"],[92463,"plus269.js"],[92557,"schach.js"],[92789,"schachtaktik.js"],[93041,"schachreise740.js"],[93126,"fun270.js"],[93289,"data_neu274.js"],[93506,"plus272.js"],[93560,"spiele274.js"],[93683,"kasten.js"],[93787,"erklaer.js"],[93900,"apa.js"],[93981,"neu276.js"],[94122,"spiele276.js"],[94172,"neu277.js"],[94351,"spiele277.js"],[94606,"lernen278.js"],[94875,"spiele278.js"],[95218,"lernen279.js"],[95544,"lernen279b.js"],[95953,"spanisch280.js"],[96245,"spanisch283.js"],[96478,"mehr281.js"],[96624,"grafik280.js"],[97003,"tiefsee280.js"],[97281,"abenteuer280.js"],[97493,"abenteuer281.js"],[97605,"design281.js"],[97737,"party281.js"],[97868,"grafik281.js"],[98085,"traumtor292.js"],[98292,"kart293.js"],[98569,"lumi_live.js"],[98685,"sicher.js"],[98869,"stil.js"],[98923,"zurueck287.js"],[98966,"nfbilder300.js"],[99129,"formen300.js"],[99736,"musik300.js"],[99948,"lernweg300b.js"],[100071,"lernweg300c.js"],[100231,"espanol300.js"],[100337,"fabel310_bild.js"],[100588,"fabel310.js"],[100979,"eisbude310.js"],[101205,"turbo310.js"],[101410,"sumo310.js"],[101545,"beifahrer310.js"],[101620,"dreier310.js"],[101736,"ring310.js"],[101845,"loch330.js"],[102195,"reise340.js"],[102265,"fisch340.js"],[102821,"rutsche340.js"],[103232,"knobel340.js"],[103470,"frucht350.js"],[103775,"vulkan350.js"],[104018,"delfin350.js"],[104213,"musik350.js"],[104383,"arcade360.js"],[104499,"strasse360.js"],[104795,"blasen360.js"],[105003,"meer360.js"],[105172,"spirale360.js"],[105336,"sterne360.js"],[105543,"alt360a.js"],[105813,"alt360b.js"],[106006,"alt360c.js"],[106260,"alt360d.js"],[106423,"alt370a.js"],[106620,"alt370b.js"],[106824,"alt370c.js"],[106962,"gl390.js"],[107205,"lauf390.js"],[107714,"ab3_level.js"],[108059,"abenteuer400.js"],[108553,"figuren410.js"],[108648,"kart410.js"],[109001,"show410.js"],[109316,"ball410.js"],[109629,"fussball420.js"],[110054,"farbe420.js"],[110335,"flug430.js"],[110525,"sport430.js"],[110896,"insel440.js"],[111176,"buddel440.js"],[111535,"party450.js"],[111943,"tiere450.js"],[112355,"malbuch460a.js"],[112678,"malbuch460b.js"],[112937,"malbuch460c.js"],[113042,"malkunst590.js"],[113584,"malweihn7180.js"],[113995,"malweihn7230.js"],[114326,"malweich7240.js"],[114870,"malweich7250.js"],[115200,"malszene7260.js"],[116010,"airhockey470.js"],[116287,"zwei480.js"],[116321,"minigolf480.js"],[116598,"schneeball480.js"],[116896,"billard480.js"],[117121,"kissen490.js"],[117467,"gleiter490.js"],[117841,"koch490.js"],[118275,"pxzwei501.js"],[118298,"belohnung311.js"],[118459,"belohnung480.js"],[118542,"einst502.js"],[118583,"pixmal510_bilder.js"],[118895,"pixmal530_bilder.js"],[119017,"pixmal7180_bilder.js"],[119057,"pixmal510.js"],[119659,"druck311.js"],[119841,"zwei580.js"],[120028,"gym550.js"],[120352,"gym550_mathe5.js"],[120620,"gym550_deutsch5.js"],[120822,"gym550_englisch5.js"],[120933,"gym550_nawi5.js"],[121196,"gym550_gesell5.js"],[121430,"gym550_mehr5.js"],[121584,"gym600_mathe6.js"],[121830,"gym600_deutsch6.js"],[121992,"gym600_englisch6.js"],[122145,"gym600_nawi6.js"],[122433,"gym600_gesell6.js"],[122638,"gym630_mathe7.js"],[122919,"gym630_mathe8.js"],[123138,"gym630_deutsch.js"],[123410,"gym630_englisch.js"],[123630,"gym630_nawi7.js"],[123878,"gym630_nawi8.js"],[124118,"gym630_gesell.js"],[124494,"gym630_mehr.js"],[124862,"gym700_5.js"],[125397,"gym700_6a.js"],[125788,"gym700_6b.js"],[126148,"gym720_7a.js"],[126453,"gym720_7b.js"],[126842,"gym720_8a.js"],[127125,"gym720_8b.js"],[127640,"gym730_56.js"],[127857,"gym740_mehr.js"],[128026,"gym740_9.js"],[128412,"gym750_d5.js"],[128541,"gym750_e5.js"],[128747,"gym750_e67.js"],[128842,"gym750_nawi.js"],[128987,"gym750_gesell.js"],[129140,"gym750_mathe.js"],[129411,"gym790_9m.js"],[129723,"gym790_9de.js"],[130162,"gym790_9n.js"],[130575,"gym790_9g.js"],[130962,"gym790_tief.js"],[131256,"gym7100_9.js"],[131434,"gym7130_10m.js"],[131873,"gym7130_10g.js"],[132255,"gym7130_10s.js"],[132474,"k2_610.js"],[132551,"k2_sach610a.js"],[132800,"k2_sach610b.js"],[133295,"k2_deutsch610.js"],[133629,"k2_englisch610.js"],[133794,"k34_650.js"],[134071,"k34_sach650b.js"],[134380,"k34_sach650c.js"],[134809,"k34_deutsch650.js"],[135188,"k34_mehr650.js"],[135860,"lern670.js"],[135936,"werte680.js"],[136358,"kunst680.js"],[136764,"englisch680.js"],[136984,"englisch750.js"],[137182,"kunst690.js"],[137276,"hoeren690.js"],[137418,"werte700.js"],[137688,"kunst700.js"],[138020,"es710.js"],[138475,"mehr710.js"],[138832,"es720.js"],[139344,"mehr730.js"],[139611,"mehr730d.js"],[139715,"mathe740.js"],[139996,"es740.js"],[140080,"es750.js"],[140228,"deutsch740.js"],[140399,"deutsch750.js"],[140615,"spiele760.js"],[140845,"lernen770.js"],[141072,"m4_7100.js"],[141319,"k4_7100.js"],[141682,"musport_7110.js"],[142363,"fit_7130.js"],[142499,"es7130.js"],[142619,"kunst7140.js"],[142663,"lehrplan7140.js"],[142851,"merkblatt7140.js"],[143140,"ratebremse770.js"],[143196,"pixel611.js"],[143232,"px620.js"],[143419,"px_arena.js"],[143812,"px_billard.js"],[144073,"px_koch.js"],[144472,"px_kart.js"],[144832,"px640.js"],[144855,"px_kissen.js"],[145236,"px_autoball.js"],[145531,"px_buddel.js"],[145763,"px_inselab.js"],[145995,"px720.js"],[146114,"px_tennis.js"],[146507,"px_natur.js"],[147064,"px_zweiweg.js"],[147442,"px_takt.js"],[147786,"px_buch.js"],[148160,"px_dorf.js"],[148570,"px_turm770.js"],[148860,"px_schlange770.js"],[149055,"px_bloecke770.js"],[149273,"px_kraft7180.js"],[149724,"px_karriere7180.js"],[150039,"px_tierfreunde7180.js"],[150304,"px_geschichte7180.js"],[150571,"lg800_basis.js"],[150735,"lg800_garten.js"],[150960,"lg800_bahnhof.js"],[151184,"lg800_karte.js"],[151473,"gym800_koord.js"],[151623,"lg810_kombi.js"],[151858,"lg810_buecherei.js"],[152075,"uebung7190.js"],[152361,"uebung7200.js"],[152631,"uebung7210.js"],[152759,"uebung7220.js"],[153061,"uebung7280.js"],[153621,"uebung7281.js"],[153959,"klasse7320.js"],[154477,"klasse7321.js"],[154933,"klasse7322.js"],[155249,"klasse7330.js"],[155547,"klasse7331.js"],[155797,"klasse7332.js"],[156034,"aufg7340.js"],[156468,"neu7340a.js"],[156682,"neu7340b.js"],[156789,"neu7340c.js"],[156931,"lernweg7350.js"],[157027,"lernweg7351.js"],[157181,"lernweg7360.js"],[157340,"kurs7370.js"],[157744,"gym7280.js"],[158117,"gym7340.js"],[158264,"gym7341.js"],[158441,"schlitten7280.js"],[158778,"px_comic7290.js"],[158915,"px_comicfig7300.js"],[159224,"px_comicfig7310.js"],[160014,"px_comicfig7320.js"],[160700,"druck7360.js"],[160813,"freunde.js"],[160950,"start.js"],[160960,null],[160970,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -25770,7 +25804,7 @@ const ALCE_NUM = ['cero', 'uno', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siet
 const ALCE_MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 const ALCE_DIAS = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo'];
 const ALCE_HORA = ['', 'una', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce'];
-const alceUhr = (h, m) => `${h === 1 ? 'Es la una' : 'Son las ' + ALCE_HORA[h]}${m === 30 ? ' y media' : m === 15 ? ' y cuarto' : ' en punto'}.`;
+const alceUhr = (h, m) => { const t = m === 45 ? h % 12 + 1 : h; return `${t === 1 ? 'Es la una' : 'Son las ' + ALCE_HORA[t]}${m === 45 ? ' menos cuarto' : m === 30 ? ' y media' : m === 15 ? ' y cuarto' : ' en punto'}.`; };
 
 const ALCE_PAS = [['juego', 'jugué', 'juega', 'jugó', 'al fútbol'], ['como', 'comí', 'come', 'comió', 'una pizza'], ['voy', 'fui', 'va', 'fue', 'al parque'], ['veo', 'vi', 've', 'vio', 'patos en el lago'],
 ['corro', 'corrí', 'corre', 'corrió', 'mucho'], ['monto', 'monté', 'monta', 'montó', 'en bici'], ['bebo', 'bebí', 'bebe', 'bebió', 'un zumo'], ['hablo', 'hablé', 'habla', 'habló', 'con la abuela'],
@@ -25791,9 +25825,9 @@ layout: 'col', explain: `${d}.${m + 1}. = ${f(d, m)}`, after: f(d, m), afterLang
 hora: ctx => {
 if (R.chance(.25)) { const a = R.int(0, 3), it = ALCE_DIAS.slice(a, a + 4);
 return mkOrder({ prompt: '¡Ordena los días de la semana!', items: it, inline: true, explain: it.join(', '), key: 'aldia' + a, lang: ES }); }
-const h = R.int(1, 12), m = R.pick([0, 0, 30, 30, 15]), h2 = h === 12 ? 11 : h + 1;
+const h = R.int(1, 12), m = R.pick([0, 0, 30, 30, 15, 45]), h2 = h === 12 ? 11 : h + 1;
 const wr = [alceUhr(h2, m), alceUhr(h, m === 30 ? 0 : 30), alceUhr(h, m === 15 ? 0 : 15)];
-return mkChoice({ prompt: '¿Qué hora es?', visual: clockSVG(h, m), answer: alceUhr(h, m), wrong: wr, layout: 'col', explain: `${h === 1 ? 'Bei 1 Uhr: «es la una». ' : ''}halb = y media, Viertel nach = y cuarto, genau = en punto`, after: alceUhr(h, m), afterLang: ES, key: 'alhr' + h + ':' + m, sayLang: ES });
+return mkChoice({ prompt: '¿Qué hora es?', visual: clockSVG(h, m), answer: alceUhr(h, m), wrong: wr, layout: 'col', explain: `${h === 1 ? 'Bei 1 Uhr: «es la una». ' : ''}halb = y media, Viertel nach = y cuarto, Viertel vor = menos cuarto, genau = en punto`, after: alceUhr(h, m), afterLang: ES, key: 'alhr' + h + ':' + m, sayLang: ES });
 },
 pasado: ctx => {
 const v = ctx.draw(ALCE_PAS), el = R.chance(.4), who = el ? R.pick(['Pablo', 'Lucía', 'Mi hermano', 'Sara']) : '';
@@ -27909,9 +27943,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.36.0';
+const APP_VERSION = '7.37.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.37.0", d: "07.12.2026", t: ["Neu: Aufgaben wie in einem Spanisch-Online-Kurs, genauso streng geprüft: Wörter ordnen und den ganzen Satz schreiben, Satz hören und schreiben, fehlende Wörter hören und schreiben, Bild anschauen und Wort schreiben, Uhrzeit schreiben, Uhren zuordnen, Bilder und Wörter verbinden, Dinge in der Schatzkiste finden, das richtige Verb in jedem Satz wählen und r oder rr.", "Spanisch: neue Übung „Como en el curso“, auch in der Unidad 2 des Spanischkurses. Bei der Uhrzeit gibt es jetzt auch „menos cuarto“.", "Deutsch: neue Übung „Sätze schreiben“ für Klasse 1 bis 4: Sätze ordnen und aufschreiben, Diktat hören, Nomen mit Begleiter zum Bild, Verbformen, doppelte Mitlaute, ck, tz, ie und ß.", "Englisch: neue Übung „Write it“ für Klasse 1 bis 4 mit Sätzen, Bild und Wort, Uhrzeit, am, is, are und a oder an.", "Mathe: Uhrzeit schreiben und Uhren zuordnen, auch im Lernweg.", "Ganze Sätze tippen mit Leertaste und allen Satzzeichen. Bei einem Fehler bleibt der Satz stehen und es gibt einen Tipp."] },
 { v: "7.36.0", d: "07.12.2026", t: ["Die neuen Aufgabentypen gibt es jetzt auch zum Ausdrucken: Ankreuzen, Stimmt-Liste, Lückentext und Tabelle kommen auf die Seiten aus den Lernspielen, auf das Arbeitsblatt im Elternbereich und auf die Arbeitsblätter fürs Gymnasium. Auf Papier gibt es Kästchen zum Ankreuzen und Felder zum Hineinschreiben, auf dem Lösungsblatt sind sie rot ausgefüllt.", "Zum Ausdrucken sind alle neueren Übungen als eigene Bereiche dazugekommen.", "Fehler behoben: Auf den Arbeitsblättern fürs Gymnasium fehlten seit Version 7.34 die Aufgaben der neuen Typen.", "Lernweg Klasse 1 und 4: Alle 78 Kapitel in Mathe, Deutsch, Sachunterricht und Englisch haben jetzt eigene Aufgaben der neuen Typen, 30 Kapitel hatten bisher gar keine.", "Spanisch mit vier Antworten: Auch im Spanischkurs, beim Reise-Spanisch, in Rechtschreibung, Diktat, Refranes, Lesetexten und Geschichten kommt jetzt fast immer eine vierte Antwort dazu. Fördern bleibt bei drei Antworten.", "Ein paar spanische Fragen, bei denen auch eine andere Antwort gepasst hätte, sind jetzt eindeutig."] },
 { v: "7.35.0", d: "07.12.2026", t: ["Lernweg: In allen Kapiteln von Klasse 1 bis 4 kommen jetzt auch die neuen Aufgabentypen dran, also Ankreuzen, Stimmt-Liste, Lückentext zum Eintippen und Tabelle ausfüllen. Ungefähr jede dritte Aufgabe im Lernweg ist so eine.", "Klasse 2 und 3 mit dem Kerncurriculum verglichen: Alle Themen sind abgedeckt. Gestärkt werden sie mit neuen Aufgaben in jedem Kapitel von Klasse 2 (Mathe, Deutsch, Sachunterricht, Englisch) und in den meisten Kapiteln von Klasse 3, zum Beispiel Rechentabellen, Einmaleins-Tabellen, Geld und Uhrzeit in Tabellen, Lückendiktate, Wortarten zum Ankreuzen und Sachfragen als Stimmt-Liste.", "Weniger raten bei drei Antworten: Wo es bisher nur drei Antworten gab, kommt jetzt meistens eine vierte, gut ausgedachte falsche Antwort dazu. Rund 1300 feste Fragen haben eine neue falsche Antwort bekommen (Deutsch, Sachunterricht, Englisch und Spanisch), dazu über 40 Übungen, die ihre Aufgaben selbst bauen, zum Beispiel Satz-Zauberei, Lies genau, Verben, Probe mit Plus, Tausch und Umkehr, Reim-Dichter, Wortstamm, Lebensräume, Größen schätzen und Kalender. Das gilt jetzt auf jeder Stufe, nicht erst ab Stufe 2. Vier Antworten stehen im Raster mit zwei mal zwei Feldern.", "Fragen mit drei festen Möglichkeiten wie größer, kleiner oder gleich oder der, die oder das werden wie die Ja-Nein-Fragen zu Stimmt-Listen gebündelt, dann mit drei Spalten.", "Beim Lesen verbessert: Ein paar Fragen, bei denen auch eine falsche Antwort gepasst hätte, sind jetzt eindeutig (zum Beispiel im Spanischkurs „Hoy yo he comido“ und „¿Has visto tú la película?“). Bei Farben und Lebensräumen kommen keine falschen Antworten mehr, die auch stimmen könnten, etwa „rot“ beim Fuchs oder „im Meer“ beim Pinguin.", "Die Fördern-Übungen bleiben bewusst bei drei Antworten."] },
 { v: "7.34.0", d: "07.12.2026", t: ["Vier neue Aufgabentypen für alle Klassen von 1 bis 10: Mehrfachauswahl (alle richtigen antippen), Stimmt-Liste (bei jeder Aussage entscheiden), Lückentext zum Eintippen (Wörter oder Zahlen selbst schreiben) und Tabelle ausfüllen (Zahlen, Wörter oder Kreuze). Beim ersten Fehler bleibt Richtiges stehen und man darf nochmal, beim zweiten zeigt die App die Lösung.", "Weniger raten: Fragen mit nur zwei Antworten wie Richtig oder falsch, Ja oder nein, gerade oder ungerade, Hochformat oder Querformat oder fröhlich oder traurig kommen nicht mehr einzeln. Die App bündelt sie zu Stimmt-Listen mit drei oder vier Zeilen, Richtig-oder-falsch-Sätze manchmal auch zu „Welche Sätze stimmen? Tippe alle an“. Das gilt in allen Übungen, im Tagesmix, im Lernweg und in der Probearbeit. Im Gymnasium werden die Richtig-oder-falsch-Aufgaben eines Themas ebenfalls zu Stimmt-Listen.", "Ab und zu werden aus Rechenaufgaben einer Übung Rechentabellen zum Ausfüllen und aus gleichartigen Auswahlfragen „Tippe alle an, bei denen … passt“.", "Neue Gruppe „Ankreuzen und Eintragen“ in jedem Fach der Grundschule mit 11 neuen Übungen: Mathe 2 (Tabellen und Lücken, Alle finden und Stimmt-Listen, mit 29 Aufgaben-Bausteinen für Klasse 1 bis 4), Deutsch 2, Sachunterricht 2, Englisch 1 (Tick and write) sowie Kunst, Musik, Werte und Normen und Sport je 1. Zusammen 222 feste Aufgaben.", "Gymnasium: 157 neue Aufgaben in den neuen Typen, verteilt auf 156 Themen in allen Fächern von Klasse 5 bis 10, zum Beispiel Wertetabellen, Periodensystem, Kreuzungsschema, Zeitformen und Kommaregeln.", "Rund 50 alberne falsche Antworten ersetzt, bei denen man die richtige ohne Wissen gefunden hätte, zum Beispiel „Die Lunge schläft ein.“ oder „zum Mond“. Die Aufgabenprüfung achtet jetzt auch darauf und prüft die neuen Aufgabentypen."] },
@@ -156104,10 +156139,10 @@ return `<div class="nx-tast nx-num" role="group" aria-label="Zahlen">${[1, 2, 3,
 }
 const L = (typeof SW_TAST !== 'undefined' && (SW_TAST[(q.lang || 'de').slice(0, 2)] || SW_TAST.de)) || ['qwertzuiopü', 'asdfghjklöä', 'yxcvbnmß'];
 const da = L.join('').toLowerCase(), es = (q.lang || '').startsWith('es');
-const extra = [...new Set(Array.from((es ? 'ñáéíóú' : '') + alle.toLowerCase().replace(/'/g, '’')).filter(c => c !== ' ' && !da.includes(c)))].join('');
+const satz = !!q.satz, extra = [...new Set(Array.from((es ? 'ñáéíóú' : '') + (satz ? '.,?!' + (es ? '¿¡' : '') : '') + alle.toLowerCase().replace(/'/g, '’')).filter(c => c !== ' ' && !da.includes(c)))].join('');
 const key = c => `<button class="sw-k" data-act="nxk" data-k="${esc(c)}">${T.shift && c !== 'ß' ? esc(c.toUpperCase()) : esc(c)}</button>`;
 return `<div class="sw-tast nx-tast" role="group" aria-label="Tastatur">${L.map((r, i) => `<div class="sw-reihe">${i === 2 ? `<button class="sw-k sw-shift ${T.shift ? 'on' : ''}" data-act="nxk" data-k="shift" aria-label="Großbuchstabe">⇧</button>` : ''}${Array.from(r).map(key).join('')}${i === 2 ? '<button class="sw-k sw-del" data-act="nxk" data-k="del" aria-label="Löschen">⌫</button>' : ''}</div>`).join('')}
-    <div class="sw-reihe">${Array.from(extra).map(key).join('')}${/ /.test(alle) ? '<button class="sw-k sw-space" data-act="nxk" data-k=" " aria-label="Leertaste">Leertaste</button>' : ''}<button class="sw-k nx-weiter" data-act="nxk" data-k="next" aria-label="Nächstes Feld">→</button></div></div>`;
+    <div class="sw-reihe">${Array.from(extra).map(key).join('')}${satz || / /.test(alle) ? '<button class="sw-k sw-space" data-act="nxk" data-k=" " aria-label="Leertaste">Leertaste</button>' : ''}${satz ? '<button class="sw-k sw-del nx-delw" data-act="nxk" data-k="delw" aria-label="Letztes Wort löschen">⌫ Wort</button>' : '<button class="sw-k nx-weiter" data-act="nxk" data-k="next" aria-label="Nächstes Feld">→</button>'}</div></div>`;
 }
 function nxFeldHTML(T, k, cls) {
 const f = T.f[k], v = T.val[k];
@@ -156116,10 +156151,43 @@ const c = [cls, v !== '' ? 'filled' : '', T.sel === k && !G.answered ? 'sel' : '
 return `<button class="${c}" data-act="nxf" data-k="${k}"${G.answered || T.lock.has(k) ? ' disabled' : ''}>${v !== '' ? esc(v) : '&nbsp;'}</button>`;
 }
 function nxLueckeHTML(q, T) {
+if (q.satz) return nxSatzHTML(q, T);
 const body = q.tpl.replace(/⟪(\d+)⟫/g, (_, k) => nxFeldHTML(T, Number(k), 'cz-gap nx-gap'));
 const voll = T.f.every((f, k) => f.t === 'x' || T.val[k] !== '');
 return `<div class="fx nx nx-luecke" id="nx"><div class="cz-text nx-text"${nxLangAttr(q)}>${body}</div>${G.answered ? '' : nxTasten(q, T)}
     <p class="sp-help">Tippe eine Lücke an und schreib mit den Tasten. → springt zur nächsten Lücke.</p>${nxOkBtn(T, voll)}</div>`;
+}
+
+function nxSatzHTML(q, T) {
+const voll = T.val[0] !== '';
+return `<div class="fx nx nx-luecke nx-satzbox" id="nx"><div class="nx-satzzeile"${nxLangAttr(q)}>${nxFeldHTML(T, 0, 'cz-gap nx-satz')}</div>${G.answered ? '' : nxTasten(q, T)}
+    <p class="sp-help">${esc(q.satzHilfe || 'Schreib den ganzen Satz. Groß anfangen, Satzzeichen am Ende nicht vergessen.')} ⌫ löscht einen Buchstaben, ⌫ Wort das letzte Wort.</p>${nxOkBtn(T, voll)}</div>`;
+}
+
+function nxSatzTipp(ist, soll, lang) {
+const n = x => String(x || '').replace(/\s+/g, ' ').trim(), a = n(ist), b = n(soll), es = /^es/.test(lang || ''), de = !lang || /^de/.test(lang);
+const ohneZ = x => x.replace(/[.,!?¿¡;:]/g, ' ').replace(/\s+/g, ' ').trim(), ohneA = x => x.normalize('NFD').replace(/[̀-ͯ]/g, ''), flach = x => ohneA(ohneZ(x)).toLowerCase();
+const wa = flach(a).split(' ').filter(Boolean), wb = flach(b).split(' ').filter(Boolean);
+if (flach(a) !== flach(b)) {
+if (wb.length > 1 && wa.slice().sort().join(' ') === wb.slice().sort().join(' ')) return 'Fast! Alle Wörter sind da, aber die Reihenfolge stimmt noch nicht.';
+if (wa.length < wb.length) return wb.length - wa.length === 1 ? 'Fast! Es fehlt noch ein Wort.' : `Fast! Es fehlen noch ${wb.length - wa.length} Wörter.`;
+if (wa.length > wb.length) return 'Fast! Da ist ein Wort zu viel.';
+const i = wa.findIndex((w, k) => w !== wb[k]);
+return wb.length > 1 ? `Fast! Schau dir das ${i + 1}. Wort noch einmal genau an.` : 'Fast! Schau dir die Buchstaben noch einmal genau an.';
+}
+const ga = ohneZ(a), gb = ohneZ(b);
+if (gb.length > 0 && /\p{Lu}/u.test(gb[0]) && !/\p{Lu}/u.test(ga[0] || '')) return 'Fast! Am Satzanfang schreibt man groß.';
+if (gb.length > 0 && /\p{Ll}/u.test(gb[0]) && /\p{Lu}/u.test(ga[0] || '')) return 'Fast! Hier schreibt man klein.';
+if (ohneA(ga) === ohneA(gb) && ga !== gb) return es ? 'Fast! Achte auf die Akzente (á, é, í, ó, ú) und auf ñ.' : de ? 'Fast! Achte auf ä, ö, ü und ß.' : 'Fast! Achte auf die Buchstaben.';
+if (ga.toLowerCase() === gb.toLowerCase() && ga !== gb) return de ? 'Fast! Achte auf Groß- und Kleinschreibung. Nomen und Namen schreibt man groß.' : 'Fast! Achte auf Groß- und Kleinschreibung.';
+const zb = b.match(/[.!?]$/), za = a.match(/[.!?]$/);
+if (zb && !za) return zb[0] === '.' ? 'Fast! Am Ende fehlt der Punkt.' : zb[0] === '?' ? 'Fast! Am Ende fehlt das Fragezeichen.' : 'Fast! Am Ende fehlt das Ausrufezeichen.';
+if (zb && za && za[0] !== zb[0]) return 'Fast! Schau dir das Satzzeichen am Ende noch einmal an.';
+if (!zb && za) return 'Fast! Hier kommt kein Punkt dahinter.';
+if (/^[¿¡]/.test(b) && !/^[¿¡]/.test(a)) return 'Fast! Im Spanischen steht am Anfang ein umgedrehtes Zeichen: ¿ oder ¡.';
+if (/^[¿¡]/.test(b) && a[0] !== b[0]) return 'Fast! Schau dir das Zeichen am Anfang noch einmal an.';
+if ((a.match(/,/g) || []).length !== (b.match(/,/g) || []).length) return 'Fast! Achte auf das Komma.';
+return 'Fast! Vergleiche noch einmal Wort für Wort.';
 }
 function nxTabelleHTML(q, T) {
 let k = -1; const map = new Map(); T.f.forEach(f => map.set(f.i + ',' + f.j, f.k));
@@ -156143,7 +156211,8 @@ const T = nxT(); if (!T || T.sel == null || T.sel < 0) return; const f = T.f[T.s
 if (k === 'shift') { T.shift = !T.shift; }
 else if (k === 'next') { nxWeiter(T); return; }
 else if (k === 'del') T.val[T.sel] = String(T.val[T.sel]).slice(0, -1);
-else if (String(T.val[T.sel]).length < (f.t === 'n' ? 9 : 24)) { let c = k; if (T.shift && c.length === 1 && c !== 'ß') c = c.toUpperCase(); T.val[T.sel] = String(T.val[T.sel]) + c; T.shift = false; }
+else if (k === 'delw') T.val[T.sel] = String(T.val[T.sel]).replace(/\S+\s*$/, '');
+else if (String(T.val[T.sel]).length < (f.t === 'n' ? 9 : Math.max(24, String(f.a).length + 14))) { let c = k; if (T.shift && c.length === 1 && c !== 'ß') c = c.toUpperCase(); T.val[T.sel] = String(T.val[T.sel]) + c; T.shift = false; }
 T.bad.clear(); T.msg = ''; try { Sound.tap(); } catch (e) { } nxRender();
 }
 function nxWeiter(T) {
@@ -156166,7 +156235,7 @@ const tg = e.target; if (tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAR
 if (e.key === 'Backspace') { e.preventDefault(); nxTaste('del'); }
 else if (e.key === 'Tab' || e.key === 'ArrowRight') { e.preventDefault(); nxTaste('next'); }
 else if (e.key === 'Enter') { e.preventDefault(); nxPruefen(); }
-else if (e.key.length === 1 && /[\p{L}\d ,.'’\-]/u.test(e.key)) { e.preventDefault(); const T = nxT(); if (T) T.shift = false; nxTaste(e.key); }
+else if (e.key.length === 1 && /[\p{L}\d ,.'’\-?!¿¡]/u.test(e.key)) { e.preventDefault(); const T = nxT(); if (T) T.shift = false; nxTaste(e.key); }
 });
 
 
@@ -156188,13 +156257,15 @@ const nochmal = T.tries === 1 && S.settings.retry !== false && !G.ttProbe && !G.
 if (nochmal) {
 alle.filter(i => !wrong.includes(i)).forEach(i => T.lock.add(i)); T.bad = new Set(wrong); T.busy = true;
 const n = wrong.length;
-T.msg = q.kind === 'multi' ? (n && miss.length ? `Fast! ${n === 1 ? 'Ein Häkchen ist' : n + ' Häkchen sind'} falsch, und es fehlen noch ${miss.length}.` : n ? `Fast! ${n === 1 ? 'Ein Häkchen ist' : n + ' Häkchen sind'} falsch.` : `Fast! Es fehlen noch ${miss.length}.`)
+const tipp = (q.satz || q.genau) && (q.kind === 'luecke' || q.kind === 'tabelle') && wrong.length === 1 && T.f[wrong[0]].t !== 'x' ? nxSatzTipp(T.val[wrong[0]], T.f[wrong[0]].a, q.lang) : '';
+T.msg = tipp ? tipp : q.kind === 'multi' ? (n && miss.length ? `Fast! ${n === 1 ? 'Ein Häkchen ist' : n + ' Häkchen sind'} falsch, und es fehlen noch ${miss.length}.` : n ? `Fast! ${n === 1 ? 'Ein Häkchen ist' : n + ' Häkchen sind'} falsch.` : `Fast! Es fehlen noch ${miss.length}.`)
 : `Fast! ${n === 1 ? 'Eins stimmt' : n + ' stimmen'} noch nicht. Versuch es nochmal.`;
 nxRender();
 setTimeout(() => { if (!G || G.nx !== T) return;
 if (q.kind === 'multi') wrong.forEach(i => T.on.delete(i));
 if (q.kind === 'stimmt') wrong.forEach(i => { T.pick[i] = -1; });
-if (q.kind === 'luecke' || q.kind === 'tabelle') { wrong.forEach(k => { T.val[k] = T.f[k].t === 'x' ? !T.val[k] : ''; }); const e = wrong.find(k => T.f[k].t !== 'x'); if (e != null) T.sel = e; }
+if (q.satz) { T.sel = wrong[0]; }
+else if (q.kind === 'luecke' || q.kind === 'tabelle') { wrong.forEach(k => { T.val[k] = T.f[k].t === 'x' ? !T.val[k] : ''; }); const e = wrong.find(k => T.f[k].t !== 'x'); if (e != null) T.sel = e; }
 T.bad.clear(); T.busy = false; nxRender(); }, 1300);
 return;
 }
@@ -157265,6 +157336,410 @@ lw35('e4doing', [['tb', 'What are they doing? Write the -ing form.', ['Verb', '-
 lw35('e4questions', [['tb', 'Write the question word.', ['Frage', 'Wort'], [['nach einer Person', ['who', 'Who']], ['nach dem Ort', ['where', 'Where']], ['nach der Zeit', ['when', 'When']], ['nach dem Grund', ['why', 'Why']]], 'who, where, when, why.']]);
 lw35('e4free', [['mx', 'Welche Wörter sind Sportarten? Tippe alle an.', ['football', 'swimming', 'tennis'], ['kitchen', 'yellow', 'Monday'], 'football, swimming, tennis.']]);
 lw35('e4read', [['sl', 'Read: „Tom has got a dog. The dog is called Sam. Sam likes balls, but he does not like cats.“ True or false?', [['Tom has got a cat.', false, 'Tom has got a dog.'], ['The dog is called Sam.', true], ['Sam likes balls.', true], ['Sam likes cats.', false, 'Sam does not like cats.']], 'Lies genau: does not like heißt mag nicht.']]);
+
+/*@@src kurs7370.js@@*/
+
+
+
+
+
+
+
+
+
+const KSL = {
+es: { lang: 'es-ES', ordnen: 'Ordena y escribe las palabras de esta oración.', hoerSatz: 'Escucha y escribe la oración.', hoerLuecke: 'Escucha y escribe las palabras que faltan.',
+bild: 'Observa y escribe.', uhr: 'Observa y escribe. ¿Qué hora es?', uhrZu: 'Une cada reloj con su hora.', bildZu: 'Une cada dibujo con su palabra.', kiste: 'Encuentra los objetos de clase en el cofre.',
+wahl: 'Elige la opción que corresponde.', btn: 'Escuchar', merkSatz: 'Recuerda: comienza con mayúscula, añade punto final y escribe tilde si es necesario.',
+merkWort: 'Recuerda: escribe en minúscula, sin punto y añade tilde si es necesario.', merkUhr: 'Recuerda: escribe en minúscula y sin punto.',
+hilfe: 'Groß anfangen, Punkt oder Fragezeichen am Ende, Akzente nicht vergessen.' },
+de: { lang: 'de-DE', ordnen: 'Ordne die Wörter und schreib den Satz auf.', hoerSatz: 'Hör zu und schreib den Satz auf.', hoerLuecke: 'Hör zu und schreib die fehlenden Wörter.',
+bild: 'Schau genau und schreib das Nomen mit Begleiter (der, die oder das).', bild1: 'Schau genau und schreib das Wort. Nomen schreibt man groß.', uhr: 'Wie spät ist es? Schreib die Uhrzeit.',
+uhrZu: 'Verbinde jede Uhr mit der passenden Uhrzeit.', bildZu: 'Verbinde jedes Bild mit dem passenden Wort.', kiste: 'Was liegt in der Schatzkiste? Tippe alle an.',
+wahl: 'Welches Wort passt? Entscheide bei jedem Satz.', btn: 'Anhören', merkSatz: 'Denk dran: groß anfangen, Satzzeichen am Ende, Nomen groß.', merkWort: '', merkUhr: '',
+hilfe: 'Groß anfangen, Nomen groß, Satzzeichen am Ende nicht vergessen.' },
+en: { lang: 'en-GB', ordnen: 'Put the words in order and write the sentence.', hoerSatz: 'Listen and write the sentence.', hoerLuecke: 'Listen and write the missing words.',
+bild: 'Look and write.', uhr: 'What time is it? Write the time.', uhrZu: 'Match the clocks and the times.', bildZu: 'Match the pictures and the words.', kiste: 'What is in the treasure chest? Tick all.',
+wahl: 'Choose the right word.', btn: 'Listen', merkSatz: 'Denk dran: groß anfangen, Punkt am Ende. I schreibt man immer groß.', merkWort: 'Klein schreiben, ohne Punkt.', merkUhr: 'Klein schreiben, ohne Punkt.',
+hilfe: 'Groß anfangen, Punkt oder Fragezeichen am Ende. I schreibt man immer groß.' }
+};
+const ksE = s => esc(String(s));
+const ksRegel = t => t ? `<p class="ks-regel">${ksE(t)}</p>` : '';
+const ksChips = ws => `<div class="ks-chips">${ws.map(w => `<span class="ks-chip">${ksE(w)}</span>`).join('')}</div>`;
+const ksHoerKnopf = L => `<div class="ks-hoer"><button class="listen-btn" data-act="listen" aria-label="${ksE(KSL[L].btn)}"><span>🔊</span><b>${ksE(KSL[L].btn)}</b></button></div>`;
+const ksPick = (a, n) => R.shuffle(a.slice()).slice(0, n);
+
+
+const KS_SVG = {
+pizarra: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="4" y="9" width="56" height="38" rx="3" fill="#2f6b3a" stroke="#b07a2c" stroke-width="4"/><rect x="10" y="49" width="44" height="5" rx="2" fill="#b07a2c"/><path d="M14 20h16M14 28h24" stroke="#e8f3e8" stroke-width="2"/></svg>',
+borrador: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="32" width="48" height="13" rx="3" fill="#5b5b5b"/><rect x="12" y="19" width="40" height="15" rx="3" fill="#e2c08d" stroke="#a07c4a" stroke-width="2"/></svg>',
+pegamento: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="22" y="16" width="20" height="38" rx="4" fill="#d9342b"/><rect x="22" y="8" width="20" height="11" rx="3" fill="#f2f2f2" stroke="#999" stroke-width="1.5"/><rect x="22" y="47" width="20" height="9" rx="2" fill="#333"/><path d="M27 28l5-5 5 5" stroke="#fff" stroke-width="3" fill="none"/></svg>',
+tiza: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="9" y="27" width="46" height="11" rx="5.5" fill="#fafafa" stroke="#8a9aa5" stroke-width="2" transform="rotate(-25 32 32)"/></svg>',
+goma: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="22" width="48" height="22" rx="4" fill="#f48fb1" stroke="#c2185b" stroke-width="2"/><rect x="34" y="22" width="22" height="22" rx="3" fill="#64b5f6" stroke="#1e6fb8" stroke-width="2"/></svg>',
+estuche: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="5" y="20" width="54" height="26" rx="12" fill="#7e57c2"/><path d="M12 33h38" stroke="#ffd54f" stroke-width="3"/><circle cx="51" cy="33" r="3.5" fill="#ffd54f"/></svg>',
+sacapuntas: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="20" width="30" height="24" rx="4" fill="#26a69a"/><circle cx="25" cy="32" r="6" fill="#004d40"/><path d="M40 27h12l8 5-8 5H40z" fill="#ffcc80" stroke="#b07a2c" stroke-width="1.5"/></svg>',
+diccionario: '<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="7" width="40" height="50" rx="3" fill="#4f8fd6" stroke="#2d5f9a" stroke-width="2"/><rect x="18" y="22" width="28" height="15" rx="1" fill="#fff"/><text x="32" y="33.5" font-size="11" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" fill="#2d5f9a">ABC</text></svg>'
+};
+const ksSvg = k => `<span class="ks-svg">${KS_SVG[k]}</span>`;
+
+
+const KS_DING = [
+
+['mapa', 'die Landkarte', 'map', '🗺️', [], ['die Karte', 'die Weltkarte'], [], 'clase'], ['pizarra', 'die Tafel', 'board', ksSvg('pizarra'), [], [], ['blackboard', 'chalkboard'], 'clase'],
+['borrador', null, null, ksSvg('borrador'), [], [], [], 'clase'], ['pegamento', 'der Klebestift', 'glue stick', ksSvg('pegamento'), [], ['der Kleber'], ['glue'], 'clase'],
+['fotocopia', null, null, '📄', [], [], [], 'clase'], ['diccionario', 'das Wörterbuch', 'dictionary', ksSvg('diccionario'), [], [], [], 'clase'],
+['ordenador', 'der Computer', 'computer', '💻', ['portátil', 'computadora'], ['der Laptop'], ['laptop'], 'clase'], ['tiza', 'die Kreide', 'chalk', ksSvg('tiza'), [], [], [], 'clase'],
+['goma', 'der Radiergummi', 'rubber', ksSvg('goma'), [], ['das Radiergummi'], ['eraser'], 'clase'], ['estuche', 'das Mäppchen', 'pencil case', ksSvg('estuche'), [], ['das Federmäppchen', 'die Federtasche', 'das Etui'], [], 'clase'],
+['sacapuntas', 'der Anspitzer', 'sharpener', ksSvg('sacapuntas'), [], ['der Spitzer'], ['pencil sharpener'], 'clase'], ['lápiz', 'der Bleistift', 'pencil', '✏️', [], ['der Stift'], [], 'clase'],
+['tijeras', 'die Schere', 'scissors', '✂️', [], [], [], 'clase'], ['regla', 'das Lineal', 'ruler', '📏', [], [], [], 'clase'],
+['mochila', 'der Ranzen', 'school bag', '🎒', [], ['der Schulranzen', 'der Rucksack', 'die Schultasche', 'der Tornister'], ['schoolbag', 'bag', 'backpack', 'rucksack'], 'clase'],
+['cuaderno', 'das Heft', 'exercise book', '📓', [], [], ['notebook'], 'clase'], ['libro', 'das Buch', 'book', '📕', [], [], [], 'clase'],
+['bolígrafo', 'der Kuli', 'pen', '🖊️', ['boli'], ['der Kugelschreiber', 'der Füller'], [], 'clase'], ['papelera', 'der Mülleimer', 'bin', '🗑️', [], ['der Papierkorb'], ['rubbish bin', 'dustbin'], 'clase'],
+['silla', 'der Stuhl', 'chair', '🪑', [], [], [], 'clase'], ['puerta', 'die Tür', 'door', '🚪', [], [], [], 'clase'], ['ventana', 'das Fenster', 'window', '🪟', [], [], [], 'clase'],
+
+['perro', 'der Hund', 'dog', '🐶', [], [], [], 'animal'], ['gato', 'die Katze', 'cat', '🐱', [], [], [], 'animal'], ['caballo', 'das Pferd', 'horse', '🐴', [], [], [], 'animal'],
+['ratón', 'die Maus', 'mouse', '🐭', [], [], [], 'animal'], ['pez', 'der Fisch', 'fish', '🐟', [], [], [], 'animal'], ['pájaro', 'der Vogel', 'bird', '🐦', ['ave'], [], [], 'animal'],
+['vaca', 'die Kuh', 'cow', '🐮', [], [], [], 'animal'], ['cerdo', 'das Schwein', 'pig', '🐷', [], [], [], 'animal'], ['pato', 'die Ente', 'duck', '🦆', [], [], [], 'animal'],
+['rana', 'der Frosch', 'frog', '🐸', [], [], [], 'animal'], ['abeja', 'die Biene', 'bee', '🐝', [], [], [], 'animal'], ['león', 'der Löwe', 'lion', '🦁', [], [], [], 'animal'],
+['elefante', 'der Elefant', 'elephant', '🐘', [], [], [], 'animal'], ['oso', 'der Bär', 'bear', '🐻', [], [], [], 'animal'], ['tortuga', 'die Schildkröte', 'tortoise', '🐢', [], [], ['turtle'], 'animal'],
+['conejo', 'der Hase', 'rabbit', '🐰', [], ['das Kaninchen'], ['bunny'], 'animal'], ['mariposa', 'der Schmetterling', 'butterfly', '🦋', [], [], [], 'animal'],
+['pingüino', 'der Pinguin', 'penguin', '🐧', [], [], [], 'animal'], ['jirafa', 'die Giraffe', 'giraffe', '🦒', [], [], [], 'animal'], ['caracol', 'die Schnecke', 'snail', '🐌', [], [], [], 'animal'],
+
+['manzana', 'der Apfel', 'apple', '🍎', [], [], [], 'comida'], ['plátano', 'die Banane', 'banana', '🍌', ['banana'], [], [], 'comida'], ['fresa', 'die Erdbeere', 'strawberry', '🍓', [], [], [], 'comida'],
+['queso', 'der Käse', 'cheese', '🧀', [], [], [], 'comida'], ['pan', 'das Brot', 'bread', '🍞', [], [], [], 'comida'], ['leche', 'die Milch', 'milk', '🥛', [], [], [], 'comida'],
+['huevo', 'das Ei', 'egg', '🥚', [], [], [], 'comida'], ['zanahoria', 'die Möhre', 'carrot', '🥕', [], ['die Karotte', 'die Mohrrübe'], [], 'comida'], ['tomate', 'die Tomate', 'tomato', '🍅', [], [], [], 'comida'],
+['limón', 'die Zitrone', 'lemon', '🍋', [], [], [], 'comida'], ['helado', 'das Eis', 'ice cream', '🍦', [], [], [], 'comida'],
+
+['árbol', 'der Baum', 'tree', '🌳', [], [], [], 'otro'], ['flor', 'die Blume', 'flower', '🌸', [], [], [], 'otro'], ['sol', 'die Sonne', 'sun', '☀️', [], [], [], 'otro'],
+['luna', 'der Mond', 'moon', '🌙', [], [], [], 'otro'], ['estrella', 'der Stern', 'star', '⭐', [], [], [], 'otro'], ['casa', 'das Haus', 'house', '🏠', [], [], [], 'otro'],
+['coche', 'das Auto', 'car', '🚗', [], [], [], 'otro'], ['autobús', 'der Bus', 'bus', '🚌', [], [], [], 'otro'], ['tren', 'der Zug', 'train', '🚂', [], [], [], 'otro'],
+['avión', 'das Flugzeug', 'plane', '✈️', [], [], ['aeroplane', 'airplane'], 'otro'], ['barco', 'das Schiff', 'boat', '⛵', [], ['das Boot', 'das Segelboot'], ['ship', 'sailing boat'], 'otro'],
+['bicicleta', 'das Fahrrad', 'bike', '🚲', ['bici'], ['das Rad'], ['bicycle'], 'otro'], ['camión', 'der Lastwagen', 'lorry', '🚚', [], ['der Lkw', 'der LKW', 'der Laster'], ['truck'], 'otro'],
+['pelota', 'der Ball', 'ball', '⚽', ['balón'], ['der Fußball'], ['football'], 'otro'], ['llave', 'der Schlüssel', 'key', '🔑', [], [], [], 'otro'],
+['sombrero', 'der Hut', 'hat', '🎩', [], [], [], 'otro'], ['gafas', 'die Brille', 'glasses', '👓', [], [], [], 'otro'], ['paraguas', 'der Regenschirm', 'umbrella', '☂️', [], ['der Schirm'], [], 'otro'],
+['vela', 'die Kerze', 'candle', '🕯️', [], [], [], 'otro'], ['campana', 'die Glocke', 'bell', '🔔', [], [], [], 'otro'], ['corazón', 'das Herz', 'heart', '❤️', [], [], [], 'otro']
+];
+const KS_FARBE = [['rojo', 'rot', 'red', '#e53935'], ['azul', 'blau', 'blue', '#1e88e5'], ['verde', 'grün', 'green', '#43a047'], ['amarillo', 'gelb', 'yellow', '#fdd835'], ['naranja', 'orange', 'orange', '#fb8c00'],
+['rosa', 'rosa', 'pink', '#f48fb1'], ['marrón', 'braun', 'brown', '#8d5524'], ['negro', 'schwarz', 'black', '#212121'], ['blanco', 'weiß', 'white', '#ffffff'], ['gris', 'grau', 'grey', '#9e9e9e'], ['morado', 'lila', 'purple', '#8e24aa']];
+const KS_FARBE_ACC = { morado: ['lila', 'violeta'], rosa: ['pink'], grey: ['gray'], lila: ['violett'] };
+const KS_SPR = { es: 0, de: 1, en: 2 };
+const ksBildHTML = b => `<span class="ks-bild">${b}</span>`;
+const ksFarbHTML = hex => `<span class="ks-bild"><span class="ks-farbe" style="background:${hex}"></span></span>`;
+function ksDinge(L, gruppen) { const k = KS_SPR[L]; return KS_DING.filter(d => d[k] && (!gruppen || gruppen.includes(d[7]))); }
+
+
+const KS_SATZ = {
+es: [['Mi prima vive en Suiza.', 1], ['Vosotros corréis muy rápido.', 1], ['La rana es verde.', 1], ['El ratón come queso.', 1], ['Hoy es lunes.', 1], ['Tengo ocho años.', 1],
+['¿Cómo te llamas?', 1], ['La pizarra es verde.', 1], ['Mi abuela vive en Madrid.', 1], ['Él dibuja un árbol.', 1], ['La ventana está abierta.', 1], ['El sacapuntas es azul.', 1],
+['La goma está detrás del estuche.', 2], ['El lápiz está encima de la mesa.', 2], ['La mochila está debajo de la silla.', 2], ['Las tijeras están dentro del estuche.', 2],
+['El libro está al lado del cuaderno.', 2], ['Mi hermano y yo estudiamos mucho.', 2], ['Tú escribes en tu diario.', 2], ['Mi madre lee un cuento.', 2], ['Los niños juegan en el patio.', 2],
+['Mi profesora se llama Carmen.', 2], ['Mi perro es pequeño y marrón.', 2], ['¿Dónde está mi estuche?', 2], ['¿Cuántos años tienes?', 2], ['Nosotros comemos en el comedor.', 2],
+['Ella bebe un vaso de leche.', 2], ['Mis amigas cantan una canción.', 2], ['Mi gato duerme en el sofá.', 2], ['Mi color favorito es el azul.', 2], ['Ellos corren en el parque.', 2],
+['El pegamento está a la derecha del diccionario.', 3], ['El mapa está entre la puerta y la ventana.', 3], ['La regla está a la izquierda del libro.', 3], ['Pilar y Antonio estudian para el examen.', 3],
+['Yo leo un libro en la biblioteca.', 3], ['El borrador está al lado de la pizarra.', 3], ['En invierno hace mucho frío.', 3], ['En verano vamos a la playa.', 3],
+['¿Me prestas tu goma, por favor?', 3], ['Mi tío trabaja en un hospital.', 3], ['¡Qué bonito es tu dibujo!', 3], ['Mi casa tiene un jardín grande.', 3], ['Mi mejor amiga se llama Lucía.', 3],
+['Son las nueve y cuarto.', 3], ['La clase empieza a las nueve.', 3], ['El ordenador está encima de la mesa.', 3]],
+de: [['Der Hund bellt.', 1], ['Mia malt ein Bild.', 1], ['Die Sonne scheint.', 1], ['Ben isst ein Eis.', 1], ['Ich mag Äpfel.', 1], ['Das Auto ist rot.', 1], ['Die Katze schläft.', 1],
+['Lea hat einen Ball.', 1], ['Wir lesen ein Buch.', 1], ['Oma backt einen Kuchen.', 1], ['Der Fisch schwimmt.', 1], ['Die Maus ist klein.', 1], ['Es regnet heute.', 1], ['Das Baby lacht.', 1],
+['Die Katze schläft auf dem Sofa.', 2], ['Im Winter fällt Schnee.', 2], ['Am Montag haben wir Sport.', 2], ['Mein Bruder fährt Fahrrad.', 2], ['Die Kinder spielen im Garten.', 2],
+['Der Vogel singt im Baum.', 2], ['Wo ist meine Mütze?', 2], ['Kommst du mit zum Spielplatz?', 2], ['Die Blumen blühen im Frühling.', 2], ['Ida trinkt einen Kakao.', 2],
+['Wir gehen morgen in den Zoo.', 2], ['Der Igel frisst gern Würmer.', 2], ['Heute ist das Wetter schön.', 2], ['Ich habe einen kleinen Bruder.', 2], ['Finn baut eine Sandburg.', 2],
+['Lea und Ben sind Freunde.', 2], ['Wann beginnt die Pause?', 2], ['Das Pferd steht im Stall.', 2], ['Im Herbst sind die Blätter bunt.', 2], ['Der Radiergummi liegt im Mäppchen.', 2],
+['Nach der Schule machen wir die Hausaufgaben.', 3], ['Der Fuchs schleicht leise durch den Wald.', 3], ['Im Herbst fallen die Blätter von den Bäumen.', 3], ['Meine Freundin wohnt in einem großen Haus.', 3],
+['Am Wochenende fahren wir zu meiner Oma.', 3], ['Die Lehrerin liest uns eine Geschichte vor.', 3], ['Gestern haben wir einen Schneemann gebaut.', 3], ['Warum ist der Himmel heute so grau?', 3],
+['Der Bäcker backt frühmorgens frische Brötchen.', 3], ['Im Sommer gehen wir oft ins Schwimmbad.', 3], ['Mein Bruder spielt jeden Dienstag Fußball.', 3], ['Die Eichhörnchen sammeln im Herbst Nüsse.', 3],
+['Weil es regnet, bleiben wir heute drinnen.', 4], ['Wenn die Sonne scheint, gehen wir baden.', 4], ['Ich glaube, dass morgen die Sonne scheint.', 4], ['Der Igel, der im Garten wohnt, frisst Schnecken.', 4],
+['Nach dem Essen putzen wir uns die Zähne.', 4], ['Im Museum haben wir ein Dinosaurierskelett gesehen.', 4], ['Die Kinder freuen sich auf die Ferien.', 4], ['Bevor wir losgehen, ziehen wir unsere Jacken an.', 4],
+['Am Abend erzählt Opa spannende Geschichten.', 4], ['Als es dunkel wurde, gingen wir nach Hause.', 4]],
+en: [['I like apples.', 1], ['My cat is black.', 1], ['The sun is yellow.', 1], ['I can swim.', 1], ['We play football.', 1], ['I am happy.', 1], ['It is cold.', 1], ['The dog is big.', 1],
+['She is my friend.', 1], ['He likes cake.', 1], ['The bird can fly.', 1], ['I have got a sister.', 1],
+['Tom and Mia are friends.', 2], ['My bag is under the table.', 2], ['The ball is on the chair.', 2], ['Where is my pencil?', 2], ['Can you ride a bike?', 2], ['I am seven years old.', 2],
+['My mum is in the kitchen.', 2], ['We go to school by bus.', 2], ['I have got a red bike.', 2], ['The cat is in the box.', 2], ['What is your name?', 2], ['I like ice cream.', 2],
+['My brother plays football on Saturday.', 3], ['She does not like spiders.', 3], ['What time is it?', 3], ['There are three apples on the table.', 3], ['He gets up at seven.', 3],
+['Do you like pizza?', 3], ['My favourite colour is blue.', 3], ['The children are playing in the park.', 3], ['I go to bed at eight.', 3], ['It is half past three.', 3],
+['On Sundays we often visit our grandparents.', 4], ['London is a big city in England.', 4], ['My sister is reading a book in her room.', 4], ['Where do you live?', 4],
+['They usually walk to school.', 4], ['Can I have a glass of water, please?', 4], ['In winter it is very cold and windy.', 4], ['We are going to the cinema on Friday.', 4]]
+};
+const ksSaetze = (L, a, b) => KS_SATZ[L].filter(s => s[1] >= a && s[1] <= b);
+
+
+
+function ksSatzAufgabe(o) {
+const q = mkLuecke({ prompt: o.prompt, visual: o.visual || '', tpl: '⟪0⟫', gaps: [{ a: o.satz, acc: o.acc || [] }], explain: o.explain || `So heißt der Satz: ${o.satz}`, key: o.key, lang: o.lang, sayLang: o.sayLang });
+q.satz = true; q.satzHilfe = o.hilfe; if (o.hoer) q.listen = { text: o.satz, lang: o.lang };
+return q;
+}
+
+function ksOrdnen(L, a, b) {
+const [satz, , acc] = R.pick(ksSaetze(L, a, b)), w = satz.split(' ');
+let m = R.shuffle(w.slice()); for (let t = 0; t < 12 && m.join(' ') === w.join(' '); t++) m = R.shuffle(w.slice());
+return ksSatzAufgabe({ prompt: KSL[L].ordnen, satz, acc, lang: KSL[L].lang, visual: ksChips(m) + ksRegel(KSL[L].merkSatz), hilfe: KSL[L].hilfe, key: 'kso' + L + satz, sayLang: L === 'de' ? '' : KSL[L].lang });
+}
+
+function ksHoerSatz(L, a, b) {
+const [satz] = R.pick(ksSaetze(L, a, b));
+return ksSatzAufgabe({ prompt: KSL[L].hoerSatz, satz, lang: KSL[L].lang, hoer: true, visual: ksHoerKnopf(L) + ksRegel(KSL[L].merkSatz), hilfe: KSL[L].hilfe, key: 'ksh' + L + satz });
+}
+
+function ksHoerLuecke(L, a, b, n) {
+const [satz] = R.pick(ksSaetze(L, a, b)), w = satz.split(' ');
+const kern = t => t.replace(/^[¿¡]+/, '').replace(/[.,!?]+$/, '');
+const kand = w.map((t, i) => i).filter(i => kern(w[i]).length >= 3 && (i > 0 || w.length < 4));
+if (kand.length < n) return ksHoerLuecke(L, a, b, 1);
+const wahl = new Set(ksPick(kand.filter(i => i > 0).length >= n ? kand.filter(i => i > 0) : kand, n));
+const text = w.map((t, i) => wahl.has(i) ? t.replace(kern(t), '{' + kern(t) + '}') : t).join(' ');
+const q = mkLuecke({ prompt: KSL[L].hoerLuecke, visual: ksHoerKnopf(L), text, explain: `So heißt der Satz: ${satz}`, key: 'ksl' + L + satz + [...wahl], lang: KSL[L].lang });
+q.listen = { text: satz, lang: KSL[L].lang }; q.genau = true; return q;
+}
+
+function ksBildWort(L, n, gruppen, farben, ohneArtikel) {
+const k = KS_SPR[L], nurFarben = Array.isArray(gruppen) && !gruppen.length, nf = L === 'de' ? 0 : nurFarben ? n : farben ? R.int(1, 2) : 0;
+const d = nurFarben ? [] : ksPick(ksDinge(L, gruppen), n - nf), F = ksPick(KS_FARBE, nf);
+let rows = d.map(x => { const w = x[k], acc = x[4 + k] || [];
+if (L === 'de' && ohneArtikel) { const nur = w.split(' ').slice(1).join(' '); return [{ html: ksBildHTML(x[3]) }, [nur, w, ...acc.map(z => z.split(' ').slice(1).join(' ')), ...acc]]; }
+return [{ html: ksBildHTML(x[3]) }, [w, ...acc]]; });
+rows = rows.concat(F.map(f => [{ html: ksFarbHTML(f[3]) }, [f[k], ...(KS_FARBE_ACC[f[k]] || [])]]));
+rows = R.shuffle(rows);
+const head = L === 'es' ? ['dibujo', 'palabra'] : L === 'en' ? ['picture', 'word'] : ['Bild', ohneArtikel ? 'Wort' : 'Nomen mit Begleiter'];
+const q = mkTabelle({ prompt: L === 'de' ? (ohneArtikel ? KSL.de.bild1 : KSL.de.bild) : KSL[L].bild, visual: ksRegel(KSL[L].merkWort), head, rows, lang: KSL[L].lang,
+explain: rows.map(r => r[1][0]).join(', '), key: 'ksb' + L + rows.map(r => r[1][0]).join('|') });
+q.genau = true; return q;
+}
+
+function ksBildZu(L, gruppen) {
+const k = KS_SPR[L], d = ksPick(ksDinge(L, gruppen), 4);
+return mkMatch({ prompt: KSL[L].bildZu, left: d.map(x => ksBildHTML(x[3])), right: d.map(x => ksE(x[k])), lang: KSL[L].lang, wide: false,
+explain: d.map(x => x[k]).join(', '), solution: d.map(x => x[k]).join(', '), key: 'ksz' + L + d.map(x => x[k]).join('|') });
+}
+const KS_KLEIN = ['mapa', 'borrador', 'pegamento', 'fotocopia', 'diccionario', 'tiza', 'goma', 'estuche', 'sacapuntas', 'lápiz', 'tijeras', 'regla', 'cuaderno', 'libro', 'bolígrafo'];
+
+function ksKiste(L) {
+const k = KS_SPR[L], alle = ksDinge(L, ['clase']), klein = alle.filter(x => KS_KLEIN.includes(x[0])), drin = ksPick(klein, R.int(3, 4)), weg = ksPick(alle.filter(x => !drin.includes(x)), 7 - drin.length);
+const wort = x => L === 'de' ? x[k].split(' ').slice(1).join(' ') : x[k];
+const kiste = `<div class="ks-kiste" role="img" aria-label="Schatzkiste"><div class="ks-kiste-deckel"></div><div class="ks-kiste-in">${R.shuffle(drin.slice()).map(x => ksBildHTML(x[3])).join('')}</div></div>`;
+return mkMulti({ prompt: KSL[L].kiste, visual: kiste, right: drin.map(wort), wrong: weg.map(wort), lang: KSL[L].lang, explain: (L === 'es' ? 'En el cofre hay: ' : L === 'en' ? 'In the chest: ' : 'In der Kiste: ') + drin.map(wort).join(', '),
+key: 'ksk' + L + drin.map(wort).sort().join('|') });
+}
+
+
+function ksUhr(h, m) {
+let n = ''; for (let i = 1; i <= 12; i++) { const a = i * Math.PI / 6; n += `<text x="${(50 + 35 * Math.sin(a)).toFixed(1)}" y="${(54 - 35 * Math.cos(a)).toFixed(1)}" text-anchor="middle">${i}</text>`; }
+const ha = ((h % 12) + m / 60) * 30 * Math.PI / 180, ma = m * 6 * Math.PI / 180;
+return `<svg class="ks-uhr" viewBox="0 0 100 100" role="img" aria-label="Uhr"><circle cx="50" cy="50" r="46" fill="#fffdf6" stroke="#e8a33d" stroke-width="5"/><g font-size="11" font-weight="700" font-family="Arial, sans-serif" fill="#2b2f3a">${n}</g>
+    <line x1="50" y1="50" x2="${(50 + 19 * Math.sin(ha)).toFixed(1)}" y2="${(50 - 19 * Math.cos(ha)).toFixed(1)}" stroke="#1d5f8a" stroke-width="5" stroke-linecap="round"/>
+    <line x1="50" y1="50" x2="${(50 + 28 * Math.sin(ma)).toFixed(1)}" y2="${(50 - 28 * Math.cos(ma)).toFixed(1)}" stroke="#d9342b" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="50" r="3.5" fill="#2b2f3a"/></svg>`;
+}
+const KS_ZAHL = { es: ['doce', 'una', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho', 'nueve', 'diez', 'once', 'doce'],
+de: ['zwölf', 'eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn', 'elf', 'zwölf'], en: ['twelve', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve'] };
+
+function ksZeit(L, h, m) {
+const n = h % 12 + 1, Z = KS_ZAHL[L];
+if (L === 'es') { const t = m === 45 ? n : h, an = t === 1 ? 'Es la' : 'Son las', w = Z[t];
+return m === 0 ? [an, `${w} en punto`, [w]] : m === 15 ? [an, `${w} y cuarto`, []] : m === 30 ? [an, `${w} y media`, []] : [an, `${w} menos cuarto`, []]; }
+if (L === 'de') return m === 0 ? ['Es ist', `${h === 1 ? 'ein' : Z[h]} Uhr`, h === 1 ? ['eins'] : [Z[h]]] : m === 15 ? ['Es ist', `Viertel nach ${Z[h]}`, []] : m === 30 ? ['Es ist', `halb ${Z[n]}`, []] : ['Es ist', `Viertel vor ${Z[n]}`, ['dreiviertel ' + Z[n]]];
+return m === 0 ? ['It is', `${Z[h]} o'clock`, [Z[h]]] : m === 15 ? ['It is', `quarter past ${Z[h]}`, [`a quarter past ${Z[h]}`]] : m === 30 ? ['It is', `half past ${Z[h]}`, []] : ['It is', `quarter to ${Z[n]}`, [`a quarter to ${Z[n]}`]];
+}
+
+function ksUhrTipp(L, mins) {
+const h = R.int(1, 12), m = R.pick(mins), [an, w, acc] = ksZeit(L, h, m);
+const q = mkLuecke({ prompt: KSL[L].uhr, visual: ksUhr(h, m) + ksRegel(KSL[L].merkUhr), text: `${an} {${[w, ...acc].join('|')}}.`, lang: KSL[L].lang,
+explain: `${an} ${w}.` + (L === 'es' ? ' y cuarto = Viertel nach, y media = halb, menos cuarto = Viertel vor, en punto = genau' : L === 'en' ? ' quarter past = Viertel nach, half past = halb, quarter to = Viertel vor' : ' Der kurze Zeiger zeigt die Stunde, der lange die Minuten.'),
+key: 'ksu' + L + h + ':' + m });
+q.genau = true; return q;
+}
+
+function ksUhrDigital() {
+const h = R.int(1, 12), m = 5 * R.int(0, 11), mm = String(m).padStart(2, '0');
+const q = mkLuecke({ prompt: 'Wie spät ist es? Schreib die Uhrzeit mit Zahlen.', visual: ksUhr(h, m), text: `Es ist {${h}|${h === 12 ? 0 : h + 12}}:{${mm}} Uhr.`,
+explain: `Der kurze Zeiger zeigt die Stunde (${h}), der lange die Minuten (${m}). Also ${h}:${mm} Uhr oder ${h === 12 ? 0 : h + 12}:${mm} Uhr.`, key: 'ksd' + h + ':' + m });
+return q;
+}
+
+function ksUhrZu(L, mins, digital) {
+const T = []; for (let t = 0; t < 60 && T.length < 3; t++) { const h = R.int(1, 12), m = R.pick(mins); if (!T.some(x => x[0] === h)) T.push([h, m]); }
+const text = ([h, m]) => digital ? `${h}:${String(m).padStart(2, '0')} Uhr` : (([an, w]) => `${an} ${w}.`)(ksZeit(L, h, m));
+return mkMatch({ prompt: KSL[L].uhrZu, left: T.map(([h, m]) => `<span class="ks-uhrbox">${ksUhr(h, m)}</span>`), right: T.map(x => ksE(text(x))), lang: KSL[L].lang,
+explain: T.map(text).join(' · '), solution: T.map(text).join(' · '), key: 'ksuz' + L + T.join('|') });
+}
+
+
+function ksWahlAufgabe(L, zeilen, prompt, key) {
+return mkStimmt({ prompt: prompt || KSL[L].wahl, rows: zeilen.map(([h, a, w, vis]) => { const o = R.shuffle([a, ...w]); return { h: ksE(h), c: o.indexOf(a), cols: o.map(ksE), colLabels: o, vis: vis || '' }; }),
+lang: KSL[L].lang, explain: zeilen.map(([h, a]) => h.replace('___', a)).join(' '), key: key || 'ksw' + L + zeilen.map(z => z[0]).join('|') });
+}
+
+const KS_ES_SUJ = [['Yo', 0], ['Tú', 1], ['Él', 2], ['Ella', 2], ['Mi hermano', 2], ['Lucía', 2], ['Mi hermano y yo', 3], ['Laura y yo', 3], ['Nosotros', 3], ['Tu madre y tú', 4], ['Pablo y tú', 4], ['Vosotros', 4],
+['Pilar y Antonio', 5], ['Mis amigos', 5], ['Ellos', 5], ['Las niñas', 5]];
+const KS_ES_VERB = [['estudiar', 'mucho.'], ['escribir', 'en el cuaderno.'], ['leer', 'un cuento.'], ['comer', 'en el comedor.'], ['beber', 'agua.'], ['correr', 'muy rápido.'], ['vivir', 'en Alemania.'],
+['hablar', 'español.'], ['cantar', 'una canción.'], ['bailar', 'en la fiesta.'], ['dibujar', 'un árbol.'], ['nadar', 'en la piscina.'], ['aprender', 'inglés.'], ['abrir', 'la ventana.'], ['escuchar', 'música.']];
+const KS_ES_END = { ar: ['o', 'as', 'a', 'amos', 'áis', 'an'], er: ['o', 'es', 'e', 'emos', 'éis', 'en'], ir: ['o', 'es', 'e', 'imos', 'ís', 'en'] };
+const ksEsForm = (v, p) => v.slice(0, -2) + KS_ES_END[v.slice(-2)][p];
+const KS_ES_PERS = ['yo', 'tú', 'él / ella', 'nosotros', 'vosotros', 'ellos / ellas'];
+function ksEsVerbZeilen(n) {
+const S = ksPick(KS_ES_SUJ, n), V = ksPick(KS_ES_VERB, n);
+return S.map(([s, p], i) => { const [v, c] = V[i], a = ksEsForm(v, p), w = ksPick([0, 1, 2, 3, 4, 5].filter(x => x !== p).map(x => ksEsForm(v, x)), 2); return [`${s} ___ ${c}`, a, w, '', v, p]; });
+}
+function ksEsVerbWahl(n) {
+const Z = ksEsVerbZeilen(n), q = ksWahlAufgabe('es', Z, KSL.es.wahl, 'ksev' + Z.map(z => z[0]).join('|'));
+q.explain = Z.map(z => `${z[0].replace('___', z[1])} (${z[0].split(' ___')[0]} = ${KS_ES_PERS[z[5]]})`).join(' '); return q;
+}
+const ksZeilen = q => { q.tpl = q.tpl.replace(/ ¶ /g, '<br>'); q.solution = String(q.solution).replace(/ ¶ /g, ' '); return q; };
+function ksEsVerbTipp(n) {
+const Z = ksEsVerbZeilen(n);
+const q = mkLuecke({ prompt: 'Escribe el verbo en la forma correcta.', visual: ksRegel('Mi hermano y yo = nosotros, tu madre y tú = vosotros, Pilar y Antonio = ellos.'), text: Z.map(z => z[0].replace('___', `{${z[1]}}`) + ` (${z[4]})`).join(' ¶ '),
+lang: KSL.es.lang, explain: Z.map(z => `${z[0].split(' ___')[0]} = ${KS_ES_PERS[z[5]]}: ${z[1]}`).join('. ') + '.', key: 'ksevt' + Z.map(z => z[0]).join('|') });
+q.genau = true; return ksZeilen(q);
+}
+
+const KS_DE_SUJ = [['Ich', 0], ['Du', 1], ['Lea', 2], ['Mein Bruder', 2], ['Oma', 2], ['Mein Bruder und ich', 3], ['Lea und ich', 3], ['Wir', 3], ['Du und Tom', 4], ['Ihr', 4], ['Mia und Ben', 5], ['Die Kinder', 5], ['Meine Freunde', 5]];
+const KS_DE_VERB = [['spiel', 'Fußball.'], ['mal', 'ein Bild.'], ['sing', 'ein Lied.'], ['lern', 'für den Test.'], ['koch', 'Nudeln.'], ['turn', 'in der Halle.'], ['hüpf', 'auf dem Trampolin.'], ['bau', 'eine Sandburg.'],
+['hör', 'Musik.'], ['kauf', 'Brötchen.'], ['schreib', 'eine Geschichte.'], ['trink', 'Saft.'], ['wohn', 'in einem Haus.'], ['spring', 'über den Bach.']];
+const KS_DE_END = ['e', 'st', 't', 'en', 't', 'en'], KS_DE_PERS = ['ich', 'du', 'er / sie', 'wir', 'ihr', 'sie (mehrere)'];
+function ksDeVerbZeilen(n) {
+const S = ksPick(KS_DE_SUJ, n), V = ksPick(KS_DE_VERB, n);
+return S.map(([s, p], i) => { const [st, c] = V[i], a = st + KS_DE_END[p], w = ksPick([...new Set(['e', 'st', 't', 'en'].map(e => st + e))].filter(x => x !== a), 2); return [`${s} ___ ${c}`, a, w, '', st + 'en', p]; });
+}
+function ksDeVerbWahl(n) {
+const Z = ksDeVerbZeilen(n), q = ksWahlAufgabe('de', Z, 'Welche Verbform passt? Entscheide bei jedem Satz.', 'ksdv' + Z.map(z => z[0]).join('|'));
+q.explain = Z.map(z => `${z[0].replace('___', z[1])} (${z[0].split(' ___')[0]} = ${KS_DE_PERS[z[5]]})`).join(' '); return q;
+}
+function ksDeVerbTipp(n) {
+const Z = ksDeVerbZeilen(n);
+const q = mkLuecke({ prompt: 'Schreib das Verb in der richtigen Form.', visual: ksRegel('Mein Bruder und ich = wir, du und Tom = ihr, Mia und Ben = sie.'), text: Z.map(z => z[0].replace('___', `{${z[1]}}`) + ` (${z[4]})`).join(' ¶ '),
+explain: Z.map(z => `${z[0].split(' ___')[0]} = ${KS_DE_PERS[z[5]]}: ${z[1]}`).join('. ') + '.', key: 'ksdvt' + Z.map(z => z[0]).join('|') });
+q.genau = true; return ksZeilen(q);
+}
+
+const KS_EN_WAHL = {
+be: [['I ___ seven.', 'am', ['is', 'are']], ['Tom and Mia ___ friends.', 'are', ['is', 'am']], ['My brother and I ___ at home.', 'are', ['am', 'is']], ['The cat ___ black.', 'is', ['are', 'am']],
+['You ___ my friend.', 'are', ['is', 'am']], ['She ___ happy.', 'is', ['are', 'am']], ['We ___ in the park.', 'are', ['is', 'am']], ['It ___ cold today.', 'is', ['are', 'am']],
+['The dogs ___ hungry.', 'are', ['is', 'am']], ['He ___ my brother.', 'is', ['are', 'am']], ['I ___ hungry.', 'am', ['are', 'is']], ['Lea and I ___ in class 2.', 'are', ['am', 'is']]],
+have: [['She ___ got a dog.', 'has', ['have', 'is']], ['I ___ got a sister.', 'have', ['has', 'am']], ['Tom and I ___ got bikes.', 'have', ['has', 'are']], ['He ___ got blue eyes.', 'has', ['have', 'is']],
+['My friends ___ got a cat.', 'have', ['has', 'are']], ['The rabbit ___ got long ears.', 'has', ['have', 'is']], ['We ___ got a big garden.', 'have', ['has', 'are']], ['You ___ got a nice hat.', 'have', ['has', 'are']]],
+play: [['My brother and I ___ football.', 'play', ['plays', 'playing']], ['She ___ tennis.', 'plays', ['play', 'playing']], ['Tom and Mia ___ in the garden.', 'play', ['plays', 'playing']],
+['He ___ the piano.', 'plays', ['play', 'playing']], ['I ___ with my cat.', 'play', ['plays', 'playing']], ['My sister ___ chess.', 'plays', ['play', 'playing']], ['They ___ games after school.', 'play', ['plays', 'playing']],
+['Ben ___ basketball.', 'plays', ['play', 'playing']]],
+like: [['My mum ___ pizza.', 'likes', ['like', 'liking']], ['I ___ bananas.', 'like', ['likes', 'liking']], ['We ___ the summer.', 'like', ['likes', 'liking']], ['Lea ___ horses.', 'likes', ['like', 'liking']],
+['The cat ___ milk.', 'likes', ['like', 'liking']], ['You and Tom ___ music.', 'like', ['likes', 'liking']]]
+};
+const KS_EN_AN = [['apple', 'an'], ['banana', 'a'], ['egg', 'an'], ['orange', 'an'], ['elephant', 'an'], ['cat', 'a'], ['umbrella', 'an'], ['dog', 'a'], ['ice cream', 'an'], ['owl', 'an'], ['bus', 'a'],
+['ant', 'an'], ['pencil', 'a'], ['onion', 'an'], ['house', 'a'], ['octopus', 'an'], ['bike', 'a'], ['igloo', 'an'], ['tree', 'a'], ['eye', 'an']];
+function ksEnWahl(arten, n) {
+const pool = arten.flatMap(a => KS_EN_WAHL[a]), Z = ksPick(pool, n);
+return ksWahlAufgabe('en', Z, KSL.en.wahl, 'ksew' + Z.map(z => z[0]).join('|'));
+}
+function ksEnAn(n) {
+const Z = ksPick(KS_EN_AN, n).map(([w, a]) => [`___ ${w}`, a, [a === 'a' ? 'an' : 'a']]);
+const q = ksWahlAufgabe('en', Z, 'a or an? Choose.', 'ksan' + Z.map(z => z[0]).join('|'));
+q.explain = 'Vor a, e, i, o, u am Wortanfang sagt man an: an apple, an egg. Sonst a: a banana.'; return q;
+}
+function ksEnVerbTipp(n) {
+const Z = ksPick(KS_EN_WAHL.play.concat(KS_EN_WAHL.like), n), inf = a => a.replace(/s$/, '');
+const q = mkLuecke({ prompt: 'Write the right form of the verb.', visual: ksRegel('he, she, it: Verb mit s (she plays). I, you, we, they: ohne s (we play).'), text: Z.map(z => z[0].replace('___', `{${z[1]}}`) + ` (${inf(z[1])})`).join(' ¶ '),
+lang: KSL.en.lang, explain: Z.map(z => z[0].replace('___', z[1])).join(' '), key: 'ksevt' + Z.map(z => z[0]).join('|') });
+q.genau = true; return ksZeilen(q);
+}
+
+
+const KS_RR = [['bo', 'rr', 'ador', ksSvg('borrador')], ['na', 'r', 'anja', '🍊'], ['', 'r', 'ojo', '🔴'], ['ama', 'r', 'illo', '🟡'], ['bu', 'rr', 'o', ''], ['ca', 'r', 'a', '🙂'], ['pe', 'rr', 'o', '🐶'],
+['to', 'rr', 'e', '🏰'], ['go', 'rr', 'a', '🧢'], ['tie', 'rr', 'a', '🌍'], ['guita', 'rr', 'a', '🎸'], ['piza', 'rr', 'a', ksSvg('pizarra')], ['a', 'rr', 'oz', '🍚'], ['zo', 'rr', 'o', '🦊'],
+['ba', 'rr', 'iga', ''], ['co', 'rr', 'er', '🏃'], ['', 'r', 'atón', '🐭'], ['', 'r', 'osa', '🌹'], ['', 'r', 'ana', '🐸'], ['', 'r', 'egla', '📏'], ['', 'r', 'eloj', '⏰'], ['', 'r', 'ío', ''],
+['o', 'r', 'eja', '👂'], ['ma', 'r', 'iposa', '🦋'], ['lo', 'r', 'o', '🦜'], ['to', 'r', 'o', '🐂'], ['ce', 'r', 'eza', '🍒'], ['ho', 'r', 'a', '🕐'], ['ca', 'r', 'amelo', '🍬'],
+['ca', 'rr', 'etera', '🛣️'], ['abu', 'rr', 'ido', '🥱'], ['te', 'rr', 'aza', '']];
+const KS_RR_REGEL = 'rr steht nur zwischen zwei Vokalen und klingt stark (perro). Ein r zwischen Vokalen klingt weich (pera). Am Wortanfang schreibt man immer nur ein r, auch wenn es stark klingt (ratón).';
+const ksLueckeHTML = (v, h) => `${ksE(v)}<b class="ks-gap">?</b>${ksE(h)}`;
+function ksRrWahl(n) {
+const Z = ksPick(KS_RR, n);
+return mkStimmt({ prompt: 'Completa: ¿r o rr?', cols: ['r', 'rr'], colLabels: ['r', 'rr'], rows: Z.map(([v, g, h, b]) => ({ h: ksLueckeHTML(v, h), c: g === 'r' ? 0 : 1, vis: b ? ksBildHTML(b) : '' })), lang: KSL.es.lang,
+explain: Z.map(([v, g, h]) => v + g + h).join(', ') + '. ' + KS_RR_REGEL, key: 'ksrr' + Z.map(z => z[0] + z[1] + z[2]).join('|') });
+}
+function ksRrTipp(n) {
+const Z = ksPick(KS_RR.filter(z => z[0] || z[2].length > 2), n);
+const q = mkLuecke({ prompt: 'Completa: ¿r o rr? Escribe la letra que falta.', visual: ksRegel(KS_RR_REGEL), text: Z.map(([v, g, h, b]) => `${/<svg/.test(b) ? '' : b ? b + ' ' : ''}${v}{${g}}${h}`).join(', '),
+lang: KSL.es.lang, explain: Z.map(([v, g, h]) => v + g + h).join(', '), key: 'ksrt' + Z.map(z => z[0] + z[1] + z[2]).join('|') });
+q.genau = true; return q;
+}
+
+const KS_DE_RECHT = [
+['Ba', 'll', 'l', '', '⚽', 'dk'], ['So', 'nn', 'n', 'e', '☀️', 'dk'], ['Ta', 'ss', 's', 'e', '☕', 'dk'], ['Pu', 'pp', 'p', 'e', '🪆', 'dk'], ['Schi', 'ff', 'f', '', '🚢', 'dk'], ['Bla', 'tt', 't', '', '🍃', 'dk'],
+['Ha', 'mm', 'm', 'er', '🔨', 'dk'], ['Spi', 'nn', 'n', 'e', '🕷️', 'dk'], ['Te', 'll', 'l', 'er', '🍽️', 'dk'], ['Ko', 'ff', 'f', 'er', '🧳', 'dk'], ['Su', 'pp', 'p', 'e', '🍲', 'dk'],
+['Bri', 'll', 'l', 'e', '👓', 'dk'], ['Ta', 'nn', 'n', 'e', '🌲', 'dk'], ['Gira', 'ff', 'f', 'e', '🦒', 'dk'], ['Ha', 's', 'ss', 'e', '🐰', 'dk'], ['Ho', 's', 'ss', 'e', '👖', 'dk'],
+['Na', 's', 'ss', 'e', '👃', 'dk'], ['Ro', 's', 'ss', 'e', '🌹', 'dk'], ['Hu', 't', 'tt', '', '🎩', 'dk'], ['Mo', 'n', 'nn', 'd', '🌙', 'dk'],
+['So', 'ck', 'k', 'e', '🧦', 'ck'], ['Schne', 'ck', 'k', 'e', '🐌', 'ck'], ['Glo', 'ck', 'k', 'e', '🔔', 'ck'], ['Ja', 'ck', 'k', 'e', '🧥', 'ck'], ['Ra', 'k', 'ck', 'ete', '🚀', 'ck'],
+['Ha', 'k', 'ck', 'en', '🪝', 'ck'], ['Wol', 'k', 'ck', 'e', '☁️', 'ck'], ['Brü', 'ck', 'k', 'e', '🌉', 'ck'],
+['Ka', 'tz', 'z', 'e', '🐱', 'tz'], ['Mü', 'tz', 'z', 'e', '🧢', 'tz'], ['Bli', 'tz', 'z', '', '⚡', 'tz'], ['Pil', 'z', 'tz', '', '🍄', 'tz'], ['Her', 'z', 'tz', '', '❤️', 'tz'], ['Ar', 'z', 'tz', 't', '🧑‍⚕️', 'tz'],
+['B', 'ie', 'i', 'ne', '🐝', 'ie'], ['T', 'i', 'ie', 'ger', '🐯', 'ie'], ['Sp', 'ie', 'i', 'gel', '🪞', 'ie'], ['K', 'i', 'ie', 'rsche', '🍒', 'ie'], ['Fl', 'ie', 'i', 'ge', '🪰', 'ie'],
+['F', 'i', 'ie', 'sch', '🐟', 'ie'], ['Z', 'ie', 'i', 'ge', '🐐', 'ie'], ['K', 'i', 'ie', 'nd', '🧒', 'ie'], ['St', 'ie', 'i', 'fel', '👢', 'ie'], ['L', 'ie', 'i', 'd', '🎵', 'ie'],
+['Stra', 'ß', 'ss', 'e', '🛣️', 'sz'], ['Wa', 'ss', 'ß', 'er', '💧', 'sz'], ['Fu', 'ß', 'ss', '', '🦶', 'sz'], ['Schlo', 'ss', 'ß', '', '🏰', 'sz'], ['Me', 'ss', 'ß', 'er', '🔪', 'sz'],
+['Spa', 'ß', 'ss', '', '😄', 'sz'], ['Grü', 'ß', 'ss', 'e', '👋', 'sz'], ['Schü', 'ss', 'ß', 'el', '🥣', 'sz']];
+const KS_DE_REGEL = { dk: 'Nach einem kurzen Selbstlaut hört man oft einen doppelten Mitlaut: Ball, Sonne. Nach einem langen nicht: Hase, Hut.', ck: 'Nach einem kurzen Selbstlaut steht ck: Socke. Nach einem langen k: Haken.',
+tz: 'Nach einem kurzen Selbstlaut steht tz: Katze. Nach l, n, r oder einem langen Selbstlaut z: Pilz, Herz.', ie: 'Ein langes i schreibt man meistens ie: Biene. Ein kurzes i nur i: Fisch.',
+sz: 'Nach einem langen Selbstlaut steht ß: Straße. Nach einem kurzen ss: Wasser.' };
+function ksDeRechtWahl(arten, n) {
+const Z = ksPick(KS_DE_RECHT.filter(z => arten.includes(z[5])), n);
+const q = mkStimmt({ prompt: 'Welcher Buchstabe fehlt? Entscheide bei jedem Wort.', rows: Z.map(([v, r, f, h, b]) => { const o = [r, f].sort((x, y) => y.length - x.length || (x < y ? -1 : 1)); return { h: ksLueckeHTML(v, h), c: o.indexOf(r), cols: o.map(ksE), colLabels: o, vis: ksBildHTML(b) }; }),
+explain: Z.map(z => z[0] + z[1] + z[3]).join(', ') + '. ' + [...new Set(Z.map(z => z[5]))].map(a => KS_DE_REGEL[a]).join(' '), key: 'ksdr' + Z.map(z => z[0] + z[1] + z[3]).join('|') });
+return q;
+}
+function ksDeRechtTipp(arten, n) {
+const Z = ksPick(KS_DE_RECHT.filter(z => arten.includes(z[5])), n);
+const q = mkLuecke({ prompt: 'Welche Buchstaben fehlen? Schreib sie in die Lücken.', text: Z.map(([v, r, f, h, b]) => `${b} ${v}{${r}}${h}`).join(', '),
+explain: Z.map(z => z[0] + z[1] + z[3]).join(', ') + '. ' + [...new Set(Z.map(z => z[5]))].map(a => KS_DE_REGEL[a]).join(' '), key: 'ksdt' + Z.map(z => z[0] + z[1] + z[3]).join('|') });
+q.genau = true; return q;
+}
+
+
+const ksF = (f, ...a) => () => f(...a);
+const KS_ES_S = {
+1: [ksF(ksOrdnen, 'es', 1, 1), ksF(ksOrdnen, 'es', 1, 2), ksF(ksBildWort, 'es', 3, ['clase', 'animal'], true), ksF(ksBildZu, 'es', ['clase']), ksF(ksKiste, 'es'), ksF(ksUhrTipp, 'es', [0, 30]),
+ksF(ksUhrZu, 'es', [0, 30]), ksF(ksEsVerbWahl, 3), ksF(ksRrWahl, 4)],
+2: [ksF(ksOrdnen, 'es', 1, 3), ksF(ksOrdnen, 'es', 2, 3), ksF(ksBildWort, 'es', 4, ['clase', 'animal', 'comida'], true), ksF(ksBildZu, 'es', ['clase', 'animal']), ksF(ksKiste, 'es'),
+ksF(ksUhrTipp, 'es', [0, 15, 30, 45]), ksF(ksUhrZu, 'es', [0, 15, 30, 45]), ksF(ksEsVerbWahl, 4), ksF(ksEsVerbTipp, 2), ksF(ksRrWahl, 5), ksF(ksRrTipp, 4), ksF(ksHoerLuecke, 'es', 1, 2, 1), ksF(ksHoerSatz, 'es', 1, 1)],
+3: [ksF(ksOrdnen, 'es', 2, 3), ksF(ksHoerSatz, 'es', 1, 2), ksF(ksHoerSatz, 'es', 2, 3), ksF(ksHoerLuecke, 'es', 2, 3, 2), ksF(ksUhrTipp, 'es', [0, 15, 30, 45]), ksF(ksUhrZu, 'es', [15, 30, 45]),
+ksF(ksEsVerbWahl, 4), ksF(ksEsVerbTipp, 3), ksF(ksRrTipp, 5), ksF(ksBildWort, 'es', 4, null, true), ksF(ksKiste, 'es')]
+};
+GAMES.es_kurs = { id: 'es_kurs', w: 'spanisch', g: 'es-alce', t: 'Como en el curso', d: 'Wie im Online-Kurs: ordnen und schreiben, hören und schreiben, Bild und Wort, Uhrzeit, Verben, r oder rr', i: '📝',
+gen: u8Gen(KS_ES_S, ''), max: 3, start: [1, 2, 2, 3] };
+nfSpiel('nf_d_satz', 'd-formen', 'Sätze schreiben', 'Wörter ordnen und den Satz aufschreiben, Diktat hören, Bild und Wort, Verben und Rechtschreibung', '🖊️', [
+[ksF(ksOrdnen, 'de', 1, 1), ksF(ksBildWort, 'de', 3, ['animal', 'comida', 'otro'], false, true), ksF(ksBildZu, 'de', ['animal', 'otro']), ksF(ksHoerLuecke, 'de', 1, 1, 1), ksF(ksDeRechtWahl, ['dk'], 4)],
+[ksF(ksOrdnen, 'de', 1, 2), ksF(ksOrdnen, 'de', 2, 2), ksF(ksBildWort, 'de', 4, null, false), ksF(ksBildZu, 'de', ['clase', 'animal']), ksF(ksKiste, 'de'), ksF(ksHoerLuecke, 'de', 2, 2, 1), ksF(ksHoerSatz, 'de', 1, 1),
+ksF(ksDeVerbWahl, 4), ksF(ksDeRechtWahl, ['dk', 'ck', 'tz', 'ie'], 5)],
+[ksF(ksOrdnen, 'de', 2, 3), ksF(ksOrdnen, 'de', 3, 3), ksF(ksHoerSatz, 'de', 2, 2), ksF(ksHoerLuecke, 'de', 3, 3, 2), ksF(ksDeVerbTipp, 3), ksF(ksDeRechtWahl, ['dk', 'ck', 'tz', 'ie', 'sz'], 5),
+ksF(ksDeRechtTipp, ['dk', 'ck', 'tz', 'ie'], 4), ksF(ksBildWort, 'de', 4, null, false)],
+[ksF(ksOrdnen, 'de', 3, 4), ksF(ksOrdnen, 'de', 4, 4), ksF(ksHoerSatz, 'de', 3, 3), ksF(ksHoerSatz, 'de', 4, 4), ksF(ksHoerLuecke, 'de', 4, 4, 2), ksF(ksDeRechtTipp, ['sz', 'ie', 'tz', 'ck'], 5), ksF(ksDeRechtWahl, ['sz'], 5)]
+], true, '');
+nfSpiel('nf_e_write', 'e-formen', 'Write it', 'Wörter ordnen und den Satz schreiben, hören und schreiben, Bild und Wort, Uhrzeit, am, is, are', '✍️', [
+[ksF(ksBildWort, 'en', 3, ['animal', 'comida', 'otro'], true), ksF(ksBildZu, 'en', ['animal', 'comida']), ksF(ksOrdnen, 'en', 1, 1), ksF(ksEnAn, 4), ksF(ksEnWahl, ['be'], 3)],
+[ksF(ksBildWort, 'en', 4, null, true), ksF(ksBildZu, 'en', ['clase', 'otro']), ksF(ksKiste, 'en'), ksF(ksOrdnen, 'en', 1, 2), ksF(ksEnWahl, ['be', 'have'], 4), ksF(ksEnWahl, ['play'], 4), ksF(ksHoerLuecke, 'en', 1, 2, 1), ksF(ksEnAn, 5)],
+[ksF(ksOrdnen, 'en', 2, 3), ksF(ksHoerSatz, 'en', 1, 2), ksF(ksHoerLuecke, 'en', 2, 3, 2), ksF(ksUhrTipp, 'en', [0, 15, 30, 45]), ksF(ksUhrZu, 'en', [0, 15, 30, 45]), ksF(ksEnVerbTipp, 3), ksF(ksEnWahl, ['play', 'like', 'have'], 4)],
+[ksF(ksOrdnen, 'en', 3, 4), ksF(ksHoerSatz, 'en', 2, 3), ksF(ksHoerSatz, 'en', 3, 4), ksF(ksHoerLuecke, 'en', 3, 4, 2), ksF(ksUhrTipp, 'en', [0, 15, 30, 45]), ksF(ksEnVerbTipp, 4)]
+], true, 'en-GB');
+
+(function () {
+const S = GAMES.nf_m_alle && GAMES.nf_m_alle.gen && GAMES.nf_m_alle.gen.u8S; if (!S) return;
+S[1].push(ksF(ksUhrTipp, 'de', [0, 0, 30]), ksF(ksUhrZu, 'de', [0, 30]));
+S[2].push(ksF(ksUhrTipp, 'de', [0, 15, 30, 45]), ksF(ksUhrZu, 'de', [0, 15, 30, 45]));
+S[3].push(ksF(ksUhrDigital), ksF(ksUhrZu, 'de', [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55], true));
+S[4].push(ksF(ksUhrDigital));
+})();
+
+
+const KS_U2 = KS_ES_S[1].concat(KS_ES_S[2]);
+ALCE_SPEC.kurs = () => R.pick(KS_U2)();
+['u2s1', 'u2s3', 'u2s5', 'u2s7'].forEach(id => { const s = ALCE_SES.find(x => x.id === id); if (s) s.spec = (s.spec || []).concat('kurs:10'); });
+
+
+if (typeof lw35 === 'function') {
+lw35('d1saetze', [ksF(ksOrdnen, 'de', 1, 1)]); lw35('d1mitspr', [ksF(ksBildWort, 'de', 3, ['animal', 'otro'], false, true)]);
+lw35('d2saetze', [ksF(ksOrdnen, 'de', 2, 2), ksF(ksHoerSatz, 'de', 1, 2)]); lw35('d2nomen', [ksF(ksBildWort, 'de', 4, null, false)]); lw35('d2verben', [ksF(ksDeVerbWahl, 4)]);
+lw35('d2doppelt', [ksF(ksDeRechtWahl, ['dk', 'ck', 'tz'], 5)]); lw35('d2ie', [ksF(ksDeRechtWahl, ['ie'], 5)]); lw35('d2mitspr', [ksF(ksHoerLuecke, 'de', 1, 2, 1)]);
+lw35('d3knifflig', [ksF(ksDeRechtWahl, ['sz'], 5)]); lw35('d3texte', [ksF(ksHoerSatz, 'de', 3, 3)]); lw35('d4komma', [ksF(ksOrdnen, 'de', 4, 4)]); lw35('d4recht', [ksF(ksHoerSatz, 'de', 4, 4)]);
+lw35('m1uhr', [ksF(ksUhrTipp, 'de', [0, 30]), ksF(ksUhrZu, 'de', [0, 30])]); lw35('m2uhr', [ksF(ksUhrTipp, 'de', [0, 15, 30, 45]), ksF(ksUhrZu, 'de', [0, 15, 30, 45])]); lw35('m3zeit', [ksF(ksUhrDigital)]);
+lw35('e1colours', [ksF(ksBildWort, 'en', 3, [], true)]); lw35('e1animals', [ksF(ksBildWort, 'en', 3, ['animal'], false)]); lw35('e1food', [ksF(ksBildZu, 'en', ['comida'])]);
+lw35('e2hello', [ksF(ksOrdnen, 'en', 1, 2), ksF(ksKiste, 'en')]); lw35('e2can', [ksF(ksEnWahl, ['have'], 4)]); lw35('e2animals', [ksF(ksBildZu, 'en', ['animal'])]);
+lw35('e3time', [ksF(ksUhrTipp, 'en', [0, 15, 30, 45]), ksF(ksUhrZu, 'en', [0, 15, 30, 45])]); lw35('e3like', [ksF(ksEnWahl, ['like', 'play'], 4)]);
+lw35('e4present', [ksF(ksEnVerbTipp, 3)]); lw35('e4day', [ksF(ksUhrTipp, 'en', [0, 15, 30, 45])]); lw35('e4read', [ksF(ksHoerSatz, 'en', 3, 4)]);
+}
 
 /*@@src gym7280.js@@*/
 
@@ -160262,6 +160737,7 @@ const gleich = q.rows.every(r => !r.cols);
 if (gleich) return `<table class="nxp-st"><thead><tr><th></th>${q.colLabels.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${q.rows.map(r => `<tr><td class="nxp-t">${r.vis ? `<span class="nxp-vis">${r.vis}</span>` : ''}<span>${r.h}</span></td>${q.colLabels.map((c, k) => `<td class="nxp-k">${nxpBox(los, r.c === k)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
 return `<div class="nxp-stz">${q.rows.map(r => `<div class="nxp-zl"><span class="nxp-t">${r.vis ? `<span class="nxp-vis">${r.vis}</span>` : ''}<span>${r.h}</span></span><span class="nxp-wahl">${(r.colLabels || q.colLabels).map((c, k) => `<span class="nxp-o">${nxpBox(los, r.c === k)}<span>${esc(c)}</span></span>`).join('')}</span></div>`).join('')}</div>`;
 }
+if (q.kind === 'luecke' && q.satz) return `<div class="nxp-zeile"${q.lang && q.lang !== 'de' ? ` lang="${esc(q.lang)}"` : ''}>${los ? esc(q.gaps[0].a) : ''}</div>`;
 if (q.kind === 'luecke') {
 return `<div class="nxp-lt"${q.lang && q.lang !== 'de' ? ` lang="${esc(q.lang)}"` : ''}>${q.tpl.replace(/⟪(\d+)⟫/g, (_, k) => { const g = q.gaps[+k] || { a: '' }; return nxpFeld(g.a, los, typeof nxIstZahl === 'function' && nxIstZahl(g.a)); })}</div>`;
 }
@@ -160292,7 +160768,7 @@ return { titel: ubE(g.t), kopf: `${(ubFach(fach) || {}).t || ''} · ${klName(kla
 html: los => `<div class="ubg-grid${lay}">${A.map((q, i) => {
 const nx = NXP_ART.includes(q.kind);
 return `<div class="ubg-a${nx ? ' ubg-anx' : ''}"><div class="ubg-k"><span class="ub-nr">${i + 1}</span><p>${ubE(nx ? nxpPlain(nxpText(q.prompt)) : ubgText(q.prompt, q.kind === 'choice'))}</p></div>
-      ${q.visual ? `<div class="ubg-vis${nx ? ' klein' : ''}"><div class="ubg-in">${q.visual}</div></div>` : ''}
+      ${q.visual ? (nx && /ks-chips|ks-regel/.test(q.visual) && !/ks-uhr/.test(q.visual) ? `<div class="nxp-kv">${q.visual}</div>` : `<div class="ubg-vis${nx ? ' klein' : ''}"><div class="ubg-in">${q.visual}</div></div>`) : ''}   ${'' }
       ${nx ? `<div class="nxp nxp-ubg">${nxPapier(q, los)}</div>` : q.kind === 'choice' ? `<div class="ubg-opts n${q.options.length}">${q.options.map(o => `<div class="ubg-o"><span class="ubg-box">${los && o.ok ? '✗' : ''}</span><span class="ubg-ot">${o.html}</span></div>`).join('')}</div>`
 : `<div class="ubg-erg"><span>Ergebnis:</span>${ubK(los ? fmtN(q.answer) : '', los)}${q.unit ? `<span>${ubE(q.unit)}</span>` : ''}</div>`}</div>`; }).join('')}</div>` };
 };
