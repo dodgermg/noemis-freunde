@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-eEVkG7+I5ifze+4uM6eWNq1YSCsNbdmIRRGZChDliLk=' 'sha256-BiLYNFQ9i3nTbyHmdAlcfK9iUFm0Z33RaPu5aONhT20=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-bRvho8Yg79qbljASqQM2A7Wn/0pu9TAy6L/yR76rll4=' 'sha256-0RcsOJ23ljLsrg81JADXZjFNm+JAO6Vg1TsCqlgo4R0=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -9473,6 +9473,29 @@ box-shadow: inset -4px -4px 0 #1a2147, inset 4px 4px 0 #4a5a9a; }
 @media (max-width:500px){.sw-k{height:44px;font-size:18px;border-radius:9px}.sw-reihe{gap:3px}.sw-shift,.sw-del{font-size:16px}}
 .sw-hint{margin:0;min-height:1.3em;text-align:center;font-weight:700;color:var(--bad);font-size:.95em;line-height:1.3}
 .sw-hint:empty{min-height:0}
+.sw-kasten { margin: 6px auto 2px; max-width: 880px; padding: 6px 10px 8px; border: 2px dashed var(--line, #cfd8e3); border-radius: 14px; text-align: center; }
+.sw-kasten-t { display: block; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #6b7686; margin-bottom: 2px; }
+.sw-kasten .ks-chips { margin: 2px auto 0; }
+.sw-nb svg { width: min(360px, 86vw); height: auto; display: block; margin: 0 auto; }
+.ks-kiste-in .ks-svg { width: 1.45em; height: 1.45em; }
+.vk-z { width: 64px; height: 64px; display: inline-block; vertical-align: middle; }
+.nx-tab .vk-z, .nx-tab svg.vk-z { width: 58px !important; height: 58px !important; max-width: none !important; display: block; margin: 0 auto; }
+.nx-opt .vk-z { width: 52px; height: 52px; }
+.nx-vis svg.vk-z { width: 64px !important; max-height: 64px !important; }
+.nx-vis svg.vk-ampel { width: 46px !important; max-height: 84px !important; }
+.vk-ampel { width: 46px; height: auto; display: inline-block; }
+.vk-kreuzung { width: min(310px, 82vw); height: auto; display: block; margin: 0 auto; border-radius: 14px; }
+.vk-legende { margin: 6px auto 0; max-width: 620px; font-size: 15px; color: #4a5568; text-align: center; }
+.vk-legende b { display: inline-block; min-width: 1.4em; padding: 0 4px; border: 2px solid #2b2f3a; border-radius: 50%; background: #fff; color: #2b2f3a; }
+.k8-plan { width: min(320px, 84vw); height: auto; display: block; margin: 0 auto; background: #fff; border-radius: 10px; }
+.k8-strom { width: 150px; height: auto; }
+.k8-text { max-width: 720px; margin: 4px auto; padding: 10px 14px; border-radius: 14px; background: var(--surface, #fff); box-shadow: inset 0 0 0 2px var(--line, #cfd8e3); font-size: clamp(17px, 2.2vw, 20px); line-height: 1.5; text-align: left; }
+.k8-saetze { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px; margin: 4px auto; font-size: clamp(18px, 2.4vw, 22px); }
+.k8-saetze span { padding: 4px 10px; border-radius: 10px; background: var(--surface, #fff); box-shadow: inset 0 0 0 2px var(--line, #cfd8e3); }
+.ub-blatt .sw-kasten, .ab-print .sw-kasten { border-width: 1px; padding: 1mm 2mm; margin: 1mm 0; text-align: left; }
+.ub-blatt .k8-text, .ab-print .k8-text { font-size: 10pt; padding: 1.5mm 2mm; box-shadow: none; border: 1px solid #999; }
+.ub-blatt .vk-kreuzung, .ab-print .vk-kreuzung { width: 46mm; }
+@media (prefers-color-scheme: dark) { .vk-legende, .sw-kasten-t { color: #c3cbd6; } }
 .sb-page { display: grid; gap: 16px; padding-bottom: 40px; }
 .sb-wege { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .sb-weg { display: grid; justify-items: start; gap: 2px; text-align: left; padding: 12px 14px; border-radius: 16px; border: 3px solid var(--line); background: var(--card); color: var(--ink); font: inherit; cursor: pointer; }
@@ -10763,8 +10786,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.37.0';
-var MAP = {"probe":0,"files":[[10753,"fehler_kern.js"],[11042,null],[11044,"data.js"],[11822,"data_more.js"],[12201,"data_su2.js"],[12431,"data_es.js"],[12804,"data_wissen.js"],[13006,"data_v21.js"],[13695,"data_v24.js"],[14186,"data_v25.js"],[14675,"data_v26.js"],[14774,"data_v29.js"],[15086,"data_v30.js"],[15447,"data_v31.js"],[15753,"data_kunst.js"],[15950,"data_v214.js"],[16053,"data_v216.js"],[16346,"schrift.js"],[16650,"eingabe.js"],[16861,"data_k34m.js"],[17382,"data_k34d.js"],[17736,"data_k34s.js"],[18194,"data_v224.js"],[19067,"data_v225w.js"],[19436,"data_v225k.js"],[19880,"data_herz.js"],[20234,"data_fb226.js"],[20377,"data_tf226.js"],[20584,"data_v227a.js"],[21689,"data_v227b.js"],[22643,"data_h28b.js"],[22683,"data_l28a.js"],[23549,"data_l28b.js"],[24729,"data_schaetz.js"],[25211,"data_party8.js"],[25261,"data_alce.js"],[25936,"data_alce2.js"],[26185,"data_alce3.js"],[26602,"data_alce4.js"],[27428,"registry.js"],[27942,"app.js"],[29277,"fun.js"],[29865,"fun2.js"],[30181,"atelier.js"],[30555,"kunst225.js"],[30745,"herz.js"],[31109,"reise.js"],[31411,"iglu.js"],[31577,"offline.js"],[31687,"party.js"],[32171,"meine.js"],[32527,"loeffel.js"],[32698,"trend.js"],[33240,"fun228a.js"],[34101,"fun228b.js"],[34778,"kueche.js"],[35817,"stimme.js"],[35872,"klassen.js"],[36025,"freunde_vorab.js"],[36046,"mut.js"],[36468,"schule.js"],[36957,"fussball226.js"],[37279,"schaetzen.js"],[37710,"party8.js"],[38329,"tiere.js"],[38788,"fussball232.js"],[39003,"party8b.js"],[39305,"weg.js"],[39526,"px.js"],[39951,"px_fein.js"],[40028,"px_data.js"],[40285,"pxwelt.js"],[40369,"px_abenteuer.js"],[41202,"px_abenteuer2.js"],[41957,"px_abenteuer3.js"],[42348,"px_abenteuer4.js"],[42558,"px_baukasten.js"],[42685,"px_abenteuer_fein.js"],[42914,"px_abenteuer_fein2.js"],[43266,"px_abenteuer5.js"],[43673,"px_abenteuer6.js"],[43950,"px_abenteuer7.js"],[44306,"px_level300.js"],[44857,"px_schwach300.js"],[44931,"px_zwei300.js"],[45045,"px_abenteuer8.js"],[45402,"px_abenteuer9.js"],[45756,"px_level660.js"],[46097,"px_abenteuer10.js"],[46246,"px_level730.js"],[46335,"px_abenteuer11.js"],[46489,"px_level740.js"],[46578,"px_geist740.js"],[46674,"px_abenteuer12.js"],[46820,"px_level760.js"],[46909,"px_abenteuer13.js"],[47045,"px_level770.js"],[47134,"px_abenteuer14.js"],[47258,"px_level7130.js"],[47347,"px_abenteuer15.js"],[47514,"px_level7180.js"],[47780,"px_abenteuer16.js"],[48011,"px_level7270.js"],[48185,"lumicheckt300.js"],[48378,"schreiben300.js"],[48592,"rechenkarte300.js"],[48712,"einmaleins730.js"],[48889,"lerncheck300.js"],[49112,"material300.js"],[49442,"lernweg300.js"],[49966,"px_ski.js"],[50608,"px_wurf.js"],[51137,"px_insel.js"],[52338,"px_kicker.js"],[53273,"px_eis.js"],[54259,"px_run.js"],[55474,"px_brk.js"],[56436,"px_pol.js"],[57787,"px_frog.js"],[59047,"px_angel.js"],[60362,"px_golf.js"],[61396,"px_tauch.js"],[62661,"px_hockey.js"],[63617,"px_lab.js"],[64952,"px_plopp.js"],[66158,"px_stadion.js"],[67669,"px_stadion2.js"],[67721,"px_training.js"],[68090,"cm.js"],[68580,"cmwelt.js"],[68636,"cm_baeck.js"],[69429,"cm_bahn.js"],[70193,"cm_detek.js"],[70910,"cm_markt.js"],[71623,"ff.js"],[71780,"ff_mathe.js"],[73770,"ff_deutsch.js"],[75362,"ff_sach_a.js"],[77622,"ff_sach_b.js"],[79852,"ff_sprachen.js"],[82264,"zm.js"],[83177,"tt.js"],[83390,"data_tagebuch.js"],[83433,"data_hoerspiel.js"],[83592,"leseecke.js"],[83919,"kt.js"],[84222,"comicbuch.js"],[84500,"alce.js"],[84663,"alce_aufg.js"],[84854,"formen.js"],[85305,"data_formen.js"],[85546,"data_formen2.js"],[85768,"spielzeit.js"],[85990,"data_faktmeinung.js"],[86109,"data_es248.js"],[86396,"data_en249.js"],[86635,"data_wissen249.js"],[87066,"data_kunst249.js"],[87349,"data_fussball250.js"],[87474,"data_werte252.js"],[87727,"data_lesen252.js"],[87788,"data_k34_252.js"],[87874,"art254.js"],[87992,"data_werte255.js"],[88130,"data_lesen255.js"],[88266,"forscher255.js"],[88414,"zufall250.js"],[88460,"stufe259.js"],[88470,"advent.js"],[88733,"wdh.js"],[88831,"eswarm288.js"],[88882,"abwechslung294.js"],[88957,"bilder293a.js"],[89047,"bilder293b.js"],[89177,"bilder293c.js"],[89275,"bilder293d.js"],[89397,"bilder293e.js"],[89561,"bilder293f.js"],[89642,"bilder292.js"],[90088,"denk.js"],[90125,"data_viaje265.js"],[90268,"klassenarbeit.js"],[90401,"quizduell.js"],[90524,"neu267.js"],[90789,"prog.js"],[90894,"lernstand.js"],[90961,"blatt.js"],[91063,"uebung295.js"],[91385,"schuh296.js"],[91593,"uebung297.js"],[91980,"minus298.js"],[92221,"schrift299.js"],[92349,"data_es271.js"],[92463,"plus269.js"],[92557,"schach.js"],[92789,"schachtaktik.js"],[93041,"schachreise740.js"],[93126,"fun270.js"],[93289,"data_neu274.js"],[93506,"plus272.js"],[93560,"spiele274.js"],[93683,"kasten.js"],[93787,"erklaer.js"],[93900,"apa.js"],[93981,"neu276.js"],[94122,"spiele276.js"],[94172,"neu277.js"],[94351,"spiele277.js"],[94606,"lernen278.js"],[94875,"spiele278.js"],[95218,"lernen279.js"],[95544,"lernen279b.js"],[95953,"spanisch280.js"],[96245,"spanisch283.js"],[96478,"mehr281.js"],[96624,"grafik280.js"],[97003,"tiefsee280.js"],[97281,"abenteuer280.js"],[97493,"abenteuer281.js"],[97605,"design281.js"],[97737,"party281.js"],[97868,"grafik281.js"],[98085,"traumtor292.js"],[98292,"kart293.js"],[98569,"lumi_live.js"],[98685,"sicher.js"],[98869,"stil.js"],[98923,"zurueck287.js"],[98966,"nfbilder300.js"],[99129,"formen300.js"],[99736,"musik300.js"],[99948,"lernweg300b.js"],[100071,"lernweg300c.js"],[100231,"espanol300.js"],[100337,"fabel310_bild.js"],[100588,"fabel310.js"],[100979,"eisbude310.js"],[101205,"turbo310.js"],[101410,"sumo310.js"],[101545,"beifahrer310.js"],[101620,"dreier310.js"],[101736,"ring310.js"],[101845,"loch330.js"],[102195,"reise340.js"],[102265,"fisch340.js"],[102821,"rutsche340.js"],[103232,"knobel340.js"],[103470,"frucht350.js"],[103775,"vulkan350.js"],[104018,"delfin350.js"],[104213,"musik350.js"],[104383,"arcade360.js"],[104499,"strasse360.js"],[104795,"blasen360.js"],[105003,"meer360.js"],[105172,"spirale360.js"],[105336,"sterne360.js"],[105543,"alt360a.js"],[105813,"alt360b.js"],[106006,"alt360c.js"],[106260,"alt360d.js"],[106423,"alt370a.js"],[106620,"alt370b.js"],[106824,"alt370c.js"],[106962,"gl390.js"],[107205,"lauf390.js"],[107714,"ab3_level.js"],[108059,"abenteuer400.js"],[108553,"figuren410.js"],[108648,"kart410.js"],[109001,"show410.js"],[109316,"ball410.js"],[109629,"fussball420.js"],[110054,"farbe420.js"],[110335,"flug430.js"],[110525,"sport430.js"],[110896,"insel440.js"],[111176,"buddel440.js"],[111535,"party450.js"],[111943,"tiere450.js"],[112355,"malbuch460a.js"],[112678,"malbuch460b.js"],[112937,"malbuch460c.js"],[113042,"malkunst590.js"],[113584,"malweihn7180.js"],[113995,"malweihn7230.js"],[114326,"malweich7240.js"],[114870,"malweich7250.js"],[115200,"malszene7260.js"],[116010,"airhockey470.js"],[116287,"zwei480.js"],[116321,"minigolf480.js"],[116598,"schneeball480.js"],[116896,"billard480.js"],[117121,"kissen490.js"],[117467,"gleiter490.js"],[117841,"koch490.js"],[118275,"pxzwei501.js"],[118298,"belohnung311.js"],[118459,"belohnung480.js"],[118542,"einst502.js"],[118583,"pixmal510_bilder.js"],[118895,"pixmal530_bilder.js"],[119017,"pixmal7180_bilder.js"],[119057,"pixmal510.js"],[119659,"druck311.js"],[119841,"zwei580.js"],[120028,"gym550.js"],[120352,"gym550_mathe5.js"],[120620,"gym550_deutsch5.js"],[120822,"gym550_englisch5.js"],[120933,"gym550_nawi5.js"],[121196,"gym550_gesell5.js"],[121430,"gym550_mehr5.js"],[121584,"gym600_mathe6.js"],[121830,"gym600_deutsch6.js"],[121992,"gym600_englisch6.js"],[122145,"gym600_nawi6.js"],[122433,"gym600_gesell6.js"],[122638,"gym630_mathe7.js"],[122919,"gym630_mathe8.js"],[123138,"gym630_deutsch.js"],[123410,"gym630_englisch.js"],[123630,"gym630_nawi7.js"],[123878,"gym630_nawi8.js"],[124118,"gym630_gesell.js"],[124494,"gym630_mehr.js"],[124862,"gym700_5.js"],[125397,"gym700_6a.js"],[125788,"gym700_6b.js"],[126148,"gym720_7a.js"],[126453,"gym720_7b.js"],[126842,"gym720_8a.js"],[127125,"gym720_8b.js"],[127640,"gym730_56.js"],[127857,"gym740_mehr.js"],[128026,"gym740_9.js"],[128412,"gym750_d5.js"],[128541,"gym750_e5.js"],[128747,"gym750_e67.js"],[128842,"gym750_nawi.js"],[128987,"gym750_gesell.js"],[129140,"gym750_mathe.js"],[129411,"gym790_9m.js"],[129723,"gym790_9de.js"],[130162,"gym790_9n.js"],[130575,"gym790_9g.js"],[130962,"gym790_tief.js"],[131256,"gym7100_9.js"],[131434,"gym7130_10m.js"],[131873,"gym7130_10g.js"],[132255,"gym7130_10s.js"],[132474,"k2_610.js"],[132551,"k2_sach610a.js"],[132800,"k2_sach610b.js"],[133295,"k2_deutsch610.js"],[133629,"k2_englisch610.js"],[133794,"k34_650.js"],[134071,"k34_sach650b.js"],[134380,"k34_sach650c.js"],[134809,"k34_deutsch650.js"],[135188,"k34_mehr650.js"],[135860,"lern670.js"],[135936,"werte680.js"],[136358,"kunst680.js"],[136764,"englisch680.js"],[136984,"englisch750.js"],[137182,"kunst690.js"],[137276,"hoeren690.js"],[137418,"werte700.js"],[137688,"kunst700.js"],[138020,"es710.js"],[138475,"mehr710.js"],[138832,"es720.js"],[139344,"mehr730.js"],[139611,"mehr730d.js"],[139715,"mathe740.js"],[139996,"es740.js"],[140080,"es750.js"],[140228,"deutsch740.js"],[140399,"deutsch750.js"],[140615,"spiele760.js"],[140845,"lernen770.js"],[141072,"m4_7100.js"],[141319,"k4_7100.js"],[141682,"musport_7110.js"],[142363,"fit_7130.js"],[142499,"es7130.js"],[142619,"kunst7140.js"],[142663,"lehrplan7140.js"],[142851,"merkblatt7140.js"],[143140,"ratebremse770.js"],[143196,"pixel611.js"],[143232,"px620.js"],[143419,"px_arena.js"],[143812,"px_billard.js"],[144073,"px_koch.js"],[144472,"px_kart.js"],[144832,"px640.js"],[144855,"px_kissen.js"],[145236,"px_autoball.js"],[145531,"px_buddel.js"],[145763,"px_inselab.js"],[145995,"px720.js"],[146114,"px_tennis.js"],[146507,"px_natur.js"],[147064,"px_zweiweg.js"],[147442,"px_takt.js"],[147786,"px_buch.js"],[148160,"px_dorf.js"],[148570,"px_turm770.js"],[148860,"px_schlange770.js"],[149055,"px_bloecke770.js"],[149273,"px_kraft7180.js"],[149724,"px_karriere7180.js"],[150039,"px_tierfreunde7180.js"],[150304,"px_geschichte7180.js"],[150571,"lg800_basis.js"],[150735,"lg800_garten.js"],[150960,"lg800_bahnhof.js"],[151184,"lg800_karte.js"],[151473,"gym800_koord.js"],[151623,"lg810_kombi.js"],[151858,"lg810_buecherei.js"],[152075,"uebung7190.js"],[152361,"uebung7200.js"],[152631,"uebung7210.js"],[152759,"uebung7220.js"],[153061,"uebung7280.js"],[153621,"uebung7281.js"],[153959,"klasse7320.js"],[154477,"klasse7321.js"],[154933,"klasse7322.js"],[155249,"klasse7330.js"],[155547,"klasse7331.js"],[155797,"klasse7332.js"],[156034,"aufg7340.js"],[156468,"neu7340a.js"],[156682,"neu7340b.js"],[156789,"neu7340c.js"],[156931,"lernweg7350.js"],[157027,"lernweg7351.js"],[157181,"lernweg7360.js"],[157340,"kurs7370.js"],[157744,"gym7280.js"],[158117,"gym7340.js"],[158264,"gym7341.js"],[158441,"schlitten7280.js"],[158778,"px_comic7290.js"],[158915,"px_comicfig7300.js"],[159224,"px_comicfig7310.js"],[160014,"px_comicfig7320.js"],[160700,"druck7360.js"],[160813,"freunde.js"],[160950,"start.js"],[160960,null],[160970,null]]};
+var VER = '7.38.0';
+var MAP = {"probe":0,"files":[[10776,"fehler_kern.js"],[11065,null],[11067,"data.js"],[11845,"data_more.js"],[12224,"data_su2.js"],[12454,"data_es.js"],[12827,"data_wissen.js"],[13029,"data_v21.js"],[13718,"data_v24.js"],[14209,"data_v25.js"],[14698,"data_v26.js"],[14797,"data_v29.js"],[15109,"data_v30.js"],[15470,"data_v31.js"],[15776,"data_kunst.js"],[15973,"data_v214.js"],[16076,"data_v216.js"],[16369,"schrift.js"],[16673,"eingabe.js"],[16884,"data_k34m.js"],[17405,"data_k34d.js"],[17759,"data_k34s.js"],[18217,"data_v224.js"],[19090,"data_v225w.js"],[19459,"data_v225k.js"],[19903,"data_herz.js"],[20257,"data_fb226.js"],[20400,"data_tf226.js"],[20607,"data_v227a.js"],[21712,"data_v227b.js"],[22666,"data_h28b.js"],[22706,"data_l28a.js"],[23572,"data_l28b.js"],[24752,"data_schaetz.js"],[25234,"data_party8.js"],[25284,"data_alce.js"],[25959,"data_alce2.js"],[26208,"data_alce3.js"],[26625,"data_alce4.js"],[27451,"registry.js"],[27965,"app.js"],[29301,"fun.js"],[29889,"fun2.js"],[30205,"atelier.js"],[30579,"kunst225.js"],[30769,"herz.js"],[31133,"reise.js"],[31435,"iglu.js"],[31601,"offline.js"],[31711,"party.js"],[32195,"meine.js"],[32551,"loeffel.js"],[32722,"trend.js"],[33264,"fun228a.js"],[34125,"fun228b.js"],[34802,"kueche.js"],[35841,"stimme.js"],[35896,"klassen.js"],[36049,"freunde_vorab.js"],[36070,"mut.js"],[36492,"schule.js"],[36981,"fussball226.js"],[37303,"schaetzen.js"],[37734,"party8.js"],[38353,"tiere.js"],[38812,"fussball232.js"],[39027,"party8b.js"],[39329,"weg.js"],[39550,"px.js"],[39975,"px_fein.js"],[40052,"px_data.js"],[40309,"pxwelt.js"],[40393,"px_abenteuer.js"],[41226,"px_abenteuer2.js"],[41981,"px_abenteuer3.js"],[42372,"px_abenteuer4.js"],[42582,"px_baukasten.js"],[42709,"px_abenteuer_fein.js"],[42938,"px_abenteuer_fein2.js"],[43290,"px_abenteuer5.js"],[43697,"px_abenteuer6.js"],[43974,"px_abenteuer7.js"],[44330,"px_level300.js"],[44881,"px_schwach300.js"],[44955,"px_zwei300.js"],[45069,"px_abenteuer8.js"],[45426,"px_abenteuer9.js"],[45780,"px_level660.js"],[46121,"px_abenteuer10.js"],[46270,"px_level730.js"],[46359,"px_abenteuer11.js"],[46513,"px_level740.js"],[46602,"px_geist740.js"],[46698,"px_abenteuer12.js"],[46844,"px_level760.js"],[46933,"px_abenteuer13.js"],[47069,"px_level770.js"],[47158,"px_abenteuer14.js"],[47282,"px_level7130.js"],[47371,"px_abenteuer15.js"],[47538,"px_level7180.js"],[47804,"px_abenteuer16.js"],[48035,"px_level7270.js"],[48209,"lumicheckt300.js"],[48402,"schreiben300.js"],[48616,"rechenkarte300.js"],[48736,"einmaleins730.js"],[48913,"lerncheck300.js"],[49136,"material300.js"],[49466,"lernweg300.js"],[49990,"px_ski.js"],[50632,"px_wurf.js"],[51161,"px_insel.js"],[52362,"px_kicker.js"],[53297,"px_eis.js"],[54283,"px_run.js"],[55498,"px_brk.js"],[56460,"px_pol.js"],[57811,"px_frog.js"],[59071,"px_angel.js"],[60386,"px_golf.js"],[61420,"px_tauch.js"],[62685,"px_hockey.js"],[63641,"px_lab.js"],[64976,"px_plopp.js"],[66182,"px_stadion.js"],[67693,"px_stadion2.js"],[67745,"px_training.js"],[68114,"cm.js"],[68604,"cmwelt.js"],[68660,"cm_baeck.js"],[69453,"cm_bahn.js"],[70217,"cm_detek.js"],[70934,"cm_markt.js"],[71647,"ff.js"],[71804,"ff_mathe.js"],[73794,"ff_deutsch.js"],[75386,"ff_sach_a.js"],[77646,"ff_sach_b.js"],[79876,"ff_sprachen.js"],[82288,"zm.js"],[83201,"tt.js"],[83414,"data_tagebuch.js"],[83457,"data_hoerspiel.js"],[83616,"leseecke.js"],[83943,"kt.js"],[84246,"comicbuch.js"],[84524,"alce.js"],[84687,"alce_aufg.js"],[84878,"formen.js"],[85329,"data_formen.js"],[85570,"data_formen2.js"],[85792,"spielzeit.js"],[86014,"data_faktmeinung.js"],[86133,"data_es248.js"],[86420,"data_en249.js"],[86659,"data_wissen249.js"],[87090,"data_kunst249.js"],[87373,"data_fussball250.js"],[87498,"data_werte252.js"],[87751,"data_lesen252.js"],[87812,"data_k34_252.js"],[87898,"art254.js"],[88016,"data_werte255.js"],[88154,"data_lesen255.js"],[88290,"forscher255.js"],[88438,"zufall250.js"],[88484,"stufe259.js"],[88494,"advent.js"],[88757,"wdh.js"],[88855,"eswarm288.js"],[88906,"abwechslung294.js"],[88981,"bilder293a.js"],[89071,"bilder293b.js"],[89201,"bilder293c.js"],[89299,"bilder293d.js"],[89421,"bilder293e.js"],[89585,"bilder293f.js"],[89666,"bilder292.js"],[90112,"denk.js"],[90149,"data_viaje265.js"],[90292,"klassenarbeit.js"],[90425,"quizduell.js"],[90548,"neu267.js"],[90813,"prog.js"],[90918,"lernstand.js"],[90985,"blatt.js"],[91087,"uebung295.js"],[91409,"schuh296.js"],[91617,"uebung297.js"],[92004,"minus298.js"],[92245,"schrift299.js"],[92373,"data_es271.js"],[92487,"plus269.js"],[92581,"schach.js"],[92813,"schachtaktik.js"],[93065,"schachreise740.js"],[93150,"fun270.js"],[93313,"data_neu274.js"],[93530,"plus272.js"],[93584,"spiele274.js"],[93707,"kasten.js"],[93811,"erklaer.js"],[93924,"apa.js"],[94005,"neu276.js"],[94146,"spiele276.js"],[94196,"neu277.js"],[94375,"spiele277.js"],[94630,"lernen278.js"],[94899,"spiele278.js"],[95242,"lernen279.js"],[95568,"lernen279b.js"],[95977,"spanisch280.js"],[96269,"spanisch283.js"],[96502,"mehr281.js"],[96648,"grafik280.js"],[97027,"tiefsee280.js"],[97305,"abenteuer280.js"],[97517,"abenteuer281.js"],[97629,"design281.js"],[97761,"party281.js"],[97892,"grafik281.js"],[98109,"traumtor292.js"],[98316,"kart293.js"],[98593,"lumi_live.js"],[98709,"sicher.js"],[98893,"stil.js"],[98947,"zurueck287.js"],[98990,"nfbilder300.js"],[99153,"formen300.js"],[99760,"musik300.js"],[99972,"lernweg300b.js"],[100095,"lernweg300c.js"],[100255,"espanol300.js"],[100361,"fabel310_bild.js"],[100612,"fabel310.js"],[101003,"eisbude310.js"],[101229,"turbo310.js"],[101434,"sumo310.js"],[101569,"beifahrer310.js"],[101644,"dreier310.js"],[101760,"ring310.js"],[101869,"loch330.js"],[102219,"reise340.js"],[102289,"fisch340.js"],[102845,"rutsche340.js"],[103256,"knobel340.js"],[103494,"frucht350.js"],[103799,"vulkan350.js"],[104042,"delfin350.js"],[104237,"musik350.js"],[104407,"arcade360.js"],[104523,"strasse360.js"],[104819,"blasen360.js"],[105027,"meer360.js"],[105196,"spirale360.js"],[105360,"sterne360.js"],[105567,"alt360a.js"],[105837,"alt360b.js"],[106030,"alt360c.js"],[106284,"alt360d.js"],[106447,"alt370a.js"],[106644,"alt370b.js"],[106848,"alt370c.js"],[106986,"gl390.js"],[107229,"lauf390.js"],[107738,"ab3_level.js"],[108083,"abenteuer400.js"],[108577,"figuren410.js"],[108672,"kart410.js"],[109025,"show410.js"],[109340,"ball410.js"],[109653,"fussball420.js"],[110078,"farbe420.js"],[110359,"flug430.js"],[110549,"sport430.js"],[110920,"insel440.js"],[111200,"buddel440.js"],[111559,"party450.js"],[111967,"tiere450.js"],[112379,"malbuch460a.js"],[112702,"malbuch460b.js"],[112961,"malbuch460c.js"],[113066,"malkunst590.js"],[113608,"malweihn7180.js"],[114019,"malweihn7230.js"],[114350,"malweich7240.js"],[114894,"malweich7250.js"],[115224,"malszene7260.js"],[116034,"airhockey470.js"],[116311,"zwei480.js"],[116345,"minigolf480.js"],[116622,"schneeball480.js"],[116920,"billard480.js"],[117145,"kissen490.js"],[117491,"gleiter490.js"],[117865,"koch490.js"],[118299,"pxzwei501.js"],[118322,"belohnung311.js"],[118483,"belohnung480.js"],[118566,"einst502.js"],[118607,"pixmal510_bilder.js"],[118919,"pixmal530_bilder.js"],[119041,"pixmal7180_bilder.js"],[119081,"pixmal510.js"],[119683,"druck311.js"],[119865,"zwei580.js"],[120052,"gym550.js"],[120376,"gym550_mathe5.js"],[120644,"gym550_deutsch5.js"],[120846,"gym550_englisch5.js"],[120957,"gym550_nawi5.js"],[121220,"gym550_gesell5.js"],[121454,"gym550_mehr5.js"],[121608,"gym600_mathe6.js"],[121854,"gym600_deutsch6.js"],[122016,"gym600_englisch6.js"],[122169,"gym600_nawi6.js"],[122457,"gym600_gesell6.js"],[122662,"gym630_mathe7.js"],[122943,"gym630_mathe8.js"],[123162,"gym630_deutsch.js"],[123434,"gym630_englisch.js"],[123654,"gym630_nawi7.js"],[123902,"gym630_nawi8.js"],[124142,"gym630_gesell.js"],[124518,"gym630_mehr.js"],[124886,"gym700_5.js"],[125421,"gym700_6a.js"],[125812,"gym700_6b.js"],[126172,"gym720_7a.js"],[126477,"gym720_7b.js"],[126866,"gym720_8a.js"],[127149,"gym720_8b.js"],[127664,"gym730_56.js"],[127881,"gym740_mehr.js"],[128050,"gym740_9.js"],[128436,"gym750_d5.js"],[128565,"gym750_e5.js"],[128771,"gym750_e67.js"],[128866,"gym750_nawi.js"],[129011,"gym750_gesell.js"],[129164,"gym750_mathe.js"],[129435,"gym790_9m.js"],[129747,"gym790_9de.js"],[130186,"gym790_9n.js"],[130599,"gym790_9g.js"],[130986,"gym790_tief.js"],[131280,"gym7100_9.js"],[131458,"gym7130_10m.js"],[131897,"gym7130_10g.js"],[132279,"gym7130_10s.js"],[132498,"k2_610.js"],[132575,"k2_sach610a.js"],[132824,"k2_sach610b.js"],[133319,"k2_deutsch610.js"],[133653,"k2_englisch610.js"],[133818,"k34_650.js"],[134095,"k34_sach650b.js"],[134404,"k34_sach650c.js"],[134833,"k34_deutsch650.js"],[135212,"k34_mehr650.js"],[135884,"lern670.js"],[135960,"werte680.js"],[136382,"kunst680.js"],[136788,"englisch680.js"],[137008,"englisch750.js"],[137206,"kunst690.js"],[137300,"hoeren690.js"],[137442,"werte700.js"],[137712,"kunst700.js"],[138044,"es710.js"],[138499,"mehr710.js"],[138856,"es720.js"],[139368,"mehr730.js"],[139635,"mehr730d.js"],[139739,"mathe740.js"],[140020,"es740.js"],[140104,"es750.js"],[140252,"deutsch740.js"],[140423,"deutsch750.js"],[140639,"spiele760.js"],[140869,"lernen770.js"],[141096,"m4_7100.js"],[141343,"k4_7100.js"],[141706,"musport_7110.js"],[142387,"fit_7130.js"],[142523,"es7130.js"],[142643,"kunst7140.js"],[142687,"lehrplan7140.js"],[142875,"merkblatt7140.js"],[143164,"ratebremse770.js"],[143220,"pixel611.js"],[143256,"px620.js"],[143443,"px_arena.js"],[143836,"px_billard.js"],[144097,"px_koch.js"],[144496,"px_kart.js"],[144856,"px640.js"],[144879,"px_kissen.js"],[145260,"px_autoball.js"],[145555,"px_buddel.js"],[145787,"px_inselab.js"],[146019,"px720.js"],[146138,"px_tennis.js"],[146531,"px_natur.js"],[147088,"px_zweiweg.js"],[147466,"px_takt.js"],[147810,"px_buch.js"],[148184,"px_dorf.js"],[148594,"px_turm770.js"],[148884,"px_schlange770.js"],[149079,"px_bloecke770.js"],[149297,"px_kraft7180.js"],[149748,"px_karriere7180.js"],[150063,"px_tierfreunde7180.js"],[150328,"px_geschichte7180.js"],[150595,"lg800_basis.js"],[150759,"lg800_garten.js"],[150984,"lg800_bahnhof.js"],[151208,"lg800_karte.js"],[151497,"gym800_koord.js"],[151647,"lg810_kombi.js"],[151882,"lg810_buecherei.js"],[152099,"uebung7190.js"],[152385,"uebung7200.js"],[152655,"uebung7210.js"],[152783,"uebung7220.js"],[153085,"uebung7280.js"],[153645,"uebung7281.js"],[153983,"klasse7320.js"],[154501,"klasse7321.js"],[154957,"klasse7322.js"],[155273,"klasse7330.js"],[155571,"klasse7331.js"],[155821,"klasse7332.js"],[156058,"aufg7340.js"],[156492,"neu7340a.js"],[156706,"neu7340b.js"],[156813,"neu7340c.js"],[156955,"lernweg7350.js"],[157051,"lernweg7351.js"],[157205,"lernweg7360.js"],[157364,"kurs7370.js"],[157768,"schreiben7380.js"],[158152,"verkehr7380.js"],[158383,"kl34_7380.js"],[158847,"gym7280.js"],[159220,"gym7340.js"],[159367,"gym7341.js"],[159544,"schlitten7280.js"],[159881,"px_comic7290.js"],[160018,"px_comicfig7300.js"],[160327,"px_comicfig7310.js"],[161117,"px_comicfig7320.js"],[161803,"druck7360.js"],[161916,"freunde.js"],[162053,"start.js"],[162063,null],[162073,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -27943,9 +27966,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.37.0';
+const APP_VERSION = '7.38.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.38.0", d: "08.12.2026", t: ["Neu: viel mehr selbst schreiben statt nur tippen. Im Lernweg kommt in Deutsch, Englisch und Sachunterricht bei jeder vierten Aufgabe eine Schreibaufgabe: Fachwörter einsetzen, Bilder beschriften, Wörter in Silben, Reimwörter, Mehrzahl, Gegenteile, Wörter zusammensetzen und englische Wörter schreiben. Neue Übungen „Wörter selbst schreiben“ (Deutsch 1 und 2) und „Write and spell“ (Englisch 3 und 4).", "Spanischkurs: In jeder Sitzung gibt es jetzt Schreibaufgaben aus den Sätzen der Sitzung: Escucha y completa, Ordena y escribe und Escucha y escribe.", "Neu: Verkehr und Fahrrad für alle Klassen: Verkehrszeichen, Ampeln, sicherer Schulweg, Kreuzungen mit rechts vor links, Vorfahrtschildern und Linksabbiegen, Abbiegen Schritt für Schritt und das Fahrrad beschriften. Für Klasse 4 dazu ein Probetest für die Fahrradprüfung.", "Mehr für Klasse 3 und 4: in Mathe Maßstab, Größen mit Komma, Zeitspannen, Platzhalter, Teilen mit Rest, Teiler, Kombinieren, Rechen-Detektiv und große Zahlen, in Deutsch die vier Fälle, wörtliche Rede, Zeitformen, das oder dass, Sätze verbinden und Lesetexte.", "Sachunterricht: Stromkreis-Bilder, Leiter und Isolatoren, Insekten, Überwintern und neue Übung „Fachwörter schreiben“."] },
 { v: "7.37.0", d: "07.12.2026", t: ["Neu: Aufgaben wie in einem Spanisch-Online-Kurs, genauso streng geprüft: Wörter ordnen und den ganzen Satz schreiben, Satz hören und schreiben, fehlende Wörter hören und schreiben, Bild anschauen und Wort schreiben, Uhrzeit schreiben, Uhren zuordnen, Bilder und Wörter verbinden, Dinge in der Schatzkiste finden, das richtige Verb in jedem Satz wählen und r oder rr.", "Spanisch: neue Übung „Como en el curso“, auch in der Unidad 2 des Spanischkurses. Bei der Uhrzeit gibt es jetzt auch „menos cuarto“.", "Deutsch: neue Übung „Sätze schreiben“ für Klasse 1 bis 4: Sätze ordnen und aufschreiben, Diktat hören, Nomen mit Begleiter zum Bild, Verbformen, doppelte Mitlaute, ck, tz, ie und ß.", "Englisch: neue Übung „Write it“ für Klasse 1 bis 4 mit Sätzen, Bild und Wort, Uhrzeit, am, is, are und a oder an.", "Mathe: Uhrzeit schreiben und Uhren zuordnen, auch im Lernweg.", "Ganze Sätze tippen mit Leertaste und allen Satzzeichen. Bei einem Fehler bleibt der Satz stehen und es gibt einen Tipp."] },
 { v: "7.36.0", d: "07.12.2026", t: ["Die neuen Aufgabentypen gibt es jetzt auch zum Ausdrucken: Ankreuzen, Stimmt-Liste, Lückentext und Tabelle kommen auf die Seiten aus den Lernspielen, auf das Arbeitsblatt im Elternbereich und auf die Arbeitsblätter fürs Gymnasium. Auf Papier gibt es Kästchen zum Ankreuzen und Felder zum Hineinschreiben, auf dem Lösungsblatt sind sie rot ausgefüllt.", "Zum Ausdrucken sind alle neueren Übungen als eigene Bereiche dazugekommen.", "Fehler behoben: Auf den Arbeitsblättern fürs Gymnasium fehlten seit Version 7.34 die Aufgaben der neuen Typen.", "Lernweg Klasse 1 und 4: Alle 78 Kapitel in Mathe, Deutsch, Sachunterricht und Englisch haben jetzt eigene Aufgaben der neuen Typen, 30 Kapitel hatten bisher gar keine.", "Spanisch mit vier Antworten: Auch im Spanischkurs, beim Reise-Spanisch, in Rechtschreibung, Diktat, Refranes, Lesetexten und Geschichten kommt jetzt fast immer eine vierte Antwort dazu. Fördern bleibt bei drei Antworten.", "Ein paar spanische Fragen, bei denen auch eine andere Antwort gepasst hätte, sind jetzt eindeutig."] },
 { v: "7.35.0", d: "07.12.2026", t: ["Lernweg: In allen Kapiteln von Klasse 1 bis 4 kommen jetzt auch die neuen Aufgabentypen dran, also Ankreuzen, Stimmt-Liste, Lückentext zum Eintippen und Tabelle ausfüllen. Ungefähr jede dritte Aufgabe im Lernweg ist so eine.", "Klasse 2 und 3 mit dem Kerncurriculum verglichen: Alle Themen sind abgedeckt. Gestärkt werden sie mit neuen Aufgaben in jedem Kapitel von Klasse 2 (Mathe, Deutsch, Sachunterricht, Englisch) und in den meisten Kapiteln von Klasse 3, zum Beispiel Rechentabellen, Einmaleins-Tabellen, Geld und Uhrzeit in Tabellen, Lückendiktate, Wortarten zum Ankreuzen und Sachfragen als Stimmt-Liste.", "Weniger raten bei drei Antworten: Wo es bisher nur drei Antworten gab, kommt jetzt meistens eine vierte, gut ausgedachte falsche Antwort dazu. Rund 1300 feste Fragen haben eine neue falsche Antwort bekommen (Deutsch, Sachunterricht, Englisch und Spanisch), dazu über 40 Übungen, die ihre Aufgaben selbst bauen, zum Beispiel Satz-Zauberei, Lies genau, Verben, Probe mit Plus, Tausch und Umkehr, Reim-Dichter, Wortstamm, Lebensräume, Größen schätzen und Kalender. Das gilt jetzt auf jeder Stufe, nicht erst ab Stufe 2. Vier Antworten stehen im Raster mit zwei mal zwei Feldern.", "Fragen mit drei festen Möglichkeiten wie größer, kleiner oder gleich oder der, die oder das werden wie die Ja-Nein-Fragen zu Stimmt-Listen gebündelt, dann mit drei Spalten.", "Beim Lesen verbessert: Ein paar Fragen, bei denen auch eine falsche Antwort gepasst hätte, sind jetzt eindeutig (zum Beispiel im Spanischkurs „Hoy yo he comido“ und „¿Has visto tú la película?“). Bei Farben und Lebensräumen kommen keine falschen Antworten mehr, die auch stimmen könnten, etwa „rot“ beim Fuchs oder „im Meer“ beim Pinguin.", "Die Fördern-Übungen bleiben bewusst bei drei Antworten."] },
@@ -157740,6 +157764,1085 @@ lw35('e2hello', [ksF(ksOrdnen, 'en', 1, 2), ksF(ksKiste, 'en')]); lw35('e2can', 
 lw35('e3time', [ksF(ksUhrTipp, 'en', [0, 15, 30, 45]), ksF(ksUhrZu, 'en', [0, 15, 30, 45])]); lw35('e3like', [ksF(ksEnWahl, ['like', 'play'], 4)]);
 lw35('e4present', [ksF(ksEnVerbTipp, 3)]); lw35('e4day', [ksF(ksUhrTipp, 'en', [0, 15, 30, 45])]); lw35('e4read', [ksF(ksHoerSatz, 'en', 3, 4)]);
 }
+
+/*@@src schreiben7380.js@@*/
+
+
+
+
+
+
+
+const LW38 = {};
+function lw38(id, items) { (LW38[id] = LW38[id] || []).push(...items); }
+const swE = s => esc(String(s));
+const swKasten = (ws, titel) => `<div class="sw-kasten"><span class="sw-kasten-t">${swE(titel || 'Wörterkasten')}</span>${ksChips(ws)}</div>`;
+
+function swParse(s) {
+const m = s.match(/\{([^}]+)\}/), v = m ? m[1].split('|') : [''];
+return { s, a: v[0], acc: v.slice(1), mit: s.replace(/\{[^}]+\}/, '___'), voll: s.replace(/\{[^}]+\}/, v[0]) };
+}
+
+function swWahl(liste, n, key) {
+const k = key || (x => x.a), out = [], seen = new Set();
+for (const x of R.shuffle(liste.slice())) { if (out.length >= n) break; const a = k(x); if (seen.has(a)) continue; seen.add(a); out.push(x); }
+return out;
+}
+const swKl = id => { const K = typeof kpKap === 'function' ? kpKap(id) : null; return K ? K.kl : 2; };
+
+
+const SW_SACH = {
+s1koerper: ['Mit den {Augen} sehen wir.', 'Mit den {Ohren} hören wir.', 'Mit der {Nase} riechen wir.', 'Mit der {Zunge} schmecken wir.', 'Mit der {Haut} fühlen wir, ob etwas warm oder kalt ist.', 'Wir haben fünf {Sinne}.', 'Am Ende vom Arm ist die {Hand}.', 'Das {Knie} ist in der Mitte vom Bein.'],
+s1gesund: ['Zweimal am Tag putze ich mir die {Zähne}.', 'Obst und {Gemüse} halten uns gesund.', 'Der beste Durstlöscher ist {Wasser}.', 'Vor dem Essen wasche ich mir die {Hände}.', 'Viel {Bewegung} hält fit.', 'Nachts brauche ich genug {Schlaf}.'],
+s1tiere: ['Das Kind der Kuh heißt {Kalb}.', 'Das Kind vom Schwein heißt {Ferkel}.', 'Aus dem Ei schlüpft ein {Küken}.', 'Das Pferd wohnt im {Stall}.', 'Die Kuh gibt uns {Milch}.', 'Das Huhn legt {Eier}.', 'Das Schaf gibt uns {Wolle}.', 'Eine Katze, die bei uns wohnt, ist ein {Haustier}.'],
+s1pflanzen: ['Die {Wurzel} hält die Pflanze in der Erde fest.', 'Der {Stängel} trägt Blätter und Blüte.', 'Die {Blüte} ist oft bunt.', 'Eine Pflanze braucht Licht, Luft und {Wasser}.', 'Der {Stamm} trägt die Krone vom Baum.', 'Im Herbst fallen viele {Blätter} vom Baum.', 'Aus einem {Samen|Samenkorn} wächst eine neue Pflanze.'],
+s1wetter: ['Im {Winter} kann es schneien.', 'Im {Sommer} ist es oft heiß.', 'Im {Frühling} blühen die ersten Blumen.', 'Im {Herbst} werden die Blätter bunt.', 'Ein Jahr hat vier {Jahreszeiten}.', 'Wenn es regnet, nehme ich einen {Regenschirm|Schirm}.', 'Nach dem Regen sieht man manchmal einen {Regenbogen}.'],
+s1zeit: ['Eine Woche hat sieben {Tage}.', 'Ein Jahr hat zwölf {Monate}.', 'Nach Montag kommt {Dienstag}.', 'Samstag und Sonntag sind das {Wochenende}.', 'Ein Tag hat 24 {Stunden}.', 'Im {Kalender} sehe ich alle Tage vom Jahr.', 'Der erste Monat im Jahr ist der {Januar}.'],
+s1verkehr: ['Bei Rot bleibe ich {stehen}.', 'Bei {Grün} darf ich gehen.', 'Am {Bordstein|Bordsteinrand} bleibe ich stehen und schaue.', 'Ich schaue erst links, dann rechts, dann wieder {links}.', 'Am {Zebrastreifen} dürfen Fußgänger über die Straße.', 'Im Dunkeln sieht man {Reflektoren} gut.', 'Der {Gehweg|Fußweg} ist für Fußgänger da.'],
+s1wir: ['Eltern und Kinder sind eine {Familie}.', 'In der Klasse helfen uns {Regeln}.', 'Nach einem Streit können wir uns wieder {vertragen}.', 'Die Mutter von meiner Mutter ist meine {Oma|Großmutter}.', 'Der Bruder von meiner Mutter ist mein {Onkel}.', 'Die Schwester von meinem Vater ist meine {Tante}.'],
+s1wasser: ['Gefrorenes Wasser heißt {Eis}.', 'Wenn Wasser kocht, steigt {Dampf|Wasserdampf} auf.', 'Aus den Wolken fällt {Regen}.', 'Im Winter fällt oft {Schnee}.', 'Beim Zähneputzen drehe ich den {Wasserhahn|Hahn} zu.', 'Wasser ist {flüssig}, Eis ist fest.', 'Menschen, Tiere und {Pflanzen} brauchen Wasser.'],
+s2koerper: ['Die {Pupille} ist das schwarze Loch im Auge.', 'Das {Herz} pumpt das Blut durch den Körper.', 'Mit der {Lunge} atmen wir.', 'Auf der {Zunge} schmecken wir süß, sauer, salzig und bitter.', 'Unsere {Gelenke} machen uns beweglich.', 'Das {Skelett} gibt dem Körper Halt.', 'Mit der {Haut} spüren wir Kälte und Wärme.'],
+s2gesund: ['In der {Ernährungspyramide} sieht man, was wir viel und was wir wenig essen sollen.', 'Ganz unten in der Pyramide stehen Getränke wie {Wasser}.', 'Beim Zähneputzen: Kauflächen, Außenflächen, {Innenflächen}.', 'Zweimal im Jahr gehe ich zum {Zahnarzt|Zahnärztin}.', 'Kinder brauchen etwa zehn Stunden {Schlaf}.', 'Vor dem Essen wasche ich mir die {Hände}.', 'Obst und {Gemüse} essen wir jeden Tag.'],
+s2haustiere: ['Kaninchen fressen gern {Heu} und Gemüse.', 'Ein Hund braucht jeden Tag {Auslauf|Bewegung}.', 'Die Mutter vom Fohlen ist die {Stute}.', 'Ein männliches Huhn heißt {Hahn}.', 'Die Kuh kaut ihr Futter zweimal. Sie ist ein {Wiederkäuer}.', 'Ein Meerschweinchen sollte nie {allein} leben.', 'Das Kind vom Schaf heißt {Lamm}.'],
+s2voegel: ['Vögel haben {Federn} und einen Schnabel.', 'Vögel, die im Herbst in den Süden fliegen, heißen {Zugvögel}.', 'Vögel, die im Winter bei uns bleiben, heißen {Standvögel}.', 'Im Winter kann man Vögeln mit einem {Futterhaus|Vogelhaus|Futterhäuschen} helfen.', 'Das {Rotkehlchen} hat eine orange-rote Brust.', 'Der {Igel} hält im Winter Winterschlaf.', 'Vögel bauen ein {Nest} für ihre Eier.'],
+s2pflanzen: ['Der {Stamm} wird jedes Jahr ein bisschen dicker.', 'An den {Jahresringen} kann man das Alter vom Baum zählen.', 'Laubbäume verlieren im Herbst ihre {Blätter}.', 'Nadelbäume wie die {Tanne|Fichte} bleiben im Winter grün.', 'Die Frucht der Eiche heißt {Eichel}.', 'Die Frucht der Buche heißt {Buchecker}.', 'Die Krone vom Baum besteht aus Ästen, Zweigen und {Blättern}.'],
+s2wiese: ['Insekten haben sechs {Beine}.', 'Die {Biene} sammelt Nektar und macht Honig.', 'Aus der Raupe wird ein {Schmetterling}.', 'Aus dem Froschlaich schlüpfen {Kaulquappen}.', 'Die {Libelle} jagt über dem Teich.', 'Spinnen haben acht {Beine}.', 'Der {Marienkäfer} hat rote Flügel mit schwarzen Punkten.'],
+s2wetter: ['Mit dem {Thermometer} misst man die Temperatur.', 'Die Temperatur misst man in {Grad}.', 'Wenn es blitzt und donnert, ist ein {Gewitter}.', 'Wolken bestehen aus winzigen {Wassertröpfchen|Tröpfchen|Wassertropfen}.', 'Sehr starker Wind heißt {Sturm}.', 'Im Winter sind die Tage {kurz}.', 'Im Sommer sind die Tage {lang}.'],
+s2wasser: ['Bei 0 Grad {gefriert} Wasser zu Eis.', 'Bei 100 Grad {kocht} Wasser.', 'Holz schwimmt, ein Stein {sinkt}.', 'Zucker {löst} sich im Wasser auf.', 'Eine Pfütze trocknet in der Sonne. Das Wasser {verdunstet}.', 'Durch einen {Filter} wird schmutziges Wasser sauberer.', 'Das Wasser aus dem Wasserhahn heißt {Leitungswasser}.'],
+s2licht: ['Licht und ein Gegenstand machen einen {Schatten}.', 'Abends ist der Schatten {lang}, mittags ist er kurz.', 'Die {Sonne} ist unsere wichtigste Lichtquelle.', 'Luft kann man nicht sehen, aber {spüren|fühlen}.', 'Bewegte Luft nennt man {Wind}.', 'Ein {Spiegel} wirft das Licht zurück.', 'Eine Kerze ist eine {Lichtquelle}.'],
+s2zeit: ['Eine Stunde hat 60 {Minuten}.', 'Eine Minute hat 60 {Sekunden}.', 'Früher wusch man die Wäsche mit einem {Waschbrett}.', 'Früher schrieben Kinder auf eine {Schiefertafel|Tafel}.', 'Die {Uhr} zeigt die Zeit an.', 'Gestern, heute und {morgen}.', 'Auf einer {Zeitleiste} ordnet man, was nacheinander passiert ist.'],
+s2verkehr: ['Am {Zebrastreifen} müssen Autos anhalten, wenn ich über die Straße will.', 'An der Fußgängerampel gehe ich nur bei {Grün}.', 'Zwischen parkenden {Autos} sieht man mich schlecht.', 'Im Dunkeln trage ich helle Kleidung und {Reflektoren}.', 'Ein {Schülerlotse|Schülerlotsin} hilft Kindern über die Straße.', 'Wenn ich aus dem Bus steige, warte ich, bis der Bus {weggefahren|abgefahren|losgefahren} ist.', 'Beim Radfahren trage ich immer einen {Helm|Fahrradhelm}.'],
+s2wir: ['Alle Kinder haben {Rechte|Kinderrechte}.', 'Kinder haben das Recht zu {spielen}.', 'Kinder haben das Recht, zur {Schule} zu gehen.', 'Im {Klassenrat} besprechen wir Probleme in der Klasse.', 'Bei einem Streit hilft ein {Streitschlichter|Streitschlichterin}.', 'Jeder Mensch ist {anders}, und das ist gut so.'],
+s2umwelt: ['Bananenschalen kommen in die {Biotonne}.', 'Verpackungen aus Plastik kommen in den {gelben} Sack.', 'Altes Papier kommt in die {Papiertonne}.', 'Leere Glasflaschen bringen wir zum {Glascontainer}.', 'Wenn man aus altem Papier neues macht, heißt das {Recycling}.', 'Mit einer {Brotdose|Brotbox} vermeide ich Müll.'],
+s2karte: ['Auf einer Karte ist {Norden} meistens oben.', 'Die Zeichenerklärung auf einer Karte heißt {Legende}.', 'Von oben sieht man alles aus der {Vogelperspektive}.', 'Ein {Kompass} zeigt, wo Norden ist.', 'Die vier Himmelsrichtungen sind Norden, Osten, Süden und {Westen}.', 'Die Sonne geht im {Osten} auf.'],
+s3koerper: ['Das {Skelett} hat über 200 Knochen.', 'Die {Wirbelsäule} hält uns aufrecht.', 'Der {Schädel} schützt das Gehirn.', 'Muskeln bewegen die {Knochen}.', 'Das {Herz} pumpt Blut durch die Adern.', 'Mit der {Lunge} atmen wir Sauerstoff ein.', 'Im {Magen} wird das Essen zerkleinert.', 'Das {Gehirn} steuert den ganzen Körper.'],
+s3fahrrad: ['Vorne am Fahrrad leuchtet ein {weißes} Licht.', 'Hinten leuchtet ein {rotes} Licht.', 'Ein verkehrssicheres Fahrrad hat zwei {Bremsen}.', 'Mit der {Klingel} warne ich andere.', 'Die gelben {Speichenreflektoren|Katzenaugen|Reflektoren} sitzen in den Rädern.', 'Auch die {Pedale|Pedalen} haben gelbe Rückstrahler.', 'Der {Helm|Fahrradhelm} schützt meinen Kopf.', 'Vor jeder Fahrt prüfe ich Bremsen und {Licht}.'],
+s3blueten: ['Die bunten Blätter der Blüte heißen {Kronblätter|Blütenblätter}.', 'Im {Staubblatt|Staubbeutel} entsteht der Blütenstaub.', 'Der gelbe Blütenstaub heißt auch {Pollen}.', 'Bienen tragen Pollen von Blüte zu Blüte. Das heißt {Bestäubung}.', 'Aus dem {Fruchtknoten} wird die Frucht.', 'In der Frucht stecken die {Samen}.', 'Wenn ein Samen zu wachsen beginnt, nennt man das {Keimung}.'],
+s3lebensraum: ['Pflanzen stehen am Anfang jeder {Nahrungskette}.', 'Tiere, die nur Pflanzen fressen, heißen {Pflanzenfresser}.', 'Tiere, die andere Tiere fressen, heißen {Fleischfresser}.', 'Tiere, die Pflanzen und Tiere fressen, heißen {Allesfresser}.', 'Der Ort, an dem ein Tier lebt, heißt {Lebensraum}.', 'Eichhörnchen und Specht leben im {Wald}.'],
+s3wasser: ['Die Sonne erwärmt das Wasser. Es {verdunstet}.', 'Der Wasserdampf steigt auf und bildet {Wolken}.', 'Aus den Wolken fällt {Regen} oder Schnee.', 'Das Wasser fließt über Bäche und {Flüsse} ins Meer.', 'Diesen Weg des Wassers nennt man {Wasserkreislauf}.', 'Wasser, das im Boden versickert, wird zu {Grundwasser}.', 'In der {Kläranlage|Klärwerk} wird schmutziges Wasser gereinigt.'],
+s3magnet: ['Ein Magnet zieht Dinge aus {Eisen} an.', 'Jeder Magnet hat einen Nordpol und einen {Südpol}.', 'Gleiche Pole {stoßen} sich ab.', 'Verschiedene Pole ziehen sich {an}.', 'Schall breitet sich in {Wellen|Schallwellen} aus.', 'Ein Feuer braucht Brennstoff, Wärme und {Sauerstoff|Luft}.', 'Im Notfall rufe ich die Feuerwehr unter der Nummer {112}.'],
+s3heimat: ['Die Hauptstadt von Niedersachsen ist {Hannover}.', 'Im Norden grenzt Niedersachsen an die {Nordsee}.', 'Durch Bremen und Niedersachsen fließt die {Weser}.', 'Das Gebirge im Süden von Niedersachsen heißt {Harz}.', 'Das Wappentier von Niedersachsen ist ein weißes {Pferd|Ross}.', 'An der Spitze einer Stadt steht der {Bürgermeister|Bürgermeisterin}.'],
+s3karten: ['Eine Windrose zeigt die {Himmelsrichtungen}.', 'Gegenüber von Norden liegt {Süden}.', 'Gegenüber von Osten liegt {Westen}.', 'Die Erklärung der Zeichen auf einer Karte heißt {Legende}.', 'Die Nadel im Kompass zeigt nach {Norden}.', 'Wie stark eine Karte verkleinert ist, zeigt der {Maßstab}.'],
+s3frueher: ['Früher schrieb man mit {Feder} und Tinte.', 'Licht kam früher von Kerzen und {Öllampen|Petroleumlampen}.', 'Früher wurde die Wäsche mit der {Hand} gewaschen.', 'Alte Fotos und Gegenstände sind {Quellen} aus der Vergangenheit.', 'Die Eltern meiner Eltern sind meine {Großeltern}.', 'Was früher war, nennt man {Vergangenheit}.'],
+s3medien: ['Mein {Passwort} verrate ich niemandem.', 'Fremden schicke ich keine {Fotos|Bilder} von mir.', 'Macht mir etwas im Internet Angst, sage ich es einem {Erwachsenen}.', 'In die {Steckdose} stecke ich nie etwas hinein.', 'Elektrische Geräte halte ich vom {Wasser} fern.', 'Werbung will, dass ich etwas {kaufe}.', 'Nach dem Spielen am Bildschirm mache ich eine {Pause}.'],
+s3tiere: ['Tiere mit Fell, die ihre Jungen mit Milch säugen, heißen {Säugetiere}.', 'Vögel haben Federn und legen {Eier}.', 'Fische atmen mit {Kiemen}.', 'Frösche und Kröten sind {Amphibien|Lurche}.', 'Schlangen und Eidechsen sind {Reptilien|Kriechtiere}.', 'Tiere mit einer Wirbelsäule heißen {Wirbeltiere}.'],
+s4strom: ['Strom fließt nur in einem geschlossenen {Stromkreis}.', 'Mit dem {Schalter} öffnet und schließt man den Stromkreis.', 'Metalle leiten Strom. Sie heißen {Leiter}.', 'Holz und Plastik leiten keinen Strom. Sie heißen {Isolatoren|Nichtleiter}.', 'Eine Batterie hat einen Pluspol und einen {Minuspol}.', 'Strom aus der {Steckdose} ist lebensgefährlich.', 'Liegen zwei Lampen hintereinander im Stromkreis, ist das eine {Reihenschaltung}.'],
+s4rad: ['Vor dem Abbiegen schaue ich über die {Schulter}.', 'Beim Linksabbiegen strecke ich den linken {Arm} aus.', 'Gibt es keine Schilder und keine Ampel, gilt {rechts} vor links.', 'Das Schild mit dem gelben Quadrat heißt {Vorfahrtstraße}.', 'Am Stoppschild muss ich {anhalten}.', 'Beim Linksabbiegen lasse ich den {Gegenverkehr} zuerst fahren.', 'Ab zehn Jahren fahre ich auf der {Fahrbahn|Straße} oder dem Radweg.'],
+s4europa: ['Die Hauptstadt von Deutschland ist {Berlin}.', 'Deutschland hat 16 {Bundesländer}.', 'Die Hauptstadt von Frankreich ist {Paris}.', 'Viele Länder in Europa bezahlen mit dem {Euro}.', 'Die Flagge der Europäischen Union ist blau mit gelben {Sternen}.', 'Der höchste Berg in Deutschland ist die {Zugspitze}.'],
+s4demokratie: ['In einer {Demokratie} bestimmen die Menschen mit.', 'Bei einer {Wahl} entscheiden die Menschen, wer sie vertritt.', 'Bei einer Abstimmung entscheidet die {Mehrheit}.', 'Die Klasse wählt eine Klassensprecherin oder einen {Klassensprecher}.', 'Das Parlament in Berlin heißt {Bundestag}.', 'Bei einer Wahl zählt jede Stimme {gleich}.'],
+s4energie: ['Energie aus Wind, Sonne und Wasser ist {erneuerbar}.', 'Kohle, Erdöl und Erdgas gehen irgendwann zu {Ende}.', 'Ein {Windrad|Windkraftanlage} macht aus Wind Strom.', 'Eine {Solaranlage|Solarzelle|Photovoltaikanlage} macht aus Sonnenlicht Strom.', 'Wer das Licht ausschaltet, spart {Energie|Strom}.', 'Abgase von Autos und Fabriken verändern das {Klima}.'],
+s4weltall: ['Die Erde dreht sich in 24 {Stunden} einmal um sich selbst.', 'In einem {Jahr} wandert die Erde einmal um die Sonne.', 'Der {Mond} kreist um die Erde.', 'Die {Sonne} ist ein Stern.', 'Der größte Planet ist der {Jupiter}.', 'Der Planet mit den großen Ringen heißt {Saturn}.', 'Der Planet, der der Sonne am nächsten ist, heißt {Merkur}.'],
+s4technik: ['Eine Brücke, die an Seilen hängt, heißt {Hängebrücke}.', '{Dreiecke} machen ein Gerüst besonders stabil.', 'Eine Brücke mit Bögen heißt {Bogenbrücke}.', 'Große Brücken baut man aus Stahl und {Beton}.', 'Ein {Hebel} hilft, schwere Dinge anzuheben.', 'Mit einem {Flaschenzug} hebt man schwere Lasten leichter.'],
+s4geschichte: ['In der {Steinzeit} machten Menschen Werkzeuge aus Stein.', 'Auf einer {Burg} lebten Ritter.', 'Forscher, die im Boden nach alten Dingen graben, heißen {Archäologen|Archäologinnen}.', 'Gegenstände, Bilder und Texte aus alter Zeit heißen {Quellen}.', 'Hundert Jahre sind ein {Jahrhundert}.', 'Die {Römer} bauten lange Straßen und Wasserleitungen.'],
+s4koerper: ['Das {Herz} pumpt Blut in den ganzen Körper.', 'Die {Lunge} holt Sauerstoff aus der Luft.', 'Im {Darm} kommen die Nährstoffe aus dem Essen ins Blut.', 'Viele Nahrungsketten zusammen bilden ein {Nahrungsnetz}.', 'Pflanzen machen mit Sonnenlicht ihre eigene {Nahrung}.', 'Regenwürmer machen aus alten Blättern neue {Erde|Humus}.'],
+s4tiere: ['Igel und Fledermaus halten {Winterschlaf}.', 'Eichhörnchen halten {Winterruhe}.', 'Frösche und Eidechsen fallen in {Winterstarre}.', 'Störche und Schwalben fliegen im Herbst in den {Süden}.', 'Aus dem Schmetterlingsei schlüpft eine {Raupe}.', 'Die Raupe verwandelt sich in einer {Puppe}.', 'Bedrohte Tiere stehen unter {Naturschutz|Artenschutz|Schutz}.', 'Insekten haben einen Kopf, eine Brust und einen {Hinterleib}.']
+};
+function swSach(id) {
+const B = SW_SACH[id]; if (!B) return null;
+const kl = swKl(id), P = B.map(swParse), Z = swWahl(P, kl <= 1 ? 2 : 3);
+const ext = kl >= 3 ? swWahl(P.filter(p => !Z.some(z => z.a === p.a)), 1) : [];
+const kasten = swKasten(R.shuffle(Z.map(z => z.a).concat(ext.map(z => z.a)))), key = 'sws' + id + Z.map(z => z.a).sort().join('|');
+if (R.chance(.5)) {
+const q = mkLuecke({ prompt: 'Setz die Fachwörter ein. Der Wörterkasten hilft dir.', visual: kasten, text: Z.map(z => z.s).join(' ¶ '), explain: Z.map(z => z.voll).join(' '), key: key + 'l' });
+q.genau = true; return ksZeilen(q);
+}
+const q = mkTabelle({ prompt: 'Welches Fachwort fehlt? Schreib es in die Tabelle.', visual: kasten, head: ['Satz', 'Fachwort'], rows: Z.map(z => [z.mit, [z.a, ...z.acc]]), explain: Z.map(z => z.voll).join(' '), key: key + 't' });
+q.genau = true; return q;
+}
+
+
+const SW_NB_ACC = { 'Rücklicht': ['Rückleuchte'], 'Scheinwerfer': ['Licht', 'Vorderlicht', 'Lampe'], 'Speichenreflektor': ['Speichenreflektoren', 'Katzenauge', 'Reflektor', 'Rückstrahler'], 'Pedal': ['Pedale', 'Pedalen'],
+'Bremse': ['Bremshebel'], 'Haare': ['Haar'], 'Krallen': ['Kralle', 'Füße'], 'Kabel': ['Draht', 'Leitung'], 'Lampe': ['Glühlampe', 'Birne', 'Glühbirne'], 'Wolke': ['Wolken'], 'Bein': ['Beine'], 'Kiemen': ['Kieme'],
+'Schuppen': ['Schuppe'], 'Staubblatt': ['Staubblätter', 'Staubbeutel'], 'Kronblatt': ['Kronblätter', 'Blütenblatt', 'Blütenblätter'], 'Kelchblatt': ['Kelchblätter'], 'Zahnmark': ['Mark'], 'Zahnschmelz': ['Schmelz'],
+'Blatt': ['Blätter'], 'Ast': ['Zweig'], 'Fluss': ['Bach'], 'Meer': ['Ozean'], 'Fühler': ['Fühlerpaar'], 'Flügel': [], 'Norden': ['N'], 'Osten': ['O'], 'Süden': ['S'], 'Westen': ['W'] };
+function swBeschriften(bild, n, kl, nur) {
+const B = NB[bild]; if (!B) return null;
+const alle = (nur || Object.keys(B.teile)).filter(t => B.teile[t]), Z = ksPick(alle, Math.min(n, alle.length));
+const ext = kl >= 3 ? ksPick(alle.filter(t => !Z.includes(t)), 1) : [];
+const mark = Z.map((t, i) => { const [x, y] = B.teile[t]; return `<g class="sw-nr"><circle cx="${x}" cy="${y}" r="13" fill="#1d5f8a" stroke="#fff" stroke-width="3"/><text x="${x}" y="${y + 5}" text-anchor="middle" font-size="15" font-weight="700" font-family="Arial, sans-serif" fill="#fff">${i + 1}</text></g>`; }).join('');
+const svg = `<div class="sw-nb"><svg viewBox="0 0 ${B.w} ${B.h}" role="img" aria-label="${swE(B.t)} mit Nummern">${B.svg}${mark}</svg></div>`;
+const q = mkTabelle({ prompt: `Beschrifte ${B.t}: Schreib zu jeder Nummer den Namen.`, visual: svg + swKasten(R.shuffle(Z.concat(ext))), head: ['Nummer', 'Name'], rows: Z.map((t, i) => [String(i + 1), [t, ...(SW_NB_ACC[t] || [])]]),
+explain: Z.map((t, i) => `${i + 1} = ${t}`).join(', ') + (typeof NF_BILD_ERKL !== 'undefined' && NF_BILD_ERKL[bild] ? '. ' + NF_BILD_ERKL[bild] : ''), key: 'swnb' + bild + Z.join('|') });
+q.genau = true; return q;
+}
+
+
+const swFarben = () => KS_FARBE.map(f => [f[1], f[2], { html: ksFarbHTML(f[3]) }, ...(KS_FARBE_ACC[f[2]] || [])]);
+const swDingeEn = gr => ksDinge('en', gr).filter(d => d[1]).map(d => [d[1], d[2], d[3], ...(d[6] || [])]);
+const SW_EN = {
+e1hello: [['Hallo', 'hello', '👋', 'hi'], ['Bleistift', 'pencil', '✏️'], ['Buch', 'book', '📕'], ['Stuhl', 'chair', '🪑'], ['Schultasche', 'school bag', '🎒', 'schoolbag', 'bag'], ['Lineal', 'ruler', '📏'], ['Schere', 'scissors', '✂️'], ['Tisch', 'table', '']],
+e1colours: swFarben, e1numbers: null, e1animals: () => swDingeEn(['animal']), e1food: () => swDingeEn(['comida']),
+e1family: [['Mutter', 'mother', '', 'mum', 'mom'], ['Vater', 'father', '', 'dad'], ['Schwester', 'sister', ''], ['Bruder', 'brother', ''], ['Oma', 'grandma', '', 'granny', 'grandmother'], ['Opa', 'grandpa', '', 'grandad', 'grandfather'], ['Baby', 'baby', '👶'], ['Familie', 'family', '']],
+e1body: [['Kopf', 'head', ''], ['Hand', 'hand', '✋'], ['Nase', 'nose', '👃'], ['Bein', 'leg', '🦵'], ['Auge', 'eye', '👁️'], ['Ohr', 'ear', '👂'], ['Mund', 'mouth', '👄'], ['Fuß', 'foot', '🦶'], ['Arm', 'arm', '💪']],
+e1feelings: [['froh', 'happy', '😀'], ['traurig', 'sad', '😢'], ['wütend', 'angry', '😠'], ['müde', 'tired', '😴'], ['ängstlich', 'scared', '😨', 'afraid'], ['überrascht', 'surprised', '😮'], ['krank', 'ill', '🤒', 'sick']],
+e2hello: [['Guten Morgen', 'good morning', '', 'Good morning'], ['danke', 'thank you', '', 'thanks', 'Thank you'], ['bitte', 'please', ''], ['Tschüss', 'goodbye', '', 'bye', 'bye-bye'], ['Bleistift', 'pencil', '✏️'], ['Radiergummi', 'rubber', '', 'eraser'], ['Tafel', 'board', '', 'blackboard']],
+e2colours: () => swFarben().concat([['eins', 'one', ''], ['zwei', 'two', ''], ['drei', 'three', ''], ['sieben', 'seven', ''], ['zehn', 'ten', ''], ['zwölf', 'twelve', '']]),
+e2family: [['Mutter', 'mother', '', 'mum', 'mom'], ['Vater', 'father', '', 'dad'], ['Eltern', 'parents', ''], ['Tante', 'aunt', ''], ['Onkel', 'uncle', ''], ['Cousin', 'cousin', ''], ['Schwester', 'sister', ''], ['Bruder', 'brother', '']],
+e2body: [['Schulter', 'shoulder', ''], ['Knie', 'knee', ''], ['Zeh', 'toe', ''], ['Finger', 'finger', ''], ['Haare', 'hair', ''], ['Bauch', 'tummy', '', 'belly', 'stomach'], ['Zähne', 'teeth', '🦷'], ['Hals', 'neck', '']],
+e2clothes: [['Schuhe', 'shoes', '👟'], ['Socken', 'socks', '🧦'], ['Schal', 'scarf', '🧣'], ['Handschuhe', 'gloves', '🧤'], ['Kleid', 'dress', '👗'], ['Jacke', 'jacket', '🧥', 'coat'], ['Kappe', 'cap', '🧢'], ['Hose', 'trousers', '👖', 'jeans', 'pants'], ['T-Shirt', 'T-shirt', '👕', 't-shirt', 'tshirt']],
+e2food: [['Brot', 'bread', '🍞'], ['Käse', 'cheese', '🧀'], ['Milch', 'milk', '🥛'], ['Saft', 'juice', '🧃'], ['Kuchen', 'cake', '🍰'], ['Würstchen', 'sausage', '🌭'], ['Nudeln', 'pasta', '🍝', 'noodles'], ['Tee', 'tea', '🍵'], ['Ei', 'egg', '🥚']],
+e2animals: () => swDingeEn(['animal']),
+e2home: [['Ball', 'ball', '⚽'], ['Teddy', 'teddy', '🧸', 'teddy bear'], ['Bett', 'bed', '🛏️'], ['Badewanne', 'bath', '🛁', 'bathtub'], ['Tür', 'door', '🚪'], ['Fenster', 'window', '🪟'], ['Haus', 'house', '🏠'], ['Drachen', 'kite', '🪁'], ['Küche', 'kitchen', '']],
+e2feelings: [['froh', 'happy', '😀'], ['traurig', 'sad', '😢'], ['schwimmen', 'swim', '🏊'], ['tanzen', 'dance', '💃'], ['singen', 'sing', '🎤'], ['lesen', 'read', '📖'], ['malen', 'paint', '🎨', 'draw']],
+e2weather: [['sonnig', 'sunny', '☀️'], ['regnerisch', 'rainy', '🌧️'], ['windig', 'windy', '🌬️'], ['bewölkt', 'cloudy', '☁️'], ['heiß', 'hot', '🥵'], ['kalt', 'cold', '🥶'], ['Frühling', 'spring', '🌷'], ['Sommer', 'summer', '🏖️'], ['Herbst', 'autumn', '🍂', 'fall'], ['Winter', 'winter', '⛄']],
+e2festivals: [['Geburtstag', 'birthday', '🎂'], ['Weihnachten', 'Christmas', '🎄'], ['Ostern', 'Easter', '🐣'], ['Geschenk', 'present', '🎁', 'gift'], ['Kerze', 'candle', '🕯️'], ['Kürbis', 'pumpkin', '🎃'], ['Party', 'party', '🎉']],
+e2can: [['schwimmen', 'swim', '🏊'], ['springen', 'jump', ''], ['rennen', 'run', '🏃'], ['klettern', 'climb', '🧗'], ['singen', 'sing', '🎤'], ['tanzen', 'dance', '💃'], ['Rad fahren', 'ride a bike', '🚴', 'cycle']],
+e3time: [['Montag', 'Monday', ''], ['Dienstag', 'Tuesday', ''], ['Mittwoch', 'Wednesday', ''], ['Donnerstag', 'Thursday', ''], ['Freitag', 'Friday', ''], ['Samstag', 'Saturday', ''], ['Sonntag', 'Sunday', ''], ['Januar', 'January', ''], ['Mai', 'May', ''], ['Juli', 'July', ''], ['Dezember', 'December', '']],
+e3like: [['Äpfel', 'apples', '🍎'], ['Bananen', 'bananas', '🍌'], ['Erdbeeren', 'strawberries', '🍓'], ['Pizza', 'pizza', '🍕'], ['Eis', 'ice cream', '🍦'], ['Schokolade', 'chocolate', '🍫'], ['Karotten', 'carrots', '🥕'], ['Fußball', 'football', '⚽']],
+e3where: [['in', 'in', ''], ['auf', 'on', ''], ['unter', 'under', ''], ['neben', 'next to', ''], ['hinter', 'behind', ''], ['vor', 'in front of', ''], ['zwischen', 'between', '']],
+e3plural: null,
+e3town: [['Bahnhof', 'station', '🚉', 'train station'], ['Krankenhaus', 'hospital', '🏥'], ['Schule', 'school', '🏫'], ['Supermarkt', 'supermarket', '🛒'], ['Polizist', 'police officer', '👮', 'policeman', 'policewoman'], ['Arzt', 'doctor', '🧑‍⚕️'], ['Lehrerin', 'teacher', '🧑‍🏫'], ['Feuerwehrfrau', 'firefighter', '🧑‍🚒', 'firewoman'], ['Bus', 'bus', '🚌'], ['Zug', 'train', '🚂']],
+e3day: [['aufstehen', 'get up', '⏰'], ['frühstücken', 'have breakfast', '🥣'], ['Zähne putzen', 'brush my teeth', '🪥', 'brush teeth', 'brush your teeth'], ['zur Schule gehen', 'go to school', '🏫'], ['Hausaufgaben machen', 'do my homework', '📝', 'do homework'], ['ins Bett gehen', 'go to bed', '🛏️']],
+e3food: [['Brot', 'bread', '🍞'], ['Käse', 'cheese', '🧀'], ['Tomaten', 'tomatoes', '🍅'], ['Äpfel', 'apples', '🍎'], ['Milch', 'milk', '🥛'], ['Eier', 'eggs', '🥚'], ['Wasser', 'water', '💧'], ['Geld', 'money', '💶']],
+e3clothes: [['Mütze', 'hat', '', 'woolly hat'], ['Schal', 'scarf', '🧣'], ['Stiefel', 'boots', '👢'], ['Regenmantel', 'raincoat', ''], ['Pullover', 'jumper', '', 'sweater', 'pullover'], ['Sonnenbrille', 'sunglasses', '🕶️'], ['regnerisch', 'rainy', '🌧️'], ['verschneit', 'snowy', '❄️']],
+e3read: [['Geschichte', 'story', '📖'], ['Buch', 'book', '📕'], ['lesen', 'read', ''], ['schreiben', 'write', '✍️'], ['Seite', 'page', ''], ['Bild', 'picture', '🖼️']],
+e4present: null, e4doing: null, e4questions: null, e4pronouns: null,
+e4uk: [['England', 'England', ''], ['Schottland', 'Scotland', ''], ['Wales', 'Wales', ''], ['Nordirland', 'Northern Ireland', ''], ['Königin', 'queen', '👸'], ['König', 'king', '🤴'], ['Flagge', 'flag', ''], ['Hauptstadt', 'capital', ''], ['Insel', 'island', '🏝️']],
+e4day: [['aufstehen', 'get up', '⏰'], ['frühstücken', 'have breakfast', '🥣'], ['Mittagessen', 'lunch', ''], ['Abendessen', 'dinner', '', 'supper'], ['Hausaufgaben', 'homework', '📝'], ['Viertel nach', 'quarter past', ''], ['halb', 'half past', '']],
+e4free: [['schwimmen', 'swimming', '🏊'], ['Tennis', 'tennis', '🎾'], ['Fußball', 'football', '⚽'], ['Reiten', 'riding', '🏇', 'horse riding'], ['Tanzen', 'dancing', '💃'], ['Radfahren', 'cycling', '🚴'], ['Schach', 'chess', '♟️'], ['Basketball', 'basketball', '🏀']],
+e4read: [['Geschichte', 'story', '📖'], ['schreiben', 'write', '✍️'], ['Postkarte', 'postcard', '📮'], ['Frage', 'question', '❓'], ['Antwort', 'answer', '']]
+};
+const SW_EN_ZAHL = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen', 'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen', 'twenty'];
+const swEnListe = id => { const W = SW_EN[id]; return typeof W === 'function' ? W() : W; };
+function swEn(id) {
+const W = swEnListe(id); if (!W || W.length < 3) return null;
+const kl = swKl(id), n = Math.min(W.length, kl <= 2 ? 3 : 4), Z = swWahl(W, n, x => x[1]);
+const bild = Z.every(z => z[2]) && R.chance(.6), ext = kl >= 3 ? ksPick(W.filter(w => !Z.some(z => z[1] === w[1])), 1) : [];
+const zelle = z => typeof z[2] === 'object' ? z[2] : { html: ksBildHTML(z[2]) };
+const q = mkTabelle({ prompt: bild ? 'Look and write.' : 'Write the words in English.', visual: swKasten(R.shuffle(Z.concat(ext).map(z => z[1])), 'Word box'), head: bild ? ['picture', 'English'] : ['Deutsch', 'English'],
+rows: Z.map(z => [bild ? zelle(z) : z[0], [z[1], ...z.slice(3)]]), lang: 'en-GB', explain: Z.map(z => `${z[0]} = ${z[1]}`).join(', '), key: 'swe' + id + Z.map(z => z[1]).sort().join('|') + bild });
+q.genau = true; return q;
+}
+function swEnZahlen(kl) {
+const z = nfVerschieden(kl <= 1 ? 3 : 4, () => R.int(kl <= 1 ? 1 : 0, kl <= 1 ? 12 : 20));
+const q = mkTabelle({ prompt: 'Write the numbers in English.', visual: kl <= 1 ? swKasten(R.shuffle(z.map(n => SW_EN_ZAHL[n])), 'Word box') : '', head: ['Zahl', 'English'], rows: z.map(n => [String(n), [SW_EN_ZAHL[n]]]),
+lang: 'en-GB', explain: z.map(n => `${n} = ${SW_EN_ZAHL[n]}`).join(', '), key: 'swez' + z.join('|') });
+q.genau = true; return q;
+}
+function swEnZahlRev(kl) {
+const z = nfVerschieden(3, () => R.int(1, kl <= 1 ? 12 : 20));
+const q = mkTabelle({ prompt: 'Read the number word and write the number.', head: ['English', 'Zahl'], rows: z.map(n => [SW_EN_ZAHL[n], [String(n)]]), lang: 'en-GB',
+explain: z.map(n => `${SW_EN_ZAHL[n]} = ${n}`).join(', '), key: 'swer' + z.join('|') });
+return q;
+}
+function swEnZaehlen(kl) {
+const a = R.int(kl <= 1 ? 0 : 3, kl <= 1 ? 6 : 14), fehl = new Set(ksPick([1, 2, 3, 4], 2));
+const q = mkLuecke({ prompt: 'Count on: Write the missing numbers in English.', text: [0, 1, 2, 3, 4, 5].map(i => fehl.has(i) ? `{${SW_EN_ZAHL[a + i]}}` : SW_EN_ZAHL[a + i]).join(', '), lang: 'en-GB',
+explain: [0, 1, 2, 3, 4, 5].map(i => SW_EN_ZAHL[a + i]).join(', '), key: 'swec' + a + [...fehl].sort().join('') });
+q.genau = true; return q;
+}
+const SW_EN_PLURAL = [['cat', 'cats'], ['dog', 'dogs'], ['book', 'books'], ['box', 'boxes'], ['bus', 'buses'], ['fox', 'foxes'], ['child', 'children'], ['mouse', 'mice'], ['foot', 'feet'], ['tooth', 'teeth'], ['man', 'men'], ['woman', 'women'],
+['baby', 'babies'], ['apple', 'apples'], ['sheep', 'sheep'], ['banana', 'bananas'], ['dress', 'dresses'], ['pencil', 'pencils']];
+function swEnPlural() {
+const Z = ksPick(SW_EN_PLURAL, 4);
+const q = mkTabelle({ prompt: 'One and two: Write the plural.', visual: ksRegel('Meistens kommt ein s dazu: cats. Nach s, x, sh und ch: es (boxes). Manche Wörter sind besonders: child, children.'), head: ['one', 'two'], rows: Z.map(([a, b]) => [`one ${a}`, [`two ${b}`, b]]),
+lang: 'en-GB', explain: Z.map(([a, b]) => `${a}: ${b}`).join(', '), key: 'swep' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const SW_EN_ING = [['read', 'reading'], ['swim', 'swimming'], ['run', 'running'], ['dance', 'dancing'], ['write', 'writing'], ['play', 'playing'], ['sing', 'singing'], ['ride', 'riding'], ['sit', 'sitting'], ['eat', 'eating'],
+['sleep', 'sleeping'], ['jump', 'jumping'], ['make', 'making'], ['cook', 'cooking'], ['draw', 'drawing'], ['paint', 'painting']];
+function swEnIng() {
+const Z = ksPick(SW_EN_ING, 4);
+const q = mkTabelle({ prompt: 'What are they doing? Write the -ing form.', visual: ksRegel('Meistens nur -ing: reading. Stummes e fällt weg: dancing. Nach kurzem Laut doppelt: swimming.'), head: ['verb', '-ing'], rows: Z.map(([a, b]) => [a, [b]]),
+lang: 'en-GB', explain: Z.map(([a, b]) => `${a}: ${b}`).join(', '), key: 'swei' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const SW_EN_FRAGE = [['{Where} do you live?', 'I live in Hamburg.'], ['{What} is your name?', 'My name is Tom.'], ['{How} old are you?', 'I am nine.'], ['{When} is your birthday?', 'It is in May.'], ['{Who} is your best friend?', 'My best friend is Mia.'],
+['{What} colour is your bike?', 'It is blue.'], ['{Where} is my pencil?', 'It is under the table.'], ['{How} are you?', 'I am fine, thank you.'], ['{What} time is it?', 'It is three o’clock.'], ['{Why} are you sad?', 'Because it is raining.'], ['{How many} cats have you got?', 'I have got two cats.']];
+function swEnFrage() {
+const Z = ksPick(SW_EN_FRAGE, 3);
+const q = mkLuecke({ prompt: 'Read the answer and write the question word.', visual: swKasten(R.shuffle(Z.map(z => z[0].match(/\{([^}]+)\}/)[1])), 'Word box'), text: Z.map(([f, a]) => `${f} ${a}`).join(' ¶ '), lang: 'en-GB',
+explain: 'Where = wo, What = was, How = wie, When = wann, Who = wer, Why = warum, How many = wie viele.', key: 'swef' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return ksZeilen(q);
+}
+const SW_EN_PRON = [['Tom', 'he'], ['Mia', 'she'], ['the dog', 'it'], ['Tom and Mia', 'they'], ['my mum', 'she'], ['my dad', 'he'], ['the book', 'it'], ['the children', 'they'], ['Lisa and I', 'we'], ['the cat', 'it'], ['my brother', 'he'], ['the girls', 'they']];
+function swEnPron() {
+const Z = swWahl(SW_EN_PRON, 4, z => z[1] + R.int(0, 9));
+const q = mkTabelle({ prompt: 'Write he, she, it, we or they.', head: ['word', 'pronoun'], rows: Z.map(([a, b]) => [a, [b]]), lang: 'en-GB',
+explain: 'he für einen Jungen oder Mann, she für ein Mädchen oder eine Frau, it für Dinge und Tiere, we für mich und andere, they für mehrere.', key: 'swen' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+
+const SW_EN_S = {
+e1hello: [ksF(ksOrdnen, 'en', 1, 1)], e1numbers: [ksF(swEnZahlen, 1), ksF(swEnZahlRev, 1), ksF(swEnZaehlen, 1)], e2hello: [ksF(ksOrdnen, 'en', 1, 2)], e2can: [ksF(ksOrdnen, 'en', 1, 2)], e2colours: [ksF(swEnZahlen, 2)],
+e3time: [ksF(ksUhrTipp, 'en', [0, 15, 30, 45])], e3like: [ksF(ksOrdnen, 'en', 1, 2)], e3where: [ksF(ksOrdnen, 'en', 2, 2)], e3plural: [swEnPlural, swEnPlural], e3day: [ksF(ksOrdnen, 'en', 2, 3), ksF(ksUhrTipp, 'en', [0, 30])],
+e3read: [ksF(ksHoerLuecke, 'en', 2, 3, 2), ksF(ksHoerSatz, 'en', 1, 2)], e4present: [ksF(ksEnVerbTipp, 3), ksF(ksEnVerbTipp, 4)], e4doing: [swEnIng, swEnIng], e4questions: [swEnFrage, swEnFrage],
+e4pronouns: [swEnPron, swEnPron], e4day: [ksF(ksUhrTipp, 'en', [0, 15, 30, 45])], e4free: [ksF(ksOrdnen, 'en', 3, 4)], e4read: [ksF(ksHoerSatz, 'en', 3, 4), ksF(ksOrdnen, 'en', 3, 4)]
+};
+
+
+function swAnlaut() {
+const D = ksDinge('de', ['animal', 'comida', 'otro']).filter(d => !/<svg/.test(d[3]) && !(d[5] || []).length), Z = swWahl(D, 4, d => d[1].split(' ')[1][0]);
+const q = mkTabelle({ prompt: 'Mit welchem Buchstaben fängt das Wort an? Schreib ihn auf.', head: ['Bild', 'Anfangsbuchstabe'], rows: Z.map(d => { const w = d[1].split(' ')[1]; return [{ html: ksBildHTML(d[3]) }, [w[0], w[0].toLowerCase()]]; }),
+explain: Z.map(d => d[1].split(' ')[1]).join(', '), key: 'swan' + Z.map(d => d[1]).sort().join('|') });
+return q;
+}
+function swFehlt() {
+const V = 'aeiouäöü', D = ksDinge('de', ['animal', 'comida', 'otro']).filter(d => !/<svg/.test(d[3]) && !(d[5] || []).length);
+const Z = []; for (const d of R.shuffle(D.slice())) { if (Z.length >= 3) break; const w = d[1].split(' ')[1], pos = Array.from(w).map((c, i) => i).filter(i => i > 0 && V.includes(w[i]) && !V.includes(w[i - 1] || '') && !V.includes(w[i + 1] || '') && w[i + 1] !== 'h'); if (!pos.length) continue; const p = R.pick(pos); Z.push([d, w, p]); }
+const q = mkTabelle({ prompt: 'Welcher Selbstlaut fehlt? Schreib ihn auf.', head: ['Bild', 'Wort', 'fehlt'], rows: Z.map(([d, w, p]) => [{ html: ksBildHTML(d[3]) }, { html: swE(w.slice(0, p)) + '<b class="ks-gap">?</b>' + swE(w.slice(p + 1)) }, [w[p]]]),
+explain: Z.map(z => z[1]).join(', '), key: 'swfe' + Z.map(z => z[1] + z[2]).sort().join('|') });
+q.genau = true; return q;
+}
+const SW_SILBEN = { 1: ['Ta-fel', 'Ho-se', 'Na-se', 'Ro-se', 'Ha-se', 'Mö-we', 'Sei-fe', 'Ma-ler', 'Lö-we', 'Ba-na-ne', 'To-ma-te', 'Me-lo-ne', 'Ra-ke-te', 'Schu-le', 'Hun-de', 'Ra-be', 'Ku-chen', 'Bir-ne'],
+2: ['Kar-tof-fel', 'Schmet-ter-ling', 'Scho-ko-la-de', 'Fe-der-mäpp-chen', 'Sonn-tag', 'Tel-ler', 'Som-mer', 'Zim-mer', 'But-ter', 'Fens-ter', 'Win-ter', 'Gar-ten', 'Blu-men-topf', 'Re-gen-schirm', 'Ap-fel', 'Kis-sen', 'Ta-sche', 'Kat-ze', 'Müt-ze', 'Zu-cker', 'Ja-cke', 'Wol-ke', 'Ker-ze', 'Li-ne-al', 'Ra-dier-gum-mi', 'Kro-ko-dil', 'Gi-raf-fe', 'Ma-ri-en-kä-fer'] };
+function swSilben(kl) {
+const Z = ksPick(SW_SILBEN[kl] || SW_SILBEN[2], kl <= 1 ? 3 : 4);
+const q = mkTabelle({ prompt: 'Schreib das Wort in Silben. Mach Striche dazwischen, so: Ba-na-ne.', head: ['Wort', 'in Silben'], rows: Z.map(s => [s.replace(/-/g, ''), [s, s.replace(/-/g, ' - ')]]),
+explain: Z.join(', ') + '. Schwing beim Sprechen mit: Jede Silbe hat einen Selbstlaut oder Zwielaut.', key: 'swsi' + Z.slice().sort().join('|') });
+q.genau = true; return q;
+}
+const SW_REIM = [['Haus', 'Maus', '🐭'], ['Kanne', 'Tanne', '🌲'], ['Tisch', 'Fisch', '🐟'], ['Mund', 'Hund', '🐶'], ['Nase', 'Hase', '🐰'], ['Schal', 'Wal', '🐳'], ['Rose', 'Hose', '👖'], ['Wand', 'Hand', '✋'], ['Bein', 'Schwein', '🐷'],
+['Kuh', 'Schuh', '👟'], ['Tonne', 'Sonne', '☀️'], ['Kern', 'Stern', '⭐'], ['Brot', 'Boot', '⛵'], ['Rind', 'Kind', '🧒'], ['Hecke', 'Schnecke', '🐌'], ['Socke', 'Glocke', '🔔'], ['Katze', 'Tatze', '🐾'], ['Taube', 'Traube', '🍇']];
+function swReim() {
+const Z = ksPick(SW_REIM, 3);
+const q = mkTabelle({ prompt: 'Reimwörter: Schreib das Wort zum Bild. Es reimt sich auf das Wort davor.', head: ['Wort', 'Bild', 'Reimwort'], rows: Z.map(([a, b, e]) => [a, { html: ksBildHTML(e) }, [b]]),
+explain: Z.map(([a, b]) => `${a} und ${b}`).join(', ') + '. Reimwörter klingen am Ende gleich.', key: 'swre' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+function swAbc() {
+const A = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ', z = nfVerschieden(3, () => R.int(1, 24));
+return mkTabelle({ prompt: 'ABC: Welcher Buchstabe kommt davor, welcher danach?', head: ['davor', 'Buchstabe', 'danach'], rows: z.map(i => [[A[i - 1], A[i - 1].toLowerCase()], A[i], [A[i + 1], A[i + 1].toLowerCase()]]),
+explain: `Im ABC: ${z.map(i => A[i - 1] + A[i] + A[i + 1]).join(', ')}.`, key: 'swabc' + z.sort().join('|') });
+}
+const SW_MEHR = [['der Hund', 'die Hunde'], ['die Katze', 'die Katzen'], ['das Haus', 'die Häuser'], ['der Baum', 'die Bäume'], ['das Kind', 'die Kinder'], ['die Maus', 'die Mäuse'], ['der Ball', 'die Bälle'], ['die Blume', 'die Blumen'],
+['das Buch', 'die Bücher'], ['der Stuhl', 'die Stühle'], ['die Hand', 'die Hände'], ['das Auto', 'die Autos'], ['der Apfel', 'die Äpfel'], ['die Nuss', 'die Nüsse'], ['das Ei', 'die Eier'], ['der Vogel', 'die Vögel'], ['die Tür', 'die Türen'],
+['das Bett', 'die Betten'], ['der Fisch', 'die Fische'], ['die Kuh', 'die Kühe']];
+function swMehrzahl() {
+const Z = ksPick(SW_MEHR, 4);
+const q = mkTabelle({ prompt: 'Einzahl und Mehrzahl: Schreib die Mehrzahl mit Begleiter auf, so: die Hunde.', head: ['Einzahl', 'Mehrzahl'], rows: Z.map(([a, b]) => [a, [b, b.slice(4)]]),
+explain: Z.map(([a, b]) => `${a}, ${b}`).join('; ') + '. In der Mehrzahl heißt der Begleiter immer die.', key: 'swmz' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const SW_GEGEN = [['groß', 'klein'], ['heiß', 'kalt'], ['laut', 'leise'], ['schnell', 'langsam'], ['hell', 'dunkel'], ['dick', 'dünn'], ['lang', 'kurz'], ['nass', 'trocken'], ['voll', 'leer'], ['hart', 'weich'],
+['schwer', 'leicht'], ['sauber', 'schmutzig', 'dreckig'], ['froh', 'traurig'], ['alt', 'jung', 'neu'], ['hoch', 'tief', 'niedrig'], ['stark', 'schwach'], ['früh', 'spät']];
+function swGegenteil() {
+const Z = ksPick(SW_GEGEN, 4);
+const q = mkTabelle({ prompt: 'Schreib das Gegenteil auf.', head: ['Wort', 'Gegenteil'], rows: Z.map(([a, ...b]) => [a, b]), explain: Z.map(([a, b]) => `${a} und ${b}`).join(', ') + '.', key: 'swgt' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const SW_VERL = [['Hund', 'Hunde'], ['Wald', 'Wälder'], ['Bild', 'Bilder'], ['Zwerg', 'Zwerge'], ['Korb', 'Körbe'], ['Kind', 'Kinder'], ['Brot', 'Brote'], ['Hut', 'Hüte'], ['Zelt', 'Zelte'], ['Berg', 'Berge'], ['Dieb', 'Diebe'],
+['Rad', 'Räder'], ['Kalb', 'Kälber'], ['Zug', 'Züge'], ['Tag', 'Tage'], ['Land', 'Länder'], ['Hand', 'Hände'], ['Mund', 'Münder'], ['Strand', 'Strände'], ['Sieb', 'Siebe']];
+function swVerl() {
+const Z = ksPick(SW_VERL, 3);
+const q = mkTabelle({ prompt: 'd oder t, g oder k, b oder p? Verlängere das Wort, dann hörst du es. Schreib beide Wörter.', head: ['Wort', 'verlängert', 'richtig geschrieben'], rows: Z.map(([a, b]) => [{ html: swE(a.slice(0, -1)) + '<b class="ks-gap">?</b>' }, [b, 'die ' + b], [a]]),
+explain: Z.map(([a, b]) => `${b}, also ${a}`).join('; ') + '. Beim Verlängern hörst du den Buchstaben am Ende deutlich.', key: 'swvl' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const SW_ABL = [['der Baum', 'die Bäume'], ['die Hand', 'die Hände'], ['der Apfel', 'die Äpfel'], ['das Haus', 'die Häuser'], ['die Maus', 'die Mäuse'], ['der Ball', 'die Bälle'], ['das Glas', 'die Gläser'], ['der Zahn', 'die Zähne'],
+['die Bank', 'die Bänke'], ['der Bauch', 'die Bäuche'], ['das Dach', 'die Dächer'], ['der Zaun', 'die Zäune'], ['der Strauch', 'die Sträucher'], ['das Rad', 'die Räder'], ['der Schlauch', 'die Schläuche']];
+function swAbleiten() {
+const Z = ksPick(SW_ABL, 4);
+const q = mkTabelle({ prompt: 'ä oder e, äu oder eu? Schreib die Mehrzahl. Das verwandte Wort hilft dir.', head: ['Einzahl', 'Mehrzahl'], rows: Z.map(([a, b]) => [a, [b, b.slice(4)]]),
+explain: Z.map(([a, b]) => `${a}, ${b}`).join('; ') + '. Kommt das Wort von a oder au, schreibst du ä oder äu.', key: 'swab' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const SW_KOMP = [['das Haus', 'die Tür', 'die Haustür'], ['der Schnee', 'der Mann', 'der Schneemann'], ['die Sonne', 'die Blume', 'die Sonnenblume'], ['der Apfel', 'der Baum', 'der Apfelbaum'], ['der Fuß', 'der Ball', 'der Fußball'],
+['die Hand', 'der Schuh', 'der Handschuh'], ['das Feuer', 'die Wehr', 'die Feuerwehr'], ['der Zahn', 'die Bürste', 'die Zahnbürste'], ['der Regen', 'der Schirm', 'der Regenschirm'], ['das Spiel', 'der Platz', 'der Spielplatz'],
+['die Schule', 'die Tasche', 'die Schultasche'], ['das Wasser', 'die Flasche', 'die Wasserflasche'], ['der Baum', 'das Haus', 'das Baumhaus'], ['die Tomate', 'die Suppe', 'die Tomatensuppe'], ['der Vogel', 'das Nest', 'das Vogelnest'],
+['das Glas', 'die Kugel', 'die Glaskugel'], ['der Winter', 'die Jacke', 'die Winterjacke'], ['die Nacht', 'das Hemd', 'das Nachthemd']];
+function swKomposita() {
+const Z = ksPick(SW_KOMP, 3);
+const q = mkTabelle({ prompt: 'Setz die Nomen zusammen. Schreib das neue Wort mit Begleiter auf.', visual: ksRegel('Der Begleiter richtet sich nach dem letzten Wort: das Haus + die Tür = die Haustür.'), head: ['Wort 1', 'Wort 2', 'zusammengesetzt'],
+rows: Z.map(([a, b, c]) => [a, b, [c, c.split(' ')[1]]]), explain: Z.map(z => z[2]).join(', ') + '. Das letzte Wort bestimmt den Begleiter.', key: 'swko' + Z.map(z => z[2]).sort().join('|') });
+q.genau = true; return q;
+}
+
+
+const swEsName = () => { try { return (typeof hzName === 'function' && hzName()) || (S.profile && S.profile.name) || ''; } catch (e) { return ''; } };
+const swEsOk = t => { const n = swEsName(); return !!t && !/⟦/.test(t) && !(n && t.includes(n)); };
+function swAlce(s) {
+const F = (s.frases || []).filter(swEsOk), Gp = (s.gap || []).filter(g => swEsOk(g[0]) && swEsOk(g[1]) && (g[0].match(/___/g) || []).length === 1),
+Rs = (s.res || []).filter(r => swEsOk(r[0]) && swEsOk(r[1]) && r[1].split(' ').length <= 9);
+const arten = []; if (Gp.length) arten.push('gap', 'gap'); if (F.length) arten.push('ordena', 'dicta'); if (Rs.length) arten.push('res');
+const k = R.pick(arten), L = KSL.es;
+if (k === 'gap') {
+const [t, a] = R.pick(Gp), voll = t.replace('___', a).replace(/\s*\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+const q = mkLuecke({ prompt: 'Escucha y escribe la palabra que falta.', visual: ksHoerKnopf('es') + ksRegel('Hör genau hin und achte auf die Akzente.'), text: t.replace('___', '{' + a + '}'), lang: L.lang,
+explain: `So heißt der Satz: ${voll}`, key: 'swag' + s.id + t });
+q.listen = { text: voll, lang: L.lang }; q.genau = true; return q;
+}
+if (k === 'res') {
+const [f, a] = R.pick(Rs);
+return ksSatzAufgabe({ prompt: 'Escucha la respuesta y escríbela.', satz: a, lang: L.lang, hoer: true, visual: `<div class="q-text" lang="es">«${swE(f)}»</div>` + ksHoerKnopf('es') + ksRegel(L.merkSatz), hilfe: L.hilfe, key: 'swar' + s.id + f });
+}
+const satz = R.pick(F);
+if (k === 'dicta') return ksSatzAufgabe({ prompt: L.hoerSatz, satz, lang: L.lang, hoer: true, visual: ksHoerKnopf('es') + ksRegel(L.merkSatz), hilfe: L.hilfe, key: 'swad' + s.id + satz });
+const w = satz.split(' '); let m = R.shuffle(w.slice()); for (let t = 0; t < 12 && m.join(' ') === w.join(' '); t++) m = R.shuffle(w.slice());
+return ksSatzAufgabe({ prompt: L.ordnen, satz, lang: L.lang, visual: ksChips(m) + ksRegel(L.merkSatz), hilfe: L.hilfe, key: 'swao' + s.id + satz, sayLang: L.lang });
+}
+ALCE_SPEC.schreib = (ctx, s) => swAlce(s);
+ALCE_SES.forEach(s => { if (s.spec) s.spec = s.spec.map(x => x === 'kurs:10' ? 'kurs:15' : x); });
+ALCE_SES.forEach(s => { if ((s.spec || []).some(x => /^schreib/.test(x))) return; const T = alceTypes(s).length; s.spec = (s.spec || []).concat('schreib:' + Math.max(3, Math.round(T * .6))); });
+
+
+const SW_SACH_NB = { s1koerper: [['koerper', 3, ['Kopf', 'Arm', 'Hand', 'Bauch', 'Bein', 'Fuß']], ['gesicht', 3, ['Haare', 'Auge', 'Nase', 'Mund', 'Ohr']]], s1pflanzen: [['blume', 3], ['baum', 3]],
+s1gesund: [['zahn', 3, ['Krone', 'Zahnfleisch', 'Wurzel']]], s2koerper: [['koerper', 4], ['gesicht', 4]], s2pflanzen: [['baum', 4], ['blume', 4]], s2voegel: [['vogel', 4]], s2wiese: [['insekt', 4, ['Kopf', 'Fühler', 'Flügel', 'Bein']]],
+s2gesund: [['zahn', 3, ['Krone', 'Zahnfleisch', 'Wurzel']]], s2karte: [['kompass', 4, ['Norden', 'Osten', 'Süden', 'Westen']]], s3koerper: [['koerper', 5]], s3fahrrad: [['fahrrad', 4, ['Lenker', 'Klingel', 'Scheinwerfer', 'Sattel', 'Rücklicht', 'Pedal']]],
+s3blueten: [['bluete', 4, ['Kronblatt', 'Kelchblatt', 'Staubblatt', 'Stempel', 'Fruchtknoten']]], s3wasser: [['wasserkreislauf', 4]], s3karten: [['kompass', 4]], s3tiere: [['fisch', 4], ['vogel', 4]],
+s4strom: [['stromkreis', 4]], s4rad: [['fahrrad', 5]], s4weltall: [['sonnensystem', 5]], s4tiere: [['insekt', 5]], s4koerper: [['koerper', 5]] };
+function swSachListe(id) {
+const kl = swKl(id), L = [ksF(swSach, id), ksF(swSach, id)];
+(SW_SACH_NB[id] || []).forEach(([b, n, nur]) => L.push(ksF(swBeschriften, b, n, kl, nur)));
+return L;
+}
+const SW_SACH_S = { 1: [], 2: [], 3: [], 4: [] };
+Object.keys(SW_SACH).forEach(id => { const k = Number(id[1]); if (SW_SACH_S[k]) SW_SACH_S[k].push(...swSachListe(id)); });
+nfSpiel('nf_su_schreib', 'su-formen', 'Fachwörter schreiben', 'Fachwörter aus allen Themen selbst schreiben und Bilder beschriften', '✏️', [SW_SACH_S[1], SW_SACH_S[2], SW_SACH_S[3], SW_SACH_S[4]], true, '');
+
+GAMES.nf_d_woerter12 = { id: 'nf_d_woerter12', w: 'deutsch', g: 'd-schreiben', t: 'Wörter selbst schreiben', d: 'Anfangsbuchstaben, fehlende Selbstlaute, Silben, Reimwörter, Mehrzahl, Gegenteile, Verlängern, ä und äu, Wörter zusammensetzen', i: '✏️',
+gen: u8Gen({ 1: [swAnlaut, swFehlt, ksF(swSilben, 1), swReim, ksF(ksBildWort, 'de', 3, ['animal', 'comida', 'otro'], false, true)], 2: [swAbc, ksF(swSilben, 2), swMehrzahl, swGegenteil, swVerl, swAbleiten, swKomposita, swReim] }, ''), max: 2, start: [1, 2, 2, 2], klv: [1, 2] };
+
+GAMES.nf_e_schreib34 = { id: 'nf_e_schreib34', w: 'englisch', g: 'e-words', t: 'Write and spell', d: 'Englische Wörter, Mehrzahl, -ing, Fragewörter, Pronomen und ganze Sätze selbst schreiben', i: '🖋️',
+gen: u8Gen({ 1: Object.keys(SW_EN).filter(id => /^e3/.test(id) && swEnListe(id)).map(id => ksF(swEn, id)).concat([swEnPlural, swEnPlural, ksF(ksOrdnen, 'en', 2, 3), ksF(ksHoerLuecke, 'en', 2, 3, 2), ksF(swEnZahlRev, 3)]),
+2: Object.keys(SW_EN).filter(id => /^e4/.test(id) && swEnListe(id)).map(id => ksF(swEn, id)).concat([swEnIng, swEnIng, swEnFrage, swEnFrage, swEnPron, swEnPron, ksF(ksEnVerbTipp, 4), ksF(ksOrdnen, 'en', 3, 4), ksF(ksHoerSatz, 'en', 3, 4)]),
+3: [swEnIng, swEnFrage, swEnFrage, swEnPron, ksF(ksEnVerbTipp, 4), ksF(ksEnVerbTipp, 4), ksF(ksOrdnen, 'en', 4, 4), ksF(ksOrdnen, 'en', 4, 4), ksF(ksHoerSatz, 'en', 4, 4), ksF(ksHoerLuecke, 'en', 4, 4, 2), ksF(swEn, 'e4uk'), ksF(swEn, 'e4free'), ksF(swEn, 'e4day')] }, 'en-GB'), max: 3, start: [1, 1, 1, 2], klv: [3, 4, 5] };
+
+(function () {
+const S = GAMES.nf_e_write && GAMES.nf_e_write.gen && GAMES.nf_e_write.gen.u8S; if (!S) return;
+Object.keys(SW_EN).forEach(id => { const k = Number(id[1]); if (S[k] && swEnListe(id)) S[k].push(ksF(swEn, id)); });
+S[1].push(ksF(swEnZahlen, 1)); S[2].push(ksF(swEnZahlen, 2)); S[3].push(swEnPlural); S[4].push(swEnIng, swEnFrage, swEnPron);
+})();
+
+
+lw38('d1anlaut', [swAnlaut, swAnlaut]); lw38('d1buch', [swFehlt, swAnlaut]); lw38('d1silben', [ksF(swSilben, 1), ksF(swSilben, 1)]); lw38('d1reim', [swReim, swReim]);
+lw38('d1lesen', [ksF(ksHoerLuecke, 'de', 1, 1, 1), swFehlt]); lw38('d1nomen', [ksF(ksBildWort, 'de', 3, ['animal', 'otro'], false), swAnlaut]); lw38('d1saetze', [ksF(ksOrdnen, 'de', 1, 1), ksF(ksHoerSatz, 'de', 1, 1)]);
+lw38('d1mitspr', [ksF(ksBildWort, 'de', 3, ['animal', 'comida', 'otro'], false, true), swFehlt]);
+lw38('d2abc', [swAbc, swAbc]); lw38('d2silben', [ksF(swSilben, 2), ksF(swSilben, 2)]); lw38('d2nomen', [ksF(ksBildWort, 'de', 4, null, false), swKomposita]); lw38('d2mehrzahl', [swMehrzahl, swMehrzahl]);
+lw38('d2verben', [ksF(ksDeVerbTipp, 3), ksF(ksDeVerbTipp, 3)]); lw38('d2adj', [swGegenteil, swGegenteil]); lw38('d2saetze', [ksF(ksOrdnen, 'de', 2, 2), ksF(ksHoerSatz, 'de', 1, 2)]);
+lw38('d2mitspr', [ksF(ksHoerLuecke, 'de', 1, 2, 1), ksF(ksBildWort, 'de', 4, null, false, true)]); lw38('d2ie', [ksF(ksDeRechtTipp, ['ie'], 4), ksF(ksDeRechtTipp, ['ie'], 4)]);
+lw38('d2doppelt', [ksF(ksDeRechtTipp, ['dk', 'ck', 'tz'], 4), ksF(ksDeRechtTipp, ['dk', 'ck', 'tz'], 4)]); lw38('d2verl', [swVerl, swVerl]); lw38('d2ableiten', [swAbleiten, swAbleiten]);
+lw38('d2lesen', [ksF(ksHoerLuecke, 'de', 2, 2, 1), ksF(ksOrdnen, 'de', 2, 2)]); lw38('d2texte', [ksF(ksOrdnen, 'de', 2, 3), ksF(ksHoerSatz, 'de', 2, 2)]); lw38('d2wortbau', [swKomposita, swKomposita]);
+lw38('d2merk', [ksF(ksHoerLuecke, 'de', 2, 2, 1), ksF(ksHoerSatz, 'de', 1, 2)]);
+Object.keys(SW_SACH).forEach(id => lw38(id, swSachListe(id)));
+Object.keys(SW_EN).forEach(id => { if (swEnListe(id)) lw38(id, [ksF(swEn, id), ksF(swEn, id)]); });
+Object.keys(SW_EN_S).forEach(id => lw38(id, SW_EN_S[id]));
+
+const SW_G = { deutsch: 'nf_d_satz', englisch: 'nf_e_write', sach: 'nf_su_schreib' };
+(function () {
+if (typeof kpAufgabe !== 'function') return;
+const alt = kpAufgabe;
+kpAufgabe = function (K, s, i) {
+const f = K && (K.f || (typeof kpKap === 'function' && (kpKap(K.id) || {}).f)), C = K && LW38[K.id], gid = f && SW_G[f];
+if (C && C.length && gid && GAMES[gid] && i % 4 === 2 && !window.LW_NX_AUS) {
+const D = G.lw38 = G.lw38 || {}; let d = D[K.id]; if (!d || d.i >= d.list.length) d = D[K.id] = { list: R.shuffle(C.slice()), i: 0 };
+for (let t = 0; t < 6; t++) {
+const it = d.list[d.i++ % d.list.length]; let q = null;
+try { q = it(); } catch (e) { try { reportProblem(e, 'lw38:' + K.id); } catch (_) { } }
+if (q && q.prompt && !G.used.has(gid + q.key)) { G.used.add(gid + q.key); return { g: gid, q }; }
+}
+}
+return alt.apply(this, arguments);
+};
+})();
+
+
+(function () {
+const nt = nxTasten;
+nxTasten = function (q, T) {
+const h = nt.apply(this, arguments); if (!q || !q.extra || !h) return h;
+const f = T.f[T.sel]; if (!f || f.t !== 'w') return h;
+const da = new Set([...h.matchAll(/data-k="([^"]*)"/g)].map(m => m[1].replace(/&quot;/g, '"').replace(/&amp;/g, '&')));
+const neu = Array.from(q.extra).filter(c => !da.has(c) && !da.has(esc(c))).map(c => `<button class="sw-k" data-act="nxk" data-k="${esc(c)}">${esc(c)}</button>`).join('');
+if (!neu) return h;
+const i = h.lastIndexOf('<div class="sw-reihe">'); return i < 0 ? h : h.slice(0, i + 22) + neu + h.slice(i + 22);
+};
+})();
+
+/*@@src verkehr7380.js@@*/
+
+
+
+
+
+
+
+const vkE = s => esc(String(s));
+
+const vkRadIcon = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke="${c}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="-11" cy="5" r="7"/><circle cx="11" cy="5" r="7"/><path d="M-11 5 L-3 5 L6 -5 L-5 -5 Z M-3 5 L-6 -9 M-10 -9 L-2 -9 M6 -5 L11 5 M6 -5 L8 -11 L12 -11"/></g>`;
+const vkMensch = (x, y, s, c) => `<g transform="translate(${x} ${y}) scale(${s})" stroke="${c}" stroke-width="3.4" stroke-linecap="round" fill="none"><circle cx="0" cy="-14" r="4" fill="${c}" stroke="none"/><path d="M0 -9 L0 4 M0 -6 L-6 1 M0 -6 L6 -1 M0 4 L-5 14 M0 4 L6 13"/></g>`;
+const VK_BLAU = '#1e5fb3', VK_ROT = '#d9342b';
+const vkKreisBlau = i => `<circle cx="50" cy="50" r="46" fill="${VK_BLAU}" stroke="#fff" stroke-width="3"/>${i}`;
+const vkKreisRot = i => `<circle cx="50" cy="50" r="41" fill="#fff" stroke="${VK_ROT}" stroke-width="10"/>${i}`;
+const vkDreieck = i => `<path d="M50 7 L94 87 L6 87 Z" fill="${VK_ROT}" stroke="${VK_ROT}" stroke-width="7" stroke-linejoin="round"/><path d="M50 26 L79 78 L21 78 Z" fill="#fff"/>${i}`;
+const VK_SVG = {
+stop: (() => { const p = r => Array.from({ length: 8 }, (_, k) => { const a = (22.5 + 45 * k) * Math.PI / 180; return (50 + r * Math.cos(a)).toFixed(1) + ',' + (50 + r * Math.sin(a)).toFixed(1); }).join(' ');
+return `<polygon points="${p(48)}" fill="#fff"/><polygon points="${p(44)}" fill="${VK_ROT}"/><text x="50" y="59" text-anchor="middle" font-size="25" font-weight="700" font-family="Arial, sans-serif" fill="#fff">STOP</text>`; })(),
+vorfahrtachten: `<path d="M6 12 L94 12 L50 93 Z" fill="${VK_ROT}" stroke="${VK_ROT}" stroke-width="7" stroke-linejoin="round"/><path d="M23 21 L77 21 L50 72 Z" fill="#fff"/>`,
+vorfahrtstrasse: '<path d="M50 3 L97 50 L50 97 L3 50 Z" fill="#fff" stroke="#9aa3ab" stroke-width="2"/><path d="M50 17 L83 50 L50 83 L17 50 Z" fill="#fcc419" stroke="#b08900" stroke-width="1.5"/>',
+vorfahrtnaechste: vkDreieck('<path d="M50 40 L50 74" stroke="#111" stroke-width="7"/><path d="M38 54 L62 54" stroke="#111" stroke-width="4"/>'),
+kinder: vkDreieck(vkMensch(43, 60, .85, '#111') + vkMensch(57, 63, .65, '#111')),
+gefahr: vkDreieck('<rect x="46.5" y="40" width="7" height="24" rx="2" fill="#111"/><circle cx="50" cy="71" r="4" fill="#111"/>'),
+zebra: `<rect x="4" y="4" width="92" height="92" rx="8" fill="${VK_BLAU}" stroke="#fff" stroke-width="3"/><path d="M50 14 L88 82 L12 82 Z" fill="#fff"/>${vkMensch(50, 52, 1.05, '#111')}<path d="M30 76 H38 M42 76 H50 M54 76 H62 M66 76 H72" stroke="#111" stroke-width="4"/>`,
+radweg: vkKreisBlau(vkRadIcon(50, 52, 1.55, '#fff')),
+gehweg: vkKreisBlau(vkMensch(41, 50, 1.45, '#fff') + vkMensch(60, 57, 1, '#fff')),
+gehrad: vkKreisBlau(`<path d="M8 50 H92" stroke="#fff" stroke-width="3"/>${vkMensch(44, 30, .9, '#fff')}${vkMensch(56, 33, .65, '#fff')}${vkRadIcon(50, 70, 1.05, '#fff')}`),
+einfahrt: `<circle cx="50" cy="50" r="46" fill="${VK_ROT}" stroke="#fff" stroke-width="3"/><rect x="17" y="42" width="66" height="16" fill="#fff"/>`,
+radverbot: vkKreisRot(vkRadIcon(50, 52, 1.4, '#111')),
+fahrzeugverbot: vkKreisRot(''),
+spiel: `<rect x="3" y="14" width="94" height="72" rx="6" fill="${VK_BLAU}" stroke="#fff" stroke-width="3"/><path d="M12 72 V50 L26 38 L40 50 V72 Z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>${vkMensch(54, 58, 1, '#fff')}${vkMensch(66, 63, .7, '#fff')}<circle cx="76" cy="73" r="4" fill="#fff"/><rect x="74" y="34" width="17" height="9" rx="3" fill="#fff"/>`,
+einbahn: `<rect x="3" y="28" width="94" height="44" rx="5" fill="${VK_BLAU}" stroke="#fff" stroke-width="3"/><path d="M11 43 H64 V34 L89 50 L64 66 V57 H11 Z" fill="#fff"/>`,
+bahn: `<g transform="rotate(45 50 50)"><rect x="6" y="42" width="88" height="16" fill="#fff" stroke="${VK_ROT}" stroke-width="2"/><rect x="6" y="42" width="18" height="16" fill="${VK_ROT}"/><rect x="76" y="42" width="18" height="16" fill="${VK_ROT}"/></g><g transform="rotate(-45 50 50)"><rect x="6" y="42" width="88" height="16" fill="#fff" stroke="${VK_ROT}" stroke-width="2"/><rect x="6" y="42" width="18" height="16" fill="${VK_ROT}"/><rect x="76" y="42" width="18" height="16" fill="${VK_ROT}"/></g>`
+};
+const vkSchild = (k, cls) => `<svg class="vk-z${cls ? ' ' + cls : ''}" viewBox="0 0 100 100" role="img" aria-label="Verkehrszeichen">${VK_SVG[k]}</svg>`;
+
+const VK_Z = [
+['stop', 'Stoppschild', ['Stopp', 'Stop', 'Stoppzeichen', 'Halt'], 'Hier muss ich anhalten und die anderen vorbeilassen.', 'vorfahrt', 1, 'v1'],
+['zebra', 'Fußgängerüberweg', ['Zebrastreifen'], 'Hier ist ein Zebrastreifen. Autos müssen Fußgänger hinüberlassen.', 'hinweis', 1, 'z'],
+['kinder', 'Achtung Kinder', ['Kinder', 'Vorsicht Kinder'], 'Vorsicht, hier können Kinder auf die Straße laufen.', 'gefahr', 1, 'g'],
+['radweg', 'Radweg', ['Fahrradweg'], 'Hier ist ein Weg nur für Fahrräder.', 'gebot', 2, 'w'],
+['gehweg', 'Gehweg', ['Fußweg'], 'Hier ist ein Weg nur für Fußgänger.', 'gebot', 2, 'w'],
+['einfahrt', 'Verbot der Einfahrt', ['Einfahrt verboten', 'Keine Einfahrt'], 'Hier darf niemand hineinfahren.', 'verbot', 2, 'x'],
+['spiel', 'verkehrsberuhigter Bereich', ['Verkehrsberuhigter Bereich', 'Spielstraße'], 'Kinder dürfen hier auf der Straße spielen. Autos fahren nur Schritttempo.', 'hinweis', 2, 's'],
+['vorfahrtachten', 'Vorfahrt achten', ['Vorfahrt gewähren'], 'Die anderen haben Vorfahrt. Ich lasse sie zuerst fahren.', 'vorfahrt', 3, 'v1'],
+['vorfahrtstrasse', 'Vorfahrtstraße', ['Vorfahrtsstraße'], 'Ich fahre auf der Vorfahrtstraße. Die anderen müssen mich vorbeilassen.', 'vorfahrt', 3, 'v2'],
+['gehrad', 'gemeinsamer Geh- und Radweg', ['Gemeinsamer Geh- und Radweg', 'Geh- und Radweg'], 'Fußgänger und Radfahrer teilen sich diesen Weg.', 'gebot', 3, 'w'],
+['radverbot', 'Verbot für Radfahrer', ['Radfahren verboten', 'Fahrräder verboten', 'Verbot für Fahrräder'], 'Hier darf man nicht Rad fahren.', 'verbot', 3, 'x'],
+['einbahn', 'Einbahnstraße', [], 'Hier darf man nur in Pfeilrichtung fahren.', 'hinweis', 3, 'e'],
+['gefahr', 'Gefahrstelle', ['Achtung', 'Achtung Gefahr', 'Gefahr'], 'Achtung, hier ist eine Gefahr.', 'gefahr', 3, 'g'],
+['vorfahrtnaechste', 'Vorfahrt an der nächsten Kreuzung', ['Vorfahrt'], 'Nur an der nächsten Kreuzung habe ich Vorfahrt.', 'vorfahrt', 4, 'v2'],
+['fahrzeugverbot', 'Verbot für Fahrzeuge aller Art', ['Verbot für Fahrzeuge', 'Durchfahrt verboten'], 'Hier darf kein Fahrzeug fahren, auch kein Fahrrad.', 'verbot', 4, 'x'],
+['bahn', 'Andreaskreuz', ['Bahnübergang'], 'Hier kreuzen Bahngleise. Der Zug hat immer Vorrang.', 'vorfahrt', 4, 'b']
+];
+const vkZeichen = kl => VK_Z.filter(z => z[5] <= kl);
+const VK_ART = { gefahr: 'Gefahrzeichen', verbot: 'Verbotszeichen', gebot: 'Gebotszeichen' };
+const VK_ART_REGEL = 'Gefahrzeichen sind Dreiecke mit rotem Rand. Verbotszeichen sind rund mit rotem Rand. Gebotszeichen sind rund und blau.';
+
+
+function vkName(kl) {
+const P = vkZeichen(kl), Z = ksPick(P, kl <= 2 ? 3 : 4), ext = kl >= 3 ? ksPick(P.filter(z => !Z.includes(z)), 1) : [];
+const q = mkTabelle({ prompt: 'Wie heißt das Verkehrszeichen? Schreib den Namen.', visual: swKasten(R.shuffle(Z.concat(ext).map(z => z[1]))), head: ['Zeichen', 'Name'], rows: Z.map(z => [{ html: vkSchild(z[0]) }, [z[1], ...z[2]]]),
+explain: Z.map(z => `${z[1]}: ${z[3]}`).join(' '), key: 'vkn' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+
+function vkBedeutung(kl) {
+const Z = swWahl(vkZeichen(kl), kl <= 2 ? 3 : 4, z => z[6]);
+return mkMatch({ prompt: 'Was bedeutet das Zeichen? Verbinde.', left: Z.map(z => vkSchild(z[0])), right: Z.map(z => vkE(z[3])), wide: true, explain: Z.map(z => `${z[1]}: ${z[3]}`).join(' '),
+solution: Z.map(z => `${z[1]}: ${z[3]}`).join(' · '), key: 'vkb' + Z.map(z => z[0]).sort().join('|') });
+}
+
+function vkStimmt(kl) {
+const P = vkZeichen(kl), Z = ksPick(P, 4);
+const rows = Z.map(z => { if (R.chance(.5)) return { h: vkE(z[3]), ok: true, vis: vkSchild(z[0]) };
+const f = R.pick(P.filter(y => y[6] !== z[6])); return { h: vkE(f[3]), ok: false, vis: vkSchild(z[0]), korr: `Das Zeichen heißt ${z[1]}: ${z[3]}` }; });
+return mkStimmt({ prompt: 'Passt der Satz zum Verkehrszeichen?', rows, explain: Z.map(z => `${z[1]}: ${z[3]}`).join(' '), key: 'vks' + rows.map(r => r.h).sort().join('|') });
+}
+
+function vkArt() {
+const P = VK_Z.filter(z => VK_ART[z[4]]), Z = ksPick(P, 5), arten = ['gefahr', 'verbot', 'gebot'];
+const q = mkStimmt({ prompt: 'Gefahrzeichen, Verbotszeichen oder Gebotszeichen? Ordne jedes Schild zu.', cols: arten.map(a => VK_ART[a]), colLabels: arten.map(a => VK_ART[a]),
+rows: Z.map(z => ({ h: '', vis: vkSchild(z[0]), c: arten.indexOf(z[4]) })), explain: VK_ART_REGEL, key: 'vka' + Z.map(z => z[0]).sort().join('|') });
+q.solution = Z.map(z => `${z[1]}: ${VK_ART[z[4]]}`).join(' · '); return q;
+}
+function vkArtMulti() {
+const art = R.pick(['gefahr', 'verbot', 'gebot']), P = VK_Z.filter(z => VK_ART[z[4]]), r = ksPick(P.filter(z => z[4] === art), 2), w = ksPick(P.filter(z => z[4] !== art), 4);
+return mkMulti({ prompt: `Welche Schilder sind ${VK_ART[art]}? Tippe alle an.`, right: r.map(z => ({ html: vkSchild(z[0]), label: z[1] })), wrong: w.map(z => ({ html: vkSchild(z[0]), label: z[1] })),
+explain: VK_ART_REGEL, key: 'vkam' + art + r.map(z => z[0]).sort().join('|') });
+}
+
+
+function vkAmpel(z, fuss) {
+if (fuss) { const rot = z === 'rot';
+return `<svg class="vk-ampel" viewBox="0 0 60 110" role="img" aria-label="Fußgängerampel"><rect x="6" y="3" width="48" height="104" rx="9" fill="#2b2f3a"/>
+      <circle cx="30" cy="30" r="19" fill="${rot ? '#ff3b30' : '#4a2323'}"/>${vkMensch(30, 32, 1.05, rot ? '#5b0d0d' : '#2a1212').replace(/M0 -6 L-6 1 M0 -6 L6 -1 M0 4 L-5 14 M0 4 L6 13/, 'M0 -6 L-4 4 M0 -6 L4 4 M-2 4 L-2 14 M2 4 L2 14')}
+      <circle cx="30" cy="80" r="19" fill="${rot ? '#1d3a22' : '#34c759'}"/>${vkMensch(30, 82, 1.05, rot ? '#152a18' : '#0f4a1d')}</svg>`; }
+const an = { rot: [1, 0, 0], gelb: [0, 1, 0], gruen: [0, 0, 1], rotgelb: [1, 1, 0] }[z], f = [['#ff3b30', '#4a2323'], ['#ffcc00', '#4a4220'], ['#34c759', '#1d3a22']];
+return `<svg class="vk-ampel" viewBox="0 0 60 110" role="img" aria-label="Ampel"><rect x="8" y="3" width="44" height="104" rx="9" fill="#2b2f3a"/>${[22, 55, 88].map((y, i) => `<circle cx="30" cy="${y}" r="13" fill="${f[i][an[i] ? 0 : 1]}"/>`).join('')}</svg>`;
+}
+function vkAmpelStimmt() {
+const Z = Array.from({ length: 4 }, () => R.pick(['rot', 'gruen'])); if (Z.every(z => z === Z[0])) Z[R.int(0, 3)] = Z[0] === 'rot' ? 'gruen' : 'rot';
+return mkStimmt({ prompt: 'Du willst über die Straße. Was machst du bei dieser Ampel?', cols: ['gehen', 'warten'], colLabels: ['gehen', 'warten'], fest: true,
+rows: Z.map((z, i) => ({ h: `Ampel ${i + 1}`, vis: vkAmpel(z, true), c: z === 'rot' ? 1 : 0 })), explain: 'Bei Rot bleibe ich stehen. Bei Grün gehe ich, schaue aber trotzdem, ob alle Autos halten.', key: 'vkamp' + Z.join('') });
+}
+const VK_SICHER = [
+['Wo kannst du sicher über die Straße gehen? Tippe alle an.', ['am Zebrastreifen', 'an der Fußgängerampel bei Grün', 'mit dem Schülerlotsen'], ['zwischen parkenden Autos', 'direkt hinter einer Kurve', 'hinter dem haltenden Bus', 'an der Ampel bei Rot'], 'Sichere Stellen sind Zebrastreifen, Ampel bei Grün und der Schülerlotse. Dort sehen dich alle gut.', 1],
+['Womit sehen dich Autofahrer im Dunkeln gut? Tippe alle an.', ['Reflektoren am Ranzen', 'helle Kleidung', 'eine Warnweste'], ['eine dunkle Jacke', 'eine schwarze Mütze', 'eine graue Hose'], 'Helle Farben und Reflektoren leuchten im Scheinwerferlicht.', 1],
+['Was machst du richtig, bevor du über die Straße gehst? Tippe alle an.', ['am Bordstein stehen bleiben', 'links, rechts und wieder links schauen', 'warten, bis kein Auto mehr kommt'], ['schnell hinüberrennen', 'nur nach rechts schauen', 'dem Ball hinterherlaufen'], 'Stehen bleiben, schauen, dann zügig gerade hinübergehen.', 1],
+['Was gehört vor dem Radfahren dazu? Tippe alle an.', ['den Helm aufsetzen', 'die Bremsen prüfen', 'im Dunkeln das Licht einschalten'], ['freihändig losfahren', 'mit Kopfhörern laut Musik hören', 'ein Kind auf dem Gepäckträger mitnehmen'], 'Helm, Bremsen und Licht machen das Radfahren sicher.', 2],
+['Was muss an ein verkehrssicheres Fahrrad? Tippe alle an.', ['zwei Bremsen', 'eine Klingel', 'weißes Licht vorn', 'rotes Rücklicht hinten', 'gelbe Rückstrahler an den Pedalen'], ['ein Gepäckträger', 'ein Fahrradkorb', 'ein Flaschenhalter', 'ein Fahrradständer'], 'Bremsen, Klingel, Licht und Rückstrahler sind Pflicht. Korb, Ständer und Gepäckträger sind praktisch, aber keine Pflicht.', 3]
+];
+function vkSicher(kl) { const [p, r, w, x] = R.pick(VK_SICHER.filter(v => v[4] <= kl && v[4] >= kl - 2)); return mkMulti({ prompt: p, right: r, wrong: w, explain: x, key: 'vksi' + p }); }
+const VK_REGEL = {
+1: [['Bei Rot bleibe ich stehen.', true], ['Ich gehe zwischen parkenden Autos über die Straße.', false, 'Dort sieht man mich nicht. Ich gehe an einer sicheren Stelle.'], ['Am Zebrastreifen schaue ich, ob die Autos wirklich halten.', true],
+['Im Dunkeln trage ich helle Kleidung.', true], ['Ich spiele mit dem Ball am Straßenrand.', false, 'Spielen am Straßenrand ist gefährlich.'], ['Hinter dem Bus laufe ich schnell über die Straße.', false, 'Ich warte, bis der Bus weggefahren ist.'],
+['Auf dem Gehweg gehe ich möglichst weit weg von der Fahrbahn.', true], ['Bei Grün schaue ich trotzdem, ob alle Autos halten.', true], ['Beim Warten stehe ich ganz vorne auf der Bordsteinkante.', false, 'Ich halte etwas Abstand zur Bordsteinkante.']],
+3: [['Kinder unter 8 Jahren fahren mit dem Rad auf dem Gehweg.', true], ['Ab 10 Jahren fahre ich nicht mehr auf dem Gehweg Rad.', true], ['Wenn wenig los ist, darf ich freihändig fahren.', false, 'Mindestens eine Hand bleibt immer am Lenker.'],
+['Auf dem Gepäckträger darf ich meinen Freund mitnehmen.', false, 'Andere Kinder dürfen nicht auf dem Gepäckträger mitfahren.'], ['Vor dem Abbiegen gebe ich ein Handzeichen.', true], ['Bei Gelb fahre ich noch schnell über die Kreuzung.', false, 'Bei Gelb halte ich an, wenn es sicher geht.'],
+['Rechts vor links gilt an Kreuzungen ohne Schilder und ohne Ampel.', true], ['Am Stoppschild halte ich an, auch wenn frei ist.', true], ['Bei Dunkelheit fahre ich mit Licht.', true],
+['Mit Kopfhörern darf ich beim Radfahren laut Musik hören.', false, 'Ich muss den Verkehr gut hören können.'], ['Wer links abbiegt, lässt den Gegenverkehr zuerst fahren.', true],
+['Auf dem Radweg mit dem blauen Schild dürfen auch Autos fahren.', false, 'Der Radweg ist nur für Fahrräder.'], ['Aus einer Einfahrt fahre ich langsam heraus und lasse alle anderen vorbei.', true],
+['Vor dem Linksabbiegen schaue ich nach hinten.', true], ['Das Handzeichen gebe ich erst nach dem Abbiegen.', false, 'Das Handzeichen gebe ich vor dem Abbiegen.']]
+};
+function vkRegeln(kl) {
+const Z = ksPick(VK_REGEL[kl >= 3 ? 3 : 1], 4);
+return mkStimmt({ prompt: kl >= 3 ? 'Regeln für Radfahrer: Stimmt das?' : 'Sicher auf dem Schulweg: Stimmt das?', rows: Z.map(([h, ok, korr]) => ({ h: vkE(h), ok, korr: korr || '' })), key: 'vkr' + Z.map(z => z[0]).sort().join('|') });
+}
+
+const VK_SCHRITTE = [
+['So gehst du sicher über die Straße. Schreib die Nummern 1 bis 4 dazu.', ['Am Bordstein stehen bleiben.', 'Nach links schauen.', 'Nach rechts schauen.', 'Noch einmal nach links schauen und zügig gerade hinübergehen.'], 1],
+['Linksabbiegen mit dem Rad: In welcher Reihenfolge? Schreib die Nummern.', ['Über die linke Schulter nach hinten schauen.', 'Den linken Arm ausstrecken (Handzeichen).', 'Zur Mitte der Fahrbahn einordnen.', 'Den Gegenverkehr vorbeifahren lassen.', 'Noch einmal nach hinten schauen und in weitem Bogen abbiegen.'], 3],
+['Rechtsabbiegen mit dem Rad: In welcher Reihenfolge? Schreib die Nummern.', ['Über die rechte Schulter nach hinten schauen.', 'Den rechten Arm ausstrecken (Handzeichen).', 'Auf Fußgänger und Radfahrer achten.', 'In engem Bogen rechts abbiegen.'], 3],
+['Losfahren vom Straßenrand: In welcher Reihenfolge? Schreib die Nummern.', ['Über die linke Schulter nach hinten schauen.', 'Den linken Arm ausstrecken (Handzeichen).', 'Losfahren, wenn die Straße frei ist.'], 3]
+];
+function vkSchritte(kl) {
+const [p, S] = R.pick(VK_SCHRITTE.filter(v => kl >= 3 ? v[2] >= 3 : v[2] < 3)), idx = R.shuffle(S.map((_, i) => i));
+return mkTabelle({ prompt: p, head: ['Schritt', 'Nummer'], rows: idx.map(i => [S[i], [String(i + 1)]]), explain: S.map((s, i) => `${i + 1}. ${s}`).join(' '), key: 'vkst' + p + idx.join('') });
+}
+
+
+
+const VK_ARM = { S: { x: 112.5, y: 160, r: 0, lx: 140, ly: 166, sx: 130, sy: 128 }, N: { x: 87.5, y: 40, r: 180, lx: 60, ly: 34, sx: 48, sy: 50 },
+E: { x: 160, y: 87.5, r: -90, lx: 166, ly: 60, sx: 130, sy: 50 }, W: { x: 40, y: 112.5, r: 90, lx: 34, ly: 140, sx: 48, sy: 128 } };
+const VK_RECHTS = { S: 'E', E: 'N', N: 'W', W: 'S' }, VK_GEGEN = { S: 'N', N: 'S', E: 'W', W: 'E' };
+const VK_WEG = { S: { g: ['M112.5 144 L112.5 36', 112.5, 36, 0], l: ['M112.5 144 L112.5 104 Q112.5 87.5 96 87.5 L36 87.5', 36, 87.5, -90] },
+N: { g: ['M87.5 56 L87.5 164', 87.5, 164, 180], l: ['M87.5 56 L87.5 96 Q87.5 112.5 104 112.5 L164 112.5', 164, 112.5, 90] },
+E: { g: ['M144 87.5 L36 87.5', 36, 87.5, -90], l: ['M144 87.5 L104 87.5 Q87.5 87.5 87.5 104 L87.5 164', 87.5, 164, 180] },
+W: { g: ['M56 112.5 L164 112.5', 164, 112.5, 90], l: ['M56 112.5 L96 112.5 Q112.5 112.5 112.5 96 L112.5 36', 112.5, 36, 0] } };
+const VK_FARBE = [['#e53935', 'das rote Auto'], ['#1e88e5', 'das blaue Auto'], ['#fdd835', 'das gelbe Auto'], ['#43a047', 'das grüne Auto']];
+function vkFahrzeuge(arme, rad) {
+const F = R.shuffle(VK_FARBE.slice()), B = R.shuffle(['A', 'B', 'C', 'D'].slice(0, arme.length)), mitRad = rad ? R.int(0, arme.length - 1) : -1;
+return arme.map((a, i) => i === mitRad ? { arm: a, b: B[i], rad: true, c: '#8e24aa', n: 'das Fahrrad', weg: 'g' } : { arm: a, b: B[i], c: F[i][0], n: F[i][1], weg: 'g' });
+}
+function vkKreuzungSVG(fz, schilder) {
+const auto = c => `<rect x="-8" y="-14" width="16" height="28" rx="4" fill="${c}" stroke="#2b2f3a" stroke-width="1.5"/><rect x="-6" y="-9" width="12" height="7" rx="1.5" fill="#d6ecff" stroke="#2b2f3a" stroke-width=".8"/><rect x="-6" y="6" width="12" height="4" rx="1" fill="#d6ecff" stroke="#2b2f3a" stroke-width=".8"/>`;
+const rad = c => `<line x1="0" y1="-13" x2="0" y2="13" stroke="#2b2f3a" stroke-width="4" stroke-linecap="round"/><line x1="-7" y1="-8" x2="7" y2="-8" stroke="#2b2f3a" stroke-width="2.5" stroke-linecap="round"/><ellipse cx="0" cy="1" rx="8" ry="5.5" fill="${c}" stroke="#2b2f3a" stroke-width="1.2"/><circle cx="0" cy="0" r="3.6" fill="#f6d2a8" stroke="#2b2f3a" stroke-width="1"/>`;
+let s = '<rect width="200" height="200" fill="#bfe3a6"/><rect x="0" y="75" width="200" height="50" fill="#8d969e"/><rect x="75" y="0" width="50" height="200" fill="#8d969e"/>'
++ '<path d="M0 100 H70 M130 100 H200 M100 0 V70 M100 130 V200" stroke="#fff" stroke-width="2" stroke-dasharray="7 6"/>';
+Object.keys(schilder || {}).forEach(a => { const A = VK_ARM[a]; s += `<rect x="${A.sx + 9}" y="${A.sy + 20}" width="3" height="10" fill="#555"/><svg x="${A.sx}" y="${A.sy}" width="22" height="22" viewBox="0 0 100 100">${VK_SVG[schilder[a]]}</svg>`; });
+fz.forEach(v => { const [d, x, y, r] = VK_WEG[v.arm][v.weg]; s += `<path d="${d}" fill="none" stroke="${v.c}" stroke-width="4" stroke-opacity=".75" stroke-dasharray="6 4"/><polygon points="0,-8 -6,5 6,5" fill="${v.c}" stroke="#2b2f3a" stroke-width=".8" transform="translate(${x} ${y}) rotate(${r})"/>`; });
+fz.forEach(v => { const A = VK_ARM[v.arm]; s += `<g transform="translate(${A.x} ${A.y}) rotate(${A.r})">${v.rad ? rad(v.c) : auto(v.c)}</g><circle cx="${A.lx}" cy="${A.ly}" r="9" fill="#fff" stroke="#2b2f3a" stroke-width="2"/><text x="${A.lx}" y="${A.ly + 4.5}" text-anchor="middle" font-size="13" font-weight="700" font-family="Arial, sans-serif" fill="#2b2f3a">${v.b}</text>`; });
+return `<svg class="vk-kreuzung" viewBox="0 0 200 200" role="img" aria-label="Kreuzung von oben">${s}</svg>`;
+}
+const vkLegende = fz => `<p class="vk-legende">${fz.slice().sort((a, b) => a.b < b.b ? -1 : 1).map(v => `<b>${v.b}</b> ${vkE(v.n)}`).join(' · ')}. Die gestrichelten Pfeile zeigen, wohin jeder fährt.</p>`;
+
+function vkFolge(fz) {
+const rest = fz.slice(), out = [];
+while (rest.length) { const frei = rest.filter(v => !rest.some(u => u.arm === VK_RECHTS[v.arm])); if (frei.length !== 1) return null; out.push(frei[0]); rest.splice(rest.indexOf(frei[0]), 1); }
+return out;
+}
+function vkRvL(n, rad) {
+for (let t = 0; t < 40; t++) { const fz = vkFahrzeuge(ksPick(['S', 'E', 'N', 'W'], n), rad), r = vkFolge(fz); if (r) return [fz, r]; }
+return null;
+}
+const vkWarten = fz => fz.filter(v => fz.some(u => u.arm === VK_RECHTS[v.arm])).map(v => { const u = fz.find(x => x.arm === VK_RECHTS[v.arm]); return `${v.b} wartet auf ${u.b}, weil ${u.b} von rechts kommt.`; }).join(' ');
+function vkKreuzung(kl, schreib) {
+const n = kl >= 4 ? (R.chance(.7) ? 3 : 2) : 2, [fz, r] = vkRvL(n, R.chance(.5)), vis = vkKreuzungSVG(fz) + vkLegende(fz);
+const erkl = `Hier gibt es keine Schilder und keine Ampel, also gilt rechts vor links. ${vkWarten(fz)} Reihenfolge: ${r.map(v => v.b).join(', ')}.`;
+if (n === 3 && !schreib && R.chance(.4)) return mkChoice({ prompt: 'Rechts vor links: Wer fährt zuerst?', visual: vis, answer: r[0].b, wrong: r.slice(1).map(v => v.b), layout: 'row3', fixed: true, order: ['A', 'B', 'C'], explain: erkl, key: 'vkk1' + fz.map(v => v.arm + v.b).join('') });
+const q = mkTabelle({ prompt: 'Rechts vor links: In welcher Reihenfolge fahren sie? Schreib die Buchstaben.', visual: vis, head: n === 3 ? ['zuerst', 'dann', 'zuletzt'] : ['zuerst', 'danach'],
+rows: [r.map(v => [v.b, v.b.toLowerCase()])], explain: erkl, key: 'vkk' + fz.map(v => v.arm + v.b).join('') });
+return q;
+}
+
+function vkSchildKreuzung() {
+const haupt = R.pick([['S', 'N'], ['E', 'W']]), neben = ['S', 'N', 'E', 'W'].filter(a => !haupt.includes(a));
+const arme = R.shuffle(['S', 'N', 'E', 'W']);
+const fz = vkFahrzeuge(arme, R.chance(.5)), nz = R.pick(['vorfahrtachten', 'stop']), sch = {}; haupt.forEach(a => { sch[a] = 'vorfahrtstrasse'; }); neben.forEach(a => { sch[a] = nz; });
+const warte = fz.filter(v => neben.includes(v.arm)), los = fz.filter(v => haupt.includes(v.arm)), frage = R.chance(.5);
+const opt = v => ({ html: `<b>${v.b}</b> ${vkE(v.n)}`, label: v.b });
+return mkMulti({ prompt: frage ? 'Hier regeln Schilder die Vorfahrt. Wer muss warten? Tippe alle an.' : 'Hier regeln Schilder die Vorfahrt. Wer darf zuerst fahren? Tippe alle an.', visual: vkKreuzungSVG(fz, sch) + vkLegende(fz),
+right: (frage ? warte : los).map(opt), wrong: (frage ? los : warte).map(opt), explain: `Wer auf der Vorfahrtstraße fährt (gelbes Schild), darf zuerst fahren: ${los.map(v => v.b).join(' und ')}. Bei „${nz === 'stop' ? 'Stoppschild' : 'Vorfahrt achten'}“ muss man warten: ${warte.map(v => v.b).join(' und ')}. Rechts vor links gilt hier nicht.`,
+key: 'vksk' + fz.map(v => v.arm + v.b).join('') + haupt.join('') + frage });
+}
+
+function vkLinks() {
+const a = R.pick(['S', 'N', 'E', 'W']), fz = vkFahrzeuge([a, VK_GEGEN[a]], R.chance(.6)); fz[0].weg = 'l';
+const [L, G2] = fz;
+return mkTabelle({ prompt: 'Einer biegt links ab, der andere fährt geradeaus. Wer fährt zuerst? Schreib die Buchstaben.', visual: vkKreuzungSVG(fz) + vkLegende(fz), head: ['zuerst', 'danach'], rows: [[[G2.b, G2.b.toLowerCase()], [L.b, L.b.toLowerCase()]]],
+explain: `${L.b} biegt links ab und muss den Gegenverkehr zuerst fahren lassen. Also fährt ${G2.b} zuerst, dann ${L.b}.`, key: 'vkl' + a + fz.map(v => v.b).join('') });
+}
+
+
+const vkF = (f, ...a) => () => f(...a);
+const VK_S = {
+1: [vkF(vkName, 1), vkF(vkBedeutung, 1), vkAmpelStimmt, vkF(vkSicher, 1), vkF(vkSicher, 1), vkF(vkSchritte, 1), vkF(vkRegeln, 1), vkF(vkStimmt, 1)],
+2: [vkF(vkName, 2), vkF(vkBedeutung, 2), vkF(vkStimmt, 2), vkAmpelStimmt, vkF(vkSicher, 2), vkF(vkSchritte, 2), vkF(vkRegeln, 2), vkArtMulti],
+3: [vkF(vkName, 3), vkF(vkBedeutung, 3), vkF(vkStimmt, 3), vkArt, vkArtMulti, vkF(vkKreuzung, 3), vkF(vkKreuzung, 3), vkF(vkSicher, 3), vkF(vkSchritte, 3), vkF(vkRegeln, 3),
+ksF(swBeschriften, 'fahrrad', 4, 3, ['Lenker', 'Klingel', 'Scheinwerfer', 'Sattel', 'Rücklicht', 'Pedal'])],
+4: [vkF(vkName, 4), vkF(vkBedeutung, 4), vkF(vkStimmt, 4), vkArt, vkF(vkKreuzung, 4), vkF(vkKreuzung, 4), vkSchildKreuzung, vkSchildKreuzung, vkLinks, vkF(vkSchritte, 4), vkF(vkRegeln, 4), vkF(vkSicher, 4),
+ksF(swBeschriften, 'fahrrad', 5, 4)]
+};
+nfSpiel('nf_s_verkehr', 'su-ich', 'Verkehr und Fahrrad', 'Verkehrszeichen, Ampel, sicherer Schulweg, Kreuzungen mit rechts vor links, Abbiegen und das sichere Fahrrad', '🚦', [VK_S[1], VK_S[2], VK_S[3], VK_S[4]], true, '');
+const VK_PROBE = [vkF(vkKreuzung, 4), vkF(vkKreuzung, 4), vkSchildKreuzung, vkSchildKreuzung, vkLinks, vkLinks, vkF(vkName, 4), vkF(vkBedeutung, 4), vkArt, vkF(vkStimmt, 4), vkF(vkSchritte, 4), vkF(vkRegeln, 4),
+ksF(swBeschriften, 'fahrrad', 5, 4), vkF(vkSicher, 3)];
+GAMES.vk_probe = { id: 'vk_probe', w: 'sach', g: 'su-ich', t: 'Fahrradprüfung: Probetest', d: 'Wie in der Theorieprüfung: Vorfahrt an Kreuzungen, Linksabbiegen, Verkehrszeichen, Regeln und das sichere Fahrrad', i: '🚴',
+gen: u8Gen({ 1: VK_PROBE, 2: VK_PROBE, 3: VK_PROBE, 4: VK_PROBE }, ''), max: 1, kl: 4 };
+
+
+if (typeof lw35 === 'function') {
+lw35('s1verkehr', [vkF(vkName, 1), vkAmpelStimmt, vkF(vkSicher, 1), vkF(vkRegeln, 1), vkF(vkBedeutung, 1)]);
+lw35('s2verkehr', [vkF(vkName, 2), vkF(vkStimmt, 2), vkF(vkBedeutung, 2), vkArtMulti, vkF(vkSicher, 2), vkF(vkRegeln, 2)]);
+lw35('s3fahrrad', [vkF(vkSicher, 3), vkF(vkKreuzung, 3), vkF(vkStimmt, 3), vkArt, vkF(vkRegeln, 3), vkF(vkSchritte, 3)]);
+lw35('s4rad', [vkF(vkKreuzung, 4), vkSchildKreuzung, vkLinks, vkF(vkBedeutung, 4), vkF(vkRegeln, 4), vkArt]);
+}
+lw38('s1verkehr', [vkF(vkName, 1), vkF(vkSchritte, 1)]); lw38('s2verkehr', [vkF(vkName, 2), vkF(vkSchritte, 2)]);
+lw38('s3fahrrad', [vkF(vkName, 3), vkF(vkKreuzung, 3, true), vkF(vkSchritte, 3)]); lw38('s4rad', [vkF(vkKreuzung, 4, true), vkLinks, vkF(vkName, 4), vkF(vkSchritte, 4)]);
+[['s1verkehr', 'nf_s_verkehr:1'], ['s2verkehr', 'nf_s_verkehr:2'], ['s3fahrrad', 'nf_s_verkehr:3'], ['s4rad', 'nf_s_verkehr:4'], ['s4rad', 'vk_probe']].forEach(([id, sp]) => { const K = typeof kpKap === 'function' && kpKap(id); if (K && K.sp && !K.sp.includes(sp)) K.sp.push(sp); });
+
+/*@@src kl34_7380.js@@*/
+
+
+
+
+
+
+
+
+
+const k8E = s => esc(String(s));
+const k8T = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+const k8F = (f, ...a) => () => f(...a);
+function k8Spiel(id, g, t, d, i, S3, S4, lang) {
+GAMES[id] = { id, w: GROUPS[g] ? GROUPS[g].w : 'mathe', g, t, d, i, gen: u8Gen({ 1: S3, 2: S4, 3: S4, 4: S4 }, lang || ''), max: 2, start: [1, 1, 1, 2], klv: [3, 4] };
+}
+
+
+
+const K8_MASS = { 3: [[100, 'm', 1], [1000, 'm', 10]], 4: [[100, 'm', 1], [1000, 'm', 10], [10000, 'm', 100], [100000, 'km', 1]] };
+function k8MassTab(kl) {
+const [s, u, f] = R.pick(K8_MASS[kl]), z = nfVerschieden(3, () => R.int(2, kl >= 4 ? 15 : 9)), um = R.int(0, 2);
+const rows = z.map((p, i) => i === um ? [[String(p)], `${k8T(p * f)} ${u}`] : [`${p} cm`, [String(p * f)]]);
+return mkTabelle({ prompt: `Maßstab 1 : ${k8T(s)}. Füll die Tabelle aus.`, head: ['auf der Karte in cm', `in Wirklichkeit in ${u}`], rows,
+explain: `1 : ${k8T(s)} heißt: 1 cm auf der Karte sind ${k8T(s)} cm in Wirklichkeit, also ${f} ${u}. Rückwärts teilst du durch ${f}.`, key: 'k8mt' + s + z.join('|') + um });
+}
+function k8MassPlan(kl) {
+const [s, u, f] = R.pick(K8_MASS[kl].slice(0, kl >= 4 ? 3 : 2)), W = 9, H = 5, P = 22;
+const x0 = R.int(0, 2), y0 = R.int(0, H), x1 = x0 + R.int(2, 3), y1 = R.pick([0, 1, 2, 3, 4, 5].filter(v => v !== y0)), x2 = Math.min(W, x1 + R.int(2, 4));
+const pts = [[x0, y0], [x1, y0], [x1, y1], [x2, y1]], len = (x1 - x0) + Math.abs(y1 - y0) + (x2 - x1);
+if (len < 4) return k8MassPlan(kl);
+let g = ''; for (let i = 0; i <= W; i++) g += `<line x1="${10 + i * P}" y1="10" x2="${10 + i * P}" y2="${10 + H * P}" stroke="#cfd8e3" stroke-width="1"/>`; for (let j = 0; j <= H; j++) g += `<line x1="10" y1="${10 + j * P}" x2="${10 + W * P}" y2="${10 + j * P}" stroke="#cfd8e3" stroke-width="1"/>`;
+const c = ([a, b]) => `${10 + a * P},${10 + b * P}`, [s0, s1] = [pts[0], pts[pts.length - 1]];
+const svg = `<svg class="k8-plan" viewBox="0 0 ${20 + W * P} ${20 + H * P}" role="img" aria-label="Plan mit Weg">${g}<polyline points="${pts.map(c).join(' ')}" fill="none" stroke="#d9342b" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="${10 + s0[0] * P}" cy="${10 + s0[1] * P}" r="8" fill="#1d5f8a"/><text x="${10 + s0[0] * P}" y="${14 + s0[1] * P}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="Arial, sans-serif">S</text>
+    <circle cx="${10 + s1[0] * P}" cy="${10 + s1[1] * P}" r="8" fill="#2f9e44"/><text x="${10 + s1[0] * P}" y="${14 + s1[1] * P}" text-anchor="middle" font-size="11" font-weight="700" fill="#fff" font-family="Arial, sans-serif">Z</text></svg>`;
+const q = mkLuecke({ prompt: `Ein Kästchen ist 1 cm lang. Der Plan hat den Maßstab 1 : ${k8T(s)}. Wie lang ist der rote Weg von S nach Z?`, visual: svg,
+text: `Auf dem Plan ist der Weg {${len}} cm lang. In Wirklichkeit sind das {${len * f}} ${u}.`, explain: `Zähl die Kästchen entlang des Weges: ${len} cm. 1 cm sind ${f} ${u}, also ${len} · ${f} = ${len * f} ${u}.`, key: 'k8mp' + s + pts.join(';') });
+return q;
+}
+function k8MassLt() {
+const t = R.int(0, 2);
+if (t === 0) { const m = R.int(3, 12); return nfLt(`Ein Zimmer ist ${m} m lang. Auf einem Plan mit dem Maßstab 1 : 100 ist es {${m}} cm lang.`, `Bei 1 : 100 ist 1 m in Wirklichkeit 1 cm auf dem Plan.`, 'k8ml0' + m, 'Maßstab: Rechne aus.'); }
+if (t === 1) { const v = R.pick([2, 5, 10]), mm = R.int(2, 9); return nfLt(`Eine Ameise ist ${mm} mm lang. Im Bild mit dem Maßstab ${v} : 1 ist sie {${mm * v}} mm lang.`, `${v} : 1 heißt: im Bild ${v}-mal so groß wie in Wirklichkeit. ${mm} · ${v} = ${mm * v} mm.`, 'k8ml1' + v + mm, 'Vergrößern: Rechne aus.'); }
+const km = R.int(2, 9); return nfLt(`Auf einer Wanderkarte mit dem Maßstab 1 : 100 000 ist ein Weg ${km} cm lang. In Wirklichkeit ist er {${km}} km lang.`, `1 : 100 000 heißt: 1 cm auf der Karte sind 100 000 cm = 1 km.`, 'k8ml2' + km, 'Maßstab: Rechne aus.');
+}
+
+const k8Pad = (n, s) => String(n).padStart(s, '0');
+function k8Komma(kl) {
+const arten = kl >= 4 ? ['geld', 'm', 'kg', 'km', 'l'] : ['geld', 'm'], a = R.pick(arten);
+const D = { geld: ['€', 'ct', 100, 2], m: ['m', 'cm', 100, 2], kg: ['kg', 'g', 1000, 3], km: ['km', 'm', 1000, 3], l: ['l', 'ml', 1000, 3] }[a], [G, K, f, st] = D;
+const z = nfVerschieden(3, () => R.int(1, 9) * f + (st === 2 ? R.int(1, 99) : R.pick([500, 250, 750, 125, 50, 5, 900, 300])));
+const k = n => `${Math.floor(n / f)},${k8Pad(n % f, st)}`.replace(/,(\d*?)0+$/, (m, d) => d ? ',' + d : '').replace(/,$/, '');
+const komma = n => st === 2 ? `${Math.floor(n / f)},${k8Pad(n % f, 2)}` : k(n);
+if (R.chance(.5)) return mkTabelle({ prompt: `Schreib mit Komma.`, head: [`${G} und ${K}`, `mit Komma in ${G}`], rows: z.map(n => [`${Math.floor(n / f)} ${G} ${n % f} ${K}`, [komma(n)]]),
+explain: `${f} ${K} = 1 ${G}. Hinter dem Komma stehen ${st} Stellen für die ${K}: ${Math.floor(z[0] / f)} ${G} ${z[0] % f} ${K} = ${komma(z[0])} ${G}.`, key: 'k8ka' + a + z.join('|') });
+return mkTabelle({ prompt: `Schreib ohne Komma.`, head: [`mit Komma`, G, K], rows: z.map(n => [`${komma(n)} ${G}`, [String(Math.floor(n / f))], [String(n % f)]]),
+explain: `${f} ${K} = 1 ${G}. ${komma(z[0])} ${G} = ${Math.floor(z[0] / f)} ${G} ${z[0] % f} ${K}.`, key: 'k8kb' + a + z.join('|') });
+}
+
+const k8Uhr = (m) => `${Math.floor(m / 60)}:${k8Pad(m % 60, 2)} Uhr`;
+function k8ZeitTab(kl) {
+const st = kl >= 4 ? 1 : 5, Z = nfVerschieden(3, () => { const a = R.int(7 * 12, 17 * 12) * 5, d = (kl >= 4 ? R.int(10, 150) : R.int(2, 12) * 5); return a + '|' + d; });
+const rows = Z.map(x => { const [a, d] = x.split('|').map(Number); return [k8Uhr(a), k8Uhr(a + d), [String(d)]]; });
+return mkTabelle({ prompt: 'Wie lange dauert es? Schreib die Minuten auf.', head: ['Beginn', 'Ende', 'Dauer in min'], rows,
+explain: (() => { const [a, d] = Z[0].split('|').map(Number); return `Von ${k8Uhr(a)} bis ${k8Uhr(a + d)} sind es ${d} Minuten. Tipp: Erst bis zur vollen Stunde, dann weiter.`; })(), key: 'k8zt' + Z.join(';') + st });
+}
+function k8ZeitEnde(kl) {
+const a = R.int(8 * 12, 17 * 12) * 5 + (kl >= 4 ? R.int(0, 4) : 0), d = kl >= 4 ? R.int(40, 150) : R.int(4, 15) * 5, e = a + d, h = Math.floor(d / 60), m = d % 60;
+const was = R.pick(['Der Film', 'Das Fußballspiel', 'Die Zugfahrt', 'Der Ausflug', 'Das Konzert']);
+return nfLt(`${was} beginnt um ${k8Uhr(a)} und dauert ${h ? h + ' h ' : ''}${m ? m + ' min' : ''}. Es endet um {${Math.floor(e / 60)}}:{${k8Pad(e % 60, 2)}} Uhr.`.replace(' h .', ' h.'),
+`${k8Uhr(a)} plus ${h ? h + ' h ' : ''}${m} min = ${k8Uhr(e)}.`, 'k8ze' + a + d, 'Wann ist es zu Ende? Schreib die Uhrzeit.');
+}
+
+function k8Platz(kl) {
+const Z = nfVerschieden(4, () => { const t = R.int(0, 3);
+if (kl <= 3) { if (t === 0) { const a = R.int(101, 899), c = R.int(a + 10, 999); return `□ + ${c - a} = ${c}|${a}`; } if (t === 1) { const c = R.int(200, 999), b = R.int(11, c - 50); return `${c} − □ = ${c - b}|${b}`; }
+if (t === 2) { const a = R.int(3, 9), b = R.int(3, 10); return `${a} · □ = ${a * b}|${b}`; } const a = R.int(3, 9), b = R.int(3, 10); return `□ : ${a} = ${b}|${a * b}`; }
+if (t === 0) { const a = R.int(1001, 8999), c = R.int(a + 100, 9999); return `□ + ${k8T(c - a)} = ${k8T(c)}|${a}`; } if (t === 1) { const b = R.pick([20, 25, 50, 40, 30]), a = R.int(3, 40); return `□ · ${b} = ${k8T(a * b)}|${a}`; }
+if (t === 2) { const b = R.int(2, 9) * 10, q = R.int(3, 90); return `${k8T(q * b)} : □ = ${q}|${b}`; } const c = R.int(2000, 9999), b = R.int(1001, c - 100); return `${k8T(c)} − □ = ${k8T(c - b)}|${b}`; });
+return mkTabelle({ prompt: 'Welche Zahl gehört in das Kästchen □?', head: ['Aufgabe', '□'], rows: Z.map(x => { const [a, l] = x.split('|'); return [a, [l]]; }),
+explain: 'Mit der Umkehraufgabe findest du die fehlende Zahl: Aus plus wird minus, aus mal wird geteilt.', key: 'k8pl' + Z.join(';') });
+}
+
+function k8Rest(kl) {
+const Z = nfVerschieden(3, () => { const b = R.int(3, 9), q = kl >= 4 ? R.int(21, 199) : R.int(3, 10), r = R.int(1, b - 1); return `${q * b + r}|${b}|${q}|${r}`; });
+return mkTabelle({ prompt: 'Teile mit Rest.', head: ['Aufgabe', 'Ergebnis', 'Rest'], rows: Z.map(x => { const [a, b, q, r] = x.split('|'); return [`${a} : ${b}`, [q], [r]]; }),
+explain: (() => { const [a, b, q, r] = Z[0].split('|'); return `${q} · ${b} = ${q * b}, und bis ${a} fehlen noch ${r}. Der Rest ist immer kleiner als ${b}.`; })(), key: 'k8re' + Z.join(';') });
+}
+
+function k8Teiler() {
+if (R.chance(.5)) { const n = R.pick([12, 16, 18, 20, 24, 28, 30, 36, 15, 21]), T = []; for (let i = 1; i <= n; i++) if (n % i === 0) T.push(i);
+return nfLt(`Die Teiler von ${n}: ${T.map(t => `{${t}}`).join(', ')}`, `${T.filter(t => t * t <= n).map(t => `${t} · ${n / t}`).join(', ')}. So findest du alle Teiler paarweise.`, 'k8te' + n, 'Schreib alle Teiler der Reihe nach auf, vom kleinsten bis zum größten.'); }
+const n = R.int(3, 12), k = R.int(1, 3);
+return nfLt(`Die ersten fünf Vielfachen von ${n}: ${[1, 2, 3, 4, 5].map(i => i === k ? String(n * i) : `{${n * i}}`).join(', ')}`, `Vielfache von ${n} sind die Zahlen der ${n}er-Reihe: ${n}, ${2 * n}, ${3 * n} und so weiter.`, 'k8vi' + n + k, 'Vielfache: Setz die Reihe fort.');
+}
+
+const K8_KLEID = [['T-Shirts', 'Hosen'], ['Mützen', 'Schals'], ['Eissorten', 'Waffeln'], ['Brotsorten', 'Beläge']];
+function k8Kombi(kl) {
+const t = R.int(0, kl >= 4 ? 3 : 1);
+if (t === 0) { const [x, y] = R.pick(K8_KLEID), a = R.int(2, 5), b = R.int(2, 4); return nfLt(`Lea hat ${a} ${x} und ${b} ${y}. Sie nimmt immer eins von jedem. Das sind {${a * b}} Möglichkeiten.`, `Zu jedem der ${a} ${x} passen ${b} ${y}: ${a} · ${b} = ${a * b}.`, 'k8kb' + x + a + b, 'Kombinieren: Wie viele Möglichkeiten gibt es?'); }
+if (t === 1) { const z = R.pick([[1, 2, 3], [2, 5, 7], [1, 4, 8]]); return nfLt(`Aus den Ziffern ${z.join(', ')} sollen dreistellige Zahlen werden. Jede Ziffer kommt genau einmal vor. Es gibt {6} Zahlen. Die größte ist {${z.slice().sort((p, q) => q - p).join('')}}.`, `Für die erste Stelle gibt es 3 Ziffern, dann 2, dann 1: 3 · 2 · 1 = 6.`, 'k8kz' + z.join(''), 'Kombinieren: Wie viele Möglichkeiten gibt es?'); }
+if (t === 2) { const n = R.int(3, 6); return nfLt(`${n} Kinder geben sich zur Begrüßung je einmal die Hand. Das sind {${n * (n - 1) / 2}} Handschläge.`, `Das erste Kind gibt ${n - 1} Kindern die Hand, das nächste noch ${n - 2} und so weiter: ${Array.from({ length: n - 1 }, (_, i) => n - 1 - i).join(' + ')} = ${n * (n - 1) / 2}.`, 'k8kh' + n, 'Kombinieren: Wie viele Möglichkeiten gibt es?'); }
+const a = R.int(2, 3), b = R.int(2, 3), c = R.int(2, 3); return nfLt(`In der Pizzeria gibt es ${a} Teigsorten, ${b} Soßen und ${c} Käsesorten. Für eine Pizza nimmt man von allem eins. Das sind {${a * b * c}} verschiedene Pizzen.`, `${a} · ${b} · ${c} = ${a * b * c}.`, 'k8kp' + a + b + c, 'Kombinieren: Wie viele Möglichkeiten gibt es?');
+}
+
+function k8Detektiv(kl) {
+const rows = [], A = []; let falsch = 0;
+for (let t = 0; t < 30 && rows.length < 4; t++) {
+let a, b, op, c;
+if (kl <= 3) { op = R.pick(['+', '−']); a = R.int(150, op === '+' ? 850 : 899); b = R.int(101, op === '+' ? 999 - a : a - 20); c = op === '+' ? a + b : a - b; }
+else { op = R.pick(['+', '−', '·']); if (op === '·') { a = R.int(112, 899); b = R.int(3, 9); c = a * b; } else { a = R.int(1500, op === '+' ? 8500 : 8999); b = R.int(1001, op === '+' ? 9999 - a : a - 100); c = op === '+' ? a + b : a - b; } }
+if (b < 1 || A.includes(a + op + b)) continue; A.push(a + op + b);
+const fehler = rows.length === 3 && !falsch ? true : R.chance(.5); let tim = c;
+if (fehler) { const v = R.pick([10, 100, -10, -100]); tim = c + v > 0 ? c + v : c - v; falsch++; }
+rows.push([`${k8T(a)} ${op} ${k8T(b)}`, k8T(tim), [String(c)]]);
+}
+return mkTabelle({ prompt: 'Rechen-Detektiv: Prüfe, was Tim gerechnet hat. Schreib in jede Zeile das richtige Ergebnis, auch wenn Tim recht hat.', head: ['Aufgabe', 'Tim', 'richtig'], rows,
+explain: 'Tims Fehler: Er hat einen Übertrag vergessen oder zu viel gerechnet. Die Probe mit der Umkehraufgabe hilft dir, Fehler zu finden.', key: 'k8de' + A.join(';') });
+}
+
+const K8_E = ['', 'eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn', 'elf', 'zwölf', 'dreizehn', 'vierzehn', 'fünfzehn', 'sechzehn', 'siebzehn', 'achtzehn', 'neunzehn'];
+const K8_Z = ['', '', 'zwanzig', 'dreißig', 'vierzig', 'fünfzig', 'sechzig', 'siebzig', 'achtzig', 'neunzig'];
+const k8W99 = (n, end) => !n ? '' : n < 20 ? (n === 1 ? (end ? 'eins' : 'ein') : K8_E[n]) : (n % 10 ? (n % 10 === 1 ? 'ein' : K8_E[n % 10]) + 'und' : '') + K8_Z[Math.floor(n / 10)];
+const k8W999 = (n, end) => (Math.floor(n / 100) ? (Math.floor(n / 100) === 1 ? 'ein' : K8_E[Math.floor(n / 100)]) + 'hundert' : '') + k8W99(n % 100, end);
+const k8Wort = n => (Math.floor(n / 1000) ? k8W999(Math.floor(n / 1000), false) + 'tausend' : '') + k8W999(n % 1000, true) || 'null';
+function k8Zahlwort(kl) {
+const z = nfVerschieden(3, () => kl >= 4 ? R.int(10, 999) * 1000 + R.pick([0, R.int(1, 999)]) : R.int(101, 999));
+return mkTabelle({ prompt: 'Lies das Zahlwort und schreib die Zahl mit Ziffern.', head: ['Zahlwort', 'Zahl'], rows: z.map(n => [k8Wort(n), [String(n)]]),
+explain: `${k8Wort(z[0])} = ${k8T(z[0])}. Lies in Teilen: erst die Tausender, dann die Hunderter, dann den Rest.`, key: 'k8zw' + z.join('|') });
+}
+function k8Stellen(kl) {
+const S = kl >= 4 ? ['HT', 'ZT', 'T', 'H', 'Z', 'E'] : ['H', 'Z', 'E'], z = nfVerschieden(3, () => kl >= 4 ? R.int(100000, 999999) : R.int(100, 999));
+if (R.chance(.5)) return mkTabelle({ prompt: 'Stellenwerttafel: Wie viele sind es an jeder Stelle?', head: ['Zahl', ...S], rows: z.map(n => [k8T(n), ...Array.from(String(n)).map(d => [d])]),
+explain: `${k8T(z[0])}: ${Array.from(String(z[0])).map((d, i) => d + ' ' + S[i]).join(', ')}.`, key: 'k8st' + z.join('|') });
+return mkTabelle({ prompt: 'Welche Zahl ist das? Schreib sie mit Ziffern.', head: ['Stellenwerte', 'Zahl'], rows: z.map(n => [Array.from(String(n)).map((d, i) => d + ' ' + S[i]).join(', '), [String(n)]]),
+explain: 'Jede Stelle bekommt eine Ziffer. Eine 0 hält den Platz frei.', key: 'k8sz' + z.join('|') });
+}
+
+function k8Geld1() {
+const Z = nfVerschieden(3, () => { let s = 0; const m = [], n = R.int(2, 4); for (let t = 0; t < 12 && m.length < n; t++) { const c = R.pick([1, 2, 5, 10]); if (s + c <= 20) { m.push(c); s += c; } } return m.sort((a, b) => b - a).join('|'); });
+return mkTabelle({ prompt: 'Wie viel Euro sind das zusammen?', head: ['Münzen und Scheine', 'Euro'], rows: Z.map(x => [x.split('|').map(c => c + ' €').join(', '), [String(x.split('|').reduce((a, b) => a + Number(b), 0))]]),
+explain: 'Fang mit dem größten Schein oder der größten Münze an und zähl dann weiter.', key: 'k8g1' + Z.join(';') });
+}
+
+function k8GeldRest() {
+const ziel = R.pick([10, 20]), Z = nfVerschieden(3, () => R.int(1, ziel - 1));
+return mkTabelle({ prompt: `Wie viel Euro fehlen noch bis ${ziel} €?`, head: ['Du hast', 'es fehlen', 'zusammen'], rows: Z.map(a => [`${a} €`, [String(ziel - a)], `${ziel} €`]),
+explain: `Ergänze bis ${ziel}: ${Z[0]} + ${ziel - Z[0]} = ${ziel}.`, key: 'k8gr' + ziel + Z.join('|') });
+}
+function k8GeldLt() {
+const a = R.int(2, 9), b = R.int(1, 9), c = a + b <= 20 ? a + b : a;
+return nfLt(`Mia kauft einen Ball für ${a} € und ein Buch für ${b} €. Zusammen kostet das {${a + b}} €.`, `${a} € + ${b} € = ${a + b} €.`, 'k8gl' + a + b + c, 'Rechengeschichte mit Geld.');
+}
+
+
+
+const K8_NOM = [['der Hund', 'des Hundes', 'dem Hund', 'den Hund', 't'], ['die Katze', 'der Katze', 'der Katze', 'die Katze', 't'], ['das Pferd', 'des Pferdes', 'dem Pferd', 'das Pferd', 't'],
+['der Ball', 'des Balls', 'dem Ball', 'den Ball', 'k', 'des Balles'], ['die Blume', 'der Blume', 'der Blume', 'die Blume', 'd'], ['das Kind', 'des Kindes', 'dem Kind', 'das Kind', 'p'],
+['der Lehrer', 'des Lehrers', 'dem Lehrer', 'den Lehrer', 'p'], ['die Lehrerin', 'der Lehrerin', 'der Lehrerin', 'die Lehrerin', 'p'], ['das Buch', 'des Buches', 'dem Buch', 'das Buch', 'k', 'des Buchs'],
+['der Baum', 'des Baumes', 'dem Baum', 'den Baum', 'd', 'des Baums'], ['die Lampe', 'der Lampe', 'der Lampe', 'die Lampe', 'm'], ['das Fenster', 'des Fensters', 'dem Fenster', 'das Fenster', 'm'],
+['der Tisch', 'des Tisches', 'dem Tisch', 'den Tisch', 'm', 'des Tischs'], ['die Oma', 'der Oma', 'der Oma', 'die Oma', 'p'], ['der Opa', 'des Opas', 'dem Opa', 'den Opa', 'p'], ['das Mädchen', 'des Mädchens', 'dem Mädchen', 'das Mädchen', 'p']];
+const K8_FRAGE = ['Wer oder was?', 'Wessen?', 'Wem?', 'Wen oder was?'];
+function k8FallTab() {
+const N = ksPick(K8_NOM, 2);
+const q = mkTabelle({ prompt: 'Die vier Fälle: Füll die Tabelle aus.', head: ['Fall', 'Frage', ...N.map(n => n[0])],
+rows: [0, 1, 2, 3].map(f => [`${f + 1}. Fall`, K8_FRAGE[f], ...N.map(n => f === 0 ? n[0] : [n[f], ...(f === 1 && n[5] ? [n[5]] : [])])]),
+explain: N.map(n => n.slice(0, 4).join(', ')).join('; ') + '.', key: 'k8ft' + N.map(n => n[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const K8_VERB = { 3: [['Ich helfe', 'pt'], ['Wir danken', 'p'], ['Lea winkt', 'p'], ['Das Fahrrad gehört', 'p'], ['Ben antwortet', 'p'], ['Wir folgen', 'pt']],
+4: [['Ich sehe', 'ptdkm'], ['Wir besuchen', 'p'], ['Ich rufe', 'pt'], ['Ben sucht', 'kt'], ['Mia malt', 'ptdkm'], ['Wir füttern', 't'], ['Ich frage', 'p'], ['Lea streichelt', 't'], ['Opa repariert', 'm']],
+2: [['Das ist die Jacke', 'p'], ['Das Fell', 't', 'ist weich'], ['Wir bewundern die Farbe', 'dk']] };
+function k8FallSatz(f) {
+const [v, arten, rest] = R.pick(K8_VERB[f + 1]), n = R.pick(K8_NOM.filter(x => arten.includes(x[4]))), form = n[f], [art, ...wort] = form.split(' ');
+return { t: `${v} {${art}} ${wort.join(' ')}${rest ? ' ' + rest : ''}.`, voll: `${v} ${form}${rest ? ' ' + rest : ''}.`, fall: f, teil: form, plain: `${v} ${form}${rest ? ' ' + rest : ''}.` };
+}
+function k8FallLt() {
+const S = R.shuffle([k8FallSatz(2), k8FallSatz(3), R.chance(.6) ? k8FallSatz(1) : k8FallSatz(R.pick([2, 3]))]);
+const q = mkLuecke({ prompt: 'Setz den richtigen Begleiter ein: der, die, das, des, dem oder den.', visual: ksRegel('Frag nach: Wem? 3. Fall. Wen oder was? 4. Fall. Wessen? 2. Fall.'), text: S.map(s => s.t).join(' ¶ '),
+explain: S.map(s => `${s.voll} (${K8_FRAGE[s.fall]})`).join(' '), key: 'k8fl' + S.map(s => s.voll).join('|') });
+q.genau = true; return ksZeilen(q);
+}
+const K8_NOMV = [['lacht', 'p'], ['schläft', 'pt'], ['spielt im Garten', 'pt'], ['wartet am Tor', 'pt'], ['liegt auf dem Boden', 'k']];
+function k8FallKreuz() {
+const nom = (() => { const [v, arten] = R.pick(K8_NOMV), n = R.pick(K8_NOM.filter(x => arten.includes(x[4]))); return { plain: `${n[0][0].toUpperCase() + n[0].slice(1)} ${v}.`, teil: n[0][0].toUpperCase() + n[0].slice(1), fall: 0 }; })();
+const S = R.shuffle([nom, k8FallSatz(1), k8FallSatz(2), k8FallSatz(3)]);
+return mkTabelle({ prompt: 'In welchem Fall steht der fett gedruckte Teil? Kreuze an.', head: ['Satz', ...K8_FRAGE],
+rows: S.map(s => [{ html: k8E(s.plain).replace(k8E(s.teil), `<b>${k8E(s.teil)}</b>`) }, ...[0, 1, 2, 3].map(f => f === s.fall)]),
+explain: S.map(s => `${s.teil}: ${K8_FRAGE[s.fall]} ${s.fall + 1}. Fall`).join('. ') + '.', key: 'k8fk' + S.map(s => s.plain).join('|') });
+}
+
+const K8_WER = ['Lea', 'Tim', 'Oma', 'Ben', 'Mia', 'Opa', 'Paul', 'die Lehrerin'];
+const K8_REDE = [['Kommst du mit', '?', 'fragt'], ['Wo ist mein Ball', '?', 'fragt'], ['Hast du Hunger', '?', 'fragt'], ['Wie spät ist es', '?', 'fragt'], ['Pass auf', '!', 'ruft'], ['Komm schnell her', '!', 'ruft'],
+['Das ist toll', '!', 'ruft'], ['Ich habe Hunger', '.', 'sagt'], ['Morgen scheint die Sonne', '.', 'sagt'], ['Heute backen wir Kekse', '.', 'erzählt'], ['Ich lese gern', '.', 'sagt'], ['Der Bus kommt gleich', '.', 'sagt']];
+const K8_MITTE = [['Heute', 'gehen wir in den Zoo', '.', 'sagt'], ['Wenn es regnet', 'bleiben wir drinnen', '.', 'sagt'], ['Komm', 'wir spielen Fangen', '!', 'ruft'], ['Morgen', 'backen wir einen Kuchen', '.', 'erzählt']];
+const K8_AUF = '{„}', K8_ZU = '{“}', k8Gr = s => s[0].toUpperCase() + s.slice(1);
+function k8RedeSatz(form) {
+const w = R.pick(K8_WER);
+if (form === 'mitte') { const [a, b, e, v] = R.pick(K8_MITTE); return { t: `${K8_AUF}${a}${K8_ZU}{,} ${v} ${w}{,} ${K8_AUF}${b}{${e}}${K8_ZU}`, voll: `„${a}“, ${v} ${w}, „${b}${e}“` }; }
+const [r, e, v] = R.pick(K8_REDE);
+if (form === 'vorn') return { t: `${k8Gr(w)} ${v}{:} ${K8_AUF}${r}{${e}}${K8_ZU}`, voll: `${k8Gr(w)} ${v}: „${r}${e}“` };
+return { t: `${K8_AUF}${r}${e === '.' ? '' : `{${e}}`}${K8_ZU}{,} ${v} ${w}{.}`, voll: `„${r}${e === '.' ? '' : e}“, ${v} ${w}.` };
+}
+function k8RedeLt(kl) {
+const F = kl >= 4 ? R.shuffle(['vorn', 'hinten', 'mitte']).slice(0, 2) : R.shuffle(['vorn', 'hinten']), S = F.map(k8RedeSatz);
+const q = mkLuecke({ prompt: 'Wörtliche Rede: Setz die fehlenden Satzzeichen ein.', visual: ksRegel('Was jemand sagt, steht zwischen „ und “. Begleitsatz vorn: Doppelpunkt. Begleitsatz hinten: Komma nach dem “.'), text: S.map(s => s.t).join(' ¶ '),
+explain: 'So ist es richtig: ' + S.map(s => s.voll).join('  '), key: 'k8rl' + S.map(s => s.voll).join('|') });
+q.extra = ':„“,.?!'; q.genau = true; return ksZeilen(q);
+}
+function k8RedeMx() {
+const [r, e, v] = R.pick(K8_REDE), w = R.pick(K8_WER), W = k8Gr(w), ee = e === '.' ? '' : e;
+const right = [`${W} ${v}: „${r}${e}“`, `„${r}${ee}“, ${v} ${w}.`];
+const wrong = [`${W} ${v} „${r}${e}“`, `${W} ${v}: ${r}${e}`, `${W} ${v}: „${r}“${e}`, `„${r}${ee}“ ${v} ${w}.`, `„${r}“, ${v} ${w}${e === '.' ? '!' : e}`];
+return mkMulti({ prompt: 'Welche Sätze sind richtig geschrieben? Tippe alle an.', right, wrong: ksPick(wrong, 3), explain: 'Die Rede steht zwischen „ und “. Begleitsatz vorn: Doppelpunkt. Begleitsatz hinten: Komma nach dem “.', key: 'k8rm' + r + w });
+}
+
+const K8_VERBEN = [['gehen', 'geht', 'ging', 'gegangen', 'ist'], ['laufen', 'läuft', 'lief', 'gelaufen', 'ist'], ['fahren', 'fährt', 'fuhr', 'gefahren', 'ist'], ['kommen', 'kommt', 'kam', 'gekommen', 'ist'],
+['schwimmen', 'schwimmt', 'schwamm', 'geschwommen', 'ist', 'hat'], ['springen', 'springt', 'sprang', 'gesprungen', 'ist'], ['fliegen', 'fliegt', 'flog', 'geflogen', 'ist'], ['schlafen', 'schläft', 'schlief', 'geschlafen', 'hat'],
+['essen', 'isst', 'aß', 'gegessen', 'hat'], ['trinken', 'trinkt', 'trank', 'getrunken', 'hat'], ['lesen', 'liest', 'las', 'gelesen', 'hat'], ['schreiben', 'schreibt', 'schrieb', 'geschrieben', 'hat'],
+['singen', 'singt', 'sang', 'gesungen', 'hat'], ['sehen', 'sieht', 'sah', 'gesehen', 'hat'], ['finden', 'findet', 'fand', 'gefunden', 'hat'], ['nehmen', 'nimmt', 'nahm', 'genommen', 'hat'],
+['spielen', 'spielt', 'spielte', 'gespielt', 'hat'], ['malen', 'malt', 'malte', 'gemalt', 'hat'], ['lachen', 'lacht', 'lachte', 'gelacht', 'hat'], ['kaufen', 'kauft', 'kaufte', 'gekauft', 'hat'],
+['bauen', 'baut', 'baute', 'gebaut', 'hat'], ['rufen', 'ruft', 'rief', 'gerufen', 'hat'], ['bleiben', 'bleibt', 'blieb', 'geblieben', 'ist'], ['werfen', 'wirft', 'warf', 'geworfen', 'hat'],
+['helfen', 'hilft', 'half', 'geholfen', 'hat'], ['geben', 'gibt', 'gab', 'gegeben', 'hat'], ['sprechen', 'spricht', 'sprach', 'gesprochen', 'hat'], ['tragen', 'trägt', 'trug', 'getragen', 'hat']];
+const K8_LEUTE = ['Lea', 'Tim', 'Oma', 'Ben', 'Mia', 'Opa'];
+function k8ZeitForm(kl) {
+const V = ksPick(K8_VERBEN, kl >= 4 ? 3 : 4), wer = V.map(() => R.pick(K8_LEUTE));
+const perf = (v, w) => [w + ' ' + v[4] + ' ' + v[3], v[4] + ' ' + v[3], ...(v[5] ? [w + ' ' + v[5] + ' ' + v[3], v[5] + ' ' + v[3]] : [])];
+if (kl <= 3) { const q = mkTabelle({ prompt: 'Schreib die Vergangenheit (Präteritum) auf.', head: ['Gegenwart', 'Vergangenheit'], rows: V.map((v, i) => [`${wer[i]} ${v[1]}`, [`${wer[i]} ${v[2]}`, v[2]]]),
+explain: V.map(v => `${v[1]}, ${v[2]}`).join('; ') + '.', key: 'k8zf3' + V.map(v => v[0]).sort().join('|') }); q.genau = true; return q; }
+const futur = R.chance(.4), head = futur ? ['Präsens', 'Perfekt', 'Futur'] : ['Präsens', 'Präteritum', 'Perfekt'];
+const q = mkTabelle({ prompt: 'Zeitformen-Profi: Schreib die anderen Zeitformen auf.', head,
+rows: V.map((v, i) => futur ? [`${wer[i]} ${v[1]}`, perf(v, wer[i]), [`${wer[i]} wird ${v[0]}`]] : [`${wer[i]} ${v[1]}`, [`${wer[i]} ${v[2]}`], perf(v, wer[i])]),
+explain: V.map(v => `${v[0]}: ${v[1]}, ${v[2]}, ${v[4]} ${v[3]}`).join('; ') + '.', key: 'k8zf4' + futur + V.map(v => v[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const K8_PERF = [['Lea {hat} ein Bild {gemalt}.', 'malen'], ['Tim {ist} schnell nach Hause {gelaufen}.', 'laufen'], ['Wir {haben} Pizza {gegessen}.', 'essen'], ['Oma {hat} einen Kuchen {gebacken}.', 'backen'],
+['Ich {bin} mit dem Bus {gefahren}.', 'fahren'], ['Die Kinder {sind} in den See {gesprungen}.', 'springen'], ['Ben {hat} ein spannendes Buch {gelesen}.', 'lesen'], ['Mia {hat} ein Lied {gesungen}.', 'singen'],
+['Der Vogel {ist} auf den Baum {geflogen}.', 'fliegen'], ['Du {hast} eine Karte {geschrieben}.', 'schreiben'], ['Wir {sind} gestern im Zoo {gewesen}.', 'sein'], ['Opa {hat} den Schlüssel {gefunden}.', 'finden'],
+['Lea {ist} lange im Bett {geblieben}.', 'bleiben'], ['Ihr {habt} laut {gelacht}.', 'lachen'], ['Ich {habe} meinem Freund {geholfen}.', 'helfen'], ['Der Zug {ist} pünktlich {gekommen}.', 'kommen'],
+['Tim {hat} den Ball {geworfen}.', 'werfen'], ['Die Katze {hat} den ganzen Tag {geschlafen}.', 'schlafen']];
+function k8Perfekt() {
+const Z = ksPick(K8_PERF, 3);
+const q = mkLuecke({ prompt: 'Perfekt: Schreib die Form von haben oder sein und das Verb in die Lücken.', text: Z.map(([t, i]) => `${t} (${i})`).join(' ¶ '),
+explain: 'Bei Bewegungen von einem Ort zum anderen nimmst du meistens sein (ist gelaufen), sonst haben (hat gemalt). ' + Z.map(([t]) => t.replace(/[{}]/g, '')).join(' '), key: 'k8pf' + Z.map(z => z[1]).sort().join('|') });
+q.genau = true; return ksZeilen(q);
+}
+const K8_PRON = [['Lea malt ein Bild.', 'Sie', 'malt sehr gern.'], ['Tim spielt Fußball.', 'Er', 'schießt ein Tor.'], ['Der Hund bellt laut.', 'Er', 'hat Hunger.'], ['Die Katze liegt auf dem Sofa.', 'Sie', 'schnurrt.'],
+['Das Baby lacht.', 'Es', 'ist fröhlich.'], ['Lea und Ben gehen in den Park.', 'Sie', 'füttern die Enten.'], ['Mein Bruder und ich bauen eine Burg.', 'Wir', 'sind fast fertig.'], ['Das Pferd steht im Stall.', 'Es', 'frisst Heu.'],
+['Die Kinder singen ein Lied.', 'Sie', 'klatschen dazu.'], ['Oma backt Kekse.', 'Sie', 'gibt uns welche ab.'], ['Opa liest die Zeitung.', 'Er', 'trinkt Kaffee dazu.'], ['Der Ball rollt weg.', 'Er', 'landet im Gebüsch.'],
+['Du und Tim spielt Karten.', 'Ihr', 'lacht viel.']];
+function k8Pronomen() {
+const Z = ksPick(K8_PRON, 3);
+const q = mkLuecke({ prompt: 'Ersetze das Nomen durch ein Fürwort (Pronomen): er, sie, es, wir oder ihr.', text: Z.map(([a, p, b]) => `${a} {${p}} ${b}`).join(' ¶ '),
+explain: Z.map(([a, p, b]) => `${a} ${p} ${b}`).join(' ') + ' Am Satzanfang schreibt man das Fürwort groß.', key: 'k8pr' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return ksZeilen(q);
+}
+const K8_KOMP3 = [['das Kind', 'der Garten', 'der Kindergarten'], ['der Hund', 'die Hütte', 'die Hundehütte'], ['schreiben', 'der Tisch', 'der Schreibtisch'], ['spielen', 'das Zeug', 'das Spielzeug'],
+['waschen', 'die Maschine', 'die Waschmaschine'], ['schnell', 'der Zug', 'der Schnellzug'], ['laufen', 'der Schuh', 'der Laufschuh'], ['backen', 'der Ofen', 'der Backofen'], ['schlafen', 'der Sack', 'der Schlafsack'],
+['hoch', 'das Haus', 'das Hochhaus'], ['klein', 'die Stadt', 'die Kleinstadt'], ['rot', 'der Kohl', 'der Rotkohl'], ['die Erde', 'die Beere', 'die Erdbeere'], ['der Sand', 'die Burg', 'die Sandburg']];
+function k8Komposita() {
+const Z = ksPick(K8_KOMP3.concat(SW_KOMP), 3);
+const q = mkTabelle({ prompt: 'Setz die Wörter zu einem Nomen zusammen. Schreib es mit Begleiter auf.', visual: ksRegel('Das letzte Wort bestimmt den Begleiter: schreiben + der Tisch = der Schreibtisch.'), head: ['Wort 1', 'Wort 2', 'zusammengesetzt'],
+rows: Z.map(([a, b, c]) => [a, b, [c, c.split(' ')[1]]]), explain: Z.map(z => z[2]).join(', ') + '.', key: 'k8ko' + Z.map(z => z[2]).sort().join('|') });
+q.genau = true; return q;
+}
+const K8_STEIG = [['groß', 'größer', 'am größten'], ['klein', 'kleiner', 'am kleinsten'], ['schnell', 'schneller', 'am schnellsten'], ['alt', 'älter', 'am ältesten'], ['jung', 'jünger', 'am jüngsten'], ['lang', 'länger', 'am längsten'],
+['kurz', 'kürzer', 'am kürzesten'], ['warm', 'wärmer', 'am wärmsten'], ['kalt', 'kälter', 'am kältesten'], ['hoch', 'höher', 'am höchsten'], ['gut', 'besser', 'am besten'], ['viel', 'mehr', 'am meisten'],
+['gern', 'lieber', 'am liebsten'], ['schön', 'schöner', 'am schönsten'], ['laut', 'lauter', 'am lautesten'], ['stark', 'stärker', 'am stärksten'], ['leicht', 'leichter', 'am leichtesten'], ['nah', 'näher', 'am nächsten']];
+function k8Steigern() {
+const Z = ksPick(K8_STEIG, 3);
+const q = mkTabelle({ prompt: 'Steigere die Adjektive, so: groß, größer, am größten.', head: ['Grundform', 'Vergleichsstufe', 'Höchststufe'], rows: Z.map(([a, b, c]) => [a, [b], [c]]),
+explain: Z.map(z => z.join(', ')).join('; ') + '. Achtung bei gut, viel und gern: Diese Wörter ändern sich ganz.', key: 'k8sg' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const K8_SG = [['Der kleine Hund bellt laut.', 'Der kleine Hund', 'bellt'], ['Meine Oma backt einen Kuchen.', 'Meine Oma', 'backt'], ['Im Garten spielen die Kinder.', 'die Kinder', 'spielen'], ['Morgen fährt Lea nach Berlin.', 'Lea', 'fährt'],
+['Die Sonne scheint hell.', 'Die Sonne', 'scheint'], ['Ben liest ein Buch.', 'Ben', 'liest'], ['Am Abend singt der Vogel.', 'der Vogel', 'singt'], ['Der Bäcker verkauft frische Brötchen.', 'Der Bäcker', 'verkauft'],
+['Heute schwimmen wir im See.', 'wir', 'schwimmen'], ['Mein Freund wohnt in Hamburg.', 'Mein Freund', 'wohnt'], ['Leise schleicht die Katze durch das Gras.', 'die Katze', 'schleicht'], ['Die Lehrerin erklärt die Aufgabe.', 'Die Lehrerin', 'erklärt']];
+const k8Beide = s => [s, s[0] === s[0].toUpperCase() ? s[0].toLowerCase() + s.slice(1) : s[0].toUpperCase() + s.slice(1)];
+function k8Satzglied() {
+const Z = ksPick(K8_SG, 3);
+const q = mkTabelle({ prompt: 'Wer oder was tut etwas (Subjekt)? Was tut er, sie oder es (Prädikat)? Schreib beides auf.', head: ['Satz', 'Subjekt', 'Prädikat'], rows: Z.map(([s, su, pr]) => [s, k8Beide(su), k8Beide(pr)]),
+explain: Z.map(([s, su, pr]) => `${su}: Subjekt, ${pr}: Prädikat`).join('. ') + '. Das Prädikat ist das Verb.', key: 'k8sl' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const K8_WA = [['Der kleine Hund bellt.', 'Hund', 'bellt', 'kleine'], ['Die rote Blume blüht.', 'Blume', 'blüht', 'rote'], ['Das schnelle Pferd rennt.', 'Pferd', 'rennt', 'schnelle'], ['Ein lustiger Clown lacht.', 'Clown', 'lacht', 'lustiger'],
+['Die müde Katze schläft.', 'Katze', 'schläft', 'müde'], ['Der laute Wecker klingelt.', 'Wecker', 'klingelt', 'laute'], ['Das kleine Baby weint.', 'Baby', 'weint', 'kleine'], ['Der alte Baum wackelt.', 'Baum', 'wackelt', 'alte'],
+['Die warme Sonne scheint.', 'Sonne', 'scheint', 'warme'], ['Ein bunter Vogel singt.', 'Vogel', 'singt', 'bunter'], ['Der starke Wind weht.', 'Wind', 'weht', 'starke'], ['Das neue Auto glänzt.', 'Auto', 'glänzt', 'neue']];
+function k8Wortart() {
+const Z = ksPick(K8_WA, 3);
+const q = mkTabelle({ prompt: 'Schreib aus jedem Satz das Nomen, das Verb und das Adjektiv heraus.', head: ['Satz', 'Nomen', 'Verb', 'Adjektiv'], rows: Z.map(([s, n, v, a]) => [s, [n], [v], [a]]),
+explain: Z.map(([s, n, v, a]) => `${n} (Nomen), ${v} (Verb), ${a} (Adjektiv)`).join('. ') + '.', key: 'k8wa' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const K8_DASS = ['Ich hoffe, {dass} du kommst.', 'Das Buch, {das} ich lese, ist spannend.', '{Das} Fahrrad ist neu.', 'Ich weiß, {dass} Igel Winterschlaf halten.', 'Das Haus, {das} dort steht, ist alt.',
+'Mama sagt, {dass} es gleich regnet.', 'Ich glaube, {dass} wir gewinnen.', 'Siehst du {das} Pferd dort?', 'Das Bild, {das} an der Wand hängt, hat Lea gemalt.', 'Es ist schön, {dass} du da bist.',
+'Kennst du {das} Lied?', 'Wir freuen uns, {dass} die Ferien beginnen.', 'Das Kind, {das} dort spielt, ist mein Bruder.', '{Das} ist mein Platz.'];
+function k8Dass() {
+const Z = ksPick(K8_DASS, 3);
+const q = mkLuecke({ prompt: 'das oder dass? Schreib es in die Lücke.', visual: ksRegel('Kannst du dieses, jenes oder welches einsetzen, schreibst du das. Sonst schreibst du dass.'), text: Z.join(' ¶ '),
+explain: Z.map(s => s.replace(/[{}]/g, '')).join(' '), key: 'k8da' + Z.slice().sort().join('|') });
+q.genau = true; return ksZeilen(q);
+}
+
+const K8_VERB_S = [['Ich bleibe zu Hause.', 'Es regnet.', 'weil', 'Ich bleibe zu Hause, weil es regnet.', ['Weil es regnet, bleibe ich zu Hause.']],
+['Wir gehen baden.', 'Die Sonne scheint.', 'wenn', 'Wir gehen baden, wenn die Sonne scheint.', ['Wenn die Sonne scheint, gehen wir baden.']],
+['Ich weiß.', 'Du kannst gut malen.', 'dass', 'Ich weiß, dass du gut malen kannst.', []],
+['Lea ist müde.', 'Sie hat schlecht geschlafen.', 'weil', 'Lea ist müde, weil sie schlecht geschlafen hat.', ['Weil sie schlecht geschlafen hat, ist Lea müde.']],
+['Tim freut sich.', 'Er hat ein Tor geschossen.', 'weil', 'Tim freut sich, weil er ein Tor geschossen hat.', []],
+['Ich hoffe.', 'Morgen scheint die Sonne.', 'dass', 'Ich hoffe, dass morgen die Sonne scheint.', ['Ich hoffe, dass die Sonne morgen scheint.']],
+['Wir spielen drinnen.', 'Es ist kalt.', 'weil', 'Wir spielen drinnen, weil es kalt ist.', ['Weil es kalt ist, spielen wir drinnen.']],
+['Ich ziehe eine Jacke an.', 'Es ist kalt.', 'wenn', 'Ich ziehe eine Jacke an, wenn es kalt ist.', ['Wenn es kalt ist, ziehe ich eine Jacke an.']],
+['Oma sagt.', 'Das Essen ist fertig.', 'dass', 'Oma sagt, dass das Essen fertig ist.', []],
+['Ben lacht.', 'Der Film ist lustig.', 'weil', 'Ben lacht, weil der Film lustig ist.', ['Weil der Film lustig ist, lacht Ben.']],
+['Ich rufe dich an.', 'Ich bin zu Hause.', 'wenn', 'Ich rufe dich an, wenn ich zu Hause bin.', ['Wenn ich zu Hause bin, rufe ich dich an.']]];
+function k8Verbinden() {
+const [a, b, w, l, acc] = R.pick(K8_VERB_S);
+return ksSatzAufgabe({ prompt: `Verbinde die beiden Sätze mit „${w}“. Schreib den ganzen Satz.`, satz: l, acc, lang: 'de-DE', visual: `<div class="k8-saetze"><span>${k8E(a)}</span> <span>${k8E(b)}</span></div>` + ksRegel(`Nach ${w} rückt das Verb ans Ende. Vor ${w} steht ein Komma.`),
+hilfe: 'Groß anfangen, Komma vor dem Bindewort, Punkt am Ende.', key: 'k8vb' + l, explain: `So heißt der Satz: ${l}${acc.length ? ' Oder: ' + acc[0] : ''}` });
+}
+const K8_END = [['wohnen', 'die Wohnung'], ['frei', 'die Freiheit'], ['ehrlich', 'die Ehrlichkeit'], ['ordnen', 'die Ordnung'], ['krank', 'die Krankheit'], ['freundlich', 'die Freundlichkeit'], ['zeichnen', 'die Zeichnung'],
+['gesund', 'die Gesundheit'], ['erleben', 'das Erlebnis'], ['geheim', 'das Geheimnis'], ['sicher', 'die Sicherheit'], ['fröhlich', 'die Fröhlichkeit'], ['dunkel', 'die Dunkelheit'], ['wandern', 'die Wanderung'],
+['ergeben', 'das Ergebnis'], ['schön', 'die Schönheit'], ['möglich', 'die Möglichkeit'], ['heizen', 'die Heizung'], ['einladen', 'die Einladung'], ['traurig', 'die Traurigkeit']];
+function k8Endung() {
+const Z = ksPick(K8_END, 4);
+const q = mkTabelle({ prompt: 'Bilde Nomen mit -ung, -heit, -keit oder -nis. Schreib sie mit Begleiter auf.', head: ['Wort', 'Nomen'], rows: Z.map(([a, b]) => [a, [b, b.split(' ')[1]]]),
+explain: Z.map(([a, b]) => `${a}: ${b}`).join(', ') + '. Wörter mit diesen Endungen sind Nomen und werden großgeschrieben.', key: 'k8en' + Z.map(z => z[0]).sort().join('|') });
+q.genau = true; return q;
+}
+const K8_LANG = ['Im {Zoo} sehen wir Affen.', 'Die {Kuh} gibt Milch.', 'Ich putze mir die {Zähne}.', 'Im Winter fällt {Schnee}.', 'Am {Meer} bauen wir eine Sandburg.', 'Das {Boot} schaukelt auf dem Wasser.',
+'Ich trinke einen {Tee}.', 'Lea hat lange {Haare}.', 'Die {Uhr} zeigt drei.', 'Das {Huhn} legt ein Ei.', 'Mein {Schuh} ist zu klein.', 'Wir fahren mit der {Bahn}.', 'Ich setze mich auf den {Stuhl}.',
+'Für den Kuchen brauchen wir {Mehl}.', 'Auf dem Waldboden wächst {Moos}.', 'Mit der {Waage} wiegen wir das Mehl.', 'Der {Lehrer} erklärt die Aufgabe.', 'Im {See} schwimmen Fische.', 'Die {Fahne} weht im Wind.'];
+function k8Lang() {
+const Z = swWahl(K8_LANG.map(swParse), 3), voll = Z.map(z => z.voll).join(' ');
+const q = mkLuecke({ prompt: 'Hör zu und schreib die fehlenden Wörter. Achte auf h, aa, ee und oo.', visual: ksHoerKnopf('de'), text: Z.map(z => z.s).join(' ¶ '),
+explain: voll + ' Lange Selbstlaute schreibt man oft mit h (Kuh) oder doppelt (Zoo, Meer, Haare).', key: 'k8la' + Z.map(z => z.a).sort().join('|') });
+q.listen = { text: voll, lang: 'de-DE' }; q.genau = true; return ksZeilen(q);
+}
+const K8_ABC = [['Affe', 'Ameise', 'Apfel', 'Auto', 'Angel'], ['Banane', 'Baum', 'Biene', 'Blume', 'Boot', 'Brot', 'Buch'], ['Hase', 'Haus', 'Hemd', 'Himmel', 'Honig', 'Hund'],
+['Sand', 'Schule', 'See', 'Sonne', 'Spiel', 'Stern', 'Suppe'], ['Tafel', 'Tag', 'Teller', 'Tiger', 'Tomate', 'Turm'], ['Kamel', 'Katze', 'Kerze', 'Kind', 'Kuh', 'Kuchen'], ['Maus', 'Meer', 'Milch', 'Mond', 'Mund']];
+function k8Abc() {
+const W = ksPick(R.pick(K8_ABC), 4), S = W.slice().sort((a, b) => a.localeCompare(b, 'de'));
+const q = mkTabelle({ prompt: 'Ordne die Wörter nach dem ABC wie im Wörterbuch. Schreib sie der Reihe nach auf.', visual: ksChips(W), head: ['Platz', 'Wort'], rows: S.map((w, i) => [`${i + 1}.`, [w]]),
+explain: `${S.join(', ')}. Sind die ersten Buchstaben gleich, entscheidet der zweite oder dritte Buchstabe.`, key: 'k8ab' + S.join('|') });
+q.genau = true; return q;
+}
+const K8_VORS = [['ver', 'laufen', 'verlaufen'], ['vor', 'lesen', 'vorlesen'], ['ab', 'fahren', 'abfahren'], ['mit', 'spielen', 'mitspielen'], ['ein', 'kaufen', 'einkaufen'], ['an', 'rufen', 'anrufen'],
+['auf', 'räumen', 'aufräumen'], ['aus', 'malen', 'ausmalen'], ['ent', 'decken', 'entdecken'], ['zer', 'brechen', 'zerbrechen'], ['be', 'malen', 'bemalen'], ['weg', 'werfen', 'wegwerfen'], ['nach', 'denken', 'nachdenken'], ['zu', 'hören', 'zuhören']];
+function k8Vorsilbe() {
+const Z = ksPick(K8_VORS, 4);
+const q = mkTabelle({ prompt: 'Wortbausteine: Setz Vorsilbe und Verb zusammen.', head: ['Vorsilbe', 'Verb', 'neues Verb'], rows: Z.map(([a, b, c]) => [a, b, [c]]),
+explain: Z.map(z => z[2]).join(', ') + '. Mit einer Vorsilbe bekommt ein Verb eine neue Bedeutung.', key: 'k8vs' + Z.map(z => z[2]).sort().join('|') });
+q.genau = true; return q;
+}
+const K8_LESE = [
+[3, 'Der Igel ist ein Tier der Nacht. Tagsüber schläft er in einem Laubhaufen. Nachts sucht er Käfer, Würmer und Schnecken. Im Winter hält er Winterschlaf.', ['Tagsüber schläft der Igel in einem {Laubhaufen}.', 'Der Igel frisst Käfer, Würmer und {Schnecken}.', 'Im Winter hält er {Winterschlaf}.']],
+[3, 'Lea und Ben bauen ein Baumhaus. Opa hilft ihnen mit dem Hammer. Das Dach ist aus alten Brettern. Am Abend essen sie im Baumhaus Pfannkuchen.', ['Lea und Ben bauen ein {Baumhaus}.', 'Opa hilft mit dem {Hammer}.', 'Am Abend essen sie {Pfannkuchen}.']],
+[3, 'Die Klasse 3b fährt in den Zoo. Zuerst sehen die Kinder die Elefanten. Dann füttert der Tierpfleger die Pinguine. Am meisten lachen alle über die Affen.', ['Zuerst sehen die Kinder die {Elefanten}.', 'Der Tierpfleger füttert die {Pinguine}.', 'Am meisten lachen alle über die {Affen}.']],
+[3, 'Mia hat einen Hamster. Er heißt Krümel. Krümel schläft am Tag und läuft nachts in seinem Rad. Mia gibt ihm Körner und frisches Gemüse.', ['Der Hamster heißt {Krümel}.', 'Nachts läuft Krümel in seinem {Rad}.', 'Mia gibt ihm Körner und frisches {Gemüse}.']],
+[3, 'Am Samstag geht Familie Berg auf den Markt. Die Mutter kauft Äpfel und Käse. Tim möchte unbedingt Erdbeeren. Zum Schluss trinken alle einen Kakao im Café.', ['Familie Berg geht am {Samstag} auf den Markt.', 'Die Mutter kauft Äpfel und {Käse}.', 'Zum Schluss trinken alle einen {Kakao}.']],
+[4, 'Im Herbst sammeln Eichhörnchen Nüsse und Eicheln. Sie verstecken ihre Vorräte in der Erde. Im Winter suchen sie die Verstecke wieder. Manche Nüsse finden sie nicht. Aus ihnen wachsen neue Bäume.', ['Eichhörnchen sammeln Nüsse und {Eicheln}.', 'Sie verstecken die Vorräte in der {Erde}.', 'Aus vergessenen Nüssen wachsen neue {Bäume}.']],
+[4, 'Bienen leben in einem Staat mit einer Königin. Die Arbeiterinnen sammeln Nektar und Pollen. Aus dem Nektar machen sie Honig. Mit einem Tanz zeigen sie den anderen Bienen, wo es Blüten gibt.', ['Im Bienenstaat gibt es eine {Königin}.', 'Aus dem Nektar machen die Bienen {Honig}.', 'Mit einem {Tanz} zeigen sie, wo es Blüten gibt.']],
+[4, 'Der Leuchtturm steht an der Küste. Sein helles Licht dreht sich in der Nacht. So sehen die Schiffe, wo die Küste ist. Früher wohnte im Leuchtturm ein Leuchtturmwärter.', ['Der Leuchtturm steht an der {Küste}.', 'Sein Licht dreht sich in der {Nacht}.', 'Früher wohnte dort ein {Leuchtturmwärter}.']]];
+function k8Lesen(kl) {
+const [, text, F] = R.pick(K8_LESE.filter(t => t[0] <= kl)), Z = ksPick(F, 2);
+const q = mkLuecke({ prompt: 'Lies den Text genau. Schreib die fehlenden Wörter in die Sätze.', visual: `<div class="k8-text">${k8E(text)}</div>`, text: Z.join(' ¶ '), explain: Z.map(s => s.replace(/[{}]/g, '')).join(' '), key: 'k8le' + Z.join('|') });
+q.genau = true; return ksZeilen(q);
+}
+
+
+
+const K8_LEITER = [['Nagel', '#8f989f', true], ['Büroklammer', '#b3bcc4', true], ['Schlüssel', '#c9a227', true], ['Alufolie', '#dfe3e6', true], ['Löffel aus Metall', '#a9b2b9', true],
+['Holzstab', '#b07a2c', false], ['Radiergummi', '#f48fb1', false], ['Plastiklineal', '#64b5f6', false], ['Wollfaden', '#ab47bc', false], ['Korken', '#c8a165', false], ['Glasstab', '#cfe8f3', false]];
+function k8StromSVG(fall, mat) {
+const zu = fall !== 'auf', luecke = fall === 'luecke' || fall === 'mat';
+const draht = `<path d="M25 40 V20 H135 V50 M135 72 V100 H${luecke ? 95 : 25} ${luecke ? 'M65 100 H25' : ''} V80" fill="none" stroke="#c0392b" stroke-width="3" stroke-linejoin="round"/>`;
+const lampe = '<circle cx="80" cy="20" r="11" fill="#fff" stroke="#2b2f3a" stroke-width="2"/><path d="M74 23 Q77 15 80 22 Q83 15 86 23" fill="none" stroke="#7a6a3a" stroke-width="1.5"/><rect x="75" y="30" width="10" height="6" fill="#9aa3ab"/>';
+const batt = '<rect x="15" y="40" width="20" height="40" rx="3" fill="#ffd43b" stroke="#2b2f3a" stroke-width="2"/><rect x="21" y="36" width="8" height="5" fill="#2b2f3a"/><text x="25" y="56" text-anchor="middle" font-size="12" font-weight="700" font-family="Arial, sans-serif" fill="#2b2f3a">+</text><text x="25" y="74" text-anchor="middle" font-size="14" font-weight="700" font-family="Arial, sans-serif" fill="#2b2f3a">−</text>';
+const schalter = `<circle cx="135" cy="50" r="3" fill="#2b2f3a"/><circle cx="135" cy="72" r="3" fill="#2b2f3a"/>${zu ? '<line x1="135" y1="72" x2="135" y2="50" stroke="#2b2f3a" stroke-width="3"/>' : '<line x1="135" y1="72" x2="150" y2="54" stroke="#2b2f3a" stroke-width="3"/>'}`;
+const gap = luecke ? `<circle cx="65" cy="100" r="3" fill="#2b2f3a"/><circle cx="95" cy="100" r="3" fill="#2b2f3a"/>${mat ? `<rect x="60" y="95" width="40" height="10" rx="4" fill="${mat[1]}" stroke="#2b2f3a" stroke-width="1.5"/><text x="80" y="118" text-anchor="middle" font-size="9" font-family="Arial, sans-serif" fill="#2b2f3a">${k8E(mat[0])}</text>` : ''}` : '';
+return `<svg class="k8-strom" viewBox="0 0 160 122" role="img" aria-label="Stromkreis">${draht}${lampe}${batt}${schalter}${gap}</svg>`;
+}
+function k8Strom() {
+const F = []; const arten = R.shuffle(['zu', 'auf', 'luecke', 'mat', 'mat', 'mat']).slice(0, 4);
+if (!arten.includes('mat')) arten[0] = 'mat';
+const mats = ksPick(K8_LEITER, 3); let mi = 0;
+arten.forEach(a => { const m = a === 'mat' ? mats[mi++ % mats.length] : null; const an = a === 'zu' || (a === 'mat' && m[2]);
+F.push({ h: a === 'zu' ? 'Schalter geschlossen' : a === 'auf' ? 'Schalter offen' : a === 'luecke' ? 'Das Kabel hat eine Lücke.' : `${m[0]} in der Lücke`, vis: k8StromSVG(a, m), c: an ? 0 : 1 }); });
+return mkStimmt({ prompt: 'Leuchtet die Lampe? Entscheide bei jedem Stromkreis.', cols: ['leuchtet', 'leuchtet nicht'], colLabels: ['leuchtet', 'leuchtet nicht'], rows: F,
+explain: 'Die Lampe leuchtet nur, wenn der Stromkreis geschlossen ist: Schalter zu und nur Leiter im Weg. Metalle leiten Strom, Holz, Gummi, Plastik, Glas, Kork und Wolle nicht.', key: 'k8sk' + F.map(f => f.h).join('|') });
+}
+function k8LeiterTab() {
+const Z = swWahl(K8_LEITER, 4, m => m[0]); if (Z.every(m => m[2] === Z[0][2])) Z[0] = R.pick(K8_LEITER.filter(m => m[2] !== Z[0][2] && !Z.includes(m)));
+const q = mkTabelle({ prompt: 'Leiter oder Isolator? Schreib das richtige Wort.', visual: swKasten(['Leiter', 'Isolator']), head: ['Material', 'leitet Strom als'], rows: Z.map(m => [m[0], m[2] ? ['Leiter'] : ['Isolator', 'Nichtleiter']]),
+explain: 'Leiter lassen Strom durch: alle Metalle. Isolatoren lassen keinen Strom durch: Holz, Plastik, Gummi, Glas, Kork und Wolle.', key: 'k8lt' + Z.map(m => m[0]).sort().join('|') });
+q.genau = true; return q;
+}
+
+const K8_WINTER = [['Igel', 'Winterschlaf'], ['Fledermaus', 'Winterschlaf'], ['Siebenschläfer', 'Winterschlaf'], ['Murmeltier', 'Winterschlaf'], ['Eichhörnchen', 'Winterruhe'], ['Dachs', 'Winterruhe'], ['Braunbär', 'Winterruhe'],
+['Frosch', 'Winterstarre'], ['Eidechse', 'Winterstarre'], ['Blindschleiche', 'Winterstarre'], ['Zitronenfalter', 'Winterstarre'], ['Marienkäfer', 'Winterstarre'], ['Schwalbe', 'Zugvogel'], ['Storch', 'Zugvogel'], ['Kuckuck', 'Zugvogel'], ['Kranich', 'Zugvogel']];
+const K8_WINTER_X = 'Winterschlaf: tief schlafen, das Herz schlägt ganz langsam. Winterruhe: viel schlafen, zwischendurch aufwachen und fressen. Winterstarre: der Körper wird kalt und starr. Zugvögel fliegen in den Süden.';
+function k8Winter(kl, schreib) {
+const Z = swWahl(K8_WINTER, 4, w => w[1] + (kl >= 4 ? R.int(0, 1) : '')), arten = ['Winterschlaf', 'Winterruhe', 'Winterstarre', 'Zugvogel'];
+if (schreib || R.chance(.5)) { const q = mkTabelle({ prompt: 'Wie überwintert das Tier? Schreib es auf.', visual: swKasten(arten), head: ['Tier', 'So überwintert es'], rows: Z.map(([t, a]) => [t, [a]]), explain: K8_WINTER_X, key: 'k8wi' + Z.map(z => z[0]).sort().join('|') }); q.genau = true; return q; }
+return mkTabelle({ prompt: 'Wie überwintert das Tier? Kreuze an.', head: ['Tier', ...arten], rows: Z.map(([t, a]) => [t, ...arten.map(x => x === a)]), explain: K8_WINTER_X, key: 'k8wk' + Z.map(z => z[0]).sort().join('|') });
+}
+const K8_INSEKT = [['Biene', true], ['Ameise', true], ['Marienkäfer', true], ['Libelle', true], ['Heuschrecke', true], ['Fliege', true], ['Schmetterling', true], ['Hummel', true], ['Wespe', true],
+['Spinne', false, 'Die Spinne hat acht Beine. Sie ist ein Spinnentier.'], ['Regenwurm', false, 'Der Regenwurm hat gar keine Beine.'], ['Schnecke', false, 'Die Schnecke ist ein Weichtier.'],
+['Tausendfüßer', false, 'Der Tausendfüßer hat viel mehr als sechs Beine.'], ['Assel', false, 'Die Assel hat vierzehn Beine. Sie ist ein Krebstier.'], ['Zecke', false, 'Die Zecke hat acht Beine. Sie ist ein Spinnentier.']];
+function k8Insekt() {
+const r = ksPick(K8_INSEKT.filter(x => x[1]), 2), w = ksPick(K8_INSEKT.filter(x => !x[1]), 2), Z = R.shuffle(r.concat(w));
+return mkStimmt({ prompt: 'Insekt oder kein Insekt? Entscheide bei jedem Tier.', cols: ['Insekt', 'kein Insekt'], colLabels: ['Insekt', 'kein Insekt'], rows: Z.map(([t, ok, k]) => ({ h: k8E(t), c: ok ? 0 : 1, korr: k || '' })),
+explain: 'Insekten haben sechs Beine und drei Körperteile: Kopf, Brust und Hinterleib. ' + w.map(x => x[2]).join(' '), key: 'k8in' + Z.map(z => z[0]).sort().join('|') });
+}
+const K8_ENTW_ART = { Schmetterling: 'der', Marienkäfer: 'der', Frosch: 'der', Biene: 'die' };
+const K8_ENTW = [['Schmetterling', ['Ei', 'Raupe', 'Puppe', 'Schmetterling']], ['Marienkäfer', ['Ei', 'Larve', 'Puppe', 'Marienkäfer']], ['Frosch', ['Laich', 'Kaulquappe', 'Jungfrosch', 'Frosch']], ['Biene', ['Ei', 'Larve', 'Puppe', 'Biene']]];
+function k8Entwicklung() {
+const [t, S] = R.pick(K8_ENTW);
+const q = mkTabelle({ prompt: `Wie entwickelt sich ${K8_ENTW_ART[t]} ${t}? Schreib die Stufen der Reihe nach auf.`, visual: swKasten(R.shuffle(S.slice(1))), head: ['Stufe', 'Name'],
+rows: S.map((s, i) => [`${i + 1}.`, i === 0 ? s : [s]]), explain: S.join(', dann ') + '.', key: 'k8ew' + t });
+q.genau = true; return q;
+}
+
+
+k8Spiel('nf_m_mass34', 'm-groessen', 'Pläne, Maßstab und Komma', 'Maßstab auf Karten und Plänen, Größen mit Komma, Zeitspannen', '🗺️',
+[k8F(k8MassTab, 3), k8F(k8MassPlan, 3), k8F(k8Komma, 3), k8F(k8Komma, 3), k8F(k8ZeitTab, 3), k8F(k8ZeitEnde, 3)],
+[k8F(k8MassTab, 4), k8F(k8MassTab, 4), k8F(k8MassPlan, 4), k8MassLt, k8F(k8Komma, 4), k8F(k8Komma, 4), k8F(k8ZeitTab, 4), k8F(k8ZeitEnde, 4)]);
+k8Spiel('nf_m_knobel34', 'm-profi', 'Rechen-Detektiv und Knobeln', 'Platzhalter, Teilen mit Rest, Teiler, Kombinieren, Fehler finden, große Zahlen', '🔎',
+[k8F(k8Platz, 3), k8F(k8Rest, 3), k8F(k8Kombi, 3), k8F(k8Detektiv, 3), k8F(k8Detektiv, 3), k8F(k8Zahlwort, 3), k8F(k8Stellen, 3)],
+[k8F(k8Platz, 4), k8F(k8Rest, 4), k8Teiler, k8Teiler, k8F(k8Kombi, 4), k8F(k8Detektiv, 4), k8F(k8Detektiv, 4), k8F(k8Zahlwort, 4), k8F(k8Stellen, 4)]);
+k8Spiel('nf_d_gram34', 'd-grammatik', 'Grammatik-Profi 3 und 4', 'Fälle, wörtliche Rede, Zeitformen, Perfekt, Pronomen, Steigern, Satzglieder und Wortarten selbst schreiben', '🧩',
+[k8F(k8RedeLt, 3), k8RedeMx, k8F(k8ZeitForm, 3), k8Perfekt, k8Pronomen, k8Steigern, k8Satzglied, k8Wortart, k8Komposita],
+[k8FallTab, k8FallLt, k8FallKreuz, k8F(k8RedeLt, 4), k8RedeMx, k8F(k8ZeitForm, 4), k8F(k8ZeitForm, 4), k8Satzglied, k8Wortart, k8Steigern]);
+k8Spiel('nf_d_recht34', 'd-schreiben', 'Rechtschreib- und Satz-Profi', 'das oder dass, Sätze verbinden, Nomen-Endungen, lange Selbstlaute, ABC, Wortbausteine und Lesetexte', '📝',
+[k8Lang, k8Lang, k8Abc, k8Vorsilbe, k8Komposita, k8F(k8Lesen, 3), k8F(k8Lesen, 3), ksF(ksDeRechtTipp, ['sz', 'ck', 'tz'], 4)],
+[k8Dass, k8Dass, k8Verbinden, k8Verbinden, k8Endung, k8Endung, k8F(k8Lesen, 4), k8Vorsilbe, ksF(ksDeRechtTipp, ['sz', 'ie', 'tz', 'ck'], 5)]);
+k8Spiel('nf_s_natur34', 'su-forschen', 'Stromkreis, Insekten und Überwintern', 'Leuchtet die Lampe? Leiter und Isolatoren, Insekten erkennen, wie Tiere überwintern und sich entwickeln', '🔋',
+[k8Strom, k8Strom, k8LeiterTab, k8Insekt, k8F(k8Winter, 3), k8Entwicklung, ksF(swBeschriften, 'stromkreis', 4, 3, ['Batterie', 'Lampe', 'Schalter', 'Kabel'])],
+[k8Strom, k8Strom, k8LeiterTab, k8Insekt, k8F(k8Winter, 4), k8F(k8Winter, 4), k8Entwicklung, ksF(swBeschriften, 'stromkreis', 5, 4), ksF(swBeschriften, 'insekt', 5, 4)]);
+
+
+if (typeof lw35 === 'function') {
+lw35('m3z1000', [k8F(k8Zahlwort, 3), k8F(k8Stellen, 3)]); lw35('m3teilen', [k8F(k8Rest, 3)]); lw35('m3groessen', [k8F(k8Komma, 3)]); lw35('m3geld', [k8F(k8Komma, 3)]);
+lw35('m3zeit', [k8F(k8ZeitTab, 3), k8F(k8ZeitEnde, 3)]); lw35('m3rech', [k8F(k8Platz, 3)]); lw35('m3sach', [k8F(k8Kombi, 3)]); lw35('m3schrift', [k8F(k8Detektiv, 3)]); lw35('m3schriftm', [k8F(k8Detektiv, 3)]); lw35('m3daten', [k8F(k8Kombi, 3)]);
+lw35('m4million', [k8F(k8Zahlwort, 4), k8F(k8Stellen, 4)]); lw35('m4massstab', [k8F(k8MassTab, 4), k8F(k8MassPlan, 4), k8MassLt, k8F(k8MassPlan, 4)]); lw35('m4groessen', [k8F(k8Komma, 4)]);
+lw35('m4schriftdiv', [k8F(k8Rest, 4)]); lw35('m4kopf', [k8F(k8Platz, 4), k8Teiler]); lw35('m4schriftas', [k8F(k8Detektiv, 4)]); lw35('m4schriftmal', [k8F(k8Detektiv, 4)]); lw35('m4daten', [k8F(k8Kombi, 4)]); lw35('m4sach', [k8F(k8ZeitEnde, 4)]);
+lw35('m1geld', [k8Geld1, k8Geld1, k8GeldRest, k8GeldLt]);
+lw35('d3rede', [k8F(k8RedeLt, 3), k8RedeMx, k8F(k8RedeLt, 3)]); lw35('d4faelle', [k8FallTab, k8FallLt, k8FallKreuz, k8FallLt]); lw35('d3zeit', [k8F(k8ZeitForm, 3)]); lw35('d3perfekt', [k8Perfekt]);
+lw35('d3pronomen', [k8Pronomen]); lw35('d3steigern', [k8Steigern]); lw35('d3satzgl', [k8Satzglied]); lw35('d3wortarten', [k8Wortart]); lw35('d4zeit', [k8F(k8ZeitForm, 4)]); lw35('d4dasdass', [k8Dass]);
+lw35('s4strom', [k8Strom, k8Strom, k8LeiterTab]); lw35('s4tiere', [k8F(k8Winter, 4), k8Insekt, k8Entwicklung, k8F(k8Winter, 4)]); lw35('s3tiere', [k8Insekt]); lw35('s2wiese', [k8Insekt]);
+lw35('e1numbers', [ksF(swEnZahlen, 1)]);
+}
+lw38('d3wortarten', [k8Wortart, k8Wortart]); lw38('d3pronomen', [k8Pronomen, k8Pronomen]); lw38('d3zeit', [k8F(k8ZeitForm, 3), k8F(k8ZeitForm, 3)]); lw38('d3perfekt', [k8Perfekt, k8Perfekt]);
+lw38('d3satzgl', [k8Satzglied, k8Satzglied]); lw38('d3rede', [k8F(k8RedeLt, 3), k8F(k8RedeLt, 3)]); lw38('d3komposita', [k8Komposita, k8Komposita]); lw38('d3wortfam', [k8Vorsilbe, k8Vorsilbe]);
+lw38('d3lang', [k8Lang, k8Lang]); lw38('d3knifflig', [ksF(ksDeRechtTipp, ['sz'], 4), k8Lang]); lw38('d3woerterbuch', [k8Abc, k8Abc]); lw38('d3steigern', [k8Steigern, k8Steigern]);
+lw38('d3lesen', [k8F(k8Lesen, 3), k8F(k8Lesen, 3)]); lw38('d3texte', [ksF(ksOrdnen, 'de', 3, 3), ksF(ksHoerSatz, 'de', 3, 3)]);
+lw38('d4wortarten', [k8Wortart, k8Wortart]); lw38('d4faelle', [k8FallTab, k8FallLt]); lw38('d4satzgl', [k8Satzglied, k8Satzglied]); lw38('d4zeit', [k8F(k8ZeitForm, 4), k8F(k8ZeitForm, 4)]);
+lw38('d4dasdass', [k8Dass, k8Dass]); lw38('d4komma', [k8Verbinden, k8Verbinden]); lw38('d4gross', [k8Endung, ksF(ksHoerSatz, 'de', 4, 4)]); lw38('d4recht', [k8Endung, ksF(ksDeRechtTipp, ['sz', 'ie', 'tz', 'ck'], 5)]);
+lw38('d4lesen', [k8F(k8Lesen, 4), k8F(k8Lesen, 4)]); lw38('d4texte', [k8F(k8RedeLt, 4), k8Verbinden]);
+lw38('s4strom', [k8LeiterTab]); lw38('s4tiere', [k8F(k8Winter, 4, true), k8Entwicklung]); lw38('s3tiere', [k8Entwicklung]);
+[['m4massstab', 'nf_m_mass34:2'], ['m3groessen', 'nf_m_mass34:1'], ['m3zeit', 'nf_m_mass34:1'], ['m4groessen', 'nf_m_mass34:2'], ['m3teilen', 'nf_m_knobel34:1'], ['m4kopf', 'nf_m_knobel34:2'], ['m4million', 'nf_m_knobel34:2'],
+['d4faelle', 'nf_d_gram34:2'], ['d3rede', 'nf_d_gram34:1'], ['d3zeit', 'nf_d_gram34:1'], ['d4zeit', 'nf_d_gram34:2'], ['d4dasdass', 'nf_d_recht34:2'], ['d4komma', 'nf_d_recht34:2'], ['d3lang', 'nf_d_recht34:1'],
+['s4strom', 'nf_s_natur34:2'], ['s4tiere', 'nf_s_natur34:2']].forEach(([id, sp]) => { const K = typeof kpKap === 'function' && kpKap(id); if (K && K.sp && !K.sp.includes(sp)) K.sp.push(sp); });
 
 /*@@src gym7280.js@@*/
 
