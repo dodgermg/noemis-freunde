@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-V7lF9KSOOOM271gstHsTDuETU/nZB1be8vCSrbc5zI0=' 'sha256-HwPUDfRCzu27uahFSUbgKnx+GVkNmxWy/ianGjTynCY=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-geeUR5KyeZY3dXTzfN+RgPswt6Df0HPEUhD94dXvd10=' 'sha256-rhD6g9q3h7029b0FjGWzfcOyMPA0vlZ3S3brKuT5gmM=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -10437,6 +10437,7 @@ html.vl-drucken #vlDruck, html.vl-drucken #vlDruck * { visibility: visible !impo
 html.vl-drucken, html.vl-drucken body { background: #FFFFFF !important; }
 html.vl-drucken .vl-ptab tr { break-inside: avoid; page-break-inside: avoid; }
 }
+.vl-gerade { margin: -4px 0 10px; font-weight: 700; color: var(--ink-soft); }
 .wdh-card { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; margin: 10px 0 4px; border: 0; cursor: pointer; font: inherit; color: #fff; background: linear-gradient(120deg, #2a6bd6, #173f8a); box-shadow: 0 6px 0 #102c61; }
 .wdh-card:active { transform: translateY(3px); box-shadow: 0 3px 0 #102c61; }
 .wdh-ci { font-size: 44px; line-height: 1; }
@@ -10870,8 +10871,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.42.0';
-var MAP = {"probe":0,"files":[[10860,"fehler_kern.js"],[11150,null],[11152,"data.js"],[11930,"data_more.js"],[12309,"data_su2.js"],[12539,"data_es.js"],[12912,"data_wissen.js"],[13114,"data_v21.js"],[13803,"data_v24.js"],[14294,"data_v25.js"],[14783,"data_v26.js"],[14882,"data_v29.js"],[15194,"data_v30.js"],[15555,"data_v31.js"],[15861,"data_kunst.js"],[16058,"data_v214.js"],[16161,"data_v216.js"],[16454,"schrift.js"],[16758,"eingabe.js"],[16969,"data_k34m.js"],[17490,"data_k34d.js"],[17844,"data_k34s.js"],[18302,"data_v224.js"],[19175,"data_v225w.js"],[19544,"data_v225k.js"],[19988,"data_herz.js"],[20342,"data_fb226.js"],[20485,"data_tf226.js"],[20692,"data_v227a.js"],[21797,"data_v227b.js"],[22751,"data_h28b.js"],[22791,"data_l28a.js"],[23657,"data_l28b.js"],[24837,"data_schaetz.js"],[25319,"data_party8.js"],[25369,"data_alce.js"],[26044,"data_alce2.js"],[26293,"data_alce3.js"],[26710,"data_alce4.js"],[27536,"registry.js"],[28050,"app.js"],[29390,"fun.js"],[29991,"fun2.js"],[30307,"atelier.js"],[30681,"kunst225.js"],[30871,"herz.js"],[31235,"reise.js"],[31537,"iglu.js"],[31703,"offline.js"],[31885,"party.js"],[32369,"meine.js"],[32725,"loeffel.js"],[32896,"trend.js"],[33438,"fun228a.js"],[34300,"fun228b.js"],[34977,"kueche.js"],[36016,"stimme.js"],[36071,"klassen.js"],[36224,"freunde_vorab.js"],[36245,"mut.js"],[36667,"schule.js"],[37156,"fussball226.js"],[37478,"schaetzen.js"],[37909,"party8.js"],[38528,"tiere.js"],[38987,"fussball232.js"],[39202,"party8b.js"],[39504,"weg.js"],[39725,"px.js"],[40181,"px_fein.js"],[40258,"px_data.js"],[40515,"pxwelt.js"],[40599,"px_abenteuer.js"],[41432,"px_abenteuer2.js"],[42187,"px_abenteuer3.js"],[42578,"px_abenteuer4.js"],[42788,"px_baukasten.js"],[42915,"px_abenteuer_fein.js"],[43144,"px_abenteuer_fein2.js"],[43496,"px_abenteuer5.js"],[43903,"px_abenteuer6.js"],[44180,"px_abenteuer7.js"],[44536,"px_level300.js"],[45087,"px_schwach300.js"],[45161,"px_zwei300.js"],[45275,"px_abenteuer8.js"],[45632,"px_abenteuer9.js"],[45986,"px_level660.js"],[46327,"px_abenteuer10.js"],[46476,"px_level730.js"],[46565,"px_abenteuer11.js"],[46719,"px_level740.js"],[46808,"px_geist740.js"],[46904,"px_abenteuer12.js"],[47050,"px_level760.js"],[47139,"px_abenteuer13.js"],[47275,"px_level770.js"],[47364,"px_abenteuer14.js"],[47488,"px_level7130.js"],[47577,"px_abenteuer15.js"],[47744,"px_level7180.js"],[48010,"px_abenteuer16.js"],[48241,"px_level7270.js"],[48415,"lumicheckt300.js"],[48608,"schreiben300.js"],[48822,"rechenkarte300.js"],[48942,"einmaleins730.js"],[49119,"lerncheck300.js"],[49342,"material300.js"],[49672,"lernweg300.js"],[50196,"px_ski.js"],[50838,"px_wurf.js"],[51367,"px_insel.js"],[52568,"px_kicker.js"],[53503,"px_eis.js"],[54489,"px_run.js"],[55704,"px_brk.js"],[56666,"px_pol.js"],[58017,"px_frog.js"],[59277,"px_angel.js"],[60592,"px_golf.js"],[61626,"px_tauch.js"],[62891,"px_hockey.js"],[63847,"px_lab.js"],[65182,"px_plopp.js"],[66388,"px_stadion.js"],[67899,"px_stadion2.js"],[67951,"px_training.js"],[68320,"cm.js"],[68810,"cmwelt.js"],[68866,"cm_baeck.js"],[69659,"cm_bahn.js"],[70423,"cm_detek.js"],[71140,"cm_markt.js"],[71853,"ff.js"],[72010,"ff_mathe.js"],[74000,"ff_deutsch.js"],[75592,"ff_sach_a.js"],[77852,"ff_sach_b.js"],[80082,"ff_sprachen.js"],[82494,"zm.js"],[83407,"tt.js"],[83620,"data_tagebuch.js"],[83663,"data_hoerspiel.js"],[83822,"leseecke.js"],[84149,"kt.js"],[84452,"comicbuch.js"],[84730,"alce.js"],[84893,"alce_aufg.js"],[85084,"formen.js"],[85535,"data_formen.js"],[85776,"data_formen2.js"],[85998,"spielzeit.js"],[86220,"data_faktmeinung.js"],[86339,"data_es248.js"],[86626,"data_en249.js"],[86865,"data_wissen249.js"],[87296,"data_kunst249.js"],[87579,"data_fussball250.js"],[87704,"data_werte252.js"],[87957,"data_lesen252.js"],[88018,"data_k34_252.js"],[88104,"art254.js"],[88222,"data_werte255.js"],[88360,"data_lesen255.js"],[88496,"forscher255.js"],[88644,"zufall250.js"],[88690,"stufe259.js"],[88700,"advent.js"],[88963,"wdh.js"],[89061,"eswarm288.js"],[89112,"abwechslung294.js"],[89187,"bilder293a.js"],[89277,"bilder293b.js"],[89407,"bilder293c.js"],[89505,"bilder293d.js"],[89627,"bilder293e.js"],[89791,"bilder293f.js"],[89872,"bilder292.js"],[90318,"denk.js"],[90355,"data_viaje265.js"],[90498,"klassenarbeit.js"],[90631,"quizduell.js"],[90754,"neu267.js"],[91019,"prog.js"],[91124,"lernstand.js"],[91191,"blatt.js"],[91293,"uebung295.js"],[91615,"schuh296.js"],[91823,"uebung297.js"],[92210,"minus298.js"],[92451,"schrift299.js"],[92579,"data_es271.js"],[92693,"plus269.js"],[92787,"schach.js"],[93019,"schachtaktik.js"],[93271,"schachreise740.js"],[93356,"fun270.js"],[93519,"data_neu274.js"],[93736,"plus272.js"],[93790,"spiele274.js"],[93913,"kasten.js"],[94017,"erklaer.js"],[94130,"apa.js"],[94211,"neu276.js"],[94352,"spiele276.js"],[94402,"neu277.js"],[94581,"spiele277.js"],[94836,"lernen278.js"],[95105,"spiele278.js"],[95448,"lernen279.js"],[95774,"lernen279b.js"],[96183,"spanisch280.js"],[96475,"spanisch283.js"],[96708,"mehr281.js"],[96854,"grafik280.js"],[97233,"tiefsee280.js"],[97511,"abenteuer280.js"],[97723,"abenteuer281.js"],[97835,"design281.js"],[97967,"party281.js"],[98098,"grafik281.js"],[98315,"traumtor292.js"],[98522,"kart293.js"],[98799,"lumi_live.js"],[98915,"sicher.js"],[99099,"stil.js"],[99153,"zurueck287.js"],[99196,"nfbilder300.js"],[99359,"formen300.js"],[99966,"musik300.js"],[100178,"lernweg300b.js"],[100301,"lernweg300c.js"],[100461,"espanol300.js"],[100567,"fabel310_bild.js"],[100818,"fabel310.js"],[101209,"eisbude310.js"],[101435,"turbo310.js"],[101640,"sumo310.js"],[101775,"beifahrer310.js"],[101850,"dreier310.js"],[101966,"ring310.js"],[102075,"loch330.js"],[102425,"reise340.js"],[102495,"fisch340.js"],[103051,"rutsche340.js"],[103462,"knobel340.js"],[103700,"frucht350.js"],[104005,"vulkan350.js"],[104248,"delfin350.js"],[104443,"musik350.js"],[104613,"arcade360.js"],[104729,"strasse360.js"],[105025,"blasen360.js"],[105233,"meer360.js"],[105402,"spirale360.js"],[105566,"sterne360.js"],[105773,"alt360a.js"],[106043,"alt360b.js"],[106236,"alt360c.js"],[106490,"alt360d.js"],[106653,"alt370a.js"],[106850,"alt370b.js"],[107054,"alt370c.js"],[107192,"gl390.js"],[107435,"lauf390.js"],[107944,"ab3_level.js"],[108289,"abenteuer400.js"],[108783,"figuren410.js"],[108878,"kart410.js"],[109231,"show410.js"],[109546,"ball410.js"],[109859,"fussball420.js"],[110284,"farbe420.js"],[110565,"flug430.js"],[110755,"sport430.js"],[111126,"insel440.js"],[111406,"buddel440.js"],[111765,"party450.js"],[112173,"tiere450.js"],[112585,"malbuch460a.js"],[112908,"malbuch460b.js"],[113167,"malbuch460c.js"],[113272,"malkunst590.js"],[113814,"malweihn7180.js"],[114225,"malweihn7230.js"],[114556,"malweich7240.js"],[115100,"malweich7250.js"],[115430,"malszene7260.js"],[116240,"airhockey470.js"],[116517,"zwei480.js"],[116551,"minigolf480.js"],[116828,"schneeball480.js"],[117126,"billard480.js"],[117351,"kissen490.js"],[117697,"gleiter490.js"],[118071,"koch490.js"],[118505,"pxzwei501.js"],[118528,"belohnung311.js"],[118689,"belohnung480.js"],[118772,"einst502.js"],[118813,"pixmal510_bilder.js"],[119125,"pixmal530_bilder.js"],[119247,"pixmal7180_bilder.js"],[119287,"pixmal510.js"],[119889,"druck311.js"],[120071,"zwei580.js"],[120258,"gym550.js"],[120582,"gym550_mathe5.js"],[120850,"gym550_deutsch5.js"],[121052,"gym550_englisch5.js"],[121163,"gym550_nawi5.js"],[121426,"gym550_gesell5.js"],[121660,"gym550_mehr5.js"],[121814,"gym600_mathe6.js"],[122060,"gym600_deutsch6.js"],[122222,"gym600_englisch6.js"],[122375,"gym600_nawi6.js"],[122663,"gym600_gesell6.js"],[122868,"gym630_mathe7.js"],[123149,"gym630_mathe8.js"],[123368,"gym630_deutsch.js"],[123640,"gym630_englisch.js"],[123860,"gym630_nawi7.js"],[124108,"gym630_nawi8.js"],[124348,"gym630_gesell.js"],[124724,"gym630_mehr.js"],[125092,"gym700_5.js"],[125627,"gym700_6a.js"],[126018,"gym700_6b.js"],[126378,"gym720_7a.js"],[126683,"gym720_7b.js"],[127072,"gym720_8a.js"],[127355,"gym720_8b.js"],[127870,"gym730_56.js"],[128087,"gym740_mehr.js"],[128256,"gym740_9.js"],[128642,"gym750_d5.js"],[128771,"gym750_e5.js"],[128977,"gym750_e67.js"],[129072,"gym750_nawi.js"],[129217,"gym750_gesell.js"],[129370,"gym750_mathe.js"],[129641,"gym790_9m.js"],[129953,"gym790_9de.js"],[130392,"gym790_9n.js"],[130805,"gym790_9g.js"],[131192,"gym790_tief.js"],[131486,"gym7100_9.js"],[131664,"gym7130_10m.js"],[132103,"gym7130_10g.js"],[132485,"gym7130_10s.js"],[132704,"k2_610.js"],[132781,"k2_sach610a.js"],[133030,"k2_sach610b.js"],[133525,"k2_deutsch610.js"],[133859,"k2_englisch610.js"],[134024,"k34_650.js"],[134301,"k34_sach650b.js"],[134610,"k34_sach650c.js"],[135039,"k34_deutsch650.js"],[135418,"k34_mehr650.js"],[136090,"lern670.js"],[136166,"werte680.js"],[136588,"kunst680.js"],[136994,"englisch680.js"],[137214,"englisch750.js"],[137412,"kunst690.js"],[137506,"hoeren690.js"],[137648,"werte700.js"],[137918,"kunst700.js"],[138250,"es710.js"],[138705,"mehr710.js"],[139062,"es720.js"],[139574,"mehr730.js"],[139841,"mehr730d.js"],[139945,"mathe740.js"],[140226,"es740.js"],[140310,"es750.js"],[140458,"deutsch740.js"],[140629,"deutsch750.js"],[140845,"spiele760.js"],[141075,"lernen770.js"],[141302,"m4_7100.js"],[141549,"k4_7100.js"],[141912,"musport_7110.js"],[142593,"fit_7130.js"],[142729,"es7130.js"],[142849,"kunst7140.js"],[142893,"lehrplan7140.js"],[143081,"merkblatt7140.js"],[143370,"ratebremse770.js"],[143426,"pixel611.js"],[143462,"px620.js"],[143649,"px_arena.js"],[144042,"px_billard.js"],[144303,"px_koch.js"],[144702,"px_kart.js"],[145062,"px640.js"],[145085,"px_kissen.js"],[145466,"px_autoball.js"],[145761,"px_buddel.js"],[145993,"px_inselab.js"],[146225,"px720.js"],[146344,"px_tennis.js"],[146737,"px_natur.js"],[147294,"px_zweiweg.js"],[147672,"px_takt.js"],[148016,"px_buch.js"],[148390,"px_dorf.js"],[148800,"px_turm770.js"],[149092,"px_schlange770.js"],[149295,"px_bloecke770.js"],[149517,"px_kraft7180.js"],[149968,"px_karriere7180.js"],[150283,"px_tierfreunde7180.js"],[150555,"px_geschichte7180.js"],[150822,"lg800_basis.js"],[150986,"lg800_garten.js"],[151211,"lg800_bahnhof.js"],[151435,"lg800_karte.js"],[151724,"gym800_koord.js"],[151874,"lg810_kombi.js"],[152109,"lg810_buecherei.js"],[152326,"uebung7190.js"],[152612,"uebung7200.js"],[152882,"uebung7210.js"],[153010,"uebung7220.js"],[153312,"uebung7280.js"],[153872,"uebung7281.js"],[154210,"klasse7320.js"],[154728,"klasse7321.js"],[155184,"klasse7322.js"],[155500,"klasse7330.js"],[155798,"klasse7331.js"],[156048,"klasse7332.js"],[156285,"aufg7340.js"],[156719,"neu7340a.js"],[156933,"neu7340b.js"],[157040,"neu7340c.js"],[157182,"lernweg7350.js"],[157278,"lernweg7351.js"],[157432,"lernweg7360.js"],[157591,"kurs7370.js"],[157995,"schreiben7380.js"],[158379,"verkehr7380.js"],[158610,"kl34_7380.js"],[159074,"dicht7390.js"],[159287,"gym7280.js"],[159660,"gym7340.js"],[159807,"gym7341.js"],[159984,"schlitten7280.js"],[160321,"px_comic7290.js"],[160458,"px_comicfig7300.js"],[160767,"px_comicfig7310.js"],[161557,"px_comicfig7320.js"],[162243,"px_kulisse7410.js"],[162456,"data_vokabel7420.js"],[163057,"vokabel7420.js"],[163274,"druck7360.js"],[163387,"freunde.js"],[163524,"start.js"],[163534,null],[163544,null]]};
+var VER = '7.43.0';
+var MAP = {"probe":0,"files":[[10861,"fehler_kern.js"],[11151,null],[11153,"data.js"],[11931,"data_more.js"],[12310,"data_su2.js"],[12540,"data_es.js"],[12913,"data_wissen.js"],[13115,"data_v21.js"],[13804,"data_v24.js"],[14295,"data_v25.js"],[14784,"data_v26.js"],[14883,"data_v29.js"],[15195,"data_v30.js"],[15556,"data_v31.js"],[15862,"data_kunst.js"],[16059,"data_v214.js"],[16162,"data_v216.js"],[16455,"schrift.js"],[16759,"eingabe.js"],[16970,"data_k34m.js"],[17491,"data_k34d.js"],[17845,"data_k34s.js"],[18303,"data_v224.js"],[19176,"data_v225w.js"],[19545,"data_v225k.js"],[19989,"data_herz.js"],[20343,"data_fb226.js"],[20486,"data_tf226.js"],[20693,"data_v227a.js"],[21798,"data_v227b.js"],[22752,"data_h28b.js"],[22792,"data_l28a.js"],[23658,"data_l28b.js"],[24838,"data_schaetz.js"],[25320,"data_party8.js"],[25370,"data_alce.js"],[26045,"data_alce2.js"],[26294,"data_alce3.js"],[26711,"data_alce4.js"],[27537,"registry.js"],[28051,"app.js"],[29392,"fun.js"],[29993,"fun2.js"],[30309,"atelier.js"],[30683,"kunst225.js"],[30873,"herz.js"],[31237,"reise.js"],[31539,"iglu.js"],[31705,"offline.js"],[31887,"party.js"],[32371,"meine.js"],[32727,"loeffel.js"],[32898,"trend.js"],[33440,"fun228a.js"],[34302,"fun228b.js"],[34979,"kueche.js"],[36018,"stimme.js"],[36073,"klassen.js"],[36226,"freunde_vorab.js"],[36247,"mut.js"],[36669,"schule.js"],[37158,"fussball226.js"],[37480,"schaetzen.js"],[37911,"party8.js"],[38530,"tiere.js"],[38989,"fussball232.js"],[39204,"party8b.js"],[39506,"weg.js"],[39727,"px.js"],[40183,"px_fein.js"],[40260,"px_data.js"],[40517,"pxwelt.js"],[40601,"px_abenteuer.js"],[41434,"px_abenteuer2.js"],[42189,"px_abenteuer3.js"],[42580,"px_abenteuer4.js"],[42790,"px_baukasten.js"],[42917,"px_abenteuer_fein.js"],[43146,"px_abenteuer_fein2.js"],[43498,"px_abenteuer5.js"],[43905,"px_abenteuer6.js"],[44182,"px_abenteuer7.js"],[44538,"px_level300.js"],[45089,"px_schwach300.js"],[45163,"px_zwei300.js"],[45277,"px_abenteuer8.js"],[45634,"px_abenteuer9.js"],[45988,"px_level660.js"],[46329,"px_abenteuer10.js"],[46478,"px_level730.js"],[46567,"px_abenteuer11.js"],[46721,"px_level740.js"],[46810,"px_geist740.js"],[46906,"px_abenteuer12.js"],[47052,"px_level760.js"],[47141,"px_abenteuer13.js"],[47277,"px_level770.js"],[47366,"px_abenteuer14.js"],[47490,"px_level7130.js"],[47579,"px_abenteuer15.js"],[47746,"px_level7180.js"],[48012,"px_abenteuer16.js"],[48243,"px_level7270.js"],[48417,"lumicheckt300.js"],[48610,"schreiben300.js"],[48824,"rechenkarte300.js"],[48944,"einmaleins730.js"],[49121,"lerncheck300.js"],[49344,"material300.js"],[49674,"lernweg300.js"],[50198,"px_ski.js"],[50840,"px_wurf.js"],[51369,"px_insel.js"],[52570,"px_kicker.js"],[53505,"px_eis.js"],[54491,"px_run.js"],[55706,"px_brk.js"],[56668,"px_pol.js"],[58019,"px_frog.js"],[59279,"px_angel.js"],[60594,"px_golf.js"],[61628,"px_tauch.js"],[62893,"px_hockey.js"],[63849,"px_lab.js"],[65184,"px_plopp.js"],[66390,"px_stadion.js"],[67901,"px_stadion2.js"],[67953,"px_training.js"],[68322,"cm.js"],[68812,"cmwelt.js"],[68868,"cm_baeck.js"],[69661,"cm_bahn.js"],[70425,"cm_detek.js"],[71142,"cm_markt.js"],[71855,"ff.js"],[72012,"ff_mathe.js"],[74002,"ff_deutsch.js"],[75594,"ff_sach_a.js"],[77854,"ff_sach_b.js"],[80084,"ff_sprachen.js"],[82496,"zm.js"],[83409,"tt.js"],[83622,"data_tagebuch.js"],[83665,"data_hoerspiel.js"],[83824,"leseecke.js"],[84151,"kt.js"],[84454,"comicbuch.js"],[84732,"alce.js"],[84895,"alce_aufg.js"],[85086,"formen.js"],[85537,"data_formen.js"],[85778,"data_formen2.js"],[86000,"spielzeit.js"],[86222,"data_faktmeinung.js"],[86341,"data_es248.js"],[86628,"data_en249.js"],[86867,"data_wissen249.js"],[87298,"data_kunst249.js"],[87581,"data_fussball250.js"],[87706,"data_werte252.js"],[87959,"data_lesen252.js"],[88020,"data_k34_252.js"],[88106,"art254.js"],[88224,"data_werte255.js"],[88362,"data_lesen255.js"],[88498,"forscher255.js"],[88646,"zufall250.js"],[88692,"stufe259.js"],[88702,"advent.js"],[88965,"wdh.js"],[89063,"eswarm288.js"],[89114,"abwechslung294.js"],[89189,"bilder293a.js"],[89279,"bilder293b.js"],[89409,"bilder293c.js"],[89507,"bilder293d.js"],[89629,"bilder293e.js"],[89793,"bilder293f.js"],[89874,"bilder292.js"],[90320,"denk.js"],[90357,"data_viaje265.js"],[90500,"klassenarbeit.js"],[90633,"quizduell.js"],[90756,"neu267.js"],[91021,"prog.js"],[91126,"lernstand.js"],[91193,"blatt.js"],[91295,"uebung295.js"],[91617,"schuh296.js"],[91825,"uebung297.js"],[92212,"minus298.js"],[92453,"schrift299.js"],[92581,"data_es271.js"],[92695,"plus269.js"],[92789,"schach.js"],[93021,"schachtaktik.js"],[93273,"schachreise740.js"],[93358,"fun270.js"],[93521,"data_neu274.js"],[93738,"plus272.js"],[93792,"spiele274.js"],[93915,"kasten.js"],[94019,"erklaer.js"],[94132,"apa.js"],[94213,"neu276.js"],[94354,"spiele276.js"],[94404,"neu277.js"],[94583,"spiele277.js"],[94838,"lernen278.js"],[95107,"spiele278.js"],[95450,"lernen279.js"],[95776,"lernen279b.js"],[96185,"spanisch280.js"],[96477,"spanisch283.js"],[96710,"mehr281.js"],[96856,"grafik280.js"],[97235,"tiefsee280.js"],[97513,"abenteuer280.js"],[97725,"abenteuer281.js"],[97837,"design281.js"],[97969,"party281.js"],[98100,"grafik281.js"],[98317,"traumtor292.js"],[98524,"kart293.js"],[98801,"lumi_live.js"],[98917,"sicher.js"],[99101,"stil.js"],[99155,"zurueck287.js"],[99198,"nfbilder300.js"],[99361,"formen300.js"],[99968,"musik300.js"],[100180,"lernweg300b.js"],[100303,"lernweg300c.js"],[100463,"espanol300.js"],[100569,"fabel310_bild.js"],[100820,"fabel310.js"],[101211,"eisbude310.js"],[101437,"turbo310.js"],[101642,"sumo310.js"],[101777,"beifahrer310.js"],[101852,"dreier310.js"],[101968,"ring310.js"],[102077,"loch330.js"],[102427,"reise340.js"],[102497,"fisch340.js"],[103053,"rutsche340.js"],[103464,"knobel340.js"],[103702,"frucht350.js"],[104007,"vulkan350.js"],[104250,"delfin350.js"],[104445,"musik350.js"],[104615,"arcade360.js"],[104731,"strasse360.js"],[105027,"blasen360.js"],[105235,"meer360.js"],[105404,"spirale360.js"],[105568,"sterne360.js"],[105775,"alt360a.js"],[106045,"alt360b.js"],[106238,"alt360c.js"],[106492,"alt360d.js"],[106655,"alt370a.js"],[106852,"alt370b.js"],[107056,"alt370c.js"],[107194,"gl390.js"],[107437,"lauf390.js"],[107946,"ab3_level.js"],[108291,"abenteuer400.js"],[108785,"figuren410.js"],[108880,"kart410.js"],[109233,"show410.js"],[109548,"ball410.js"],[109861,"fussball420.js"],[110286,"farbe420.js"],[110567,"flug430.js"],[110757,"sport430.js"],[111128,"insel440.js"],[111408,"buddel440.js"],[111767,"party450.js"],[112175,"tiere450.js"],[112587,"malbuch460a.js"],[112910,"malbuch460b.js"],[113169,"malbuch460c.js"],[113274,"malkunst590.js"],[113816,"malweihn7180.js"],[114227,"malweihn7230.js"],[114558,"malweich7240.js"],[115102,"malweich7250.js"],[115432,"malszene7260.js"],[116242,"airhockey470.js"],[116519,"zwei480.js"],[116553,"minigolf480.js"],[116830,"schneeball480.js"],[117128,"billard480.js"],[117353,"kissen490.js"],[117699,"gleiter490.js"],[118073,"koch490.js"],[118507,"pxzwei501.js"],[118530,"belohnung311.js"],[118691,"belohnung480.js"],[118774,"einst502.js"],[118815,"pixmal510_bilder.js"],[119127,"pixmal530_bilder.js"],[119249,"pixmal7180_bilder.js"],[119289,"pixmal510.js"],[119891,"druck311.js"],[120073,"zwei580.js"],[120260,"gym550.js"],[120584,"gym550_mathe5.js"],[120852,"gym550_deutsch5.js"],[121054,"gym550_englisch5.js"],[121165,"gym550_nawi5.js"],[121428,"gym550_gesell5.js"],[121662,"gym550_mehr5.js"],[121816,"gym600_mathe6.js"],[122062,"gym600_deutsch6.js"],[122224,"gym600_englisch6.js"],[122377,"gym600_nawi6.js"],[122665,"gym600_gesell6.js"],[122870,"gym630_mathe7.js"],[123151,"gym630_mathe8.js"],[123370,"gym630_deutsch.js"],[123642,"gym630_englisch.js"],[123862,"gym630_nawi7.js"],[124110,"gym630_nawi8.js"],[124350,"gym630_gesell.js"],[124726,"gym630_mehr.js"],[125094,"gym700_5.js"],[125629,"gym700_6a.js"],[126020,"gym700_6b.js"],[126380,"gym720_7a.js"],[126685,"gym720_7b.js"],[127074,"gym720_8a.js"],[127357,"gym720_8b.js"],[127872,"gym730_56.js"],[128089,"gym740_mehr.js"],[128258,"gym740_9.js"],[128644,"gym750_d5.js"],[128773,"gym750_e5.js"],[128979,"gym750_e67.js"],[129074,"gym750_nawi.js"],[129219,"gym750_gesell.js"],[129372,"gym750_mathe.js"],[129643,"gym790_9m.js"],[129955,"gym790_9de.js"],[130394,"gym790_9n.js"],[130807,"gym790_9g.js"],[131194,"gym790_tief.js"],[131488,"gym7100_9.js"],[131666,"gym7130_10m.js"],[132105,"gym7130_10g.js"],[132487,"gym7130_10s.js"],[132706,"k2_610.js"],[132783,"k2_sach610a.js"],[133032,"k2_sach610b.js"],[133527,"k2_deutsch610.js"],[133861,"k2_englisch610.js"],[134026,"k34_650.js"],[134303,"k34_sach650b.js"],[134612,"k34_sach650c.js"],[135041,"k34_deutsch650.js"],[135420,"k34_mehr650.js"],[136092,"lern670.js"],[136168,"werte680.js"],[136590,"kunst680.js"],[136996,"englisch680.js"],[137216,"englisch750.js"],[137414,"kunst690.js"],[137508,"hoeren690.js"],[137650,"werte700.js"],[137920,"kunst700.js"],[138252,"es710.js"],[138707,"mehr710.js"],[139064,"es720.js"],[139576,"mehr730.js"],[139843,"mehr730d.js"],[139947,"mathe740.js"],[140228,"es740.js"],[140312,"es750.js"],[140460,"deutsch740.js"],[140631,"deutsch750.js"],[140847,"spiele760.js"],[141077,"lernen770.js"],[141304,"m4_7100.js"],[141551,"k4_7100.js"],[141914,"musport_7110.js"],[142595,"fit_7130.js"],[142731,"es7130.js"],[142851,"kunst7140.js"],[142895,"lehrplan7140.js"],[143083,"merkblatt7140.js"],[143372,"ratebremse770.js"],[143428,"pixel611.js"],[143464,"px620.js"],[143651,"px_arena.js"],[144044,"px_billard.js"],[144305,"px_koch.js"],[144704,"px_kart.js"],[145064,"px640.js"],[145087,"px_kissen.js"],[145468,"px_autoball.js"],[145763,"px_buddel.js"],[145995,"px_inselab.js"],[146227,"px720.js"],[146346,"px_tennis.js"],[146739,"px_natur.js"],[147303,"px_zweiweg.js"],[147681,"px_takt.js"],[148026,"px_buch.js"],[148401,"px_dorf.js"],[148811,"px_turm770.js"],[149103,"px_schlange770.js"],[149306,"px_bloecke770.js"],[149528,"px_kraft7180.js"],[149979,"px_karriere7180.js"],[150294,"px_tierfreunde7180.js"],[150566,"px_geschichte7180.js"],[150833,"lg800_basis.js"],[150997,"lg800_garten.js"],[151222,"lg800_bahnhof.js"],[151446,"lg800_karte.js"],[151735,"gym800_koord.js"],[151885,"lg810_kombi.js"],[152120,"lg810_buecherei.js"],[152337,"uebung7190.js"],[152623,"uebung7200.js"],[152893,"uebung7210.js"],[153021,"uebung7220.js"],[153323,"uebung7280.js"],[153883,"uebung7281.js"],[154221,"klasse7320.js"],[154739,"klasse7321.js"],[155195,"klasse7322.js"],[155511,"klasse7330.js"],[155809,"klasse7331.js"],[156059,"klasse7332.js"],[156296,"aufg7340.js"],[156730,"neu7340a.js"],[156944,"neu7340b.js"],[157051,"neu7340c.js"],[157193,"lernweg7350.js"],[157289,"lernweg7351.js"],[157443,"lernweg7360.js"],[157602,"kurs7370.js"],[158006,"schreiben7380.js"],[158390,"verkehr7380.js"],[158621,"kl34_7380.js"],[159085,"dicht7390.js"],[159298,"gym7280.js"],[159671,"gym7340.js"],[159818,"gym7341.js"],[159995,"schlitten7280.js"],[160332,"px_comic7290.js"],[160469,"px_comicfig7300.js"],[160778,"px_comicfig7310.js"],[161568,"px_comicfig7320.js"],[162254,"px_kulisse7410.js"],[162467,"px_kulisse7430.js"],[162554,"data_vokabel7420.js"],[163155,"data_vokabel7430.js"],[163400,"vokabel7420.js"],[163638,"druck7360.js"],[163751,"freunde.js"],[163888,"start.js"],[163898,null],[163908,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -28051,9 +28052,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.42.0';
+const APP_VERSION = '7.43.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.43.0", d: "10.12.2026", t: ["Elf neue Vokabellisten: Im Klassenzimmer, Schulfächer und Stundenplan, Urlaub und Reisen, Ferien und Ausflüge, Länder und Sprachen, So sehe ich aus, Mein Tag, Einkaufen, Wo ist es?, Berufe sowie Fasching und Karneval. Jetzt sind es 40 Listen, alle zum Anhören, Abdecken und Ausdrucken.", "Neu oben in den Vokabellisten: „📌 Gerade dran“ zeigt die Listen, die zum Unterricht passen. Für Spanisch kommen sie aus der aktuellen Stunde im Spanischkurs, für Englisch aus dem Schulthema, das im Lernweg eingestellt ist (sonst aus dem nächsten Kapitel im Lernweg). Die Karte in der Englisch- und der Spanisch-Welt zeigt das auch an. Darunter steht wie bisher, was zur Jahreszeit passt.", "Lumis Zauberbuch in neuer Grafik: Hinter dem Weg stehen jetzt zwei Ebenen aus Bastelpapier, die beim Laufen langsamer mitwandern, so wirkt jede Seite tief. Jedes Kapitel hat eigene Ebenen: Hügel mit Bäumen, Wellen mit Segelbooten, Wolken mit Schlössern und Nachthügel mit Häusern, in denen Licht brennt.", "Takt-Show und Naturretter gemalt: In der Takt-Show stehen die Pinguine vor Gletscherbergen, auf einer Blumenwiese oder unter dem Polarlicht. Beim Naturretter stehen Berge und Hügel hinter der Insel, und mit jedem Bau werden auch die Hügel in der Ferne grüner und es wachsen Bäume darauf."] },
 { v: "7.42.0", d: "10.12.2026", t: ["Neu in der Englisch- und der Spanisch-Welt: Vokabellisten zu 29 Themen, von Weihnachten, Winter und Silvester über Familie, Schule, Tiere, Essen und Kleidung bis zu Farben, Zahlen, Wochentagen und Wetter. Jede Liste mit Bild, Deutsch, Englisch und Spanisch und kleinen Sätzen zum Thema. Oben steht immer, was gerade zur Jahreszeit passt.", "Lernen ohne Spiel: Jedes Wort antippen und anhören, mit „Alles vorlesen“ die ganze Liste hören, Deutsch oder die Fremdsprache abdecken und sich selbst abfragen. Die Artikel sind farbig (der blau, die rot, das grün, auf Spanisch el blau und la rot).", "Zum Ausdrucken: Jede Liste als Lernliste, als Übungsblatt zum Selberschreiben mit Lösung auf Seite 2 oder als Faltblatt zum Abfragen.", "Mit „Kann ich!“ bekommt eine gelernte Liste einen Haken, so sieht man in der Übersicht, was schon sitzt."] },
 { v: "7.41.0", d: "08.12.2026", t: ["Pause in allen 41 Pixel-Spielen: Oben gibt es jetzt einen Pause-Knopf. Geht das iPad in den Ruhezustand oder wechselt man kurz in eine andere App, pausiert das Spiel von selbst und geht erst mit „Weiter“ weiter, so geht beim Zurückkommen kein Leben verloren.", "Lumis Tierfreunde in neuer Grafik: Die vier Gebiete sind jetzt richtig gemalt, die Blumenwiese mit Bergen und Blumen, der Sonnenstrand mit Meer und Palmen, der Zauberwald mit Tannen, Lichtstrahlen und Glühwürmchen, der Feuerberg mit rauchendem Vulkan und Glut. Die Büsche passen zum Gebiet, im Duell stehen die Schimmerlinge auf eigenen Kampfplätzen.", "Eisblock-Regen spielt vor einer gemalten Bergwelt: Tag mit Sonne, Gletscher, Abendrot und eine Nacht mit Sternen, Mond und Polarlicht.", "Iglu-Verteidigung und Seeschlangen-Arena: Schnee, Wiese, Sand und Fels mit Glut statt Schachbrett-Feldern. In der Arena schimmert Licht über den Meeresboden, dazu Eisschollen, Korallen und Steine am Rand."] },
 { v: "7.40.0", d: "08.12.2026", t: ["Schneller Start: Die App startet jetzt immer sofort aus dem Speicher, auch bei langsamem WLAN (vorher bis zu 8 Sekunden Warten). Neue Versionen lädt sie im Hintergrund und wechselt von selbst, sobald die Startseite offen ist, mitten in einem Spiel oder einer Übung nie.", "Offline: Nach dem zweiten Update startete die App ohne Internet und im Reise-Modus aus Versehen die vorige Version. Das ist behoben, im Flugmodus kommt immer die neueste gespeicherte Version.", "Pixel-Spiele laufen deutlich flüssiger: Die Zeichenfläche ist nur noch so groß wie nötig und wird beim Anzeigen vergrößert, gleich scharf wie vorher. Das spart bei jedem Bild Rechenzeit und Speicher, besonders bei feiner Grafik. Hinter Aufgaben-Fenstern wird seltener gemalt, das schont den Akku.", "Spielhalle: Die gezeichneten Spiele (zum Beispiel Frucht-Schnitt, Vulkan-Sprung, Delfin-Show, Pinguin-Rutsche) schalten auf langsamen Geräten von selbst auf etwas weniger Bildpunkte, damit sie flüssig bleiben."] },
@@ -147222,12 +147224,19 @@ const sx = W * .16, sy = 26; px72Licht(g, sx, sy, 34, '255,240,180', .9); px72Kr
 if (fx >= 2) { g.globalAlpha = .1; for (let i = 0; i < 5; i++) { const a = .35 + i * .22; pxTri(g, sx, sy, sx + Math.cos(a) * 260, sy + Math.sin(a) * 260, sx + Math.cos(a + .07) * 260, sy + Math.sin(a + .07) * 260, '#fffbe0'); } g.globalAlpha = 1; }
 for (let i = 0; i < 4; i++) { const x = W * .3 + r() * W * .7, y = 14 + r() * 30, w = 24 + r() * 26; px72Ell(g, x, y, w, w * .3, 'rgba(255,255,255,.85)'); px72Ell(g, x + w * .22, y - w * .14, w * .5, w * .34, 'rgba(255,255,255,.92)'); }
 
+const ku = typeof pxKuBerge === 'function' && !window.LW_KU_AUS, gr = (c, k) => px72Mix(px72Mix(c, P.kahl, .55), c, f * (k || 1));
+if (ku && art !== 'kueste') {
+pxKuBerge(g, W, GY - 16, GY * .36, '#a9bfd8', 50 + art.length, { schatten: '#8fa8c6', schnee: '#ffffff', schnee2: '#e2ecf6', tief: H });
+if (art !== 'wald') { pxKuHuegel(g, W, GY - 8, GY * .16, gr(P.ferne), 60 + art.length, { kante: gr(px72Mix(P.ferne, '#ffffff', .35)), tief: H });
+const R2 = pxKuR(70 + art.length), nb = Math.round(2 + f * 7); for (let i = 0; i < nb; i++) pxKuBaum(g, R2() * W, GY - 8 - R2() * 6, 6 + R2() * 4, gr(P.gruen2), gr(P.gruen)); }
+}
+if (ku && art === 'kueste') { px72Ell(g, W * .55, GY - 30, W * .3, 12, gr('#7fbf86')); px72Ell(g, W * .6, GY - 34, W * .14, 10, gr('#8fcf96')); }
 if (art === 'kueste') {
 pxRect(g, 0, GY - 24, W, 24, '#4f9ee0'); pxRect(g, 0, GY - 24, W, 1, '#bfe6ff'); for (let i = 0; i < 14; i++) pxRect(g, r() * W, GY - 22 + r() * 18, 4 + r() * 6, 1, '#8fd0ff');
 const lx = W * .82; pxRect(g, lx - 3, GY - 46, 6, 24, K); for (let i = 0; i < 4; i++) pxRect(g, lx - 2, GY - 45 + i * 6, 4, 3, i % 2 ? '#ffffff' : '#e8463a'); pxRect(g, lx - 4, GY - 49, 8, 3, K); pxRect(g, lx - 2, GY - 48, 4, 1.5, '#ffd84a'); if (fx) px72Licht(g, lx, GY - 47, 8, '255,230,120', .6);
 } else if (art === 'wald') {
-for (let i = 0; i < 16; i++) { const x = r() * W, h = 20 + r() * 22; if (i % 3) pxTri(g, x - 8, GY - 6, x + 8, GY - 6, x, GY - 6 - h, px72Mix(P.ferne, '#bfe0d0', .25)); else px72Kreis(g, x, GY - 12 - h * .4, 9, px72Mix(P.ferne, '#bfe0d0', .15)); }
-} else for (let x = -20; x < W + 20; x += 34) px72Ell(g, x + r() * 10, GY - 22 - r() * 8, 50, 30, px72Mix(P.ferne, '#ffffff', .25));
+for (let i = 0; i < 16; i++) { const x = r() * W, h = 20 + r() * 22; if (i % 3) pxTri(g, x - 8, GY - 6, x + 8, GY - 6, x, GY - 6 - h, ku ? gr(px72Mix(P.ferne, '#bfe0d0', .25), .8) : px72Mix(P.ferne, '#bfe0d0', .25)); else px72Kreis(g, x, GY - 12 - h * .4, 9, ku ? gr(px72Mix(P.ferne, '#bfe0d0', .15), .8) : px72Mix(P.ferne, '#bfe0d0', .15)); }
+} else if (!ku) for (let x = -20; x < W + 20; x += 34) px72Ell(g, x + r() * 10, GY - 22 - r() * 8, 50, 30, px72Mix(P.ferne, '#ffffff', .25));
 if (art === 'garten') for (let x = 2; x < W; x += 9) { pxRect(g, x, GY - 11, 2, 9, '#f4e8d0'); pxRect(g, x, GY - 12, 2, 1, '#e8d8b8'); } if (art === 'garten') pxRect(g, 0, GY - 8, W, 1.5, '#e8d8b8');
 
 const gras = px72Mix(P.kahl, P.gruen, f), gras2 = px72Mix(px72Mix(P.kahl, '#8a7a60', .3), P.gruen2, f);
@@ -147980,8 +147989,9 @@ A.cues.forEach(c => { if (c.sc === 's' && c.text !== 'WECHSEL!' && A.t >= c.t &&
 function pxTkDraw(G, g) {
 const run = G.run, A = G.A; if (!A) return;
 const fx = px72Fx(run), W = run.W, sc = pxTkSzene(A), GY = pxTkGY(run);
-px72BildMalen(g, run, pxTkHinter(run, sc, A.L.nacht));
-if (fx >= 2 && sc === 'f' && A.L.nacht) for (let i = 0; i < 3; i++) { g.globalAlpha = .12 + .06 * Math.sin(A.t * .8 + i); px72Verlauf(g, 0, 18 + i * 12, W, 16, ['rgba(120,255,200,0)', 'rgba(120,255,200,.9)', 'rgba(120,255,200,0)']); g.globalAlpha = 1; }
+const ku = typeof pxKuTakt === 'function' && pxKuTakt(g, run, sc, A.L.nacht, A.t);
+if (!ku) px72BildMalen(g, run, pxTkHinter(run, sc, A.L.nacht));
+if (!ku && fx >= 2 && sc === 'f' && A.L.nacht) for (let i = 0; i < 3; i++) { g.globalAlpha = .12 + .06 * Math.sin(A.t * .8 + i); px72Verlauf(g, 0, 18 + i * 12, W, 16, ['rgba(120,255,200,0)', 'rgba(120,255,200,.9)', 'rgba(120,255,200,0)']); g.globalAlpha = 1; }
 px72FunkenMalen(g, run);
 if (sc === 'f') pxTkSzeneFisch(g, G, A, fx); else if (sc === 'e') pxTkSzeneEcho(g, G, A, fx); else pxTkSzeneSeil(g, G, A, fx);
 pxPartsDraw(g, run);
@@ -148299,6 +148309,7 @@ const run = G.run, A = G.A; if (!A) return;
 const T = PXBU.T, MY = PXBU.MY, P = A.L.P, fx = px72Fx(run), W = run.W, H = run.H, cam = pxR(A.cam), K = PXC.k, Lu = A.lu;
 const cx = x => x - cam;
 px72BildMalen(g, run, pxBuHimmel(run, A));
+if (typeof pxKuPapier === 'function') pxKuPapier(g, run, A.L.w, cam, A.t);
 px72FunkenMalen(g, run, cam);
 
 A.deko.forEach(d => { const sx = cx(d.c * T) * .9 + W * .05, GYd = MY + (12 - d.gh) * T; if (sx < -40 || sx > W + 40) return; const auf = fx ? pxnCl((W * 1.02 - sx) / (W * .28), 0, 1) : 1; pxBuDeko(g, A, d, sx, GYd, 1 - Math.pow(1 - auf, 3), fx); });
@@ -162326,7 +162337,7 @@ pxKuVerlauf(g, x0, y0, w, h, B.f);
 const n = Math.round(w * h / 90);
 for (let i = 0; i < n; i++) {
 const x = x0 + R() * w, y = y0 + 2 + R() * (h - 3), tiefe = (y - y0) / h, s = .7 + tiefe * .8;
-if (art === 'wiese' || art === 'wald') {
+if (art === 'wiese' || art === 'wald' || art === 'nachtwiese') {
 const c = R() < .5 ? B.halm : B.halm2; pxRect(g, x, y - 2 * s, 1, 2 * s, c); pxRect(g, x - 1, y - 1 * s, 1, 1 * s, c); pxRect(g, x + 1, y - 1.5 * s, 1, 1.5 * s, c);
 if (art === 'wiese' && R() < .22) { const fc = B.deko[Math.floor(R() * B.deko.length)]; px72Kreis(g, x + 2, y - 3 * s, 1.1 * s, fc); pxRect(g, x + 1.6, y - 3.4 * s, 1, 1, '#ffd84a'); }
 if (art === 'wald' && R() < .05) { pxRect(g, x + 1, y - 2.5 * s, 1.4 * s, 2.5 * s, '#f4ead8'); px72Ell(g, x - 1, y - 4.2 * s, 4.4 * s, 2.4 * s, B.pilz); pxRect(g, x + .6, y - 3.8 * s, 1, 1, '#ffffff'); }
@@ -162452,6 +162463,93 @@ g.globalAlpha = 1;
 if (P.polar) for (let b = 0; b < 2; b++) { g.globalAlpha = .12; for (let x = x0; x < x1; x += 3) { const y = oy + 60 + b * 120 + Math.sin((x - ox) / 40 + t * .6 + b) * 18; pxRect(g, x, y, 3, 6, b ? '#8a5cf6' : '#5cff9d'); } }
 g.globalAlpha = 1; g.restore();
 }
+
+/*@@src px_kulisse7430.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+const PXKU_TW = 512;
+
+function pxKuKamm(seed, amp, wellen) {
+const R = pxKuR(seed), ph = wellen.map(() => R() * 6.283), sum = wellen.reduce((a, w) => a + w[1], 0);
+return x => amp * (.5 + .5 * wellen.reduce((a, w, i) => a + Math.sin(x / PXKU_TW * 6.283 * w[0] + ph[i]) * w[1], 0) / sum);
+}
+
+function pxKuPapierStreifen(g, H, yB, hoehe, col, kante, schatten) {
+if (schatten) { g.globalAlpha = .22; for (let x = -2; x < PXKU_TW; x++) { const top = yB - hoehe(x); pxRect(g, x + 2, top + 2, 1, H - top, schatten); } g.globalAlpha = 1; }
+for (let x = 0; x < PXKU_TW; x++) { const top = yB - hoehe(x); pxRect(g, x, top, 1, H - top, col); if (kante) pxRect(g, x, top, 1, 1, kante); }
+}
+function pxKuPapierBaum(g, x, y, s, c1, c2, rund) {
+pxRect(g, x - 1, y - s * .45, 2, s * .45, '#a9713f');
+if (rund) { px72Kreis(g, x, y - s * .8, s * .42, c1); px72Kreis(g, x - s * .12, y - s * .9, s * .2, c2); }
+else { pxTri(g, x - s * .4, y - s * .35, x + s * .4, y - s * .35, x, y - s * 1.25, c1); pxTri(g, x - s * .3, y - s * .75, x + s * .3, y - s * .75, x, y - s * 1.45, c2); }
+}
+
+const PXKU_PAPIER = [
+[{ col: '#bfe3c2', kante: '#eaf8e8', sch: '#5a8a6a', yB: 122, amp: 54, w: [[2, 1], [5, .45], [11, .15]], deko: 'baumrund', dc: ['#9fd0a6', '#d4f0d4'] },
+{ col: '#8fd07e', kante: '#d4f4b8', sch: '#3f7a3a', yB: 130, amp: 34, w: [[3, 1], [7, .35], [13, .12]], deko: 'tanne', dc: ['#5aa848', '#7ac85a'] }],
+[{ col: '#bfe8fb', kante: '#ffffff', sch: '#4a8ac0', yB: 110, amp: 12, w: [[9, 1], [3, .4]], deko: 'boot', dc: ['#ffffff', '#ff9b6b'] },
+{ col: '#7cc8f0', kante: '#e8f8ff', sch: '#2a6fb0', yB: 124, amp: 14, w: [[12, 1], [5, .35]], deko: 'welle', dc: ['#ffffff'] }],
+[{ col: '#efe6ff', kante: '#ffffff', sch: '#9a8ac8', yB: 108, amp: 28, w: [[4, 1], [9, .5]], deko: 'schloss', dc: ['#d8ccf6', '#ff8ad8', '#ffd84a'] },
+{ col: '#ffffff', kante: '#ffffff', sch: '#b8a8e0', yB: 126, amp: 28, w: [[6, 1], [13, .55], [2, .3]], deko: '', dc: [] }],
+[{ col: '#2c3a82', kante: '#5a6ac0', sch: '#05081e', yB: 118, amp: 46, w: [[2, 1], [5, .4]], deko: 'haus', dc: ['#3a4a9a', '#ffd84a'] },
+{ col: '#1f2a66', kante: '#4a5ab0', sch: '#05081e', yB: 130, amp: 30, w: [[3, 1], [8, .3]], deko: 'tanne', dc: ['#17205a', '#2a3678'] }]
+];
+function pxKuPapierMalen(g, H, L, w, ebene) {
+const kamm = pxKuKamm(31 + w * 7 + ebene, L.amp, L.w), R = pxKuR(77 + w * 13 + ebene);
+
+const n = L.deko === 'baumrund' ? 9 : L.deko === 'tanne' ? 11 : L.deko === 'boot' ? 3 : L.deko === 'schloss' ? 2 : L.deko === 'haus' ? 6 : 0;
+const plaetze = []; for (let i = 0; i < n; i++) plaetze.push(Math.floor((i + .2 + R() * .6) * PXKU_TW / n));
+const steh = x => L.yB - kamm(x);
+if (L.deko === 'schloss') plaetze.forEach((x, i) => {
+const y = steh(x) + 4, s = 1 + i * .25, c = L.dc[0];
+pxRect(g, x - 14 * s, y - 22 * s, 28 * s, 22 * s, c); pxRect(g, x - 20 * s, y - 32 * s, 8 * s, 32 * s, c); pxRect(g, x + 12 * s, y - 30 * s, 8 * s, 30 * s, c);
+pxTri(g, x - 22 * s, y - 32 * s, x - 10 * s, y - 32 * s, x - 16 * s, y - 42 * s, L.dc[1]); pxTri(g, x + 10 * s, y - 30 * s, x + 22 * s, y - 30 * s, x + 16 * s, y - 40 * s, L.dc[1]);
+for (let k = 0; k < 4; k++) pxRect(g, x - 13 * s + k * 7 * s, y - 25 * s, 4 * s, 3 * s, c);
+pxRect(g, x - 3 * s, y - 10 * s, 6 * s, 10 * s, '#b8a8e0'); pxRect(g, x - 17 * s, y - 24 * s, 2, 3, L.dc[2]); pxRect(g, x + 15 * s, y - 22 * s, 2, 3, L.dc[2]);
+pxRect(g, x - 16 * s, y - 50 * s, 1, 8 * s, '#8a7ab8'); pxTri(g, x - 15 * s, y - 50 * s, x - 15 * s, y - 45 * s, x - 9 * s, y - 47.5 * s, L.dc[1]);
+});
+pxKuPapierStreifen(g, H, L.yB, kamm, L.col, L.kante, L.sch);
+plaetze.forEach((x, i) => {
+const y = steh(x);
+if (L.deko === 'baumrund') pxKuPapierBaum(g, x, y + 2, 14 + R() * 8, L.dc[0], L.dc[1], true);
+else if (L.deko === 'tanne') pxKuPapierBaum(g, x, y + 3, 14 + R() * 10, L.dc[0], L.dc[1], false);
+else if (L.deko === 'boot') { const s = 1 + R() * .4; px72Ell(g, x - 8 * s, y - 3, 16 * s, 5, '#a9713f'); pxRect(g, x - 8 * s, y - 3, 16 * s, 2, '#c98a4a'); pxRect(g, x, y - 17 * s, 1, 15 * s, '#7a4a2a'); pxTri(g, x + 1, y - 17 * s, x + 1, y - 5, x + 9 * s, y - 5, L.dc[0]); pxTri(g, x - 1, y - 14 * s, x - 1, y - 5, x - 7 * s, y - 5, L.dc[1]); }
+else if (L.deko === 'haus') { const s = .9 + R() * .5, hy = y + 3; pxRect(g, x - 6 * s, hy - 9 * s, 12 * s, 9 * s, L.dc[0]); pxTri(g, x - 8 * s, hy - 9 * s, x + 8 * s, hy - 9 * s, x, hy - 16 * s, '#1c2456');
+pxRect(g, x - 3 * s, hy - 7 * s, 2.5 * s, 2.5 * s, L.dc[1]); if (i % 2) pxRect(g, x + 1 * s, hy - 7 * s, 2.5 * s, 2.5 * s, L.dc[1]); if (PX_K > 1) px72Licht(g, x - 2 * s, hy - 6 * s, 5, '255,220,120', .45); }
+else if (L.deko === 'welle') {   }
+});
+if (L.deko === 'welle') for (let x = 0; x < PXKU_TW; x += 4) { const top = steh(x); if (Math.sin(x / PXKU_TW * 6.283 * 12) > .55) pxRect(g, x, top - 1, 3, 1, '#ffffff'); }
+}
+
+function pxKuPapier(g, run, w, cam, t) {
+if (typeof pxKuBild !== 'function' || window.LW_KU_AUS) return;
+const E = PXKU_PAPIER[w]; if (!E) return; const W = run.W, H = run.H;
+E.forEach((L, i) => {
+const c = pxKuBild(run, 'kupap' + w + ':' + i, (g2, ww, hh) => pxKuPapierMalen(g2, hh, L, w, i), PXKU_TW, H);
+const f = i ? .42 : .18, wackel = w === 1 ? Math.sin(t * (1.2 + i * .5)) * (1.5 + i) : 0, off = -(((cam * f) % PXKU_TW) + PXKU_TW) % PXKU_TW;
+for (let x = off; x < W; x += PXKU_TW) g.drawImage(c, Math.round(x * 4) / 4, wackel, PXKU_TW, H);
+});
+}
+
+function pxKuTakt(g, run, sc, nacht, t) {
+if (typeof pxKuSzene !== 'function' || window.LW_KU_AUS) return false;
+const th = sc === 'f' ? (nacht ? 'nacht' : 'gletscher') : sc === 's' ? (nacht ? 'nachtwiese' : 'wiese') : '';
+if (!th) return false;
+pxKuSzene(g, run, th, t, { yH: pxTkGY(run) - 8, seed: sc === 'f' ? 43 : 47 }); return true;
+}
+
+PXKU_SZENE.nachtwiese = { himmel: ['#08112e', '#1a2a5e', '#2f4a7a'], mond: [.8, .2], sterne: 1, huegel: ['#1f4a3e', '#2f6a52'], baum: ['#1a3f34', '#245a44'], boden: 'nachtwiese', gluehw: 1 };
+PXKU_BODEN.nachtwiese = { f: ['#2f6a4a', '#24563c', '#1a4430'], halm: '#143826', halm2: '#3f8a5a' };
 
 /*@@src data_vokabel7420.js@@*/
 
@@ -163054,6 +163152,251 @@ const VL_GRUPPEN = [
 { id: 'w', t: 'Wörter für jeden Tag' }
 ];
 
+/*@@src data_vokabel7430.js@@*/
+
+
+
+
+
+
+
+VL_THEMEN.push(
+{ id: 'klassenzimmer', t: 'Im Klassenzimmer', en: 'In the classroom', es: 'En clase', i: '🧑‍🏫', gr: 'i', mon: [8, 9], w: `
+🧍|Steh auf!|Stand up!|¡Levántate!
+🪑|Setz dich!|Sit down!|¡Siéntate!
+👂|Hör zu!|Listen!|¡Escucha!
+👀|Schau!|Look!|¡Mira!
+📖|Öffne dein Buch!|Open your book!|¡Abre el libro!
+📕|Schließ dein Buch!|Close your book!|¡Cierra el libro!
+✋|Melde dich!|Put your hand up!|¡Levanta la mano!
+🤫|Sei bitte leise!|Be quiet, please!|¡Silencio, por favor!
+🗣️|Sprich nach!|Repeat!|¡Repite!
+✍️|Schreib!|Write!|¡Escribe!
+🎨|Mal ein Bild!|Draw a picture!|¡Haz un dibujo!
+🔢|Zähl!|Count!|¡Cuenta!
+✂️|Schneide aus!|Cut out!|¡Recorta!
+👭|Arbeitet zu zweit!|Work in pairs!|¡Trabajad en parejas!
+🎵|Sing mit!|Sing along!|¡Canta con nosotros!
+🧹|Räum auf!|Tidy up!|¡Recoge!`, s: `
+Wie sagt man das auf Englisch?|How do you say that in English?|¿Cómo se dice en español?
+Ich weiß es nicht.|I don't know.|No lo sé.
+Darf ich bitte etwas trinken?|May I have a drink, please?|¿Puedo beber agua, por favor?
+Ich bin fertig!|I've finished!|¡He terminado!
+Kannst du mir bitte helfen?|Can you help me, please?|¿Me ayudas, por favor?` },
+{ id: 'faecher', t: 'Schulfächer und Stundenplan', en: 'School subjects', es: 'Las asignaturas', i: '📚', gr: 'i', mon: [8, 9], w: `
+🔢|Mathe|maths|las matemáticas
+📝|Deutsch|German|el alemán
+🇬🇧|Englisch|English|el inglés
+🇪🇸|Spanisch|Spanish|el español
+🌱|Sachunterricht|science|el conocimiento del medio
+🎨|Kunst|art|la plástica
+🎵|Musik|music|la música
+⚽|Sport|PE|la educación física
+🗓️|der Stundenplan|the timetable|el horario
+🕗|die Stunde|the lesson|la clase
+🔔|die Pause|break time|el recreo
+📝|der Test|the test|el examen
+⭐|das Lieblingsfach|the favourite subject|la asignatura favorita`, s: `
+Was hast du am Montag?|What have you got on Monday?|¿Qué tienes el lunes?
+Am Montag habe ich Mathe und Sport.|On Monday I've got maths and PE.|El lunes tengo matemáticas y educación física.
+Mein Lieblingsfach ist Kunst.|My favourite subject is art.|Mi asignatura favorita es plástica.
+Wie spät ist es?|What time is it?|¿Qué hora es?
+Es ist acht Uhr.|It's eight o'clock.|Son las ocho.
+Die Schule fängt um acht Uhr an.|School starts at eight o'clock.|El colegio empieza a las ocho.` },
+{ id: 'urlaub', t: 'Urlaub und Reisen', en: 'Holidays and travel', es: 'Vacaciones y viajes', i: '🧳', gr: 'f', mon: [6, 7, 12], w: `
+🧳|der Koffer|the suitcase|la maleta
+🎒|der Rucksack|the rucksack|la mochila
+✈️|das Flugzeug|the plane|el avión
+🛫|der Flughafen|the airport|el aeropuerto
+🛂|der Reisepass|the passport|el pasaporte
+🎫|die Fahrkarte|the ticket|el billete
+🚆|der Zug|the train|el tren
+🚢|das Schiff|the ship|el barco
+🏨|das Hotel|the hotel|el hotel
+🗺️|die Landkarte|the map|el mapa
+📷|der Fotoapparat|the camera|la cámara
+📮|die Postkarte|the postcard|la postal
+🏝️|die Insel|the island|la isla
+⛰️|die Berge|the mountains|las montañas
+🌍|das Land|the country|el país`, s: `
+Wir fahren in den Urlaub!|We're going on holiday!|¡Nos vamos de vacaciones!
+Wir fliegen nach Spanien.|We're flying to Spain.|Volamos a España.
+Wo ist mein Koffer?|Where is my suitcase?|¿Dónde está mi maleta?
+Das Hotel ist am Meer.|The hotel is by the sea.|El hotel está al lado del mar.
+Viele Grüße aus dem Urlaub!|Greetings from our holiday!|¡Saludos desde las vacaciones!` },
+{ id: 'ferien', t: 'Ferien und Ausflüge', en: 'School holidays', es: 'Las vacaciones', i: '🏕️', gr: 'f', mon: [7, 8, 10, 12], w: `
+🎉|die Ferien|the holidays|las vacaciones
+🚌|der Ausflug|the trip|la excursión
+🏕️|das Zelt|the tent|la tienda de campaña
+🔥|das Lagerfeuer|the campfire|la hoguera
+🥾|wandern|to go hiking|hacer senderismo
+🚲|die Radtour|the bike ride|la excursión en bici
+🏊|das Schwimmbad|the swimming pool|la piscina
+🎡|der Freizeitpark|the theme park|el parque de atracciones
+🦁|der Zoo|the zoo|el zoo
+🏛️|das Museum|the museum|el museo
+🎬|das Kino|the cinema|el cine
+🧺|das Picknick|the picnic|el pícnic
+📸|das Foto|the photo|la foto
+🛌|ausschlafen|to have a lie-in|dormir hasta tarde
+👵|Oma besuchen|to visit grandma|visitar a la abuela`, s: `
+Endlich Ferien!|Finally, it's the holidays!|¡Por fin vacaciones!
+Was machst du in den Ferien?|What are you doing in the holidays?|¿Qué haces en vacaciones?
+Wir machen einen Ausflug in den Zoo.|We're going on a trip to the zoo.|Vamos de excursión al zoo.
+Schöne Ferien!|Have a nice holiday!|¡Felices vacaciones!` },
+{ id: 'laender', t: 'Länder und Sprachen', en: 'Countries and languages', es: 'Países e idiomas', i: '🌍', gr: 'w', mon: [], w: `
+🇩🇪|Deutschland|Germany|Alemania
+🇪🇸|Spanien|Spain|España
+🇬🇧|Großbritannien|Great Britain|Gran Bretaña
+🇫🇷|Frankreich|France|Francia
+🇮🇹|Italien|Italy|Italia
+🇵🇹|Portugal|Portugal|Portugal
+🇲🇽|Mexiko|Mexico|México
+🇺🇸|die USA|the USA|los Estados Unidos
+💬|Deutsch|German|el alemán
+💬|Englisch|English|el inglés
+💬|Spanisch|Spanish|el español
+🗣️|die Sprache|the language|el idioma
+🏳️|die Flagge|the flag|la bandera
+🌐|die Welt|the world|el mundo`, s: `
+Woher kommst du?|Where are you from?|¿De dónde eres?
+Ich komme aus Deutschland.|I'm from Germany.|Soy de Alemania.
+Welche Sprachen sprichst du?|Which languages do you speak?|¿Qué idiomas hablas?
+Ich spreche Deutsch und Spanisch.|I speak German and Spanish.|Hablo alemán y español.` },
+{ id: 'aussehen', t: 'So sehe ich aus', en: 'What I look like', es: 'Así soy yo', i: '🧒', gr: 'i', mon: [], w: `
+🦒|groß|tall|alto / alta
+🐭|klein|short|bajo / baja
+👱|blond|blond|rubio / rubia
+👩‍🦰|rothaarig|red-haired|pelirrojo / pelirroja
+💇|lange Haare|long hair|el pelo largo
+💇‍♂️|kurze Haare|short hair|el pelo corto
+🌀|lockige Haare|curly hair|el pelo rizado
+🔵|blaue Augen|blue eyes|los ojos azules
+🟤|braune Augen|brown eyes|los ojos marrones
+👓|eine Brille tragen|to wear glasses|llevar gafas
+😄|lustig|funny|divertido / divertida
+😊|nett|kind|simpático / simpática
+🤓|schlau|clever|listo / lista
+🙈|schüchtern|shy|tímido / tímida
+🏃|sportlich|sporty|deportista`, s: `
+Wie siehst du aus?|What do you look like?|¿Cómo eres?
+Ich habe braune Haare und blaue Augen.|I've got brown hair and blue eyes.|Tengo el pelo castaño y los ojos azules.
+Meine Freundin ist lustig und nett.|My friend is funny and kind.|Mi amiga es divertida y simpática.
+Er ist groß und sportlich.|He is tall and sporty.|Es alto y deportista.` },
+{ id: 'tagesablauf', t: 'Mein Tag', en: 'My day', es: 'Mi día', i: '⏰', gr: 'i', mon: [], kl: 3, w: `
+⏰|aufwachen|to wake up|despertarse
+🛏️|aufstehen|to get up|levantarse
+🪥|Zähne putzen|to brush my teeth|lavarse los dientes
+🚿|duschen|to have a shower|ducharse
+👕|sich anziehen|to get dressed|vestirse
+🥣|frühstücken|to have breakfast|desayunar
+🎒|zur Schule gehen|to go to school|ir al colegio
+🍽️|zu Mittag essen|to have lunch|comer
+📝|Hausaufgaben machen|to do my homework|hacer los deberes
+⚽|spielen|to play|jugar
+🍝|zu Abend essen|to have dinner|cenar
+🛁|baden|to have a bath|bañarse
+📖|lesen|to read|leer
+😴|ins Bett gehen|to go to bed|irse a la cama`, s: `
+Ich stehe um sieben Uhr auf.|I get up at seven o'clock.|Me levanto a las siete.
+Nach der Schule mache ich Hausaufgaben.|After school I do my homework.|Después del colegio hago los deberes.
+Um acht Uhr gehe ich ins Bett.|I go to bed at eight o'clock.|Me voy a la cama a las ocho.` },
+{ id: 'einkaufen', t: 'Einkaufen', en: 'Shopping', es: 'De compras', i: '🛒', gr: 't', mon: [], w: `
+🛒|der Einkaufswagen|the trolley|el carro
+🧺|der Korb|the basket|la cesta
+💶|das Geld|the money|el dinero
+🪙|die Münze|the coin|la moneda
+💵|der Geldschein|the note|el billete
+🏷️|der Preis|the price|el precio
+🛍️|die Tüte|the bag|la bolsa
+🏪|die Kasse|the till|la caja
+🍎|der Obstladen|the greengrocer's|la frutería
+🐟|das Fischgeschäft|the fishmonger's|la pescadería
+💊|die Apotheke|the chemist's|la farmacia
+📚|die Buchhandlung|the bookshop|la librería
+🧸|der Spielzeugladen|the toy shop|la juguetería
+🥖|die Bäckerei|the bakery|la panadería`, s: `
+Ich möchte drei Äpfel, bitte.|I'd like three apples, please.|Quiero tres manzanas, por favor.
+Wie viel kostet das?|How much is it?|¿Cuánto cuesta?
+Das kostet zwei Euro.|It's two euros.|Cuesta dos euros.
+Hier, bitte.|Here you are.|Aquí tiene.
+Wo gibt es Brot?|Where can I buy bread?|¿Dónde puedo comprar pan?` },
+{ id: 'wo', t: 'Wo ist es?', en: 'Where is it?', es: '¿Dónde está?', i: '📦', gr: 'w', mon: [], w: `
+📦|in|in|dentro de
+⬆️|auf|on|encima de
+⬇️|unter|under|debajo de
+↔️|neben|next to|al lado de
+⏮️|vor|in front of|delante de
+⏭️|hinter|behind|detrás de
+🔀|zwischen|between|entre
+🔝|oben|at the top|arriba
+🔻|unten|at the bottom|abajo
+⬅️|links|left|a la izquierda
+➡️|rechts|right|a la derecha
+🏠|drinnen|inside|dentro
+🌳|draußen|outside|fuera`, s: `
+Wo ist die Katze?|Where is the cat?|¿Dónde está el gato?
+Die Katze ist unter dem Tisch.|The cat is under the table.|El gato está debajo de la mesa.
+Der Ball ist in der Kiste.|The ball is in the box.|La pelota está dentro de la caja.
+Das Buch liegt auf dem Stuhl.|The book is on the chair.|El libro está encima de la silla.
+Der Hund sitzt neben dem Baum.|The dog is sitting next to the tree.|El perro está sentado al lado del árbol.` },
+{ id: 'berufe', t: 'Berufe', en: 'Jobs', es: 'Profesiones', i: '🧑‍🚒', gr: 'w', mon: [], kl: 3, w: `
+🧑‍🏫|die Lehrerin / der Lehrer|the teacher|la profesora / el profesor
+🧑‍⚕️|die Ärztin / der Arzt|the doctor|la médica / el médico
+👮|die Polizistin / der Polizist|the police officer|la policía / el policía
+🧑‍🚒|die Feuerwehrfrau / der Feuerwehrmann|the firefighter|la bombera / el bombero
+🧑‍🍳|die Köchin / der Koch|the cook|la cocinera / el cocinero
+🥖|die Bäckerin / der Bäcker|the baker|la panadera / el panadero
+🧑‍🌾|die Bäuerin / der Bauer|the farmer|la granjera / el granjero
+🐾|die Tierärztin / der Tierarzt|the vet|la veterinaria / el veterinario
+🧑‍✈️|die Pilotin / der Pilot|the pilot|la piloto / el piloto
+🧑‍🚀|die Astronautin / der Astronaut|the astronaut|la astronauta / el astronauta
+🎤|die Sängerin / der Sänger|the singer|la cantante / el cantante
+⚽|die Fußballerin / der Fußballer|the footballer|la futbolista / el futbolista
+🧑‍🔬|die Forscherin / der Forscher|the scientist|la científica / el científico
+🚌|die Busfahrerin / der Busfahrer|the bus driver|la conductora / el conductor`, s: `
+Was möchtest du werden?|What do you want to be?|¿Qué quieres ser de mayor?
+Ich möchte Tierärztin werden.|I want to be a vet.|Quiero ser veterinaria.
+Mein Vater ist Koch.|My dad is a cook.|Mi padre es cocinero.
+Die Ärztin hilft kranken Menschen.|The doctor helps people who are ill.|La médica ayuda a las personas enfermas.` },
+{ id: 'verkleiden', t: 'Fasching und Karneval', en: 'Carnival', es: 'Carnaval', i: '🎭', gr: 'f', mon: [1, 2], w: `
+🎭|die Maske|the mask|la máscara
+|das Kostüm|the costume|el disfraz
+👸|die Prinzessin|the princess|la princesa
+🏴‍☠️|der Pirat|the pirate|el pirata
+🤡|der Clown|the clown|el payaso
+🧙|der Zauberer / die Zauberin|the wizard|el mago / la maga
+🦸|der Superheld / die Superheldin|the superhero|el superhéroe / la superheroína
+🧚|die Fee|the fairy|el hada
+🤠|der Cowboy|the cowboy|el vaquero
+👑|die Krone|the crown|la corona
+🎊|das Konfetti|the confetti|el confeti
+🥁|die Trommel|the drum|el tambor
+🎺|die Trompete|the trumpet|la trompeta
+💃|der Umzug|the parade|el desfile`, s: `
+Als was verkleidest du dich?|What are you dressing up as?|¿De qué te disfrazas?
+Ich verkleide mich als Pirat.|I'm dressing up as a pirate.|Me disfrazo de pirata.
+Auf den Kanarischen Inseln gibt es einen großen Karneval.|There is a big carnival in the Canary Islands.|En las Islas Canarias hay un gran carnaval.` }
+);
+VL_GRUPPEN.find(g => g.id === 't').t = 'Tiere, Essen und Einkaufen';
+
+const VL_GERADE_ES = {
+u1s1: ['hallo'], u1s3: ['feier'], u1s5: ['familie'], u1s7: ['laender', 'urlaub'], u2s1: ['aussehen'], u2s3: ['faecher', 'wochentage'], u2s5: ['hallo'], u2s7: ['schule', 'farben'],
+nav: ['weihnachten'], u3s1: ['koerper'], u3s3: ['koerper'], u3s5: ['verben'], u3s7: ['gefuehle'],
+u4s1: ['verkleiden'], u4s3: ['berufe'], u4s5: ['verkleiden'], u4s7: ['verkleiden'], u5s1: ['stadt'], u5s3: ['einkaufen'], u5s5: ['stadt'], u5s7: ['stadt'],
+u6s1: ['spielzeug', 'zahlen100'], u6s3: ['wo', 'zuhause'], u6s5: ['ferien'], u6s7: ['sport', 'ferien']
+};
+
+const VL_GERADE_EN = {
+e1hello: ['hallo', 'klassenzimmer'], e2hello: ['hallo', 'klassenzimmer'], e1colours: ['farben'], e2colours: ['farben', 'zahlen20'], e1numbers: ['zahlen20'],
+e1family: ['familie'], e2family: ['familie'], e1body: ['koerper'], e2body: ['koerper'], e1animals: ['haustiere', 'zoo'], e2animals: ['haustiere', 'zoo'],
+e1food: ['essen'], e2food: ['essen'], e1feelings: ['gefuehle'], e2feelings: ['gefuehle', 'sport'], e2clothes: ['kleidung'], e2home: ['spielzeug', 'zuhause'],
+e2weather: ['wetter', 'monate'], e2festivals: ['feste'], e2can: ['verben'],
+e3time: ['wochentage', 'monate', 'faecher'], e3like: ['essen', 'sport'], e3where: ['wo'], e3plural: ['haustiere'], e3town: ['stadt', 'berufe'], e3day: ['tagesablauf'],
+e3food: ['einkaufen', 'essen'], e3clothes: ['kleidung', 'wetter'],
+e4present: ['tagesablauf'], e4doing: ['verben'], e4questions: ['hallo'], e4pronouns: ['familie'], e4uk: ['laender'], e4day: ['tagesablauf'], e4free: ['sport', 'ferien']
+};
+
 /*@@src vokabel7420.js@@*/
 
 
@@ -163102,11 +163445,30 @@ const vlSprechText = txt => String(txt || '').replace(/\s\/\s/g, ', ').replace(/
 const vlSprLang = sp => sp === 'de' ? 'de-DE' : VL_SPR[sp].lang;
 
 
+
+function vlGerade(spr) {
+const out = [], sp = spr || vlSpr(), gibt = id => VL_THEMEN.some(t => t.id === id);
+if (sp.includes('es') && typeof alceStand === 'function' && typeof ALCE_SES !== 'undefined' && typeof VL_GERADE_ES !== 'undefined' && (typeof klVisible !== 'function' || klVisible('alcerepaso'))) {
+try { const st = alceStand(), s = ALCE_SES[st.i], ids = s && !st.fertig ? (VL_GERADE_ES[s.id] || []).filter(gibt) : [];
+if (ids.length) out.push({ sp: 'es', txt: `${st.vorher ? 'Bald im Spanischkurs' : st.frei ? 'Zuletzt im Spanischkurs' : 'Im Spanischkurs gerade'}: ${s.t}`, ids }); } catch (e) { }
+}
+if (sp.includes('en') && typeof kpListe === 'function' && typeof kpS === 'function' && typeof VL_GERADE_EN !== 'undefined') {
+try {
+const sch = (kpS().schule || {}).englisch, L = kpListe('englisch'); let K = sch ? L.find(k => k.id === sch) : null, txt = 'Englisch in der Schule gerade';
+if (!K && typeof kpNaechstes === 'function') { K = kpNaechstes('englisch'); txt = 'Englisch im Lernweg als Nächstes'; }
+let ids = K ? (VL_GERADE_EN[K.id] || []) : [];
+if (ids.includes('feste')) ids = ids.filter(x => x !== 'feste').concat(vlPasst().filter(t => t.gr === 'f').slice(0, 1).map(t => t.id));
+ids = ids.filter(gibt); if (ids.length) out.push({ sp: 'en', txt: `${txt}: ${K.t}`, ids });
+} catch (e) { }
+}
+return out;
+}
+
 function vlWorldBtn(w) {
 if (w !== 'englisch' && w !== 'spanisch') return '';
-const p = vlPasst()[0];
+const p = vlPasst()[0], gg = vlGerade([w === 'spanisch' ? 'es' : 'en']), g = gg.length ? VL_THEMEN.find(t => t.id === gg[0].ids[0]) : null;
 return `<button class="card ka-entry vl-entry" data-act="vlopen" data-l="${w === 'spanisch' ? 'es' : 'en'}" data-world="${w}"><span class="ka-ei" aria-hidden="true">📋</span>
-    <span class="ka-et"><b>Vokabellisten</b><span>${p ? `Passt gerade: ${esc(p.t)}. ` : ''}Wörter nach Themen zum Anschauen, Anhören, Abdecken und Ausdrucken.</span></span><span class="go" aria-hidden="true">›</span></button>`;
+    <span class="ka-et"><b>Vokabellisten</b><span>${g ? `Gerade dran: ${esc(g.t)}. ` : p ? `Passt gerade: ${esc(p.t)}. ` : ''}Wörter nach Themen zum Anschauen, Anhören, Abdecken und Ausdrucken.</span></span><span class="go" aria-hidden="true">›</span></button>`;
 }
 if (typeof ambWorldBtn === 'function') { const vlAmb0 = ambWorldBtn; ambWorldBtn = function (w) { return vlAmb0(w) + vlWorldBtn(w); }; }
 
@@ -163117,7 +163479,8 @@ return `<div class="seg vl-seg" role="group" aria-label="Sprache">${[['en', '�
 function showVokabeln(l) {
 vlStopp(); stopTimers(); G = null;
 if (l) VL.lang = l; else if (!VL.lang) VL.lang = vlS().lang || 'en';
-VL.id = ''; const w = vlWelt(), passt = vlPasst();
+VL.id = ''; const w = vlWelt(), gerade = vlGerade(), gIds = [...new Set(gerade.flatMap(g => g.ids))], passt = vlPasst().filter(t => !gIds.includes(t.id));
+const schon = new Set([...gIds, ...passt.map(t => t.id)]), gTh = gIds.map(id => VL_THEMEN.find(t => t.id === id));
 const kachel = th => { const ok = vlOk(th), n = vlListe(th).w.length;
 return `<button class="vl-k${ok ? ' ok' : ''}" data-act="vlliste" data-id="${th.id}"><span class="vl-ki" aria-hidden="true">${th.i}</span><b>${esc(th.t)}</b>
       <small>${vlSpr().map(s => esc(th[s])).join(' · ')}<br>${n} Wörter${th.kl ? ' · ab Klasse ' + th.kl : ''}</small>${ok ? '<span class="vl-okb" aria-label="Kann ich">✓</span>' : ''}</button>`; };
@@ -163125,8 +163488,9 @@ setView(`<header class="pagehead"><div class="wrap">${backBtn('world', `data-w="
       <div><h1>📋 Vokabellisten</h1><p>Wörter lernen ohne Spiel: anschauen, anhören, abdecken, ausdrucken</p></div><div class="art">${ART[w] || ''}</div></div></header>
     <main class="wrap vl">
       ${vlSprWahl()}
-      ${passt.length ? `<h2 class="tp-h">✨ Passt gerade</h2><div class="vl-gitter vl-gross">${passt.map(kachel).join('')}</div>` : ''}
-      ${VL_GRUPPEN.map(g => { const th = VL_THEMEN.filter(t => t.gr === g.id && !passt.includes(t)); return th.length ? `<h2 class="tp-h">${esc(g.t)}</h2><div class="vl-gitter">${th.map(kachel).join('')}</div>` : ''; }).join('')}
+      ${gTh.length ? `<h2 class="tp-h">📌 Gerade dran</h2><p class="vl-gerade">${gerade.map(g => `${VL_SPR[g.sp].f} ${esc(g.txt)}`).join('<br>')}</p><div class="vl-gitter vl-gross vl-ger">${gTh.map(kachel).join('')}</div>` : ''}
+      ${passt.length ? `<h2 class="tp-h">✨ Passt zur Jahreszeit</h2><div class="vl-gitter vl-gross vl-passt">${passt.map(kachel).join('')}</div>` : ''}
+      ${VL_GRUPPEN.map(g => { const th = VL_THEMEN.filter(t => t.gr === g.id && !schon.has(t.id)); return th.length ? `<h2 class="tp-h">${esc(g.t)}</h2><div class="vl-gitter">${th.map(kachel).join('')}</div>` : ''; }).join('')}
       <p class="muted vl-fuss">Tipp: In jeder Liste kannst du Wörter antippen und anhören, Deutsch oder ${esc(vlFremdName())} abdecken und dich selbst abfragen, oder die Liste ausdrucken.</p>
     </main>`, w);
 }
