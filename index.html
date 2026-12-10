@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-REJ7z2p0Wl/SVyk1wj1kHZUMVusQCarH7LHgLf/40xE=' 'sha256-YG+hHAIIPvHp4TS13bZXEzhViYOZfm1FNRbc3fTIcyo=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Gq5alOm973Iedva1IAPyHXZZUUqrwhELLhufxS6E7q8=' 'sha256-vu9htAk2Le4AKdEm4/n3RGkGIhadrcESMkL09NUgW+0=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -9510,6 +9510,8 @@ box-shadow: inset -4px -4px 0 #1a2147, inset 4px 4px 0 #4a5a9a; }
 .auf-zeile { text-align: center; font-weight: 700; margin: 6px 0 0; }
 @media (prefers-reduced-motion: reduce) { .auf-chip.ok { animation: none; } }
 .auf-chips.auf-kicker { top: auto; bottom: 10px; max-width: 62%; }
+.auf-chips.auf-autoball { top: auto; bottom: 10px; max-width: 70%; }
+.auf-chips.auf-karriere { top: 4px; max-width: 80%; }
 .sw{display:grid;gap:10px;max-width:640px;width:100%;margin:0 auto}
 .sw-disp{min-height:70px;border-radius:20px;background:var(--surface);border:3px solid var(--w);display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:8px 12px;font-family:var(--f-display);font-weight:800;font-size:clamp(26px,4.5vw,40px);letter-spacing:.03em;line-height:1.25;word-break:break-word}
 .sw-in{color:var(--w-deep);border-bottom:3px dashed var(--w);min-width:.6em;white-space:pre-wrap}
@@ -10934,8 +10936,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.44.0';
-var MAP = {"probe":0,"files":[[10924,"fehler_kern.js"],[11214,null],[11216,"data.js"],[11994,"data_more.js"],[12373,"data_su2.js"],[12603,"data_es.js"],[12976,"data_wissen.js"],[13178,"data_v21.js"],[13867,"data_v24.js"],[14358,"data_v25.js"],[14847,"data_v26.js"],[14946,"data_v29.js"],[15258,"data_v30.js"],[15619,"data_v31.js"],[15925,"data_kunst.js"],[16122,"data_v214.js"],[16225,"data_v216.js"],[16518,"schrift.js"],[16822,"eingabe.js"],[17033,"data_k34m.js"],[17554,"data_k34d.js"],[17908,"data_k34s.js"],[18366,"data_v224.js"],[19239,"data_v225w.js"],[19608,"data_v225k.js"],[20052,"data_herz.js"],[20406,"data_fb226.js"],[20549,"data_tf226.js"],[20756,"data_v227a.js"],[21861,"data_v227b.js"],[22815,"data_h28b.js"],[22855,"data_l28a.js"],[23721,"data_l28b.js"],[24901,"data_schaetz.js"],[25383,"data_party8.js"],[25433,"data_alce.js"],[26108,"data_alce2.js"],[26357,"data_alce3.js"],[26774,"data_alce4.js"],[27600,"registry.js"],[28114,"app.js"],[29456,"fun.js"],[30057,"fun2.js"],[30373,"atelier.js"],[30747,"kunst225.js"],[30937,"herz.js"],[31301,"reise.js"],[31603,"iglu.js"],[31769,"offline.js"],[31951,"party.js"],[32435,"meine.js"],[32791,"loeffel.js"],[32962,"trend.js"],[33504,"fun228a.js"],[34366,"fun228b.js"],[35043,"kueche.js"],[36082,"stimme.js"],[36137,"klassen.js"],[36290,"freunde_vorab.js"],[36311,"mut.js"],[36733,"schule.js"],[37222,"fussball226.js"],[37544,"schaetzen.js"],[37975,"party8.js"],[38594,"tiere.js"],[39053,"fussball232.js"],[39268,"party8b.js"],[39570,"weg.js"],[39791,"px.js"],[40247,"px_fein.js"],[40324,"px_data.js"],[40581,"pxwelt.js"],[40665,"px_abenteuer.js"],[41498,"px_abenteuer2.js"],[42253,"px_abenteuer3.js"],[42644,"px_abenteuer4.js"],[42854,"px_baukasten.js"],[42981,"px_abenteuer_fein.js"],[43210,"px_abenteuer_fein2.js"],[43562,"px_abenteuer5.js"],[43969,"px_abenteuer6.js"],[44246,"px_abenteuer7.js"],[44602,"px_level300.js"],[45153,"px_schwach300.js"],[45227,"px_zwei300.js"],[45341,"px_abenteuer8.js"],[45698,"px_abenteuer9.js"],[46052,"px_level660.js"],[46393,"px_abenteuer10.js"],[46542,"px_level730.js"],[46631,"px_abenteuer11.js"],[46785,"px_level740.js"],[46874,"px_geist740.js"],[46970,"px_abenteuer12.js"],[47116,"px_level760.js"],[47205,"px_abenteuer13.js"],[47341,"px_level770.js"],[47430,"px_abenteuer14.js"],[47554,"px_level7130.js"],[47643,"px_abenteuer15.js"],[47810,"px_level7180.js"],[48076,"px_abenteuer16.js"],[48307,"px_level7270.js"],[48481,"px_abenteuer17.js"],[48681,"px_level7440.js"],[48770,"lumicheckt300.js"],[48963,"schreiben300.js"],[49177,"rechenkarte300.js"],[49297,"einmaleins730.js"],[49474,"lerncheck300.js"],[49697,"material300.js"],[50027,"lernweg300.js"],[50551,"px_ski.js"],[51193,"px_wurf.js"],[51722,"px_insel.js"],[52923,"px_kicker.js"],[53858,"px_eis.js"],[54844,"px_run.js"],[56059,"px_brk.js"],[57021,"px_pol.js"],[58372,"px_frog.js"],[59632,"px_angel.js"],[60947,"px_golf.js"],[61981,"px_tauch.js"],[63246,"px_hockey.js"],[64202,"px_lab.js"],[65537,"px_plopp.js"],[66743,"px_stadion.js"],[68254,"px_stadion2.js"],[68306,"px_training.js"],[68675,"cm.js"],[69165,"cmwelt.js"],[69221,"cm_baeck.js"],[70014,"cm_bahn.js"],[70778,"cm_detek.js"],[71495,"cm_markt.js"],[72208,"ff.js"],[72365,"ff_mathe.js"],[74355,"ff_deutsch.js"],[75947,"ff_sach_a.js"],[78207,"ff_sach_b.js"],[80437,"ff_sprachen.js"],[82849,"zm.js"],[83762,"tt.js"],[83975,"data_tagebuch.js"],[84018,"data_hoerspiel.js"],[84177,"leseecke.js"],[84504,"kt.js"],[84807,"comicbuch.js"],[85085,"alce.js"],[85248,"alce_aufg.js"],[85439,"formen.js"],[85890,"data_formen.js"],[86131,"data_formen2.js"],[86353,"spielzeit.js"],[86575,"data_faktmeinung.js"],[86694,"data_es248.js"],[86981,"data_en249.js"],[87220,"data_wissen249.js"],[87651,"data_kunst249.js"],[87934,"data_fussball250.js"],[88059,"data_werte252.js"],[88312,"data_lesen252.js"],[88373,"data_k34_252.js"],[88459,"art254.js"],[88577,"data_werte255.js"],[88715,"data_lesen255.js"],[88851,"forscher255.js"],[88999,"zufall250.js"],[89045,"stufe259.js"],[89055,"advent.js"],[89318,"wdh.js"],[89416,"eswarm288.js"],[89467,"abwechslung294.js"],[89542,"bilder293a.js"],[89632,"bilder293b.js"],[89762,"bilder293c.js"],[89860,"bilder293d.js"],[89982,"bilder293e.js"],[90146,"bilder293f.js"],[90227,"bilder292.js"],[90673,"denk.js"],[90710,"data_viaje265.js"],[90853,"klassenarbeit.js"],[90986,"quizduell.js"],[91109,"neu267.js"],[91374,"prog.js"],[91479,"lernstand.js"],[91546,"blatt.js"],[91648,"uebung295.js"],[91970,"schuh296.js"],[92178,"uebung297.js"],[92565,"minus298.js"],[92806,"schrift299.js"],[92934,"data_es271.js"],[93048,"plus269.js"],[93142,"schach.js"],[93374,"schachtaktik.js"],[93626,"schachreise740.js"],[93711,"fun270.js"],[93874,"data_neu274.js"],[94091,"plus272.js"],[94145,"spiele274.js"],[94268,"kasten.js"],[94372,"erklaer.js"],[94485,"apa.js"],[94566,"neu276.js"],[94707,"spiele276.js"],[94757,"neu277.js"],[94936,"spiele277.js"],[95191,"lernen278.js"],[95460,"spiele278.js"],[95803,"lernen279.js"],[96129,"lernen279b.js"],[96538,"spanisch280.js"],[96830,"spanisch283.js"],[97063,"mehr281.js"],[97209,"grafik280.js"],[97588,"tiefsee280.js"],[97866,"abenteuer280.js"],[98078,"abenteuer281.js"],[98190,"design281.js"],[98322,"party281.js"],[98453,"grafik281.js"],[98670,"traumtor292.js"],[98877,"kart293.js"],[99154,"lumi_live.js"],[99270,"sicher.js"],[99454,"stil.js"],[99508,"zurueck287.js"],[99551,"nfbilder300.js"],[99714,"formen300.js"],[100321,"musik300.js"],[100533,"lernweg300b.js"],[100656,"lernweg300c.js"],[100816,"espanol300.js"],[100922,"fabel310_bild.js"],[101173,"fabel310.js"],[101564,"eisbude310.js"],[101790,"turbo310.js"],[101995,"sumo310.js"],[102130,"beifahrer310.js"],[102205,"dreier310.js"],[102321,"ring310.js"],[102430,"loch330.js"],[102780,"reise340.js"],[102850,"fisch340.js"],[103406,"rutsche340.js"],[103817,"knobel340.js"],[104055,"frucht350.js"],[104360,"vulkan350.js"],[104603,"delfin350.js"],[104798,"musik350.js"],[104968,"arcade360.js"],[105084,"strasse360.js"],[105380,"blasen360.js"],[105588,"meer360.js"],[105757,"spirale360.js"],[105921,"sterne360.js"],[106128,"alt360a.js"],[106398,"alt360b.js"],[106591,"alt360c.js"],[106845,"alt360d.js"],[107008,"alt370a.js"],[107205,"alt370b.js"],[107409,"alt370c.js"],[107547,"gl390.js"],[107790,"lauf390.js"],[108299,"ab3_level.js"],[108644,"abenteuer400.js"],[109138,"figuren410.js"],[109233,"kart410.js"],[109586,"show410.js"],[109901,"ball410.js"],[110214,"fussball420.js"],[110639,"farbe420.js"],[110920,"flug430.js"],[111110,"sport430.js"],[111481,"insel440.js"],[111761,"buddel440.js"],[112120,"party450.js"],[112528,"tiere450.js"],[112940,"malbuch460a.js"],[113263,"malbuch460b.js"],[113522,"malbuch460c.js"],[113627,"malkunst590.js"],[114169,"malweihn7180.js"],[114580,"malweihn7230.js"],[114911,"malweich7240.js"],[115455,"malweich7250.js"],[115785,"malszene7260.js"],[116595,"airhockey470.js"],[116872,"zwei480.js"],[116906,"minigolf480.js"],[117183,"schneeball480.js"],[117481,"billard480.js"],[117706,"kissen490.js"],[118052,"gleiter490.js"],[118426,"koch490.js"],[118860,"pxzwei501.js"],[118883,"belohnung311.js"],[119044,"belohnung480.js"],[119127,"einst502.js"],[119168,"pixmal510_bilder.js"],[119480,"pixmal530_bilder.js"],[119602,"pixmal7180_bilder.js"],[119642,"pixmal510.js"],[120244,"druck311.js"],[120426,"zwei580.js"],[120613,"gym550.js"],[120937,"gym550_mathe5.js"],[121205,"gym550_deutsch5.js"],[121407,"gym550_englisch5.js"],[121518,"gym550_nawi5.js"],[121781,"gym550_gesell5.js"],[122015,"gym550_mehr5.js"],[122169,"gym600_mathe6.js"],[122415,"gym600_deutsch6.js"],[122577,"gym600_englisch6.js"],[122730,"gym600_nawi6.js"],[123018,"gym600_gesell6.js"],[123223,"gym630_mathe7.js"],[123504,"gym630_mathe8.js"],[123723,"gym630_deutsch.js"],[123995,"gym630_englisch.js"],[124215,"gym630_nawi7.js"],[124463,"gym630_nawi8.js"],[124703,"gym630_gesell.js"],[125079,"gym630_mehr.js"],[125447,"gym700_5.js"],[125982,"gym700_6a.js"],[126373,"gym700_6b.js"],[126733,"gym720_7a.js"],[127038,"gym720_7b.js"],[127427,"gym720_8a.js"],[127710,"gym720_8b.js"],[128225,"gym730_56.js"],[128442,"gym740_mehr.js"],[128611,"gym740_9.js"],[128997,"gym750_d5.js"],[129126,"gym750_e5.js"],[129332,"gym750_e67.js"],[129427,"gym750_nawi.js"],[129572,"gym750_gesell.js"],[129725,"gym750_mathe.js"],[129996,"gym790_9m.js"],[130308,"gym790_9de.js"],[130747,"gym790_9n.js"],[131160,"gym790_9g.js"],[131547,"gym790_tief.js"],[131841,"gym7100_9.js"],[132019,"gym7130_10m.js"],[132458,"gym7130_10g.js"],[132840,"gym7130_10s.js"],[133059,"k2_610.js"],[133136,"k2_sach610a.js"],[133385,"k2_sach610b.js"],[133880,"k2_deutsch610.js"],[134214,"k2_englisch610.js"],[134379,"k34_650.js"],[134656,"k34_sach650b.js"],[134965,"k34_sach650c.js"],[135394,"k34_deutsch650.js"],[135773,"k34_mehr650.js"],[136445,"lern670.js"],[136521,"werte680.js"],[136943,"kunst680.js"],[137349,"englisch680.js"],[137569,"englisch750.js"],[137767,"kunst690.js"],[137861,"hoeren690.js"],[138003,"werte700.js"],[138273,"kunst700.js"],[138605,"es710.js"],[139060,"mehr710.js"],[139417,"es720.js"],[139929,"mehr730.js"],[140196,"mehr730d.js"],[140300,"mathe740.js"],[140581,"es740.js"],[140665,"es750.js"],[140813,"deutsch740.js"],[140984,"deutsch750.js"],[141200,"spiele760.js"],[141430,"lernen770.js"],[141657,"m4_7100.js"],[141904,"k4_7100.js"],[142267,"musport_7110.js"],[142948,"fit_7130.js"],[143084,"es7130.js"],[143204,"kunst7140.js"],[143248,"lehrplan7140.js"],[143436,"merkblatt7140.js"],[143725,"ratebremse770.js"],[143781,"pixel611.js"],[143817,"px620.js"],[144004,"px_arena.js"],[144397,"px_billard.js"],[144658,"px_koch.js"],[145057,"px_kart.js"],[145417,"px640.js"],[145440,"px_kissen.js"],[145821,"px_autoball.js"],[146116,"px_buddel.js"],[146348,"px_inselab.js"],[146580,"px720.js"],[146699,"px_tennis.js"],[147092,"px_natur.js"],[147656,"px_zweiweg.js"],[148034,"px_takt.js"],[148379,"px_buch.js"],[148754,"px_dorf.js"],[149164,"px_turm770.js"],[149456,"px_schlange770.js"],[149659,"px_bloecke770.js"],[149881,"px_kraft7180.js"],[150332,"px_karriere7180.js"],[150647,"px_tierfreunde7180.js"],[150919,"px_geschichte7180.js"],[151186,"lg800_basis.js"],[151350,"lg800_garten.js"],[151575,"lg800_bahnhof.js"],[151799,"lg800_karte.js"],[152088,"gym800_koord.js"],[152238,"lg810_kombi.js"],[152473,"lg810_buecherei.js"],[152690,"uebung7190.js"],[152976,"uebung7200.js"],[153246,"uebung7210.js"],[153374,"uebung7220.js"],[153676,"uebung7280.js"],[154236,"uebung7281.js"],[154574,"klasse7320.js"],[155092,"klasse7321.js"],[155548,"klasse7322.js"],[155864,"klasse7330.js"],[156162,"klasse7331.js"],[156412,"klasse7332.js"],[156649,"aufg7340.js"],[157083,"neu7340a.js"],[157297,"neu7340b.js"],[157404,"neu7340c.js"],[157546,"lernweg7350.js"],[157642,"lernweg7351.js"],[157796,"lernweg7360.js"],[157955,"kurs7370.js"],[158359,"schreiben7380.js"],[158743,"verkehr7380.js"],[158974,"kl34_7380.js"],[159438,"dicht7390.js"],[159651,"gym7280.js"],[160024,"gym7340.js"],[160171,"gym7341.js"],[160348,"schlitten7280.js"],[160685,"px_comic7290.js"],[160822,"px_comicfig7300.js"],[161131,"px_comicfig7310.js"],[161921,"px_comicfig7320.js"],[162607,"px_kulisse7410.js"],[162820,"px_kulisse7430.js"],[162907,"data_vokabel7420.js"],[163508,"data_vokabel7430.js"],[163753,"vokabel7420.js"],[163991,"reisetag7440.js"],[164105,"bordbuch7440.js"],[164296,"auftrag7440.js"],[164388,"druck7360.js"],[164501,"freunde.js"],[164638,"start.js"],[164648,null],[164658,null]]};
+var VER = '7.45.0';
+var MAP = {"probe":0,"files":[[10926,"fehler_kern.js"],[11216,null],[11218,"data.js"],[11996,"data_more.js"],[12375,"data_su2.js"],[12605,"data_es.js"],[12978,"data_wissen.js"],[13180,"data_v21.js"],[13869,"data_v24.js"],[14360,"data_v25.js"],[14849,"data_v26.js"],[14948,"data_v29.js"],[15260,"data_v30.js"],[15621,"data_v31.js"],[15927,"data_kunst.js"],[16124,"data_v214.js"],[16227,"data_v216.js"],[16520,"schrift.js"],[16824,"eingabe.js"],[17035,"data_k34m.js"],[17556,"data_k34d.js"],[17910,"data_k34s.js"],[18368,"data_v224.js"],[19241,"data_v225w.js"],[19610,"data_v225k.js"],[20054,"data_herz.js"],[20408,"data_fb226.js"],[20551,"data_tf226.js"],[20758,"data_v227a.js"],[21863,"data_v227b.js"],[22817,"data_h28b.js"],[22857,"data_l28a.js"],[23723,"data_l28b.js"],[24903,"data_schaetz.js"],[25385,"data_party8.js"],[25435,"data_alce.js"],[26110,"data_alce2.js"],[26359,"data_alce3.js"],[26776,"data_alce4.js"],[27602,"registry.js"],[28116,"app.js"],[29459,"fun.js"],[30060,"fun2.js"],[30376,"atelier.js"],[30750,"kunst225.js"],[30940,"herz.js"],[31304,"reise.js"],[31606,"iglu.js"],[31772,"offline.js"],[31954,"party.js"],[32438,"meine.js"],[32794,"loeffel.js"],[32965,"trend.js"],[33507,"fun228a.js"],[34369,"fun228b.js"],[35046,"kueche.js"],[36085,"stimme.js"],[36140,"klassen.js"],[36293,"freunde_vorab.js"],[36314,"mut.js"],[36736,"schule.js"],[37225,"fussball226.js"],[37547,"schaetzen.js"],[37978,"party8.js"],[38597,"tiere.js"],[39056,"fussball232.js"],[39271,"party8b.js"],[39573,"weg.js"],[39794,"px.js"],[40250,"px_fein.js"],[40327,"px_data.js"],[40584,"pxwelt.js"],[40668,"px_abenteuer.js"],[41501,"px_abenteuer2.js"],[42256,"px_abenteuer3.js"],[42647,"px_abenteuer4.js"],[42857,"px_baukasten.js"],[42984,"px_abenteuer_fein.js"],[43213,"px_abenteuer_fein2.js"],[43565,"px_abenteuer5.js"],[43972,"px_abenteuer6.js"],[44249,"px_abenteuer7.js"],[44605,"px_level300.js"],[45156,"px_schwach300.js"],[45230,"px_zwei300.js"],[45344,"px_abenteuer8.js"],[45701,"px_abenteuer9.js"],[46055,"px_level660.js"],[46396,"px_abenteuer10.js"],[46545,"px_level730.js"],[46634,"px_abenteuer11.js"],[46788,"px_level740.js"],[46877,"px_geist740.js"],[46973,"px_abenteuer12.js"],[47119,"px_level760.js"],[47208,"px_abenteuer13.js"],[47344,"px_level770.js"],[47433,"px_abenteuer14.js"],[47557,"px_level7130.js"],[47646,"px_abenteuer15.js"],[47813,"px_level7180.js"],[48079,"px_abenteuer16.js"],[48310,"px_level7270.js"],[48484,"px_abenteuer17.js"],[48684,"px_level7440.js"],[48773,"lumicheckt300.js"],[48966,"schreiben300.js"],[49180,"rechenkarte300.js"],[49300,"einmaleins730.js"],[49477,"lerncheck300.js"],[49700,"material300.js"],[50030,"lernweg300.js"],[50554,"px_ski.js"],[51196,"px_wurf.js"],[51725,"px_insel.js"],[52926,"px_kicker.js"],[53861,"px_eis.js"],[54847,"px_run.js"],[56146,"px_brk.js"],[57108,"px_pol.js"],[58459,"px_frog.js"],[59719,"px_angel.js"],[61034,"px_golf.js"],[62068,"px_tauch.js"],[63333,"px_hockey.js"],[64289,"px_lab.js"],[65624,"px_plopp.js"],[66830,"px_stadion.js"],[68341,"px_stadion2.js"],[68393,"px_training.js"],[68762,"cm.js"],[69252,"cmwelt.js"],[69308,"cm_baeck.js"],[70101,"cm_bahn.js"],[70865,"cm_detek.js"],[71582,"cm_markt.js"],[72295,"ff.js"],[72452,"ff_mathe.js"],[74442,"ff_deutsch.js"],[76034,"ff_sach_a.js"],[78294,"ff_sach_b.js"],[80524,"ff_sprachen.js"],[82936,"zm.js"],[83849,"tt.js"],[84062,"data_tagebuch.js"],[84105,"data_hoerspiel.js"],[84264,"leseecke.js"],[84591,"kt.js"],[84894,"comicbuch.js"],[85172,"alce.js"],[85335,"alce_aufg.js"],[85526,"formen.js"],[85977,"data_formen.js"],[86218,"data_formen2.js"],[86440,"spielzeit.js"],[86662,"data_faktmeinung.js"],[86781,"data_es248.js"],[87068,"data_en249.js"],[87307,"data_wissen249.js"],[87738,"data_kunst249.js"],[88021,"data_fussball250.js"],[88146,"data_werte252.js"],[88399,"data_lesen252.js"],[88460,"data_k34_252.js"],[88546,"art254.js"],[88664,"data_werte255.js"],[88802,"data_lesen255.js"],[88938,"forscher255.js"],[89086,"zufall250.js"],[89132,"stufe259.js"],[89142,"advent.js"],[89405,"wdh.js"],[89503,"eswarm288.js"],[89554,"abwechslung294.js"],[89629,"bilder293a.js"],[89719,"bilder293b.js"],[89849,"bilder293c.js"],[89947,"bilder293d.js"],[90069,"bilder293e.js"],[90233,"bilder293f.js"],[90314,"bilder292.js"],[90760,"denk.js"],[90797,"data_viaje265.js"],[90940,"klassenarbeit.js"],[91073,"quizduell.js"],[91196,"neu267.js"],[91461,"prog.js"],[91566,"lernstand.js"],[91633,"blatt.js"],[91735,"uebung295.js"],[92057,"schuh296.js"],[92265,"uebung297.js"],[92652,"minus298.js"],[92893,"schrift299.js"],[93021,"data_es271.js"],[93135,"plus269.js"],[93229,"schach.js"],[93461,"schachtaktik.js"],[93713,"schachreise740.js"],[93798,"fun270.js"],[93961,"data_neu274.js"],[94178,"plus272.js"],[94232,"spiele274.js"],[94355,"kasten.js"],[94459,"erklaer.js"],[94572,"apa.js"],[94653,"neu276.js"],[94794,"spiele276.js"],[94844,"neu277.js"],[95023,"spiele277.js"],[95278,"lernen278.js"],[95547,"spiele278.js"],[95890,"lernen279.js"],[96216,"lernen279b.js"],[96625,"spanisch280.js"],[96917,"spanisch283.js"],[97150,"mehr281.js"],[97296,"grafik280.js"],[97675,"tiefsee280.js"],[97953,"abenteuer280.js"],[98165,"abenteuer281.js"],[98277,"design281.js"],[98409,"party281.js"],[98540,"grafik281.js"],[98757,"traumtor292.js"],[98964,"kart293.js"],[99241,"lumi_live.js"],[99357,"sicher.js"],[99541,"stil.js"],[99595,"zurueck287.js"],[99638,"nfbilder300.js"],[99801,"formen300.js"],[100408,"musik300.js"],[100620,"lernweg300b.js"],[100743,"lernweg300c.js"],[100903,"espanol300.js"],[101009,"fabel310_bild.js"],[101260,"fabel310.js"],[101651,"eisbude310.js"],[101877,"turbo310.js"],[102082,"sumo310.js"],[102217,"beifahrer310.js"],[102292,"dreier310.js"],[102408,"ring310.js"],[102517,"loch330.js"],[102867,"reise340.js"],[102937,"fisch340.js"],[103493,"rutsche340.js"],[103904,"knobel340.js"],[104142,"frucht350.js"],[104447,"vulkan350.js"],[104690,"delfin350.js"],[104885,"musik350.js"],[105055,"arcade360.js"],[105171,"strasse360.js"],[105467,"blasen360.js"],[105675,"meer360.js"],[105844,"spirale360.js"],[106008,"sterne360.js"],[106215,"alt360a.js"],[106485,"alt360b.js"],[106678,"alt360c.js"],[106932,"alt360d.js"],[107095,"alt370a.js"],[107292,"alt370b.js"],[107496,"alt370c.js"],[107634,"gl390.js"],[107877,"lauf390.js"],[108386,"ab3_level.js"],[108731,"abenteuer400.js"],[109225,"figuren410.js"],[109320,"kart410.js"],[109673,"show410.js"],[109988,"ball410.js"],[110301,"fussball420.js"],[110726,"farbe420.js"],[111007,"flug430.js"],[111197,"sport430.js"],[111568,"insel440.js"],[111848,"buddel440.js"],[112207,"party450.js"],[112615,"tiere450.js"],[113027,"malbuch460a.js"],[113350,"malbuch460b.js"],[113609,"malbuch460c.js"],[113714,"malkunst590.js"],[114256,"malweihn7180.js"],[114667,"malweihn7230.js"],[114998,"malweich7240.js"],[115542,"malweich7250.js"],[115872,"malszene7260.js"],[116682,"airhockey470.js"],[116959,"zwei480.js"],[116993,"minigolf480.js"],[117270,"schneeball480.js"],[117568,"billard480.js"],[117793,"kissen490.js"],[118139,"gleiter490.js"],[118513,"koch490.js"],[118947,"pxzwei501.js"],[118970,"belohnung311.js"],[119131,"belohnung480.js"],[119214,"einst502.js"],[119255,"pixmal510_bilder.js"],[119567,"pixmal530_bilder.js"],[119689,"pixmal7180_bilder.js"],[119729,"pixmal510.js"],[120331,"druck311.js"],[120513,"zwei580.js"],[120700,"gym550.js"],[121024,"gym550_mathe5.js"],[121292,"gym550_deutsch5.js"],[121494,"gym550_englisch5.js"],[121605,"gym550_nawi5.js"],[121868,"gym550_gesell5.js"],[122102,"gym550_mehr5.js"],[122256,"gym600_mathe6.js"],[122502,"gym600_deutsch6.js"],[122664,"gym600_englisch6.js"],[122817,"gym600_nawi6.js"],[123105,"gym600_gesell6.js"],[123310,"gym630_mathe7.js"],[123591,"gym630_mathe8.js"],[123810,"gym630_deutsch.js"],[124082,"gym630_englisch.js"],[124302,"gym630_nawi7.js"],[124550,"gym630_nawi8.js"],[124790,"gym630_gesell.js"],[125166,"gym630_mehr.js"],[125534,"gym700_5.js"],[126069,"gym700_6a.js"],[126460,"gym700_6b.js"],[126820,"gym720_7a.js"],[127125,"gym720_7b.js"],[127514,"gym720_8a.js"],[127797,"gym720_8b.js"],[128312,"gym730_56.js"],[128529,"gym740_mehr.js"],[128698,"gym740_9.js"],[129084,"gym750_d5.js"],[129213,"gym750_e5.js"],[129419,"gym750_e67.js"],[129514,"gym750_nawi.js"],[129659,"gym750_gesell.js"],[129812,"gym750_mathe.js"],[130083,"gym790_9m.js"],[130395,"gym790_9de.js"],[130834,"gym790_9n.js"],[131247,"gym790_9g.js"],[131634,"gym790_tief.js"],[131928,"gym7100_9.js"],[132106,"gym7130_10m.js"],[132545,"gym7130_10g.js"],[132927,"gym7130_10s.js"],[133146,"k2_610.js"],[133223,"k2_sach610a.js"],[133472,"k2_sach610b.js"],[133967,"k2_deutsch610.js"],[134301,"k2_englisch610.js"],[134466,"k34_650.js"],[134743,"k34_sach650b.js"],[135052,"k34_sach650c.js"],[135481,"k34_deutsch650.js"],[135860,"k34_mehr650.js"],[136532,"lern670.js"],[136608,"werte680.js"],[137030,"kunst680.js"],[137436,"englisch680.js"],[137656,"englisch750.js"],[137854,"kunst690.js"],[137948,"hoeren690.js"],[138090,"werte700.js"],[138360,"kunst700.js"],[138692,"es710.js"],[139147,"mehr710.js"],[139504,"es720.js"],[140016,"mehr730.js"],[140283,"mehr730d.js"],[140387,"mathe740.js"],[140668,"es740.js"],[140752,"es750.js"],[140900,"deutsch740.js"],[141071,"deutsch750.js"],[141287,"spiele760.js"],[141517,"lernen770.js"],[141744,"m4_7100.js"],[141991,"k4_7100.js"],[142354,"musport_7110.js"],[143035,"fit_7130.js"],[143171,"es7130.js"],[143291,"kunst7140.js"],[143335,"lehrplan7140.js"],[143523,"merkblatt7140.js"],[143812,"ratebremse770.js"],[143868,"pixel611.js"],[143904,"px620.js"],[144091,"px_arena.js"],[144484,"px_billard.js"],[144745,"px_koch.js"],[145144,"px_kart.js"],[145504,"px640.js"],[145527,"px_kissen.js"],[145908,"px_autoball.js"],[146203,"px_buddel.js"],[146435,"px_inselab.js"],[146667,"px720.js"],[146786,"px_tennis.js"],[147179,"px_natur.js"],[147743,"px_zweiweg.js"],[148121,"px_takt.js"],[148466,"px_buch.js"],[148841,"px_dorf.js"],[149251,"px_turm770.js"],[149543,"px_schlange770.js"],[149746,"px_bloecke770.js"],[149968,"px_kraft7180.js"],[150419,"px_karriere7180.js"],[150734,"px_tierfreunde7180.js"],[151006,"px_geschichte7180.js"],[151273,"lg800_basis.js"],[151437,"lg800_garten.js"],[151662,"lg800_bahnhof.js"],[151886,"lg800_karte.js"],[152175,"gym800_koord.js"],[152325,"lg810_kombi.js"],[152560,"lg810_buecherei.js"],[152777,"uebung7190.js"],[153063,"uebung7200.js"],[153333,"uebung7210.js"],[153461,"uebung7220.js"],[153763,"uebung7280.js"],[154323,"uebung7281.js"],[154661,"klasse7320.js"],[155179,"klasse7321.js"],[155635,"klasse7322.js"],[155951,"klasse7330.js"],[156249,"klasse7331.js"],[156499,"klasse7332.js"],[156736,"aufg7340.js"],[157170,"neu7340a.js"],[157384,"neu7340b.js"],[157491,"neu7340c.js"],[157633,"lernweg7350.js"],[157729,"lernweg7351.js"],[157883,"lernweg7360.js"],[158042,"kurs7370.js"],[158446,"schreiben7380.js"],[158830,"verkehr7380.js"],[159061,"kl34_7380.js"],[159525,"dicht7390.js"],[159738,"gym7280.js"],[160111,"gym7340.js"],[160258,"gym7341.js"],[160435,"schlitten7280.js"],[160772,"px_comic7290.js"],[160909,"px_comicfig7300.js"],[161218,"px_comicfig7310.js"],[162008,"px_comicfig7320.js"],[162694,"px_kulisse7410.js"],[162907,"px_kulisse7430.js"],[162994,"data_vokabel7420.js"],[163595,"data_vokabel7430.js"],[163840,"vokabel7420.js"],[164078,"reisetag7440.js"],[164192,"bordbuch7440.js"],[164383,"auftrag7440.js"],[164509,"druck7360.js"],[164622,"freunde.js"],[164759,"start.js"],[164769,null],[164779,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -28115,9 +28117,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.44.0';
+const APP_VERSION = '7.45.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.45.0", d: "10.12.2026", t: ["Pinguin-Run mit vierter Landschaft: Nach der Polarlicht-Nacht kommt jetzt der Sonnenstrand mit Palmen, Segelbooten, einer Insel am Horizont, Sonnenschirmen und Muscheln im Sand. Dort stehen Sandburgen statt Schneehaufen und Holzkisten statt Eisblöcken, es rollen Wasserbälle, über dem Wasser schwimmen Flöße und unter dem Palmendach hängen Blätter statt Zapfen. Wer schon weit läuft, bekommt dazu den Auftrag „Lauf bis zum Sonnenstrand“.", "Aufträge jetzt auch im Auto-Fußball (zum Beispiel 3 Saltos mit dem Auto, 5 Sekunden Turbo, gewinnen ohne Gegentor) und in der Fußball-Karriere (Tore schießen, gewinnen, zu null spielen, die Taktik-Frage richtig beantworten). Sie zählen auch für das Bordbuch.", "Kleinigkeiten: Im Pixel-Kicker und Auto-Fußball stehen die Aufträge unten im Bild, in der Karriere ganz oben, damit sie nichts verdecken."] },
 { v: "7.44.0", d: "10.12.2026", t: ["✈️ Reisetag für lange Fahrten und Flüge: Im Elternbereich unter „Spiele bezahlen“ lässt sich ein Reisetag einschalten, er gilt bis Mitternacht. Dann kostet Spielen keine Münzen. Vor dem ersten Spiel und danach alle 20 Minuten kommt eine kurze Lern-Pause mit 3 Aufgaben, sind sie richtig gelöst, geht es weiter. Wie lange insgesamt (2 bis 5 Stunden oder ohne Grenze), wie oft eine Pause kommt und wie viele Aufgaben, lässt sich einstellen. Im Elternbereich steht, wie viele Lern-Pausen und richtige Aufgaben es gab.", "Neu in der Belohnungswelt: das Bordbuch. 25 Missionen in 5 Etappen vom Check-in bis zur Landung, quer durch die Spiele: Fische im Pinguin-Run sammeln, Sterne im Pixel-Abenteuer holen, Tore im Pixel-Kicker schießen, Rätsel lösen und verschiedene Spiele ausprobieren. Jede Mission gibt einen Stempel im Stempel-Pass, am Ende gibt es eine Urkunde und danach ein neues Heft mit größeren Missionen. „Los“ startet gleich das passende Spiel, eine Mission pro Etappe darf man tauschen.", "Pixel-Abenteuer Welt 30 „Flughafen“: sechs neue Level vom Terminal über das Gepäckband, den Start auf der Startbahn und den Kontrollturm bis über die Wolken und zur Landung auf der Sonneninsel. Statt Sternen gibt es goldene Bordkarten, Lumi trägt eine Pilotenmütze, Gegner sind Rollkoffer und Papierflieger, am Ende wartet die Gewitterwolke. Die Welt ist sofort offen: Auf jeder Weltkarte führt oben der Knopf „Flughafen“ hin.", "Aufträge im Pinguin-Run und im Pixel-Kicker: Bei jedem Lauf und jedem Spiel gibt es drei kleine Aufträge, zum Beispiel 20 Fische sammeln, 3 Saltos, 300 Meter ohne Treffer, ein Tor mit dem Superschuss oder kein Gegentor in der ersten Halbzeit. Sie stehen klein im Bild und werden grün, sobald sie geschafft sind. Wer schon weit läuft, bekommt größere Aufträge."] },
 { v: "7.43.0", d: "10.12.2026", t: ["Elf neue Vokabellisten: Im Klassenzimmer, Schulfächer und Stundenplan, Urlaub und Reisen, Ferien und Ausflüge, Länder und Sprachen, So sehe ich aus, Mein Tag, Einkaufen, Wo ist es?, Berufe sowie Fasching und Karneval. Jetzt sind es 40 Listen, alle zum Anhören, Abdecken und Ausdrucken.", "Neu oben in den Vokabellisten: „📌 Gerade dran“ zeigt die Listen, die zum Unterricht passen. Für Spanisch kommen sie aus der aktuellen Stunde im Spanischkurs, für Englisch aus dem Schulthema, das im Lernweg eingestellt ist (sonst aus dem nächsten Kapitel im Lernweg). Die Karte in der Englisch- und der Spanisch-Welt zeigt das auch an. Darunter steht wie bisher, was zur Jahreszeit passt.", "Lumis Zauberbuch in neuer Grafik: Hinter dem Weg stehen jetzt zwei Ebenen aus Bastelpapier, die beim Laufen langsamer mitwandern, so wirkt jede Seite tief. Jedes Kapitel hat eigene Ebenen: Hügel mit Bäumen, Wellen mit Segelbooten, Wolken mit Schlössern und Nachthügel mit Häusern, in denen Licht brennt.", "Takt-Show und Naturretter gemalt: In der Takt-Show stehen die Pinguine vor Gletscherbergen, auf einer Blumenwiese oder unter dem Polarlicht. Beim Naturretter stehen Berge und Hügel hinter der Insel, und mit jedem Bau werden auch die Hügel in der Ferne grüner und es wachsen Bäume darauf."] },
 { v: "7.42.0", d: "10.12.2026", t: ["Neu in der Englisch- und der Spanisch-Welt: Vokabellisten zu 29 Themen, von Weihnachten, Winter und Silvester über Familie, Schule, Tiere, Essen und Kleidung bis zu Farben, Zahlen, Wochentagen und Wetter. Jede Liste mit Bild, Deutsch, Englisch und Spanisch und kleinen Sätzen zum Thema. Oben steht immer, was gerade zur Jahreszeit passt.", "Lernen ohne Spiel: Jedes Wort antippen und anhören, mit „Alles vorlesen“ die ganze Liste hören, Deutsch oder die Fremdsprache abdecken und sich selbst abfragen. Die Artikel sind farbig (der blau, die rot, das grün, auf Spanisch el blau und la rot).", "Zum Ausdrucken: Jede Liste als Lernliste, als Übungsblatt zum Selberschreiben mit Lösung auf Seite 2 oder als Faltblatt zum Abfragen.", "Mit „Kann ich!“ bekommt eine gelernte Liste einen Haken, so sieht man in der Übersicht, was schon sitzt."] },
@@ -54868,7 +54871,7 @@ const PXRUN_BC = ['#8a5cf6', '#ff9d2e', '#1fb5ac'];
 const PXRUN_BL = ['oben', 'Mitte', 'unten'];
 const PXRUN_BH = ['2× SPRINGEN', 'SPRINGEN', 'LAUFEN'];
 const PXRUN_MS = [100, 250, 500, 750, 1000, 1250, 1500, 2000, 2500, 3000, 4000, 5000, 7500, 10000];
-const PXRUN_ZN = ['EISBERG-UFER', 'TANNENWALD', 'POLARLICHT-NACHT'];
+const PXRUN_ZN = ['EISBERG-UFER', 'TANNENWALD', 'POLARLICHT-NACHT', 'SONNENSTRAND'];
 const PXRUN_KL = [.9, 1, 1.07, 1.13];
 const PXRUN_TURBO = 5;
 const PXRUN_RB = ['#ef4b4b', '#ff9d2e', '#ffd84a', '#5cc85c', '#3b7cf0', '#8a5cf6'];
@@ -55010,15 +55013,45 @@ return c;
 const PXRUN_PAL = {
 u: { snow: '#ffffff', snow2: '#e6f1fb', line: '#b9d3ee', body: '#8cc4ee', body2: '#a9d6f5', body3: '#6fb0e0', deep: '#5f9fd6', bank: '#9ec3e6', bank2: '#c9def3', wa: '#2c63c9', wa2: '#3f86e8', wah: '#bfe4ff' },
 w: { snow: '#ffffff', snow2: '#e8eef8', line: '#c3cfe2', body: '#a8b9d6', body2: '#bccbe2', body3: '#8a9bb9', deep: '#7a6a62', bank: '#9fb0cc', bank2: '#c9d4e6', wa: '#2a5fb8', wa2: '#3a7bd6', wah: '#b4daf8' },
-n: { snow: '#e3ebff', snow2: '#c4d2f2', line: '#93a6d6', body: '#34477f', body2: '#40569a', body3: '#28386a', deep: '#1f2b55', bank: '#2b3c72', bank2: '#4a5f9e', wa: '#10224f', wa2: '#1d3b80', wah: '#8fb2ee' }
+n: { snow: '#e3ebff', snow2: '#c4d2f2', line: '#93a6d6', body: '#34477f', body2: '#40569a', body3: '#28386a', deep: '#1f2b55', bank: '#2b3c72', bank2: '#4a5f9e', wa: '#10224f', wa2: '#1d3b80', wah: '#8fb2ee' },
+s: { snow: '#f8e6b0', snow2: '#ecd08a', line: '#d4ae62', body: '#e2b874', body2: '#ecc88a', body3: '#c99a52', deep: '#a87a3e', bank: '#d4ae62', bank2: '#f0d8a0', wa: '#1f8ed6', wa2: '#3aaaf0', wah: '#bfeaff' }
 };
-const PXRUN_ZK = ['u', 'w', 'n'];
+const PXRUN_ZK = ['u', 'w', 'n', 's'], PXRUN_NZ = PXRUN_ZK.length, PXRUN_SCHNEE = [0, 1, 1, 0];
+
+function pxRunSandburg() {
+const [c, g] = pxCanvas(24, 12), K = PXC.k;
+pxRect(g, 1, 6, 22, 6, K); pxRect(g, 2, 7, 20, 4, '#ecd08a'); pxRect(g, 2, 7, 20, 1, '#f8e6b0');
+pxRect(g, 3, 2, 7, 5, K); pxRect(g, 4, 3, 5, 4, '#f0d8a0'); pxRect(g, 14, 3, 7, 4, K); pxRect(g, 15, 4, 5, 3, '#f0d8a0');
+pxRect(g, 3, 1, 2, 2, K); pxRect(g, 6, 1, 2, 2, K); pxRect(g, 8, 1, 2, 2, K); pxRect(g, 14, 2, 2, 2, K); pxRect(g, 19, 2, 2, 2, K);
+pxRect(g, 10, 8, 4, 3, '#c99a52'); pxRect(g, 6, 4, 1, 1, '#c99a52'); pxRect(g, 17, 5, 1, 1, '#c99a52');
+pxRect(g, 6, 0, 1, 2, K); pxRect(g, 7, 0, 3, 1, '#ef4b4b');
+pxRect(g, 0, 11, 24, 1, K); return c;
+}
+function pxRunKiste() {
+const [c, g] = pxCanvas(16, 18), K = PXC.k;
+pxRect(g, 0, 2, 16, 16, K); pxRect(g, 1, 3, 14, 14, '#c98a4a'); pxRect(g, 1, 3, 14, 2, '#e8b070'); pxRect(g, 1, 8, 14, 1, '#8a5a2a'); pxRect(g, 1, 12, 14, 1, '#8a5a2a');
+pxLine(g, 2, 5, 13, 15, '#a9713f'); pxRect(g, 1, 3, 1, 14, '#e8b070'); pxRect(g, 14, 3, 1, 14, '#8a5a2a');
+[[3, 5], [12, 5], [3, 15], [12, 15]].forEach(([x, y]) => pxRect(g, x, y, 1, 1, '#5d4020'));
+pxRect(g, 5, 0, 6, 3, K); pxRect(g, 6, 1, 4, 2, '#ff9ab8'); pxRect(g, 7, 1, 1, 1, '#ffd0de'); return c;
+}
+function pxRunWasserball(fr) {
+const [c, g] = pxCanvas(14, 14), K = PXC.k, F = ['#ef4b4b', '#ffffff', '#3b7cf0', '#ffd84a'], f = (fr | 0) & 3;
+pxEll(g, 0, 0, 14, 14, K); pxEll(g, 1, 1, 12, 12, F[f]); pxEll(g, 3, 1, 8, 12, F[(f + 1) & 3]); pxEll(g, 5, 1, 4, 12, F[(f + 2) & 3]);
+pxRect(g, 6, 6, 2, 2, '#ffffff'); pxRect(g, 3, 3, 2, 2, '#ffffffaa'); return c;
+}
+function pxRunFloss() {
+const [c, g] = pxCanvas(32, 9), K = PXC.k;
+pxRect(g, 1, 0, 30, 9, K); pxRect(g, 0, 1, 32, 6, K);
+for (let i = 0; i < 5; i++) { pxRect(g, 1 + i * 6, 1, 5, 6, i % 2 ? '#c98a4a' : '#b07a3a'); pxRect(g, 1 + i * 6, 1, 5, 1, '#e8b070'); }
+pxRect(g, 2, 4, 28, 1, '#6a4420'); return c;
+}
 Object.assign(PXGEN, {
 pxrunlumi: (v, fr) => pxRunLumiSpr(v || 'i00', fr),
 pxrunhut: v => { const [c, g] = pxCanvas(22, 18); pxRunHatDraw(g, v, 10, 14); return c; },
 pxrunsch: v => { const w = Math.max(4, Number(v) || 12), [c, g] = pxCanvas(w, 4); pxEll(g, 0, 0, w, 4, '#22305c'); return c; },
 
-pxrunhaufen: () => {
+pxrunhaufen: (v) => {
+if (v === 's') return pxRunSandburg();
 const [c, g] = pxCanvas(24, 12), K = PXC.k;
 pxEll(g, 0, 2, 24, 20, K); pxEll(g, 6, 0, 10, 8, K);
 pxEll(g, 1, 3, 22, 18, '#c9d9ee'); pxEll(g, 1, 3, 19, 15, '#e3eef9'); pxEll(g, 7, 1, 8, 6, '#ffffff'); pxEll(g, 3, 4, 13, 9, '#ffffff');
@@ -55027,7 +55060,8 @@ pxRect(g, 0, 11, 24, 1, K);
 return c;
 },
 
-pxrunblock: () => {
+pxrunblock: (v) => {
+if (v === 's') return pxRunKiste();
 const [c, g] = pxCanvas(16, 18), K = PXC.k;
 pxRect(g, 0, 2, 16, 16, K); pxRect(g, 1, 3, 14, 14, '#8fd0ff'); pxRect(g, 1, 3, 14, 2, '#d8f1ff'); pxRect(g, 1, 3, 2, 14, '#c3e8ff');
 pxRect(g, 13, 4, 2, 13, '#4aa6e8'); pxRect(g, 2, 15, 13, 2, '#4aa6e8'); pxRect(g, 4, 6, 2, 2, '#ffffff'); pxRect(g, 6, 8, 1, 1, '#ffffff');
@@ -55037,6 +55071,7 @@ return c;
 },
 
 pxrunball: (v, fr) => {
+if (v === 's') return pxRunWasserball(fr);
 const [c, g] = pxCanvas(14, 14), K = PXC.k;
 pxEll(g, 0, 0, 14, 14, K); pxEll(g, 1, 1, 12, 12, '#ffffff'); pxEll(g, 4, 5, 9, 8, '#dfe9f5'); pxEll(g, 6, 7, 6, 5, '#c9d9ee');
 pxRect(g, 3, 3, 3, 2, '#ffffff');
@@ -55046,6 +55081,7 @@ return c;
 },
 
 pxrunscholle: v => {
+if (v === 's') return pxRunFloss();
 const [c, g] = pxCanvas(32, 9), K = PXC.k, n = v === 'n';
 pxRect(g, 1, 0, 30, 9, K); pxRect(g, 0, 1, 32, 6, K);
 pxRect(g, 1, 1, 30, 3, n ? '#dfe8ff' : '#ffffff'); pxRect(g, 2, 4, 28, 3, n ? '#6f8bc9' : '#8fd0ff'); pxRect(g, 2, 7, 28, 1, n ? '#4a64a8' : '#4aa6e8');
@@ -55065,20 +55101,21 @@ return c;
 pxrunbod: (v, fr) => {
 const [c, g] = pxCanvas(16, PXRUN_GD), P = PXRUN_PAL[v] || PXRUN_PAL.u, rnd = pxRnd(v.charCodeAt(0) * 97 + fr * 13 + 5);
 pxRect(g, 0, 0, 16, PXRUN_GD, P.body);
-pxRect(g, 0, 0, 16, 6, P.snow); pxRect(g, 0, 0, 16, 1, '#ffffff');
+pxRect(g, 0, 0, 16, 6, P.snow); pxRect(g, 0, 0, 16, 1, v === 's' ? '#fff3c4' : '#ffffff');
 for (let x = 0; x < 16; x++) { const y = 6 + ((x + fr * 3) % 5 === 0 ? 1 : 0) + ((x + fr) % 7 === 3 ? 1 : 0); pxRect(g, x, 5, 1, y - 5, P.snow2); pxRect(g, x, y, 1, 1, P.line); }
-pxRect(g, 2 + fr * 3, 2, 2, 1, P.snow2); pxRect(g, (9 + fr * 5) % 14, 3, 1, 1, '#cfe9ff');
+pxRect(g, 2 + fr * 3, 2, 2, 1, P.snow2); pxRect(g, (9 + fr * 5) % 14, 3, 1, 1, v === 's' ? '#fff3c4' : '#cfe9ff');
 for (let y = 12; y < PXRUN_GD; y += 7) { const off = (y * 3 + fr * 5) % 16; pxRect(g, off, y, 7, 1, P.body2); pxRect(g, (off + 9) % 16, y + 3, 4, 1, P.body3); }
 for (let i = 0; i < 6; i++) pxRect(g, Math.floor(rnd() * 15), 10 + Math.floor(rnd() * 26), 2, 1, rnd() < .5 ? P.body2 : P.body3);
 if (v === 'w') { pxRect(g, (fr * 7) % 12, 24, 3, 2, '#7d8aa3'); pxRect(g, (fr * 7) % 12, 24, 3, 1, '#9aa7bd'); pxRect(g, 0, PXRUN_GD - 6, 16, 6, P.deep); for (let x = 0; x < 16; x += 4) pxRect(g, x + (fr % 2), PXRUN_GD - 7, 2, 1, P.deep); }
+else if (v === 's') { const mx = (fr * 5 + 3) % 12; pxRect(g, mx, 2, 3, 2, '#ff9ab8'); pxRect(g, mx + 1, 2, 1, 1, '#ffd0de'); if (fr % 2) { pxRect(g, (mx + 7) % 14, 3, 2, 1, '#ffffff'); } pxRect(g, (fr * 7) % 13, 20, 2, 1, '#b88a4a'); pxRect(g, 0, PXRUN_GD - 6, 16, 6, P.deep); }
 else if (v === 'n') { pxRect(g, (fr * 5) % 13, 17, 1, 1, '#7f97d6'); pxRect(g, (fr * 11) % 14, 29, 1, 1, '#5a6fae'); pxRect(g, 0, PXRUN_GD - 5, 16, 5, P.deep); }
 else { pxRect(g, 0, PXRUN_GD - 6, 16, 6, P.deep); pxLine(g, (fr * 4) % 10 + 2, 14, (fr * 4) % 10 + 5, 19, '#6fb0e0'); }
 return c;
 },
 
 pxrunbogen: (v, fr) => {
-const [c, g] = pxCanvas(56, 52), K = PXC.k, n = v === 'n';
-const back = n ? '#3b5290' : '#9cc4e8', backD = n ? '#2a3c72' : '#78a6d4', ice = n ? '#8fb0ea' : '#bfe6ff', ice2 = n ? '#6a8bd0' : '#8fd0ff', ice3 = n ? '#4d6db5' : '#4aa6e8', snow = n ? '#e3ebff' : '#ffffff';
+const [c, g] = pxCanvas(56, 52), K = PXC.k, n = v === 'n', st = v === 's';
+const back = st ? '#a9713f' : n ? '#3b5290' : '#9cc4e8', backD = st ? '#8a5a2a' : n ? '#2a3c72' : '#78a6d4', ice = st ? '#5cc85c' : n ? '#8fb0ea' : '#bfe6ff', ice2 = st ? '#3fa84a' : n ? '#6a8bd0' : '#8fd0ff', ice3 = st ? '#2f8f46' : n ? '#4d6db5' : '#4aa6e8', snow = st ? '#8ee07a' : n ? '#e3ebff' : '#ffffff';
 
 [[2, 0], [44, 1]].forEach(([x, s]) => { pxRect(g, x, 14, 10, 38, K); pxRect(g, x + 1, 14, 8, 38, back); pxRect(g, x + 1 + s * 5, 14, 3, 38, backD); pxRect(g, x + 2, 20, 2, 6, '#ffffff'); });
 
@@ -55089,7 +55126,7 @@ pxEll(g, 0, 2, 18, 7, snow); pxEll(g, 15, 1, 24, 8, snow); pxEll(g, 37, 3, 19, 6
 
 if (!fr) for (let i = 0; i < 7; i++) {
 const x = 10 + i * 5, h = 10 + ((i * 5) % 3) * 4 + (i === 3 ? 5 : 0);
-pxTri(g, x - 1, 18, x + 2, 18 + h + 1, x + 5, 18, K); pxTri(g, x, 18, x + 2, 18 + h, x + 4, 18, ice); pxRect(g, x + 1, 19, 1, h - 4, '#ffffff');
+pxTri(g, x - 1, 18, x + 2, 18 + h + 1, x + 5, 18, K); pxTri(g, x, 18, x + 2, 18 + h, x + 4, 18, ice); pxRect(g, x + 1, 19, 1, h - 4, st ? '#b4f0a0' : '#ffffff');
 }
 else for (let i = 0; i < 7; i++) { const x = 10 + i * 5; pxTri(g, x, 18, x + 2, 21, x + 4, 18, ice); }
 return c;
@@ -55211,6 +55248,35 @@ pxTri(g, px, top, px + w * .5 * sn / h, top + sn, px + w * .02, top + sn, cols[3
 return c;
 };
 switch (k) {
+case 'sb': {
+[c, g] = pxCanvas(W, 40);
+wrap(s => {
+const x0 = 60 + s; pxEll(g, x0 - 40, 30, 220, 20, '#6fae7a'); pxTri(g, x0, 36, x0 + 70, 4, x0 + 140, 36, '#7d9a90'); pxTri(g, x0 + 70, 4, x0 + 140, 36, x0 + 92, 36, '#6a8a80'); pxTri(g, x0 + 56, 12, x0 + 70, 4, x0 + 84, 12, '#ffffff');
+const x1 = 330 + s; pxEll(g, x1, 32, 90, 14, '#7fbe8a'); pxRect(g, x1 + 40, 20, 2, 14, '#5a7a5a'); pxEll(g, x1 + 33, 16, 16, 6, '#5f9e6a');
+[[250, 1], [460, .8]].forEach(([bx, q]) => { const x = bx + s; pxRect(g, x, 35, 14 * q, 3, '#ffffff'); pxTri(g, x + 6 * q, 34, x + 6 * q, 34 - 14 * q, x + 13 * q, 34, '#ffffff'); pxRect(g, x + 5 * q, 34 - 14 * q, 1, 14 * q, '#5d6878'); });
+});
+break;
+}
+case 'sp': {
+[c, g] = pxCanvas(W, 64);
+const P = []; let x = 20;
+while (x < W - 10) { P.push([x, 34 + rnd() * 26, rnd() < .5 ? -1 : 1]); x += 60 + rnd() * 90; }
+wrap(s => P.forEach(([px, h, dir]) => {
+const x0 = px + s;
+for (let i = 0; i < h; i += 2) { const xx = x0 + Math.round(Math.sin(i / h * 1.4) * 6 * dir); pxRect(g, xx - 2, 64 - i - 2, 4, 2, i % 4 ? '#9a6a38' : '#b07e48'); }
+const tx = x0 + Math.round(Math.sin(1.4) * 6 * dir), ty = 64 - h;
+[[-17, 5], [-11, -4], [0, -8], [11, -4], [17, 5]].forEach(([dx, dy]) => { pxTri(g, tx, ty, tx + dx, ty + dy + 3, tx + dx * .55, ty + dy - 3, '#3fa84a'); pxLine(g, tx, ty, tx + dx, ty + dy + 3, '#2f8f46'); });
+pxEll(g, tx - 4, ty - 1, 4, 4, '#7a4a22'); pxEll(g, tx, ty, 4, 4, '#8a5a2a');
+}));
+break;
+}
+case 'sd': {
+[c, g] = pxCanvas(W, 20);
+wrap(s => { for (let i = 0; i < 6; i++) { const x0 = i * 90 + s; pxEll(g, x0 - 10, 8, 110, 30, i % 2 ? '#f0d49a' : '#e8c884'); } });
+for (let i = 0; i < 46; i++) { const x = 4 + rnd() * (W - 8), h = 3 + rnd() * 6; pxLine(g, x, 14, x - 2 + rnd() * 4, 14 - h, i % 3 ? '#7aa84a' : '#9ac85a'); }
+[[80, '#ef4b4b'], [300, '#3b7cf0'], [430, '#ffb43a']].forEach(([x, f]) => { pxRect(g, x, 3, 1, 14, '#ffffff'); pxEll(g, x - 10, -1, 21, 9, f); g.clearRect(x - 10, 4, 21, 4); pxRect(g, x - 10, 3, 21, 1, f); pxRect(g, x - 5, 0, 3, 3, '#ffffff'); });
+break;
+}
 case 'ub': {
 [c, g] = pxCanvas(W, 40);
 const B = []; let x = 10;
@@ -55358,7 +55424,7 @@ const addFish = (x, h) => Z.fi.push({ x, h, got: false, ph: Math.random() * 6 })
 const arcFish = (cx, top) => { for (let i = -2; i <= 2; i++) addFish(cx + i * 11, top - i * i * 5); };
 const hint = (k, x, txt, dir) => { if (!Z.hints || Z.seen[k]) return; Z.seen[k] = 1; Z.deco.push({ k: 'hint', x, txt, dir }); };
 const chunk = () => {
-const x = Z.nx, m = x / PXRUN_M, v = vAt(m), df = Math.min(1, m / 1200), z = zoneOfX(x) % 3;
+const x = Z.nx, m = x / PXRUN_M, v = vAt(m), df = Math.min(1, m / 1200), z = zoneOfX(x) % PXRUN_NZ;
 const T = [['haufen', 3]];
 if (m > 35) T.push(['block', 3]);
 if (m > 80) T.push(['gap', 2.6]);
@@ -55519,7 +55585,7 @@ if (Z.hearts <= 0) endRun();
 const splash = () => {
 if (L.rescue) return;
 L.rescue = true; L.vy = 0; L.slide = 0; L.spin = 0; L.hold = false;
-const wx = Z.d + Z.LX, P = PXRUN_PAL[PXRUN_ZK[zoneOfX(wx) % 3]];
+const wx = Z.d + Z.LX, P = PXRUN_PAL[PXRUN_ZK[zoneOfX(wx) % PXRUN_NZ]];
 pxBurst(run, wx, GY + 6, [P.wah, P.wa2, '#ffffff'], 26, { v: 80, up: 90, life: .8, g: 260, s: 2 });
 pxSfx.t(180, 0, .12, 'sawtooth', .05); pxSfx.t(120, .08, .2, 'triangle', .07);
 if (Z.turbo > 0 || L.inv > 0) { floatTxt('PLATSCH!', Z.LX + 4, GY - 40, '#ffffff', 2, .9); return; }
@@ -55622,7 +55688,7 @@ if (Z.shake > 0) Z.shake = Math.max(0, Z.shake - dt * 2.6);
 if (Z.offAt && Z.t >= Z.offAt) hideQ();
 for (const gp of Z.gaps) for (const f of gp.fl) f.bob = Math.round(Math.sin(Z.t * 2.6 + f.ph) * 1.2);
 if (Z.wh) { Z.wh.t += dt; Z.wh.x -= Z.v * .3 * dt; if (Z.wh.t > 3.4) Z.wh = null; }
-else if ((Z.whT = (Z.whT || 9) - dt) <= 0) { Z.whT = 14 + Math.random() * 12; if (zoneOfX(Z.d) % 3 === 0 && zoneOfX(Z.d + W) % 3 === 0) Z.wh = { x: W * (.45 + Math.random() * .4), t: 0 }; }
+else if ((Z.whT = (Z.whT || 9) - dt) <= 0) { Z.whT = 14 + Math.random() * 12; if (zoneOfX(Z.d) % PXRUN_NZ === 0 && zoneOfX(Z.d + W) % PXRUN_NZ === 0) Z.wh = { x: W * (.45 + Math.random() * .4), t: 0 }; }
 
 if (Z.st === 'menu') {
 Z.v = 34; Z.d += Z.v * dt;
@@ -55750,7 +55816,7 @@ Z.recDone = true; firework(6); pxSfx.win(); floatTxt('NEUER REKORD!', W / 2, 74,
 }
 }
 const zn = zoneOfX(wx);
-if (zn !== Z.zone) { Z.zone = zn; Z.zt = { s: PXRUN_ZN[zn % 3], t: 0 }; pxSfx.t(523, 0, .12, 'triangle', .05); pxSfx.t(784, .1, .2, 'triangle', .05); }
+if (zn !== Z.zone) { Z.zone = zn; Z.zt = { s: PXRUN_ZN[zn % PXRUN_NZ], t: 0 }; pxSfx.t(523, 0, .12, 'triangle', .05); pxSfx.t(784, .1, .2, 'triangle', .05); }
 if (Z.zt) { Z.zt.t += dt; if (Z.zt.t > 2.6) Z.zt = null; }
 cleanup();
 if (Z.st === 'ende') { Z.endT += dt; if (Z.endT > 2.1 && !L.rescue) results(); }
@@ -55845,14 +55911,33 @@ pxRunPara(g, run, 'nh', d, .25, GY - 46);
 pxRunPara(g, run, 'nn', d, .5, GY - 72);
 g.globalAlpha = 1;
 };
+SKY.push(['#2f9ef0', '#4fb2f4', '#76c6f6', '#a6dbf8', '#fff0c8']);
+const bgStrand = (g, a) => {
+const W = run.W, d = Z.d, HZ = GY - 40;
+g.globalAlpha = a;
+pxSky(g, run, SKY[3], GY);
+const sx = Math.round(W * .7), sy = 22;
+g.globalAlpha = a * .25; pxEll(g, sx - 22, sy - 22, 44, 44, '#fff8d8'); g.globalAlpha = a;
+pxEll(g, sx - 11, sy - 11, 22, 22, '#ffe58a'); pxEll(g, sx - 8, sy - 8, 16, 16, '#fff6c4');
+pxPara(g, run, 'wolken', d + 600, .05, 4, 60);
+pxRect(g, 0, HZ, W, GY - HZ, '#2a9ee0'); pxRect(g, 0, HZ, W, 2, '#bfeaff'); pxRect(g, 0, HZ + 2, W, 3, '#48b4ec'); pxRect(g, 0, HZ + 16, W, GY - HZ - 16, '#2490d4');
+pxRunPara(g, run, 'sb', d, .06, HZ - 38);
+for (let i = 0; i < 16; i++) {
+const sp = .15 + (i % 4) * .08, x = ((i * 97 - d * sp) % (W + 30) + W + 30) % (W + 30) - 15, y = HZ + 5 + (i * 7) % (GY - HZ - 18);
+if (Math.sin(Z.t * 2 + i) > -.2) pxRect(g, x, y, 3 + (i & 1) * 2, 1, i % 2 ? '#ffffff' : '#bfeaff');
+}
+pxRunPara(g, run, 'sp', d, .3, GY - 70);
+pxRunPara(g, run, 'sd', d, .55, GY - 18);
+g.globalAlpha = 1;
+};
 let AUR = null, AURG = null, aurT = -1;
-const BG = [bgUfer, bgWald, bgNacht];
+const BG = [bgUfer, bgWald, bgNacht, bgStrand];
 const drawGround = g => {
 const W = run.W, d = Z.d, x0 = Math.floor(d / 16) * 16;
-for (let x = x0; x < d + W + 16; x += 16) { const z = zoneOfX(x) % 3; g.drawImage(pxSpr(BOD[z][((x / 16) * 7 + (x >> 7)) & 3]), Math.round(x - d), GY); }
+for (let x = x0; x < d + W + 16; x += 16) { const z = zoneOfX(x) % PXRUN_NZ; g.drawImage(pxSpr(BOD[z][((x / 16) * 7 + (x >> 7)) & 3]), Math.round(x - d), GY); }
 for (const gp of Z.gaps) {
 if (gp.x1 < d - 8 || gp.x0 > d + W + 8) continue;
-const sx0 = Math.round(gp.x0 - d), sx1 = Math.round(gp.x1 - d), w = sx1 - sx0, zi = zoneOfX(gp.x0) % 3, P = PXRUN_PAL[PXRUN_ZK[zi]];
+const sx0 = Math.round(gp.x0 - d), sx1 = Math.round(gp.x1 - d), w = sx1 - sx0, zi = zoneOfX(gp.x0) % PXRUN_NZ, P = PXRUN_PAL[PXRUN_ZK[zi]];
 pxRect(g, sx0, GY, w, 6, P.bank); pxRect(g, sx0, GY, w, 1, P.bank2);
 pxRect(g, sx0, GY + 6, w, H - GY - 6, P.wa); pxRect(g, sx0, GY + 6, w, 4, P.wa2);
 for (let x = sx0; x < sx1; x++) { const k = Math.sin((x + d) * .5 + Z.t * 4); if (k > .55) pxRect(g, x, GY + 6 + (k > .9 ? 0 : 1), 1, 1, P.wah); }
@@ -55910,11 +55995,12 @@ const W = run.W, d = Z.d;
 for (const o of Z.ob) {
 const sx = Math.round(o.x - d); if (sx > W + 70 || sx < -80) continue;
 if (o.gone && (o.k === 'haufen' || o.k === 'ball' || o.k === 'block')) continue;
+const strand = PXRUN_ZK[zoneOfX(o.x) % PXRUN_NZ] === 's';
 switch (o.k) {
-case 'haufen': pxDraw(g, 'pxrunhaufen', sx, GY - 12); break;
-case 'block': for (let i = 0; i < o.n; i++) pxDraw(g, 'pxrunblock', sx, GY - 18 - i * 16); break;
-case 'ball': pxDraw(g, 'pxrunball_a_' + (Math.floor(o.rol) & 3), sx, GY - 14 - Math.round(o.bh)); break;
-case 'bogen': pxDraw(g, 'pxrunbogen_' + (o.z === 2 ? 'n' : 'u') + '_' + (o.gone ? 1 : 0), sx, GY - 52); break;
+case 'haufen': pxDraw(g, strand ? 'pxrunhaufen_s' : 'pxrunhaufen', sx, GY - 12); break;
+case 'block': for (let i = 0; i < o.n; i++) pxDraw(g, strand ? 'pxrunblock_s' : 'pxrunblock', sx, GY - 18 - i * 16); break;
+case 'ball': pxDraw(g, (strand ? 'pxrunball_s_' : 'pxrunball_a_') + (Math.floor(o.rol) & 3), sx, GY - 14 - Math.round(o.bh)); break;
+case 'bogen': pxDraw(g, 'pxrunbogen_' + (o.z === 3 ? 's' : o.z === 2 ? 'n' : 'u') + '_' + (o.gone ? 1 : 0), sx, GY - 52); break;
 case 'ast': pxDraw(g, 'pxrunast_a_' + (o.gone ? 1 : 0), sx, GY - 72); break;
 case 'vogel': {
 const bob = Math.round(Math.sin(Z.t * 5 + o.ph) * 1.5), fr = Math.floor(Z.t * (o.gone ? 16 : 9) + o.ph) % 3;
@@ -55992,7 +56078,7 @@ pxDraw(g, nm, x - 12, y - 27);
 if (Z.turbo > 0 && Z.st === 'run') { const w = Math.round(16 * Math.min(1, Z.turbo / PXRUN_TURBO)); pxRect(g, x - 9, y - 33, 18, 4, K); for (let i = 0; i < w; i++) pxRect(g, x - 8 + i, y - 32, 1, 2, PXRUN_RB[(i + Math.floor(Z.t * 12)) % 6]); }
 };
 const drawWeather = (g, z) => {
-const W = run.W, snowA = (z[0] % 3 !== 0 ? 1 - z[2] : 0) + (z[1] % 3 !== 0 ? z[2] : 0);
+const W = run.W, snowA = (PXRUN_SCHNEE[z[0] % PXRUN_NZ] ? 1 - z[2] : 0) + (PXRUN_SCHNEE[z[1] % PXRUN_NZ] ? z[2] : 0);
 if (snowA > .05) {
 g.globalAlpha = Math.min(1, snowA);
 for (let i = 0; i < FLN; i++) { const j = i * 4, x = Math.round(FL[j]), y = Math.round(FL[j + 1]); if (x > W + 2 || y > GY + 30) continue; if (FL[j + 2]) pxRect(g, x, y, 2, 2, '#ffffff'); else pxRect(g, x, y, 1, 1, '#eef4ff'); }
@@ -56006,7 +56092,7 @@ const W = run.W;
 const sh = Z.shake > 0 ? Math.round((Math.random() * 2 - 1) * Z.shake * 3) : 0, shy = Z.shake > 0 ? Math.round((Math.random() * 2 - 1) * Z.shake * 2) : 0;
 g.save(); g.translate(sh, shy);
 const z = zoneMix();
-BG[z[0] % 3](g, 1); if (z[2] > 0) BG[z[1] % 3](g, z[2]);
+BG[z[0] % PXRUN_NZ](g, 1); if (z[2] > 0) BG[z[1] % PXRUN_NZ](g, z[2]);
 drawGround(g);
 drawDeco(g);
 drawObs(g);
@@ -56029,10 +56115,11 @@ if (Z.st === 'run' && Z.time < 4 && Z.hints && Math.floor(Z.t * 2.5) % 2 === 0) 
 
 
 const warm = () => {
-['ub', 'us', 'un', 'wb', 'wf', 'wn', 'nb', 'nh', 'nn'].forEach(pxRunLayer); pxParaLayer('wolken', 60); pxParaLayer('wolken', 50);
-const c = Z.cos, N = ['pxrunhaufen', 'pxrunblock', 'pxrunschild', 'pxrunscholle_u_0', 'pxrunscholle_w_0', 'pxrunscholle_n_0', 'pxrunbogen_u_0', 'pxrunbogen_u_1', 'pxrunbogen_n_0', 'pxrunbogen_n_1', 'pxrunast_a_0', 'pxrunast_a_1', 'fisch', 'herz'];
-for (let i = 0; i < 4; i++) N.push('pxrunball_a_' + i, 'pxrunlumi_w' + c + '_' + i, 'pxrunlumi_r' + c + '_' + i, 'pxrunbod_u_' + i, 'pxrunbod_w_' + i, 'pxrunbod_n_' + i, 'funkel_a_' + i);
-for (let i = 0; i < 3; i++) N.push('pxrunmoewe_a_' + i, 'pxruneule_a_' + i, 'pxrunpf_' + i + '_0', 'pxrunkante_l_' + i, 'pxrunkante_r_' + i);
+['ub', 'us', 'un', 'wb', 'wf', 'wn', 'nb', 'nh', 'nn', 'sb', 'sp', 'sd'].forEach(pxRunLayer); pxParaLayer('wolken', 60); pxParaLayer('wolken', 50);
+const c = Z.cos, N = ['pxrunhaufen', 'pxrunblock', 'pxrunschild', 'pxrunscholle_u_0', 'pxrunscholle_w_0', 'pxrunscholle_n_0', 'pxrunbogen_u_0', 'pxrunbogen_u_1', 'pxrunbogen_n_0', 'pxrunbogen_n_1', 'pxrunast_a_0', 'pxrunast_a_1', 'fisch', 'herz', 'pxrunhaufen_s', 'pxrunblock_s', 'pxrunscholle_s_0', 'pxrunbogen_s_0', 'pxrunbogen_s_1'];
+for (let i = 0; i < 4; i++) N.push('pxrunball_a_' + i, 'pxrunlumi_w' + c + '_' + i, 'pxrunlumi_r' + c + '_' + i, 'pxrunbod_u_' + i, 'pxrunbod_w_' + i, 'pxrunbod_n_' + i, 'pxrunbod_s_' + i, 'pxrunball_s_' + i, 'funkel_a_' + i);
+for (let i = 0; i < 3; i++) N.push('pxrunmoewe_a_' + i, 'pxruneule_a_' + i, 'pxrunpf_' + i + '_0');
+for (let i = 0; i < PXRUN_NZ; i++) N.push('pxrunkante_l_' + i, 'pxrunkante_r_' + i);
 ['i', 'j', 'f', 'l', 'h', 'c', 's'].forEach(p => N.push('pxrunlumi_' + p + c + '_0', 'pxrunlumi_' + p + c + '_1'));
 for (let w = 6; w <= 16; w++) N.push('pxrunsch_' + w + '_0');
 N.forEach(n => pxSpr(n));
@@ -164135,7 +164222,7 @@ alt: { k: 'zeit', g: 'buch', n: 3, e: '📖', t: 'Spiele {n} Minuten im Zauberbu
 alt: { k: 'zeit', g: 'takt', n: 3, e: '🎵', t: 'Spiele {n} Minuten Takt-Show' } },
 { id: 'wolken', t: 'Über den Wolken', i: '☁️', f: '#1fb5ac', m: [
 { k: 'stern', g: 'adv30', n: 4, e: '✈️', t: 'Hol {n} Sterne am Flughafen (Welt 30)' },
-{ k: 'auftrag', n: 3, e: '🎯', t: 'Schaffe {n} Aufträge im Pinguin-Run oder Pixel-Kicker' },
+{ k: 'auftrag', n: 3, e: '🎯', t: 'Schaffe {n} Aufträge im Pinguin-Run oder in den Fußball-Spielen' },
 { k: 'stern', g: 'takt', n: 2, e: '🎵', t: 'Hol {n} Sterne in der Takt-Show' },
 { k: 'zeit', g: 'natur', n: 4, e: '🌱', t: 'Spiele {n} Minuten Naturretter' },
 { k: 'vielfalt', n: 5, e: '🎲', t: 'Probier {n} verschiedene Spiele, je 1 Minute' }],
@@ -164325,7 +164412,7 @@ return [
 { k: 'tore', n: w([1, 1, 2, 3]), e: '⭐', t: 'Spring durch {n} richtige Antwort-Blasen', v: (Z, s) => Z.ok - s.ok },
 { k: 'ohne', n: w([100, 150, 250, 400]), e: '🛡️', t: 'Lauf {n} m ohne Treffer', v: (Z, s) => Math.floor(s.seg / PXRUN_M) },
 { k: 'turbo', n: 1, e: '🌈', t: 'Hol dir den Regenbogen-Turbo', v: (Z, s) => s.turbo }
-];
+].concat(st >= 2 && typeof PXRUN_NZ !== 'undefined' ? [{ k: 'strand', n: 1, e: '🏝️', t: 'Lauf bis zum Sonnenstrand', v: Z => Math.floor((Z.d + Z.LX - 64) / PXRUN_ZW) % PXRUN_NZ === 3 ? 1 : 0 }] : []);
 }
 },
 kicker: {
@@ -164344,6 +164431,39 @@ return [
 { k: 'null', n: 1, e: '🧤', t: 'Kein Gegentor in der 1. Halbzeit', v: G => G.half >= 2 && !(G.goals || []).some(x => x.team === 1 && x.half === 1) ? 1 : 0 }
 ];
 }
+},
+
+autoball: {
+zust: () => typeof PXAB_G !== 'undefined' && PXAB_G && PXAB_G.A && !PXAB_G.A.demo && typeof PXR !== 'undefined' && PXR && PXR.alive && PXR.id === 'autoball' && PXAB_G.run === PXR ? PXAB_G : null,
+ident: G => G.A,
+laeuft: G => ['frage', 'anstoss', 'spiel', 'tor', 'aus'].includes(G.A.phase),
+start: () => ({ flip: 0, fl: 0, turbo: 0, b0: null }),
+tick: (G, s) => {
+const c = (G.A.autos || []).find(x => x.mensch); if (!c) return;
+if (c.flip > s.fl + .05) s.flip++; s.fl = c.flip;
+if (s.b0 != null && c.boost < s.b0 - .5) s.turbo += .1; s.b0 = c.boost;
+},
+pool: () => [
+{ k: 'tore', n: 2, e: '⚽', t: 'Schieß {n} Tore', v: G => G.A.tore[0] },
+{ k: 'sieg', n: 1, e: '🏆', t: 'Gewinne das Spiel', v: G => G.A.phase === 'aus' && G.A.tore[0] > G.A.tore[1] ? 1 : 0 },
+{ k: 'salto', n: 3, e: '🤸', t: 'Mach {n} Saltos mit dem Auto', v: (G, s) => s.flip },
+{ k: 'turbo', n: 5, e: '🔥', t: 'Fahr {n} Sekunden mit Turbo', v: (G, s) => Math.floor(s.turbo) },
+{ k: 'fragen', n: 1, e: '🧠', t: 'Beantworte die Frage vor dem Anstoß richtig', v: G => G.okN | 0 },
+{ k: 'null', n: 1, e: '🧤', t: 'Gewinne ohne Gegentor', v: G => G.A.phase === 'aus' && G.A.tore[1] === 0 && G.A.tore[0] > 0 ? 1 : 0 }
+]
+},
+karriere: {
+zust: () => typeof PXKAR_G !== 'undefined' && PXKAR_G && PXKAR_G.M && typeof PXR !== 'undefined' && PXR && PXR.alive && PXR.id === 'karriere' && PXKAR_G.run === PXR ? PXKAR_G : null,
+ident: G => G.M,
+laeuft: G => !!G.M,
+start: G => { const k = pxKaSt(); return { siege: k.siege | 0, spiele: k.spiele | 0, sie: 0, ok: G.okN | 0 }; },
+tick: (G, s) => { if (pxKaSt().spiele === s.spiele) s.sie = G.M.sie; },
+pool: () => [
+{ k: 'tore', n: 2, e: '⚽', t: 'Schieß {n} Tore in diesem Spiel', v: G => G.M.wir },
+{ k: 'sieg', n: 1, e: '🏆', t: 'Gewinne dieses Spiel', v: (G, s) => (pxKaSt().siege | 0) > s.siege ? 1 : 0 },
+{ k: 'null', n: 1, e: '🧤', t: 'Spiel zu null: kein Gegentor', v: (G, s) => (pxKaSt().spiele | 0) > s.spiele && s.sie === 0 ? 1 : 0 },
+{ k: 'frage', n: 1, e: '🧠', t: 'Beantworte die Taktik-Frage in der Halbzeit richtig', v: (G, s) => (G.okN | 0) - s.ok }
+]
 }
 };
 function aufZiehen(spiel) {
@@ -164372,8 +164492,9 @@ let spiel = '', Z = null;
 for (const k in AUF_DEF) { const z = AUF_DEF[k].zust(); if (z) { spiel = k; Z = z; break; } }
 if (!Z) { AUF = null; return; }
 const D = AUF_DEF[spiel], laeuft = D.laeuft(Z);
-if (!AUF || AUF.spiel !== spiel || AUF.run !== PXR) AUF = { spiel, run: PXR, liste: [], s: null, an: false, war: false };
-if (laeuft && !AUF.war && D.neu(Z)) { AUF.liste = aufZiehen(spiel); AUF.s = D.start(Z); }
+if (!AUF || AUF.spiel !== spiel || AUF.run !== PXR) AUF = { spiel, run: PXR, liste: [], s: null, an: false, war: false, id: null };
+if (D.ident) { const id = D.ident(Z); if (laeuft && id !== AUF.id) { AUF.id = id; AUF.liste = aufZiehen(spiel); AUF.s = D.start(Z); } }
+else if (laeuft && !AUF.war && D.neu(Z)) { AUF.liste = aufZiehen(spiel); AUF.s = D.start(Z); }
 AUF.war = laeuft; AUF.an = laeuft && AUF.liste.length > 0 && !PXR.paused;
 if (laeuft && AUF.s) {
 D.tick(Z, AUF.s);
