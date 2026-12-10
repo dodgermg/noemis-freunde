@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-geeUR5KyeZY3dXTzfN+RgPswt6Df0HPEUhD94dXvd10=' 'sha256-rhD6g9q3h7029b0FjGWzfcOyMPA0vlZ3S3brKuT5gmM=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-REJ7z2p0Wl/SVyk1wj1kHZUMVusQCarH7LHgLf/40xE=' 'sha256-YG+hHAIIPvHp4TS13bZXEzhViYOZfm1FNRbc3fTIcyo=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -9447,6 +9447,69 @@ box-shadow: inset -4px -4px 0 #1a2147, inset 4px 4px 0 #4a5a9a; }
 .qd-bs small { opacity: .7; }
 .qd-vs { align-self: center; font-size: 44px; font-weight: 900; opacity: .5; }
 @media (max-width: 560px) { .qd-spieler { grid-template-columns: 1fr; } .qd-say { flex-direction: column; text-align: center; } .qd-bs strong { font-size: 42px; } .q-from.qd-tag { font-size: 15px; } }
+.rt-punkte { display: flex; justify-content: center; gap: 6px; font-size: 1.6rem; margin: 4px 0 8px; }
+.rt-punkte span { color: #c8d0dc; }
+.rt-punkte span.an { color: #ffc61a; text-shadow: 0 1px 0 #c8841a; }
+.rt-frage { text-align: center; margin: 6px 0 10px; }
+.rt-e { font-size: 2.4rem; line-height: 1.2; }
+.rt-q { font-size: 1.35rem; font-weight: 800; }
+.rt-say { border: 0; background: none; font-size: 1.2rem; cursor: pointer; }
+.rt-opts { display: grid; grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); gap: 8px; }
+.rt-opt { font-size: 1.2rem; font-weight: 800; min-height: 54px; }
+.rt-opt.ok { background: #5cc85c; color: #fff; border-color: #2f8f46; }
+.rt-opt.no { background: #ef4b4b; color: #fff; border-color: #a92b2b; }
+.rt-fb { min-height: 1.4em; text-align: center; font-weight: 700; }
+.rt-eltern { border-top: 1px dashed var(--line, #d8dee8); border-bottom: 1px dashed var(--line, #d8dee8); margin: 8px 0; padding: 4px 0; }
+.rt-eltern.on { background: color-mix(in srgb, #3b7cf0 8%, transparent); border-radius: 10px; }
+.bb-karte { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 12px 14px; margin: 0 0 12px; border-radius: 16px; border: 3px solid var(--bb, #3b7cf0); background: linear-gradient(135deg, #eaf4ff, #fff8e6); color: #1d2440; font: inherit; cursor: pointer; }
+.bb-karte b { display: block; font-size: 1.05rem; }
+.bb-karte small { display: block; color: #5d6878; }
+.bb-karte.fertig { border-color: #ffb43a; }
+.bb-ki { font-size: 2rem; }
+.bb-pkt { margin-left: auto; display: flex; gap: 4px; }
+.bb-pkt i { width: 12px; height: 12px; border-radius: 50%; background: #d8dee8; display: block; }
+.bb-pkt i.an { background: var(--bb, #3b7cf0); }
+.bb-route { list-style: none; display: flex; align-items: center; padding: 0; margin: 4px 0 14px; gap: 2px; }
+.bb-route li:not(.bb-strich) { display: flex; flex-direction: column; align-items: center; min-width: 56px; }
+.bb-route li span { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-size: 1.4rem; background: #e4e9f1; border: 3px solid #c8d0dc; }
+.bb-route li.ok span { background: var(--bb); border-color: var(--bb); color: #fff; font-weight: 900; }
+.bb-route li.jetzt span { border-color: var(--bb); background: #fff; box-shadow: 0 0 0 4px color-mix(in srgb, var(--bb) 25%, transparent); }
+.bb-route li small { font-size: .72rem; text-align: center; margin-top: 3px; line-height: 1.1; }
+.bb-route .bb-strich { flex: 1; height: 3px; background: repeating-linear-gradient(90deg, #9aa7b8 0 6px, transparent 6px 10px); margin-bottom: 18px; }
+.bb-liste { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.bb-m { display: flex; align-items: center; gap: 10px; padding: 10px; border-radius: 14px; background: var(--card2, #f4f7fb); }
+.bb-m.ok { background: color-mix(in srgb, #5cc85c 14%, transparent); }
+.bb-me { font-size: 1.8rem; }
+.bb-mt { flex: 1; min-width: 0; }
+.bb-mt b { display: block; }
+.bb-mt small { color: #5d6878; }
+.bb-bar { display: block; height: 8px; border-radius: 4px; background: #d8dee8; overflow: hidden; margin: 5px 0 2px; }
+.bb-bar i { display: block; height: 100%; background: linear-gradient(90deg, #3b7cf0, #1fb5ac); border-radius: 4px; }
+.bb-ma { display: flex; gap: 6px; }
+.bb-ma .btn { padding: 8px 12px; min-height: 0; }
+.bb-pass { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; max-width: 360px; }
+.bb-st { aspect-ratio: 1; border-radius: 50%; border: 3px dashed #c8d0dc; display: grid; place-items: center; font-size: 1.5rem; }
+.bb-st.an { border: 3px solid var(--bb); background: color-mix(in srgb, var(--bb) 15%, #fff); transform: rotate(-8deg); }
+.bb-urkunde { text-align: center; border: 4px double #ffb43a; background: linear-gradient(180deg, #fffaf0, #fff3d6); color: #1d2440; }
+.bb-u-i { font-size: 3.4rem; }
+.bb-u-titel { font-size: 1.2rem; font-weight: 900; color: #c8841a; }
+@media (prefers-color-scheme: dark) {
+.bb-karte { background: linear-gradient(135deg, #1e2a44, #2a2a3a); color: #eef2f8; }
+.bb-karte small, .bb-mt small { color: #b8c2d4; }
+.bb-route li span { background: #2a3448; border-color: #46526a; }
+.bb-route li.jetzt span { background: #1d2440; }
+.bb-m { background: #222a3a; }
+.bb-urkunde { background: linear-gradient(180deg, #3a3020, #2a2418); color: #fff3d6; }
+}
+.auf-chips { position: absolute; top: 34px; left: 50%; transform: translateX(-50%); display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; pointer-events: none; z-index: 4; max-width: 96%; }
+.auf-chips[hidden] { display: none; }
+.auf-chip { background: rgba(16, 22, 48, .72); color: #fff; border-radius: 999px; padding: 2px 9px; font-size: .78rem; font-weight: 700; white-space: nowrap; }
+.auf-chip b { color: #ffd84a; }
+.auf-chip.ok { background: rgba(47, 143, 70, .88); animation: aufPop .5s ease-out; }
+@keyframes aufPop { 0% { transform: scale(1.25); } 100% { transform: scale(1); } }
+.auf-zeile { text-align: center; font-weight: 700; margin: 6px 0 0; }
+@media (prefers-reduced-motion: reduce) { .auf-chip.ok { animation: none; } }
+.auf-chips.auf-kicker { top: auto; bottom: 10px; max-width: 62%; }
 .sw{display:grid;gap:10px;max-width:640px;width:100%;margin:0 auto}
 .sw-disp{min-height:70px;border-radius:20px;background:var(--surface);border:3px solid var(--w);display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:8px 12px;font-family:var(--f-display);font-weight:800;font-size:clamp(26px,4.5vw,40px);letter-spacing:.03em;line-height:1.25;word-break:break-word}
 .sw-in{color:var(--w-deep);border-bottom:3px dashed var(--w);min-width:.6em;white-space:pre-wrap}
@@ -10871,8 +10934,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.43.0';
-var MAP = {"probe":0,"files":[[10861,"fehler_kern.js"],[11151,null],[11153,"data.js"],[11931,"data_more.js"],[12310,"data_su2.js"],[12540,"data_es.js"],[12913,"data_wissen.js"],[13115,"data_v21.js"],[13804,"data_v24.js"],[14295,"data_v25.js"],[14784,"data_v26.js"],[14883,"data_v29.js"],[15195,"data_v30.js"],[15556,"data_v31.js"],[15862,"data_kunst.js"],[16059,"data_v214.js"],[16162,"data_v216.js"],[16455,"schrift.js"],[16759,"eingabe.js"],[16970,"data_k34m.js"],[17491,"data_k34d.js"],[17845,"data_k34s.js"],[18303,"data_v224.js"],[19176,"data_v225w.js"],[19545,"data_v225k.js"],[19989,"data_herz.js"],[20343,"data_fb226.js"],[20486,"data_tf226.js"],[20693,"data_v227a.js"],[21798,"data_v227b.js"],[22752,"data_h28b.js"],[22792,"data_l28a.js"],[23658,"data_l28b.js"],[24838,"data_schaetz.js"],[25320,"data_party8.js"],[25370,"data_alce.js"],[26045,"data_alce2.js"],[26294,"data_alce3.js"],[26711,"data_alce4.js"],[27537,"registry.js"],[28051,"app.js"],[29392,"fun.js"],[29993,"fun2.js"],[30309,"atelier.js"],[30683,"kunst225.js"],[30873,"herz.js"],[31237,"reise.js"],[31539,"iglu.js"],[31705,"offline.js"],[31887,"party.js"],[32371,"meine.js"],[32727,"loeffel.js"],[32898,"trend.js"],[33440,"fun228a.js"],[34302,"fun228b.js"],[34979,"kueche.js"],[36018,"stimme.js"],[36073,"klassen.js"],[36226,"freunde_vorab.js"],[36247,"mut.js"],[36669,"schule.js"],[37158,"fussball226.js"],[37480,"schaetzen.js"],[37911,"party8.js"],[38530,"tiere.js"],[38989,"fussball232.js"],[39204,"party8b.js"],[39506,"weg.js"],[39727,"px.js"],[40183,"px_fein.js"],[40260,"px_data.js"],[40517,"pxwelt.js"],[40601,"px_abenteuer.js"],[41434,"px_abenteuer2.js"],[42189,"px_abenteuer3.js"],[42580,"px_abenteuer4.js"],[42790,"px_baukasten.js"],[42917,"px_abenteuer_fein.js"],[43146,"px_abenteuer_fein2.js"],[43498,"px_abenteuer5.js"],[43905,"px_abenteuer6.js"],[44182,"px_abenteuer7.js"],[44538,"px_level300.js"],[45089,"px_schwach300.js"],[45163,"px_zwei300.js"],[45277,"px_abenteuer8.js"],[45634,"px_abenteuer9.js"],[45988,"px_level660.js"],[46329,"px_abenteuer10.js"],[46478,"px_level730.js"],[46567,"px_abenteuer11.js"],[46721,"px_level740.js"],[46810,"px_geist740.js"],[46906,"px_abenteuer12.js"],[47052,"px_level760.js"],[47141,"px_abenteuer13.js"],[47277,"px_level770.js"],[47366,"px_abenteuer14.js"],[47490,"px_level7130.js"],[47579,"px_abenteuer15.js"],[47746,"px_level7180.js"],[48012,"px_abenteuer16.js"],[48243,"px_level7270.js"],[48417,"lumicheckt300.js"],[48610,"schreiben300.js"],[48824,"rechenkarte300.js"],[48944,"einmaleins730.js"],[49121,"lerncheck300.js"],[49344,"material300.js"],[49674,"lernweg300.js"],[50198,"px_ski.js"],[50840,"px_wurf.js"],[51369,"px_insel.js"],[52570,"px_kicker.js"],[53505,"px_eis.js"],[54491,"px_run.js"],[55706,"px_brk.js"],[56668,"px_pol.js"],[58019,"px_frog.js"],[59279,"px_angel.js"],[60594,"px_golf.js"],[61628,"px_tauch.js"],[62893,"px_hockey.js"],[63849,"px_lab.js"],[65184,"px_plopp.js"],[66390,"px_stadion.js"],[67901,"px_stadion2.js"],[67953,"px_training.js"],[68322,"cm.js"],[68812,"cmwelt.js"],[68868,"cm_baeck.js"],[69661,"cm_bahn.js"],[70425,"cm_detek.js"],[71142,"cm_markt.js"],[71855,"ff.js"],[72012,"ff_mathe.js"],[74002,"ff_deutsch.js"],[75594,"ff_sach_a.js"],[77854,"ff_sach_b.js"],[80084,"ff_sprachen.js"],[82496,"zm.js"],[83409,"tt.js"],[83622,"data_tagebuch.js"],[83665,"data_hoerspiel.js"],[83824,"leseecke.js"],[84151,"kt.js"],[84454,"comicbuch.js"],[84732,"alce.js"],[84895,"alce_aufg.js"],[85086,"formen.js"],[85537,"data_formen.js"],[85778,"data_formen2.js"],[86000,"spielzeit.js"],[86222,"data_faktmeinung.js"],[86341,"data_es248.js"],[86628,"data_en249.js"],[86867,"data_wissen249.js"],[87298,"data_kunst249.js"],[87581,"data_fussball250.js"],[87706,"data_werte252.js"],[87959,"data_lesen252.js"],[88020,"data_k34_252.js"],[88106,"art254.js"],[88224,"data_werte255.js"],[88362,"data_lesen255.js"],[88498,"forscher255.js"],[88646,"zufall250.js"],[88692,"stufe259.js"],[88702,"advent.js"],[88965,"wdh.js"],[89063,"eswarm288.js"],[89114,"abwechslung294.js"],[89189,"bilder293a.js"],[89279,"bilder293b.js"],[89409,"bilder293c.js"],[89507,"bilder293d.js"],[89629,"bilder293e.js"],[89793,"bilder293f.js"],[89874,"bilder292.js"],[90320,"denk.js"],[90357,"data_viaje265.js"],[90500,"klassenarbeit.js"],[90633,"quizduell.js"],[90756,"neu267.js"],[91021,"prog.js"],[91126,"lernstand.js"],[91193,"blatt.js"],[91295,"uebung295.js"],[91617,"schuh296.js"],[91825,"uebung297.js"],[92212,"minus298.js"],[92453,"schrift299.js"],[92581,"data_es271.js"],[92695,"plus269.js"],[92789,"schach.js"],[93021,"schachtaktik.js"],[93273,"schachreise740.js"],[93358,"fun270.js"],[93521,"data_neu274.js"],[93738,"plus272.js"],[93792,"spiele274.js"],[93915,"kasten.js"],[94019,"erklaer.js"],[94132,"apa.js"],[94213,"neu276.js"],[94354,"spiele276.js"],[94404,"neu277.js"],[94583,"spiele277.js"],[94838,"lernen278.js"],[95107,"spiele278.js"],[95450,"lernen279.js"],[95776,"lernen279b.js"],[96185,"spanisch280.js"],[96477,"spanisch283.js"],[96710,"mehr281.js"],[96856,"grafik280.js"],[97235,"tiefsee280.js"],[97513,"abenteuer280.js"],[97725,"abenteuer281.js"],[97837,"design281.js"],[97969,"party281.js"],[98100,"grafik281.js"],[98317,"traumtor292.js"],[98524,"kart293.js"],[98801,"lumi_live.js"],[98917,"sicher.js"],[99101,"stil.js"],[99155,"zurueck287.js"],[99198,"nfbilder300.js"],[99361,"formen300.js"],[99968,"musik300.js"],[100180,"lernweg300b.js"],[100303,"lernweg300c.js"],[100463,"espanol300.js"],[100569,"fabel310_bild.js"],[100820,"fabel310.js"],[101211,"eisbude310.js"],[101437,"turbo310.js"],[101642,"sumo310.js"],[101777,"beifahrer310.js"],[101852,"dreier310.js"],[101968,"ring310.js"],[102077,"loch330.js"],[102427,"reise340.js"],[102497,"fisch340.js"],[103053,"rutsche340.js"],[103464,"knobel340.js"],[103702,"frucht350.js"],[104007,"vulkan350.js"],[104250,"delfin350.js"],[104445,"musik350.js"],[104615,"arcade360.js"],[104731,"strasse360.js"],[105027,"blasen360.js"],[105235,"meer360.js"],[105404,"spirale360.js"],[105568,"sterne360.js"],[105775,"alt360a.js"],[106045,"alt360b.js"],[106238,"alt360c.js"],[106492,"alt360d.js"],[106655,"alt370a.js"],[106852,"alt370b.js"],[107056,"alt370c.js"],[107194,"gl390.js"],[107437,"lauf390.js"],[107946,"ab3_level.js"],[108291,"abenteuer400.js"],[108785,"figuren410.js"],[108880,"kart410.js"],[109233,"show410.js"],[109548,"ball410.js"],[109861,"fussball420.js"],[110286,"farbe420.js"],[110567,"flug430.js"],[110757,"sport430.js"],[111128,"insel440.js"],[111408,"buddel440.js"],[111767,"party450.js"],[112175,"tiere450.js"],[112587,"malbuch460a.js"],[112910,"malbuch460b.js"],[113169,"malbuch460c.js"],[113274,"malkunst590.js"],[113816,"malweihn7180.js"],[114227,"malweihn7230.js"],[114558,"malweich7240.js"],[115102,"malweich7250.js"],[115432,"malszene7260.js"],[116242,"airhockey470.js"],[116519,"zwei480.js"],[116553,"minigolf480.js"],[116830,"schneeball480.js"],[117128,"billard480.js"],[117353,"kissen490.js"],[117699,"gleiter490.js"],[118073,"koch490.js"],[118507,"pxzwei501.js"],[118530,"belohnung311.js"],[118691,"belohnung480.js"],[118774,"einst502.js"],[118815,"pixmal510_bilder.js"],[119127,"pixmal530_bilder.js"],[119249,"pixmal7180_bilder.js"],[119289,"pixmal510.js"],[119891,"druck311.js"],[120073,"zwei580.js"],[120260,"gym550.js"],[120584,"gym550_mathe5.js"],[120852,"gym550_deutsch5.js"],[121054,"gym550_englisch5.js"],[121165,"gym550_nawi5.js"],[121428,"gym550_gesell5.js"],[121662,"gym550_mehr5.js"],[121816,"gym600_mathe6.js"],[122062,"gym600_deutsch6.js"],[122224,"gym600_englisch6.js"],[122377,"gym600_nawi6.js"],[122665,"gym600_gesell6.js"],[122870,"gym630_mathe7.js"],[123151,"gym630_mathe8.js"],[123370,"gym630_deutsch.js"],[123642,"gym630_englisch.js"],[123862,"gym630_nawi7.js"],[124110,"gym630_nawi8.js"],[124350,"gym630_gesell.js"],[124726,"gym630_mehr.js"],[125094,"gym700_5.js"],[125629,"gym700_6a.js"],[126020,"gym700_6b.js"],[126380,"gym720_7a.js"],[126685,"gym720_7b.js"],[127074,"gym720_8a.js"],[127357,"gym720_8b.js"],[127872,"gym730_56.js"],[128089,"gym740_mehr.js"],[128258,"gym740_9.js"],[128644,"gym750_d5.js"],[128773,"gym750_e5.js"],[128979,"gym750_e67.js"],[129074,"gym750_nawi.js"],[129219,"gym750_gesell.js"],[129372,"gym750_mathe.js"],[129643,"gym790_9m.js"],[129955,"gym790_9de.js"],[130394,"gym790_9n.js"],[130807,"gym790_9g.js"],[131194,"gym790_tief.js"],[131488,"gym7100_9.js"],[131666,"gym7130_10m.js"],[132105,"gym7130_10g.js"],[132487,"gym7130_10s.js"],[132706,"k2_610.js"],[132783,"k2_sach610a.js"],[133032,"k2_sach610b.js"],[133527,"k2_deutsch610.js"],[133861,"k2_englisch610.js"],[134026,"k34_650.js"],[134303,"k34_sach650b.js"],[134612,"k34_sach650c.js"],[135041,"k34_deutsch650.js"],[135420,"k34_mehr650.js"],[136092,"lern670.js"],[136168,"werte680.js"],[136590,"kunst680.js"],[136996,"englisch680.js"],[137216,"englisch750.js"],[137414,"kunst690.js"],[137508,"hoeren690.js"],[137650,"werte700.js"],[137920,"kunst700.js"],[138252,"es710.js"],[138707,"mehr710.js"],[139064,"es720.js"],[139576,"mehr730.js"],[139843,"mehr730d.js"],[139947,"mathe740.js"],[140228,"es740.js"],[140312,"es750.js"],[140460,"deutsch740.js"],[140631,"deutsch750.js"],[140847,"spiele760.js"],[141077,"lernen770.js"],[141304,"m4_7100.js"],[141551,"k4_7100.js"],[141914,"musport_7110.js"],[142595,"fit_7130.js"],[142731,"es7130.js"],[142851,"kunst7140.js"],[142895,"lehrplan7140.js"],[143083,"merkblatt7140.js"],[143372,"ratebremse770.js"],[143428,"pixel611.js"],[143464,"px620.js"],[143651,"px_arena.js"],[144044,"px_billard.js"],[144305,"px_koch.js"],[144704,"px_kart.js"],[145064,"px640.js"],[145087,"px_kissen.js"],[145468,"px_autoball.js"],[145763,"px_buddel.js"],[145995,"px_inselab.js"],[146227,"px720.js"],[146346,"px_tennis.js"],[146739,"px_natur.js"],[147303,"px_zweiweg.js"],[147681,"px_takt.js"],[148026,"px_buch.js"],[148401,"px_dorf.js"],[148811,"px_turm770.js"],[149103,"px_schlange770.js"],[149306,"px_bloecke770.js"],[149528,"px_kraft7180.js"],[149979,"px_karriere7180.js"],[150294,"px_tierfreunde7180.js"],[150566,"px_geschichte7180.js"],[150833,"lg800_basis.js"],[150997,"lg800_garten.js"],[151222,"lg800_bahnhof.js"],[151446,"lg800_karte.js"],[151735,"gym800_koord.js"],[151885,"lg810_kombi.js"],[152120,"lg810_buecherei.js"],[152337,"uebung7190.js"],[152623,"uebung7200.js"],[152893,"uebung7210.js"],[153021,"uebung7220.js"],[153323,"uebung7280.js"],[153883,"uebung7281.js"],[154221,"klasse7320.js"],[154739,"klasse7321.js"],[155195,"klasse7322.js"],[155511,"klasse7330.js"],[155809,"klasse7331.js"],[156059,"klasse7332.js"],[156296,"aufg7340.js"],[156730,"neu7340a.js"],[156944,"neu7340b.js"],[157051,"neu7340c.js"],[157193,"lernweg7350.js"],[157289,"lernweg7351.js"],[157443,"lernweg7360.js"],[157602,"kurs7370.js"],[158006,"schreiben7380.js"],[158390,"verkehr7380.js"],[158621,"kl34_7380.js"],[159085,"dicht7390.js"],[159298,"gym7280.js"],[159671,"gym7340.js"],[159818,"gym7341.js"],[159995,"schlitten7280.js"],[160332,"px_comic7290.js"],[160469,"px_comicfig7300.js"],[160778,"px_comicfig7310.js"],[161568,"px_comicfig7320.js"],[162254,"px_kulisse7410.js"],[162467,"px_kulisse7430.js"],[162554,"data_vokabel7420.js"],[163155,"data_vokabel7430.js"],[163400,"vokabel7420.js"],[163638,"druck7360.js"],[163751,"freunde.js"],[163888,"start.js"],[163898,null],[163908,null]]};
+var VER = '7.44.0';
+var MAP = {"probe":0,"files":[[10924,"fehler_kern.js"],[11214,null],[11216,"data.js"],[11994,"data_more.js"],[12373,"data_su2.js"],[12603,"data_es.js"],[12976,"data_wissen.js"],[13178,"data_v21.js"],[13867,"data_v24.js"],[14358,"data_v25.js"],[14847,"data_v26.js"],[14946,"data_v29.js"],[15258,"data_v30.js"],[15619,"data_v31.js"],[15925,"data_kunst.js"],[16122,"data_v214.js"],[16225,"data_v216.js"],[16518,"schrift.js"],[16822,"eingabe.js"],[17033,"data_k34m.js"],[17554,"data_k34d.js"],[17908,"data_k34s.js"],[18366,"data_v224.js"],[19239,"data_v225w.js"],[19608,"data_v225k.js"],[20052,"data_herz.js"],[20406,"data_fb226.js"],[20549,"data_tf226.js"],[20756,"data_v227a.js"],[21861,"data_v227b.js"],[22815,"data_h28b.js"],[22855,"data_l28a.js"],[23721,"data_l28b.js"],[24901,"data_schaetz.js"],[25383,"data_party8.js"],[25433,"data_alce.js"],[26108,"data_alce2.js"],[26357,"data_alce3.js"],[26774,"data_alce4.js"],[27600,"registry.js"],[28114,"app.js"],[29456,"fun.js"],[30057,"fun2.js"],[30373,"atelier.js"],[30747,"kunst225.js"],[30937,"herz.js"],[31301,"reise.js"],[31603,"iglu.js"],[31769,"offline.js"],[31951,"party.js"],[32435,"meine.js"],[32791,"loeffel.js"],[32962,"trend.js"],[33504,"fun228a.js"],[34366,"fun228b.js"],[35043,"kueche.js"],[36082,"stimme.js"],[36137,"klassen.js"],[36290,"freunde_vorab.js"],[36311,"mut.js"],[36733,"schule.js"],[37222,"fussball226.js"],[37544,"schaetzen.js"],[37975,"party8.js"],[38594,"tiere.js"],[39053,"fussball232.js"],[39268,"party8b.js"],[39570,"weg.js"],[39791,"px.js"],[40247,"px_fein.js"],[40324,"px_data.js"],[40581,"pxwelt.js"],[40665,"px_abenteuer.js"],[41498,"px_abenteuer2.js"],[42253,"px_abenteuer3.js"],[42644,"px_abenteuer4.js"],[42854,"px_baukasten.js"],[42981,"px_abenteuer_fein.js"],[43210,"px_abenteuer_fein2.js"],[43562,"px_abenteuer5.js"],[43969,"px_abenteuer6.js"],[44246,"px_abenteuer7.js"],[44602,"px_level300.js"],[45153,"px_schwach300.js"],[45227,"px_zwei300.js"],[45341,"px_abenteuer8.js"],[45698,"px_abenteuer9.js"],[46052,"px_level660.js"],[46393,"px_abenteuer10.js"],[46542,"px_level730.js"],[46631,"px_abenteuer11.js"],[46785,"px_level740.js"],[46874,"px_geist740.js"],[46970,"px_abenteuer12.js"],[47116,"px_level760.js"],[47205,"px_abenteuer13.js"],[47341,"px_level770.js"],[47430,"px_abenteuer14.js"],[47554,"px_level7130.js"],[47643,"px_abenteuer15.js"],[47810,"px_level7180.js"],[48076,"px_abenteuer16.js"],[48307,"px_level7270.js"],[48481,"px_abenteuer17.js"],[48681,"px_level7440.js"],[48770,"lumicheckt300.js"],[48963,"schreiben300.js"],[49177,"rechenkarte300.js"],[49297,"einmaleins730.js"],[49474,"lerncheck300.js"],[49697,"material300.js"],[50027,"lernweg300.js"],[50551,"px_ski.js"],[51193,"px_wurf.js"],[51722,"px_insel.js"],[52923,"px_kicker.js"],[53858,"px_eis.js"],[54844,"px_run.js"],[56059,"px_brk.js"],[57021,"px_pol.js"],[58372,"px_frog.js"],[59632,"px_angel.js"],[60947,"px_golf.js"],[61981,"px_tauch.js"],[63246,"px_hockey.js"],[64202,"px_lab.js"],[65537,"px_plopp.js"],[66743,"px_stadion.js"],[68254,"px_stadion2.js"],[68306,"px_training.js"],[68675,"cm.js"],[69165,"cmwelt.js"],[69221,"cm_baeck.js"],[70014,"cm_bahn.js"],[70778,"cm_detek.js"],[71495,"cm_markt.js"],[72208,"ff.js"],[72365,"ff_mathe.js"],[74355,"ff_deutsch.js"],[75947,"ff_sach_a.js"],[78207,"ff_sach_b.js"],[80437,"ff_sprachen.js"],[82849,"zm.js"],[83762,"tt.js"],[83975,"data_tagebuch.js"],[84018,"data_hoerspiel.js"],[84177,"leseecke.js"],[84504,"kt.js"],[84807,"comicbuch.js"],[85085,"alce.js"],[85248,"alce_aufg.js"],[85439,"formen.js"],[85890,"data_formen.js"],[86131,"data_formen2.js"],[86353,"spielzeit.js"],[86575,"data_faktmeinung.js"],[86694,"data_es248.js"],[86981,"data_en249.js"],[87220,"data_wissen249.js"],[87651,"data_kunst249.js"],[87934,"data_fussball250.js"],[88059,"data_werte252.js"],[88312,"data_lesen252.js"],[88373,"data_k34_252.js"],[88459,"art254.js"],[88577,"data_werte255.js"],[88715,"data_lesen255.js"],[88851,"forscher255.js"],[88999,"zufall250.js"],[89045,"stufe259.js"],[89055,"advent.js"],[89318,"wdh.js"],[89416,"eswarm288.js"],[89467,"abwechslung294.js"],[89542,"bilder293a.js"],[89632,"bilder293b.js"],[89762,"bilder293c.js"],[89860,"bilder293d.js"],[89982,"bilder293e.js"],[90146,"bilder293f.js"],[90227,"bilder292.js"],[90673,"denk.js"],[90710,"data_viaje265.js"],[90853,"klassenarbeit.js"],[90986,"quizduell.js"],[91109,"neu267.js"],[91374,"prog.js"],[91479,"lernstand.js"],[91546,"blatt.js"],[91648,"uebung295.js"],[91970,"schuh296.js"],[92178,"uebung297.js"],[92565,"minus298.js"],[92806,"schrift299.js"],[92934,"data_es271.js"],[93048,"plus269.js"],[93142,"schach.js"],[93374,"schachtaktik.js"],[93626,"schachreise740.js"],[93711,"fun270.js"],[93874,"data_neu274.js"],[94091,"plus272.js"],[94145,"spiele274.js"],[94268,"kasten.js"],[94372,"erklaer.js"],[94485,"apa.js"],[94566,"neu276.js"],[94707,"spiele276.js"],[94757,"neu277.js"],[94936,"spiele277.js"],[95191,"lernen278.js"],[95460,"spiele278.js"],[95803,"lernen279.js"],[96129,"lernen279b.js"],[96538,"spanisch280.js"],[96830,"spanisch283.js"],[97063,"mehr281.js"],[97209,"grafik280.js"],[97588,"tiefsee280.js"],[97866,"abenteuer280.js"],[98078,"abenteuer281.js"],[98190,"design281.js"],[98322,"party281.js"],[98453,"grafik281.js"],[98670,"traumtor292.js"],[98877,"kart293.js"],[99154,"lumi_live.js"],[99270,"sicher.js"],[99454,"stil.js"],[99508,"zurueck287.js"],[99551,"nfbilder300.js"],[99714,"formen300.js"],[100321,"musik300.js"],[100533,"lernweg300b.js"],[100656,"lernweg300c.js"],[100816,"espanol300.js"],[100922,"fabel310_bild.js"],[101173,"fabel310.js"],[101564,"eisbude310.js"],[101790,"turbo310.js"],[101995,"sumo310.js"],[102130,"beifahrer310.js"],[102205,"dreier310.js"],[102321,"ring310.js"],[102430,"loch330.js"],[102780,"reise340.js"],[102850,"fisch340.js"],[103406,"rutsche340.js"],[103817,"knobel340.js"],[104055,"frucht350.js"],[104360,"vulkan350.js"],[104603,"delfin350.js"],[104798,"musik350.js"],[104968,"arcade360.js"],[105084,"strasse360.js"],[105380,"blasen360.js"],[105588,"meer360.js"],[105757,"spirale360.js"],[105921,"sterne360.js"],[106128,"alt360a.js"],[106398,"alt360b.js"],[106591,"alt360c.js"],[106845,"alt360d.js"],[107008,"alt370a.js"],[107205,"alt370b.js"],[107409,"alt370c.js"],[107547,"gl390.js"],[107790,"lauf390.js"],[108299,"ab3_level.js"],[108644,"abenteuer400.js"],[109138,"figuren410.js"],[109233,"kart410.js"],[109586,"show410.js"],[109901,"ball410.js"],[110214,"fussball420.js"],[110639,"farbe420.js"],[110920,"flug430.js"],[111110,"sport430.js"],[111481,"insel440.js"],[111761,"buddel440.js"],[112120,"party450.js"],[112528,"tiere450.js"],[112940,"malbuch460a.js"],[113263,"malbuch460b.js"],[113522,"malbuch460c.js"],[113627,"malkunst590.js"],[114169,"malweihn7180.js"],[114580,"malweihn7230.js"],[114911,"malweich7240.js"],[115455,"malweich7250.js"],[115785,"malszene7260.js"],[116595,"airhockey470.js"],[116872,"zwei480.js"],[116906,"minigolf480.js"],[117183,"schneeball480.js"],[117481,"billard480.js"],[117706,"kissen490.js"],[118052,"gleiter490.js"],[118426,"koch490.js"],[118860,"pxzwei501.js"],[118883,"belohnung311.js"],[119044,"belohnung480.js"],[119127,"einst502.js"],[119168,"pixmal510_bilder.js"],[119480,"pixmal530_bilder.js"],[119602,"pixmal7180_bilder.js"],[119642,"pixmal510.js"],[120244,"druck311.js"],[120426,"zwei580.js"],[120613,"gym550.js"],[120937,"gym550_mathe5.js"],[121205,"gym550_deutsch5.js"],[121407,"gym550_englisch5.js"],[121518,"gym550_nawi5.js"],[121781,"gym550_gesell5.js"],[122015,"gym550_mehr5.js"],[122169,"gym600_mathe6.js"],[122415,"gym600_deutsch6.js"],[122577,"gym600_englisch6.js"],[122730,"gym600_nawi6.js"],[123018,"gym600_gesell6.js"],[123223,"gym630_mathe7.js"],[123504,"gym630_mathe8.js"],[123723,"gym630_deutsch.js"],[123995,"gym630_englisch.js"],[124215,"gym630_nawi7.js"],[124463,"gym630_nawi8.js"],[124703,"gym630_gesell.js"],[125079,"gym630_mehr.js"],[125447,"gym700_5.js"],[125982,"gym700_6a.js"],[126373,"gym700_6b.js"],[126733,"gym720_7a.js"],[127038,"gym720_7b.js"],[127427,"gym720_8a.js"],[127710,"gym720_8b.js"],[128225,"gym730_56.js"],[128442,"gym740_mehr.js"],[128611,"gym740_9.js"],[128997,"gym750_d5.js"],[129126,"gym750_e5.js"],[129332,"gym750_e67.js"],[129427,"gym750_nawi.js"],[129572,"gym750_gesell.js"],[129725,"gym750_mathe.js"],[129996,"gym790_9m.js"],[130308,"gym790_9de.js"],[130747,"gym790_9n.js"],[131160,"gym790_9g.js"],[131547,"gym790_tief.js"],[131841,"gym7100_9.js"],[132019,"gym7130_10m.js"],[132458,"gym7130_10g.js"],[132840,"gym7130_10s.js"],[133059,"k2_610.js"],[133136,"k2_sach610a.js"],[133385,"k2_sach610b.js"],[133880,"k2_deutsch610.js"],[134214,"k2_englisch610.js"],[134379,"k34_650.js"],[134656,"k34_sach650b.js"],[134965,"k34_sach650c.js"],[135394,"k34_deutsch650.js"],[135773,"k34_mehr650.js"],[136445,"lern670.js"],[136521,"werte680.js"],[136943,"kunst680.js"],[137349,"englisch680.js"],[137569,"englisch750.js"],[137767,"kunst690.js"],[137861,"hoeren690.js"],[138003,"werte700.js"],[138273,"kunst700.js"],[138605,"es710.js"],[139060,"mehr710.js"],[139417,"es720.js"],[139929,"mehr730.js"],[140196,"mehr730d.js"],[140300,"mathe740.js"],[140581,"es740.js"],[140665,"es750.js"],[140813,"deutsch740.js"],[140984,"deutsch750.js"],[141200,"spiele760.js"],[141430,"lernen770.js"],[141657,"m4_7100.js"],[141904,"k4_7100.js"],[142267,"musport_7110.js"],[142948,"fit_7130.js"],[143084,"es7130.js"],[143204,"kunst7140.js"],[143248,"lehrplan7140.js"],[143436,"merkblatt7140.js"],[143725,"ratebremse770.js"],[143781,"pixel611.js"],[143817,"px620.js"],[144004,"px_arena.js"],[144397,"px_billard.js"],[144658,"px_koch.js"],[145057,"px_kart.js"],[145417,"px640.js"],[145440,"px_kissen.js"],[145821,"px_autoball.js"],[146116,"px_buddel.js"],[146348,"px_inselab.js"],[146580,"px720.js"],[146699,"px_tennis.js"],[147092,"px_natur.js"],[147656,"px_zweiweg.js"],[148034,"px_takt.js"],[148379,"px_buch.js"],[148754,"px_dorf.js"],[149164,"px_turm770.js"],[149456,"px_schlange770.js"],[149659,"px_bloecke770.js"],[149881,"px_kraft7180.js"],[150332,"px_karriere7180.js"],[150647,"px_tierfreunde7180.js"],[150919,"px_geschichte7180.js"],[151186,"lg800_basis.js"],[151350,"lg800_garten.js"],[151575,"lg800_bahnhof.js"],[151799,"lg800_karte.js"],[152088,"gym800_koord.js"],[152238,"lg810_kombi.js"],[152473,"lg810_buecherei.js"],[152690,"uebung7190.js"],[152976,"uebung7200.js"],[153246,"uebung7210.js"],[153374,"uebung7220.js"],[153676,"uebung7280.js"],[154236,"uebung7281.js"],[154574,"klasse7320.js"],[155092,"klasse7321.js"],[155548,"klasse7322.js"],[155864,"klasse7330.js"],[156162,"klasse7331.js"],[156412,"klasse7332.js"],[156649,"aufg7340.js"],[157083,"neu7340a.js"],[157297,"neu7340b.js"],[157404,"neu7340c.js"],[157546,"lernweg7350.js"],[157642,"lernweg7351.js"],[157796,"lernweg7360.js"],[157955,"kurs7370.js"],[158359,"schreiben7380.js"],[158743,"verkehr7380.js"],[158974,"kl34_7380.js"],[159438,"dicht7390.js"],[159651,"gym7280.js"],[160024,"gym7340.js"],[160171,"gym7341.js"],[160348,"schlitten7280.js"],[160685,"px_comic7290.js"],[160822,"px_comicfig7300.js"],[161131,"px_comicfig7310.js"],[161921,"px_comicfig7320.js"],[162607,"px_kulisse7410.js"],[162820,"px_kulisse7430.js"],[162907,"data_vokabel7420.js"],[163508,"data_vokabel7430.js"],[163753,"vokabel7420.js"],[163991,"reisetag7440.js"],[164105,"bordbuch7440.js"],[164296,"auftrag7440.js"],[164388,"druck7360.js"],[164501,"freunde.js"],[164638,"start.js"],[164648,null],[164658,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -28052,9 +28115,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.43.0';
+const APP_VERSION = '7.44.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.44.0", d: "10.12.2026", t: ["✈️ Reisetag für lange Fahrten und Flüge: Im Elternbereich unter „Spiele bezahlen“ lässt sich ein Reisetag einschalten, er gilt bis Mitternacht. Dann kostet Spielen keine Münzen. Vor dem ersten Spiel und danach alle 20 Minuten kommt eine kurze Lern-Pause mit 3 Aufgaben, sind sie richtig gelöst, geht es weiter. Wie lange insgesamt (2 bis 5 Stunden oder ohne Grenze), wie oft eine Pause kommt und wie viele Aufgaben, lässt sich einstellen. Im Elternbereich steht, wie viele Lern-Pausen und richtige Aufgaben es gab.", "Neu in der Belohnungswelt: das Bordbuch. 25 Missionen in 5 Etappen vom Check-in bis zur Landung, quer durch die Spiele: Fische im Pinguin-Run sammeln, Sterne im Pixel-Abenteuer holen, Tore im Pixel-Kicker schießen, Rätsel lösen und verschiedene Spiele ausprobieren. Jede Mission gibt einen Stempel im Stempel-Pass, am Ende gibt es eine Urkunde und danach ein neues Heft mit größeren Missionen. „Los“ startet gleich das passende Spiel, eine Mission pro Etappe darf man tauschen.", "Pixel-Abenteuer Welt 30 „Flughafen“: sechs neue Level vom Terminal über das Gepäckband, den Start auf der Startbahn und den Kontrollturm bis über die Wolken und zur Landung auf der Sonneninsel. Statt Sternen gibt es goldene Bordkarten, Lumi trägt eine Pilotenmütze, Gegner sind Rollkoffer und Papierflieger, am Ende wartet die Gewitterwolke. Die Welt ist sofort offen: Auf jeder Weltkarte führt oben der Knopf „Flughafen“ hin.", "Aufträge im Pinguin-Run und im Pixel-Kicker: Bei jedem Lauf und jedem Spiel gibt es drei kleine Aufträge, zum Beispiel 20 Fische sammeln, 3 Saltos, 300 Meter ohne Treffer, ein Tor mit dem Superschuss oder kein Gegentor in der ersten Halbzeit. Sie stehen klein im Bild und werden grün, sobald sie geschafft sind. Wer schon weit läuft, bekommt größere Aufträge."] },
 { v: "7.43.0", d: "10.12.2026", t: ["Elf neue Vokabellisten: Im Klassenzimmer, Schulfächer und Stundenplan, Urlaub und Reisen, Ferien und Ausflüge, Länder und Sprachen, So sehe ich aus, Mein Tag, Einkaufen, Wo ist es?, Berufe sowie Fasching und Karneval. Jetzt sind es 40 Listen, alle zum Anhören, Abdecken und Ausdrucken.", "Neu oben in den Vokabellisten: „📌 Gerade dran“ zeigt die Listen, die zum Unterricht passen. Für Spanisch kommen sie aus der aktuellen Stunde im Spanischkurs, für Englisch aus dem Schulthema, das im Lernweg eingestellt ist (sonst aus dem nächsten Kapitel im Lernweg). Die Karte in der Englisch- und der Spanisch-Welt zeigt das auch an. Darunter steht wie bisher, was zur Jahreszeit passt.", "Lumis Zauberbuch in neuer Grafik: Hinter dem Weg stehen jetzt zwei Ebenen aus Bastelpapier, die beim Laufen langsamer mitwandern, so wirkt jede Seite tief. Jedes Kapitel hat eigene Ebenen: Hügel mit Bäumen, Wellen mit Segelbooten, Wolken mit Schlössern und Nachthügel mit Häusern, in denen Licht brennt.", "Takt-Show und Naturretter gemalt: In der Takt-Show stehen die Pinguine vor Gletscherbergen, auf einer Blumenwiese oder unter dem Polarlicht. Beim Naturretter stehen Berge und Hügel hinter der Insel, und mit jedem Bau werden auch die Hügel in der Ferne grüner und es wachsen Bäume darauf."] },
 { v: "7.42.0", d: "10.12.2026", t: ["Neu in der Englisch- und der Spanisch-Welt: Vokabellisten zu 29 Themen, von Weihnachten, Winter und Silvester über Familie, Schule, Tiere, Essen und Kleidung bis zu Farben, Zahlen, Wochentagen und Wetter. Jede Liste mit Bild, Deutsch, Englisch und Spanisch und kleinen Sätzen zum Thema. Oben steht immer, was gerade zur Jahreszeit passt.", "Lernen ohne Spiel: Jedes Wort antippen und anhören, mit „Alles vorlesen“ die ganze Liste hören, Deutsch oder die Fremdsprache abdecken und sich selbst abfragen. Die Artikel sind farbig (der blau, die rot, das grün, auf Spanisch el blau und la rot).", "Zum Ausdrucken: Jede Liste als Lernliste, als Übungsblatt zum Selberschreiben mit Lösung auf Seite 2 oder als Faltblatt zum Abfragen.", "Mit „Kann ich!“ bekommt eine gelernte Liste einen Haken, so sieht man in der Übersicht, was schon sitzt."] },
 { v: "7.41.0", d: "08.12.2026", t: ["Pause in allen 41 Pixel-Spielen: Oben gibt es jetzt einen Pause-Knopf. Geht das iPad in den Ruhezustand oder wechselt man kurz in eine andere App, pausiert das Spiel von selbst und geht erst mit „Weiter“ weiter, so geht beim Zurückkommen kein Leben verloren.", "Lumis Tierfreunde in neuer Grafik: Die vier Gebiete sind jetzt richtig gemalt, die Blumenwiese mit Bergen und Blumen, der Sonnenstrand mit Meer und Palmen, der Zauberwald mit Tannen, Lichtstrahlen und Glühwürmchen, der Feuerberg mit rauchendem Vulkan und Glut. Die Büsche passen zum Gebiet, im Duell stehen die Schimmerlinge auf eigenen Kampfplätzen.", "Eisblock-Regen spielt vor einer gemalten Bergwelt: Tag mit Sonne, Gletscher, Abendrot und eine Nacht mit Sternen, Mond und Polarlicht.", "Iglu-Verteidigung und Seeschlangen-Arena: Schnee, Wiese, Sand und Fels mit Glut statt Schachbrett-Feldern. In der Arena schimmert Licht über den Meeresboden, dazu Eisschollen, Korallen und Steine am Rand."] },
@@ -48411,6 +48475,295 @@ PXA_LEVELS.push(
 "#######################################################              ################################################################ ZZZ ZZZ #######################################################################################################################              ######### ZZZ ZZZ #########        ###########    ##################eee        ######### ZZZ ZZZ #########          ####################################################     ##########################################          ########################################              ####################################################      #############################",
 "#######################################################~~~~~~~~~~~~~~################################################################~~~~~~~~~#######################################################################################################################~~~~~~~~~~~~~~#########~~~~~~~~~#########~~~~~~~~###########~~~~##################~~~~~~~~~~~#########~~~~~~~~~#########~~~~~~~~~~####################################################~~~~~##########################################~~~~~~~~~~########################################~~~~~~~~~~~~~~####################################################~~~~~~#############################",
 "#######################################################~~~~~~~~~~~~~~################################################################~~~~~~~~~#######################################################################################################################~~~~~~~~~~~~~~#########~~~~~~~~~#########~~~~~~~~###########~~~~##################~~~~~~~~~~~#########~~~~~~~~~#########~~~~~~~~~~####################################################~~~~~##########################################~~~~~~~~~~########################################~~~~~~~~~~~~~~####################################################~~~~~~#############################"
+] }
+);
+
+/*@@src px_abenteuer17.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+const PXA17_K = () => PXC.k;
+const PXA17_W = 30;
+
+
+Object.assign(PXA_K3, {
+
+terminal: (g, v, top) => { pxRect(g, 0, 0, 16, 16, '#c8ced8'); pxRect(g, 0, 7, 16, 1, '#b0b8c4'); pxRect(g, 7 + (v % 2), 0, 1, 16, '#b0b8c4'); pxRect(g, 2, 2, 3, 1, '#dde2ea'); pxRect(g, 10, 10, 3, 1, '#dde2ea');
+if (top) { pxRect(g, 0, 0, 16, 4, '#3b7cf0'); pxRect(g, 0, 0, 16, 1, '#7aa8ff'); pxRect(g, 0, 4, 16, 1, '#1d4aa0'); } },
+
+koffer: (g, v, top) => { const f = [['#e8463a', '#ff7a6a', '#b8302a'], ['#3b7cf0', '#7aa8ff', '#2149b0'], ['#ffb43a', '#ffd88a', '#c8841a']][v % 3];
+pxRect(g, 0, 2, 16, 13, '#1d2440'); pxRect(g, 1, 3, 14, 11, f[0]); pxRect(g, 1, 3, 14, 2, f[1]); pxRect(g, 4, 3, 1, 11, f[2]); pxRect(g, 11, 3, 1, 11, f[2]); pxRect(g, 7, 8, 2, 2, '#ffd84a');
+if (top) { pxRect(g, 5, 0, 6, 1, '#1d2440'); pxRect(g, 5, 0, 1, 3, '#1d2440'); pxRect(g, 10, 0, 1, 3, '#1d2440'); } },
+
+rollfeld: (g, v, top) => { pxRect(g, 0, 0, 16, 16, '#4a4e58'); for (let i = 0; i < 6; i++) pxRect(g, (i * 5 + v * 3) % 15, (i * 7 + 2) % 15, 1, 1, i % 2 ? '#5e626c' : '#3e424a');
+if (top) { pxRect(g, 0, 0, 16, 3, '#6a6e78'); pxRect(g, 0, 0, 16, 1, '#e8ecf2'); pxRect(g, 2 + v * 4, 1, 6, 1, '#ffd84a'); pxRect(g, 0, 3, 16, 1, '#2e3238'); } },
+
+wolkenboden: (g, v, top) => { pxRect(g, 0, 0, 16, 16, '#eef4fc'); pxEll(g, (v * 5) % 10, 6, 9, 6, '#dce8f8'); pxRect(g, 0, 13, 16, 3, '#cddcf0');
+if (top) { pxEll(g, -2, -3, 10, 8, '#ffffff'); pxEll(g, 6, -4, 12, 9, '#ffffff'); pxRect(g, 0, 2, 16, 2, '#ffffff'); pxRect(g, 0, 4, 16, 1, '#c4d4ec'); } },
+
+pylon: (g) => { const K = PXA17_K(); pxRect(g, 2, 13, 12, 3, K); pxRect(g, 3, 14, 10, 1, '#c8501a'); pxTri(g, 4, 14, 8, 1, 12, 14, K); pxTri(g, 5, 13, 8, 3, 11, 13, '#ff8a2a'); pxRect(g, 6, 7, 4, 2, '#ffffff'); },
+gewitterchen: (g, v) => { const K = PXA17_K(); pxEll(g, 1, 2, 14, 8, K); pxEll(g, 2, 3, 12, 6, '#5d6878'); pxEll(g, 4, 1, 7, 5, '#6e7a8c');
+pxLine(g, 8, 9, 6, 12, '#ffd84a'); pxLine(g, 6, 12, 9, 12, '#ffd84a'); pxLine(g, 9, 12, 7, 15, '#ffd84a'); }
+});
+
+
+Object.assign(PXGEN, {
+rollkoffer: (v, fr) => { const [c, g] = pxCanvas(20, 18), K = PXA17_K(), b = fr ? 1 : 0;
+pxRect(g, 8, 0, 6, 1, K); pxRect(g, 8, 0, 1, 4, K); pxRect(g, 13, 0, 1, 4, K);
+pxRect(g, 1, 3 + b, 18, 11, K); pxRect(g, 2, 4 + b, 16, 9, '#e8463a'); pxRect(g, 2, 4 + b, 16, 2, '#ff7a6a'); pxRect(g, 11, 4 + b, 1, 9, '#b8302a'); pxRect(g, 15, 4 + b, 1, 9, '#b8302a');
+pxRect(g, 3, 6 + b, 3, 3, '#ffffff'); pxRect(g, 3, 7 + b, 1, 1, K); pxRect(g, 7, 6 + b, 3, 3, '#ffffff'); pxRect(g, 7, 7 + b, 1, 1, K); pxRect(g, 4, 11 + b, 4, 1, K);
+pxRect(g, 3, 14, 3, 3, K); pxRect(g, 14, 14, 3, 3, K); pxRect(g, fr ? 4 : 3, 15, 1, 1, '#9aa7b8'); pxRect(g, fr ? 15 : 14, 15, 1, 1, '#9aa7b8'); return c; },
+papierflieger: (v, fr) => { const [c, g] = pxCanvas(18, 12), K = PXA17_K(), y = fr ? 1 : 0;
+pxTri(g, 0, 5 + y, 17, 1 + y, 17, 10 + y, K); pxTri(g, 2, 5 + y, 16, 2 + y, 16, 9 + y, '#ffffff'); pxTri(g, 2, 6 + y, 16, 6 + y, 16, 9 + y, '#d8e4f4');
+pxLine(g, 3, 6 + y, 16, 6 + y, '#9aaccc'); pxRect(g, 6, 4 + y, 2, 1, K); pxRect(g, 14, fr ? 10 : 9, 3, 1, '#ef4b4b'); return c; },
+wirbelchen: (v, fr) => { const [c, g] = pxCanvas(12, 11), K = PXA17_K();
+pxEll(g, 0, 2, 12, 9, K); pxEll(g, 1, 3, 10, 7, '#c8d4e4'); pxEll(g, 3, 4 + fr, 6, 3, '#eef4fc'); pxLine(g, 2, 8, 9, 6 - fr, '#9aaccc');
+pxRect(g, 3, 5, 1, 1, K); pxRect(g, 6, 5, 1, 1, K); pxTri(g, 4 - fr, 0, 6, 3, 8 + fr, 0, '#c8d4e4'); return c; },
+flugzeug: () => { const [c, g] = pxCanvas(62, 40), K = PXA17_K();
+pxTri(g, 1, 2, 14, 21, 1, 21, K); pxTri(g, 2, 5, 12, 20, 2, 20, '#3b7cf0'); pxRect(g, 3, 10, 3, 3, '#ffd84a');
+pxEll(g, 0, 14, 62, 17, K); pxEll(g, 1, 15, 60, 15, '#f4f8fc'); pxRect(g, 4, 25, 54, 3, '#c8d4e4'); pxRect(g, 5, 20, 52, 2, '#3b7cf0');
+for (let x = 18; x < 50; x += 5) { pxRect(g, x, 16, 3, 3, K); pxRect(g, x + 1, 17, 1, 1, '#9fd4ff'); }
+pxEll(g, 51, 16, 9, 5, '#2a3a5a'); pxRect(g, 54, 17, 2, 1, '#9fd4ff');
+pxTri(g, 24, 26, 42, 26, 32, 35, K); pxTri(g, 26, 26, 40, 26, 32, 33, '#c8d4e4');
+pxRect(g, 10, 16, 7, 11, K); pxRect(g, 11, 17, 5, 10, '#ffd84a'); pxRect(g, 14, 21, 1, 1, K);
+for (let k = 0; k < 4; k++) { pxRect(g, 8 - k * 2, 28 + k * 3, 9, 2, K); pxRect(g, 9 - k * 2, 28 + k * 3, 7, 1, '#aab4c6'); }
+pxRect(g, 15, 27, 1, 13, K); pxRect(g, 46, 30, 2, 6, K); pxEll(g, 44, 35, 6, 5, K); pxEll(g, 26, 35, 6, 5, K); return c; },
+bordkarte: () => { const [c, g] = pxCanvas(14, 10), K = PXA17_K();
+pxRect(g, 0, 0, 14, 10, K); pxRect(g, 1, 1, 12, 8, '#ffe9a0'); pxRect(g, 1, 1, 12, 2, '#ffb43a'); pxRect(g, 9, 3, 1, 6, '#c8841a');
+pxRect(g, 2, 4, 5, 1, '#8a5a1a'); pxRect(g, 2, 6, 4, 1, '#8a5a1a'); pxTri(g, 10, 6, 12, 4, 12, 8, '#3b7cf0'); pxRect(g, 2, 2, 2, 1, '#fff6d4'); return c; },
+abflugtafel: () => { const [c, g] = pxCanvas(32, 34), K = PXA17_K();
+pxRect(g, 14, 18, 4, 16, K); pxRect(g, 15, 18, 2, 16, '#8a94a6');
+pxRect(g, 0, 0, 32, 20, K); pxRect(g, 1, 1, 30, 18, '#1d2440'); for (let k = 0; k < 4; k++) { pxRect(g, 3, 3 + k * 4, 12, 2, '#ffd84a'); pxRect(g, 18, 3 + k * 4, 6, 2, k === 1 ? '#5cc85c' : '#ffffff'); pxRect(g, 26, 3 + k * 4, 3, 2, '#9fd4ff'); } return c; },
+kofferdeko: (v) => { const [c, g] = pxCanvas(14, 13), K = PXA17_K(), f = ['#3b7cf0', '#5cc85c', '#ff8fc2'][(v | 0) % 3];
+pxRect(g, 5, 0, 4, 1, K); pxRect(g, 5, 0, 1, 3, K); pxRect(g, 8, 0, 1, 3, K); pxRect(g, 0, 3, 14, 10, K); pxRect(g, 1, 4, 12, 8, f); pxRect(g, 1, 4, 12, 2, '#ffffff55'); pxRect(g, 6, 7, 2, 2, '#ffd84a'); return c; },
+windsack: (v, fr) => { const [c, g] = pxCanvas(24, 36), K = PXA17_K();
+pxRect(g, 2, 2, 2, 34, K); pxRect(g, 2, 2, 1, 34, '#c8d4e4');
+for (let k = 0; k < 4; k++) { const y = 3 + (k === 3 && fr ? 1 : 0); pxRect(g, 4 + k * 5, y, 5, 8 - k, K); pxRect(g, 4 + k * 5, y + 1, 5, 6 - k, k % 2 ? '#ffffff' : '#ff8a2a'); } return c; },
+kofferstapel: () => { const [c, g] = pxCanvas(24, 32), K = PXA17_K(), F = ['#e8463a', '#3b7cf0', '#ffb43a', '#5cc85c'];
+[[0, 20, 24, 12], [2, 10, 20, 10], [5, 1, 14, 9]].forEach(([x, y, w, h], i) => { pxRect(g, x, y, w, h, K); pxRect(g, x + 1, y + 1, w - 2, h - 2, F[i]); pxRect(g, x + 1, y + 1, w - 2, 2, '#ffffff55'); pxRect(g, x + w / 2 - 1, y + h / 2, 2, 2, '#ffd84a'); }); return c; },
+radar: (v, fr) => { const [c, g] = pxCanvas(26, 30), K = PXA17_K();
+pxRect(g, 11, 14, 4, 16, K); pxRect(g, 12, 14, 2, 16, '#9aa7b8'); pxRect(g, 6, 27, 14, 3, K);
+pxEll(g, 1, 0, 24, 16, K); pxEll(g, 2, 1, 22, 14, '#e8ecf2'); pxEll(g, 6, 4, 14, 8, '#c8d4e4'); pxRect(g, 12, 6, 2, 3, K); pxRect(g, 12, 3, 2, 3, fr ? '#ef4b4b' : '#5d6878'); return c; },
+heissluftballon: () => { const [c, g] = pxCanvas(28, 40), K = PXA17_K(), F = ['#ef4b4b', '#ffd84a', '#3b7cf0', '#5cc85c'];
+pxEll(g, 0, 0, 28, 30, K); for (let k = 0; k < 4; k++) pxEll(g, 1 + k * 3, 1, 26 - k * 6, 28, F[k]); pxEll(g, 4, 3, 6, 10, '#ffffff66');
+pxLine(g, 7, 26, 10, 33, K); pxLine(g, 20, 26, 17, 33, K); pxRect(g, 9, 32, 10, 8, K); pxRect(g, 10, 33, 8, 6, '#a9713f'); return c; },
+wolkchen: () => { const [c, g] = pxCanvas(20, 12); pxEll(g, 0, 4, 20, 8, '#dce8f8'); pxEll(g, 3, 1, 9, 9, '#ffffff'); pxEll(g, 9, 0, 9, 10, '#ffffff'); pxEll(g, 1, 5, 18, 6, '#ffffff'); return c; },
+kofferboss: (v, fr) => { const [c, g] = pxCanvas(32, 30), K = PXA17_K(), m = fr ? 3 : 1;
+pxRect(g, 11, 0, 10, 2, K); pxRect(g, 11, 0, 2, 5, K); pxRect(g, 19, 0, 2, 5, K);
+pxRect(g, 1, 4, 30, 21, K); pxRect(g, 2, 5, 28, 19, '#8a5a2a'); pxRect(g, 2, 5, 28, 3, '#b07a3a'); pxRect(g, 9, 5, 2, 19, '#6a4420'); pxRect(g, 21, 5, 2, 19, '#6a4420');
+pxRect(g, 3, 9, 6, 5, '#ffffff'); pxRect(g, 4, 11, 2, 2, K); pxRect(g, 12, 9, 6, 5, '#ffffff'); pxRect(g, 13, 11, 2, 2, K); pxLine(g, 2, 8, 9, 10, K); pxLine(g, 18, 8, 11, 10, K);
+pxRect(g, 3, 16, 16, 2 + m, K); for (let x = 4; x < 18; x += 3) pxTri(g, x, 16, x + 2, 16, x + 1, 18, '#ffffff');
+pxRect(g, 25, 10, 4, 6, '#e8463a'); pxRect(g, 26, 12, 2, 1, '#ffffff');
+pxRect(g, fr ? 5 : 6, 25, 5, 5, K); pxRect(g, fr ? 22 : 21, 25, 5, 5, K); return c; },
+gewitterwolke: (v, fr) => { const [c, g] = pxCanvas(36, 30), K = PXA17_K();
+pxEll(g, 0, 6, 36, 18, K); pxEll(g, 4, 0, 16, 14, K); pxEll(g, 16, 1, 16, 14, K);
+pxEll(g, 1, 7, 34, 16, '#5d6878'); pxEll(g, 5, 1, 14, 12, '#6e7a8c'); pxEll(g, 17, 2, 14, 12, '#6e7a8c'); pxEll(g, 8, 3, 6, 4, '#8a96a8');
+pxRect(g, 7, 11, 5, 4, '#ffffff'); pxRect(g, 8, 12, 2, 2, K); pxRect(g, 16, 11, 5, 4, '#ffffff'); pxRect(g, 17, 12, 2, 2, K); pxLine(g, 6, 9, 12, 11, K); pxLine(g, 22, 9, 16, 11, K); pxRect(g, 10, 18, 9, 2, K);
+if (fr) { pxLine(g, 24, 22, 20, 27, '#ffd84a'); pxLine(g, 20, 27, 25, 27, '#ffd84a'); pxLine(g, 25, 27, 22, 30, '#ffd84a'); }
+pxRect(g, 3, 22, 2, fr ? 4 : 2, '#9fd4ff'); pxRect(g, 30, 22, 2, fr ? 2 : 4, '#9fd4ff'); return c; }
+});
+
+
+PXA_WX[30] = { walker: 'rollkoffer', flyer: 'papierflieger', small: 'wirbelchen', ball: 'strandball', end: 'flugzeug', plat: 'k2_koffero_0', eq: 'k2_koffero_1', jet: 'duese', hat: 'pilotenmuetze',
+stampf: 'a', funke: 'b', fall: 'Hoppla, daneben gehüpft! Zurück zur Fahne.', schatz: 'Ein Koffer voller Fische! +10 Fische', stern: 'bordkarte', sternWort: 'Bordkarte' };
+const PXA17_THEMES = {
+terminal: [30, { gr: 'terminal', haz: 'pylon', wat: 'meer', t: 'abflugtafel', s: 'kofferdeko' }, ['#4aa0e8', '#66b2ee', '#88c4f2', '#acd8f6', '#d8eefa']],
+gepaeckhalle: [30, { gr: 'terminal', haz: 'pylon', wat: 'himmel', t: 'kofferstapel', s: 'kofferdeko', ceil: 'terminal' }, ['#7a8698', '#8692a4', '#929eb0', '#9eaabc', '#aab6c8']],
+startbahn: [30, { gr: 'rollfeld', haz: 'pylon', wat: 'meer', t: 'windsack', s: 'kofferdeko' }, ['#3a3a7a', '#6a4a8a', '#b4608a', '#ee8a6a', '#ffc27a']],
+kontrollturm: [30, { gr: 'terminal', haz: 'pylon', wat: 'himmel', t: 'radar', s: 'kofferdeko', ceil: 'terminal' }, ['#1e2638', '#242e42', '#2a364c', '#303e56', '#364660']],
+wolkenflug: [30, { gr: 'wolkenboden', haz: 'gewitterchen', wat: 'himmel', t: 'heissluftballon', s: 'wolkchen' }, ['#2a7ae0', '#4a92ea', '#6eaaf2', '#98c6f8', '#c8e2fc']],
+sonneninsel: [30, { gr: 'sand', haz: 'seeigel', wat: 'meer', t: 'palme', s: 'sandburg' }, ['#3aa8f0', '#5ab8f2', '#7ec8f4', '#a8daf6', '#ffe8b0']]
+};
+Object.keys(PXA17_THEMES).forEach(th => { const [wd, cfg, sky] = PXA17_THEMES[th]; PXA_W2[th] = Object.assign({ wd }, PXA_WX[wd], cfg); PXA_THEME[th] = { sky, name: th }; });
+PXA_BOSS[30] = 'DIE GEWITTERWOLKE';
+
+
+{ const alt = pxAHat3; pxAHat3 = function (g, x, y, flip, style) {
+if (style === 'pilotenmuetze') { const K = PXC.k;
+pxRect(g, x + 1, y - 2, 11, 6, K); pxRect(g, x + 2, y - 1, 9, 3, '#1d3a7a'); pxRect(g, x + 2, y + 2, 9, 1, '#ffd84a'); pxRect(g, x + 5, y - 1, 3, 2, '#ffd84a');
+pxRect(g, flip ? x - 2 : x + 7, y + 3, 8, 2, K); pxRect(g, flip ? x - 1 : x + 8, y + 3, 6, 1, '#0e1a3a'); return true; }
+return alt(g, x, y, flip, style);
+}; }
+
+
+function pxA17Flieger(g, x, y, s, f) {
+pxEll(g, x, y, 26 * s, 6 * s, f); pxTri(g, x + s, y + 3 * s, x + 4 * s, y - 6 * s, x + 8 * s, y + 3 * s, f);
+pxTri(g, x + 9 * s, y + 3 * s, x + 17 * s, y + 3 * s, x + 11 * s, y + 10 * s, f); pxTri(g, x + 9 * s, y + 2 * s, x + 17 * s, y + 2 * s, x + 12 * s, y - 4 * s, f);
+}
+function pxA17Wolke(g, x, y, s, f1, f2) { pxEll(g, x, y + 6 * s, 60 * s, 16 * s, f2); pxEll(g, x + 8 * s, y, 24 * s, 20 * s, f1); pxEll(g, x + 24 * s, y - 4 * s, 26 * s, 24 * s, f1); pxEll(g, x + 4 * s, y + 6 * s, 52 * s, 12 * s, f1); }
+function pxABg30(g, run, A, cam) {
+const W = run.W, H = run.H, th = A.D.th, t = A.t, hy = Math.round(H * .6), wied = pxA9Wied;
+if (th === 'gepaeckhalle' || th === 'kontrollturm') {
+const turm = th === 'kontrollturm';
+pxRect(g, 0, 0, W, H, turm ? '#2a3448' : '#8a96a8');
+for (let i = 0; i < 6; i++) { const x = wied(i * 120 - cam * .3, W + 120) - 60, y0 = turm ? 22 : 30, h = turm ? 90 : 66;
+pxRect(g, x, y0, 92, h, '#1d2440'); pxRect(g, x + 2, y0 + 2, 88, h - 4, turm ? '#f0a070' : '#86c2ec'); pxRect(g, x + 2, y0 + h - 20, 88, 18, '#6a7486'); pxRect(g, x + 2, y0 + h - 12, 88, 1, '#ffd84a');
+pxA17Flieger(g, x + 6 + ((t * 14 + i * 37) % 76), y0 + 14 + (i % 2) * 10, .8, '#ffffff'); pxRect(g, x + 45, y0, 2, h, '#1d2440'); }
+if (turm) {
+for (let i = 0; i < 5; i++) { const x = wied(i * 140 + 70 - cam * .35, W + 140) - 70, y = H - 70; pxRect(g, x, y, 40, 28, '#0e1a2a'); pxEll(g, x + 6, y + 3, 28, 22, '#123a2a'); const a = t * 2 + i;
+pxLine(g, x + 20, y + 14, x + 20 + Math.round(Math.cos(a) * 12), y + 14 + Math.round(Math.sin(a) * 9), '#5cff9d'); if (Math.sin(t * 3 + i) > 0) pxRect(g, x + 12 + i * 3, y + 9, 2, 2, '#5cff9d'); }
+} else {
+const y = H - 58; pxRect(g, 0, y, W, 10, '#3e424a'); pxRect(g, 0, y, W, 2, '#6a6e78'); for (let x = -((t * 20 + cam * .3) % 12); x < W; x += 12) pxRect(g, x, y + 4, 6, 1, '#2e3238');
+for (let i = 0; i < 8; i++) { const x = wied(i * 70 + t * 20 - cam * .3, W + 70) - 35; pxDraw(g, 'kofferdeko_' + (i % 3), x, y - 13); }
+}
+return;
+}
+if (th === 'wolkenflug') {
+pxEll(g, W * .8 - 16, 12, 32, 32, '#fff6c4'); g.globalAlpha = .25; pxEll(g, W * .8 - 30, -2, 60, 60, '#fff6c4'); g.globalAlpha = 1;
+for (let i = 0; i < 3; i++) { const x = wied(i * 170 + t * (12 + i * 6) - cam * .04, W + 120) - 60; pxA17Flieger(g, x, 30 + i * 22, .7 + i * .2, ['#c8d8ee', '#b0c4e0', '#ffffff'][i]); }
+for (let k = 0; k < 3; k++) { const y = hy - 20 + k * 26, f = .05 + k * .08, s = .8 + k * .3;
+for (let i = 0; i < 8; i++) { const x = wied(i * 90 - cam * f - t * (3 + k * 2), W + 120) - 60; pxA17Wolke(g, x, y, s, k === 2 ? '#ffffff' : k ? '#eef4fc' : '#dce8f8', k === 2 ? '#e2ecf8' : '#c8d8ee'); } }
+return;
+}
+if (th === 'sonneninsel') {
+pxEll(g, W * .2 - cam * .01, 16, 30, 30, '#fff3c4'); pxPara(g, run, 'wolken', cam + t * 4, .08, 6, 40);
+pxRect(g, 0, hy - 4, W, H, '#2a8ed0'); pxRect(g, 0, hy - 4, W, 2, '#9fd8ff');
+const ix = wied(W * .6 - cam * .03, W + 300) - 150; pxTri(g, ix, hy - 2, ix + 90, hy - 62, ix + 180, hy - 2, '#5a7a6a'); pxTri(g, ix + 74, hy - 50, ix + 90, hy - 62, ix + 104, hy - 50, '#ffffff'); pxEll(g, ix - 20, hy - 10, 220, 14, '#6a9a5a');
+for (let i = 0; i < 3; i++) { const x = wied(i * 160 + t * 6 - cam * .08, W + 60) - 30, y = hy + 6 + i * 6; pxRect(g, x, y, 14, 3, '#ffffff'); pxTri(g, x + 6, y - 1, x + 6, y - 14, x + 13, y - 1, '#ffffff'); pxRect(g, x + 5, y - 14, 1, 14, '#5d6878'); }
+for (let x = 0; x < W; x += 20) { const xx = wied(x - (t * 10 + cam * .2), W); pxRect(g, xx, hy + 30 + (x % 3) * 8, 8, 1, '#8fd0ff'); }
+for (let i = 0; i < 5; i++) { const x = wied(i * 130 + 50 - cam * .18, W + 130) - 50; pxDraw(g, 'palme', x, hy + 10); }
+return;
+}
+const abend = th === 'startbahn';
+if (abend) { pxEll(g, W * .7 - cam * .01, hy - 50, 44, 44, '#ffd08a'); for (let i = 0; i < 20; i++) { const x = (i * 89 + 7) % W, y = (i * 47) % Math.round(H * .25); if (Math.sin(t * 2 + i) > .3) pxRect(g, x, y, 1, 1, '#ffe8d0'); } }
+else { pxEll(g, W * .16 - cam * .01, 14, 28, 28, '#fff6c4'); pxPara(g, run, 'wolken', cam + t * 5, .08, 6, 44); }
+
+{ const p = (t * .08) % 1, x = -40 + p * (W + 80), y = hy - 10 - p * p * (hy - 20); pxA17Flieger(g, x, y, 1.2, abend ? '#2a2a4a' : '#ffffff'); }
+
+const bx = wied(W * .3 - cam * .06, W + 360) - 180, fern = abend ? '#3a2e4a' : '#a8b4c6', glas = abend ? '#ffd88a' : '#8ccaf2';
+pxRect(g, bx + 200, hy - 70, 10, 70, fern); pxRect(g, bx + 192, hy - 86, 26, 16, fern); pxRect(g, bx + 194, hy - 82, 22, 8, glas); pxRect(g, bx + 204, hy - 92, 2, 6, fern); if (Math.sin(t * 4) > 0) pxRect(g, bx + 204, hy - 94, 2, 2, '#ef4b4b');
+pxRect(g, bx, hy - 36, 180, 40, fern); pxTri(g, bx - 6, hy - 36, bx + 90, hy - 52, bx + 186, hy - 36, fern);
+for (let k = 0; k < 11; k++) pxRect(g, bx + 6 + k * 16, hy - 30, 12, 20, glas);
+
+pxRect(g, 0, hy + 14, W, H, abend ? '#2e2a3a' : '#7a8290'); pxRect(g, 0, hy + 14, W, 2, abend ? '#4a4458' : '#9aa2b0');
+for (let x = -((cam * .2) % 30); x < W; x += 30) { pxRect(g, x, hy + 24, 14, 2, '#ffffff'); if (abend) { const an = Math.floor(t * 4 + x / 30) % 4 === 0; pxRect(g, x + 20, hy + 18, 2, 2, an ? '#ffd84a' : '#8a7a4a'); } }
+if (abend) for (let i = 0; i < 4; i++) { const x = wied(i * 150 + 20 - cam * .14, W + 150) - 60; pxRect(g, x, hy - 14, 60, 30, '#241e30'); pxEll(g, x, hy - 30, 60, 30, '#241e30'); pxRect(g, x + 22, hy - 2, 16, 18, '#ffd88a'); }
+}
+
+
+function pxAMapArt30(g, W, o, wd, t) {
+pxEll(g, o + 4, 64, 250, 128, PXC.k); pxEll(g, o + 6, 66, 246, 122, '#e9c27a'); pxEll(g, o + 20, 74, 218, 104, '#7ac86a');
+pxRect(g, o + 40, 118, 170, 12, '#4a4e58'); for (let x = 46; x < 206; x += 14) pxRect(g, o + x, 123, 7, 1, '#ffffff');
+pxDraw(g, 'flugzeug', o + 150, 82); pxDraw(g, 'abflugtafel', o + 62, 80); pxDraw(g, 'palme', o + 214, 120);
+for (let i = 0; i < 2; i++) { const x = o + ((t * 14 + i * 130) % 260) - 10; pxDraw(g, 'wolkchen', x, 64 + i * 6); }
+}
+PXA_WELTEN.push({ n: 'FLUGHAFEN', d: 'den Flughafen', e: '✈️', see: '#2e7ac8', welle: '#7ab8ee', extra: true, nodes: [[38, 154], [76, 134], [112, 158], [150, 136], [186, 156], [214, 112]] });
+
+
+function pxA17Heim(wOpen) { for (let k = PXA17_W - 1; k >= 1; k--) if (wOpen(k) && !(typeof pxA5Sonder === 'function' && pxA5Sonder(k, wOpen))) return k; return 1; }
+{
+const bg0 = pxABg3; pxABg3 = function (g, run, A, cam) { const w = PXA_W2[A.D.th] && PXA_W2[A.D.th].wd; if (w === PXA17_W) return pxABg30(g, run, A, cam); return bg0(g, run, A, cam); };
+const map0 = pxAMapArt; pxAMapArt = function (g, W, o, wd, t) { if (wd === PXA17_W) return pxAMapArt30(g, W, o, wd, t); return map0(g, W, o, wd, t); };
+const open0 = pxAOpen; pxAOpen = function (i) { if (i === pxAFirst(PXA17_W)) return true; return open0(i); };
+const sonder0 = pxA5Sonder; pxA5Sonder = function (k, wOpen) { return k === PXA17_W || sonder0(k, wOpen); };
+const knopf = (wd, W) => wd !== PXA17_W && wd !== 5 && !(PXA_WELTEN[wd] && PXA_WELTEN[wd].extra) && pxAFirst(PXA17_W) >= 0;
+const extra0 = pxA5MapExtra; pxA5MapExtra = function (g, run, wd, t, wOpen, arrow) {
+extra0(g, run, wd, t, wOpen, arrow);
+if (wd === PXA17_W) arrow(26, '◀ ZURÜCK', 'WELT ' + pxA17Heim(wOpen), true);
+else if (knopf(wd, run.W)) { arrow(run.W / 2, 'FLUGHAFEN', 'WELT 30', true); if (Math.floor(t * 2) % 2) pxDraw(g, 'papierflieger_a_' + (Math.floor(t * 4) % 2), run.W / 2 + 34, 24); }
+};
+const tap0 = pxA5MapTap; pxA5MapTap = function (run, x, y, wd, wOpen, goWorld) {
+if (wd === PXA17_W && y < 62 && x < 52) { goWorld(pxA17Heim(wOpen)); return true; }
+if (knopf(wd, run.W) && y > 24 && y < 60 && Math.abs(x - run.W / 2) < 40) { goWorld(PXA17_W); return true; }
+return tap0(run, x, y, wd, wOpen, goWorld);
+};
+}
+
+/*@@src px_level7440.js@@*/
+
+PXA_LEVELS.push(
+{ n: "Am Flughafen", th: "terminal", wd: 30, lang: 1, m: [
+"                                                                                                                                 *                                                                                                                                                                                                                                               #",
+"                                                                                                                                                                                         o                                                                                              o                                                                                        #",
+"               *                                     *                                                                          ###                                                     ###                              ooooH                                                         ###                                                                                       #",
+"                                       oooo                                                                                     ###                                                     ###                              bbbbb                                            o            ###                                                           o                           #",
+"                                       ####                                                                   ooo               ###                                        B            ###                                                                               ##           ###                                                           ##                          #",
+"              === oo                   ####         === oo             Q                                      === oo            ###                                                     ###                            bb           Q                                   oo##           ###                                                         oo##       oo                 #",
+"          oo      ===                  ####     oo      ===                                               oo      ===           ###                                                     ###                                                  o   o   o                  ####           ###                                                         ####                          #",
+"          ===                          ####     ===                                                       ===                   ###                                                     ###                          bb                          ##                     ####           ###                                                         ####     M                    #",
+"  Poozt                      T oo      ####                     K   oo               o o o        H                         j   ### ooo          K      T oo       t    ooo         j   ### ooo          K     H    oo           oo          ##  ##  ##     K         ######       j   ### ooo            H         T oo  K         o o o        ######                     F    #",
+"####################################J##############################################<<<<<<<<<#################################################################   ###########################################################################  ##  ##  ##  ####################################################   ##################<<<<<<<<<################        ###############",
+"#############################################################################################################################################################~~~###########################################################################~~##~~##~~##~~####################################################~~~###########################################~~~~~~~~###############",
+"#############################################################################################################################################################~~~###########################################################################~~##~~##~~##~~####################################################~~~###########################################~~~~~~~~###############"
+] },
+{ n: "Das Gepäckband", th: "gepaeckhalle", wd: 30, lang: 1, m: [
+"###########################################################################################################################################################################################################################################################################################################################################################################################################",
+"###########################################################################################################################################################################################################################################################################################################################################################################################################",
+"                                  *                                      *                                                                                                    ooooH                                                                                             *                                                                                                                         #",
+"                                                                                                                                                                 o            bbbbb                                                                                                                                                                                                                       #",
+"                                 ###                                                                             B                                               ##                                                o o                                                         ###                         ooo                                                                                            #",
+"            Q                    ###                                    === oo                                             Q                         Q         oo##         bb                                                                  Q                              ###                         === oo                                                                                         #",
+"                                 ###                    oo          oo      ===                                                                                ####                                                                                                            ###                     oo      ===                               o   o   o         oo                                     #",
+"                                 ###                                ===                                                                                        ####       bb                                                                                                   ###                     ===                                           ##                                                   #",
+"  Poozs  oo          T oo    j   ### ooo                ^^     K                           o o o        H     ooo       oo       K      T oo      oo         ######      oo           K     H      o o o                          o o o      oo       K         T oo       j   ### ooo            H                       o o o      K     t     ##  ##  ##        ^^        o o o        s          F    #",
+"#########################################################################################<<<<<<<<<###############################################################################################>>>>>>>>>##########J###########<<<<<<<<<###############################################################################<<<<<<<<<##############  ##  ##  ##  ##############<<<<<<<<<#######################",
+"###############################################################################################################################################################################################################################################################################################################################################~~##~~##~~##~~##############################################",
+"###############################################################################################################################################################################################################################################################################################################################################~~##~~##~~##~~##############################################"
+] },
+{ n: "Start frei!", th: "startbahn", wd: 30, lang: 1, auto: 36, m: [
+"                                                                                                                                                                                                                                                                                                                                                   #",
+"                                                                                                                                                                                                       *                                                                        *                                  *                               #",
+"                                                                                                                                                                                                                                                                                                                                                   #",
+"               o                                                                                              o                                                                                      oooo                                                                                                         o                                #",
+"               ##          B                                                                                  ##                                       o o                                           ####                G                                                     o o                                ##                               #",
+"             oo##                                                                  Q              Q         oo##                                                                           Q         ####         oo                                                                                            oo##        Q                      #",
+"             ####                    ooo                         o   o   o                                  ####                                                                 ooo                 ####         ===G                                        o   o   o                                         ####                               #",
+"             ####                                                    ##                                     ####                                                                                     ####                                                         ##                          o o o o           ####                               #",
+"  Poozt    ######       ooo          ^^^       T oo  K     t     ##  ##  ##     oo         H   oo         ######     K    oo E   C      T oo                   K     H     t     ^^^    oo           ####      ooo          K    oo E   C      T oo    H      ##  ##  ##               K                      ######     oo                   F    #",
+"###############################################################  ##  ##  ##  ################################################################   ########J#########################################J#########################################################  ##  ##  ##  ######J############ ZZZ ZZZ ##############################################",
+"###############################################################~~##~~##~~##~~################################################################~~~############################################################################################################~~##~~##~~##~~###################~~~~~~~~~##############################################",
+"###############################################################~~##~~##~~##~~################################################################~~~############################################################################################################~~##~~##~~##~~###################~~~~~~~~~##############################################"
+] },
+{ n: "Burg: Der Kontrollturm", th: "kontrollturm", wd: 30, lang: 1, burg: "DER WILDE KOFFER", bossSp: "kofferboss", m: [
+"##################################################################################################################################################################################################################################################################################################################################################################################################################################",
+"##################################################################################################################################################################################################################################################################################################################################################################################################################################",
+"                           *                                             *                                                                                          ooooH                                                                                                                     *                                                                                                                                  #",
+"             oooo                                     o                                                                                   o                         bbbbb                                                                                                                    o                                                                                  oooo                                             #",
+"             ####                                    ###                o o                    o o                     ooo               ###                                                                              o o                                                                ##                                  B                                              ####                                             #",
+"             ####         === oo                     ###                               Q                               === oo            ###                      bb                                    oo                                                          Q                      oo##                                                                                 ####                                             #",
+"             ####     oo      ===                    ###                                                           oo      ===           ###                                                                                          ooo         o   o   o                                ####              o   o   o                                       o   o   o          ####                                             #",
+"             ####     ===                            ###                                                           ===                   ###                    bb          o o o o                   M                               #####           ##                                   ####                  ##                                              ##             ####    o o o o                                  #",
+"  Poozs      ####                 E      T oo    j   ### ooo                    K   oo                   H     t               E     j   ### ooo          K    oo                            T oo             K     H                 #####       ##  ##  ##     oo       K      T oo    ######       H      ##  ##  ##       ooo       K      o ^ o         ##  ##  ##         ####                    X                   F    #",
+"##########J##############################################################J######################J########################################################################## ZZZ ZZZ #################        ##############J####################  ##  ##  ##  #############################################  ##  ##  ##  ####################<<<<<<<<<#####  ##  ##  ##  ####J######### ZZZ ZZZ ##################################",
+"###########################################################################################################################################################################~~~~~~~~~#################~~~~~~~~###################################~~##~~##~~##~~#############################################~~##~~##~~##~~##################################~~##~~##~~##~~##############~~~~~~~~~##################################",
+"###########################################################################################################################################################################~~~~~~~~~#################~~~~~~~~###################################~~##~~##~~##~~#############################################~~##~~##~~##~~##################################~~##~~##~~##~~##############~~~~~~~~~##################################"
+] },
+{ n: "Über den Wolken", th: "wolkenflug", wd: 30, lang: 1, m: [
+"                                                                                                                                                                                                                                                                                                                                                                                                                                  #",
+"            *                                                                             o                                                                                                                                                                  *                     o                                                                                                                                              #",
+"                                                                                         ###                    *                                                                                                                                                                 ###                                    ooooH                                                                                                    #",
+"                            o                                                            ###                                                          oooo                                                                                                  o                     ###                                    bbbbb                                                                                                    #",
+"           o o              ##                                                           ###                                                          ####                                                                                                  ##                    ###                                                                                                          ooo           o o                  #",
+"                          oo##                    Q                                      ###                   === oo                                 ####                                       Q                                                        oo##                    ###                        Q         bb                                                                      === oo                             #",
+"                          ####                                  o   o   o                ###               oo      ===                                ####           ooo       o   o   o                  o   o   o                              oo       ####                    ###                                                                                                      oo      ===                            #",
+"                          ####                                      ##                   ###               ===                                        ####                         ##                         ##                                 ==       ####                    ###                                bb                o o o o                           o o o o           ===                                    #",
+"  Poozs                 ######        T oo     oo               ##  ##  ##     K     j   ### ooo                       E     H         o ^ o          ####    K      ^^^       ##  ##  ##     oo          ##  ##  ##       t     T oo  K     H          ######        T oo    j   ### ooo          K      oo        oo             H                      oo E   E   K                                 E                     F    #",
+"############J#################################################  ##  ##  ##  #########################################################<<<<<<<<<#####J#########################  ##  ##  ##  #############  ##  ##  ##  ##########################     ################################################################################# ZZZ ZZZ ######################### ZZZ ZZZ #####   #####################J####################",
+"##############################################################~~##~~##~~##~~#################################################################################################~~##~~##~~##~~#############~~##~~##~~##~~##########################~~~~~#################################################################################~~~~~~~~~#########################~~~~~~~~~#####~~~##########################################",
+"##############################################################~~##~~##~~##~~#################################################################################################~~##~~##~~##~~#############~~##~~##~~##~~##########################~~~~~#################################################################################~~~~~~~~~#########################~~~~~~~~~#####~~~##########################################"
+] },
+{ n: "Die Sonneninsel", th: "sonneninsel", wd: 30, lang: 1, bossSp: "gewitterwolke", m: [
+"                                                                                                                                                                                                                                                                                                                                                                                                                                                 #",
+"                                                                                                                                                                                                                                                                  *                                                                                                                                        *                                     #",
+"                                                                                         *                                                                                                                                                                                                                                                           ooooH                                                                                       #",
+"                                                                                                                                                                                                                                                                oooo                                                                                 bbbbb             o                                  o                                      #",
+"                                              B           ooo                                                                                     ooo                               ooo                                                                         ####         ooo                                                                                       ##                                 ##                                     #",
+"                                   Q                      === oo                        === oo               Q                                    === oo                 oo         === oo                  Q                                                   ####         === oo                          oo                oo                  bb                oo##                               oo##                                     #",
+"                                                      oo      ===             oo    oo      ===                              ooo              oo      ===                       oo      ===                                          ooo         ooo            ####     oo      ===                                           ==   ==                               ####                  ooo          ####                                     #",
+"                                                      ===                     ==    ===                                                       ===                      M        ===                                                  #####                      ####     ===                               M                                     bb                  ####                  #####        ####                                     #",
+"  Poozt     o ^ o         T oo  oo         ooo                    E   K                         E     H   oo         t                                    E   K     t                       E      T oo  oo       K     H     t      #####       ^^^            ####                 E      o ^ o      K                H                R      oo           K     ######        T oo      #####      ######            X                   F    #",
+"##########<<<<<<<<<##########################################################     ######################################>>>>#   #<<<<#################################        ###############################################################################J############################>>>>>>>>>#######           #############################################################################################################################",
+"#############################################################################~~~~~###########################################~~~######################################~~~~~~~~############################################################################################################################~~~~~~~~~~~#############################################################################################################################",
+"#############################################################################~~~~~###########################################~~~######################################~~~~~~~~############################################################################################################################~~~~~~~~~~~#############################################################################################################################"
 ] }
 );
 
@@ -163634,6 +163987,403 @@ t.classList.toggle('on', neu); t.setAttribute('aria-pressed', neu); t.textConten
 if (neu) { try { Sound.good(); } catch (e) { } toast('Super! Die Liste hat jetzt einen Haken. ✓'); }
 }
 });
+
+/*@@src reisetag7440.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+function rtAn() { return !!S && !!S.settings && S.settings.reisetag === dayKey() && !window.LW_SZ_AUS; }
+function rtStd() { const v = S.settings.reiseStd; return v === 0 ? Infinity : (v || 5); }
+function rtTakt() { return S.settings.reiseTakt || 20; }
+function rtAufg() { return S.settings.reiseAufg || 3; }
+function rtS() { if (!isObj(S.rt) || S.rt.day !== dayKey()) S.rt = { day: dayKey(), pausen: 0, richtig: 0, falsch: 0 }; return S.rt; }
+let RTP = null;
+
+
+function rtAufgabe() { try { return pxTask(typeof pxFach === 'function' ? pxFach() : 'mix'); } catch (e) { return pxTask('mathe'); } }
+function rtPause() {
+if (typeof PXR !== 'undefined' && PXR && PXR.alive && document.querySelector('.px-root')) { SPZ_PAUSE = { run: PXR, was: SPZ_PAUSE && SPZ_PAUSE.run === PXR ? SPZ_PAUSE.was : PXR.paused }; PXR.paused = true; PXR.keys = {}; }
+RTP = { ok: 0, t: rtAufgabe(), warte: false };
+rtZeigen();
+}
+function rtZeigen(fb) {
+if (!RTP) return;
+const n = rtAufg(), t = RTP.t, ersteMal = !spzS().used;
+overlay(`<div class="spz-ic" aria-hidden="true">✈️</div><h2>${ersteMal ? 'Gute Reise! Erst eine Lern-Pause' : 'Lern-Pause'}</h2>
+    <p class="muted">Löse ${plural(n, 'Aufgabe', 'Aufgaben')} richtig, dann kannst du ${rtTakt()} Minuten spielen.</p>
+    <div class="rt-punkte" aria-label="${RTP.ok} von ${n} richtig">${Array.from({ length: n }, (_, i) => `<span class="${i < RTP.ok ? 'an' : ''}">★</span>`).join('')}</div>
+    <div class="rt-frage">${t.e ? `<div class="rt-e" aria-hidden="true">${t.e}</div>` : ''}<div class="rt-q">${esc(t.q)}${Speech.ok && t.say ? ` <button class="rt-say" data-act="rtsag" aria-label="Vorlesen">🔊</button>` : ''}</div></div>
+    <div class="rt-opts n${t.opts.length}">${t.opts.map((x, i) => `<button class="btn ghost rt-opt" data-act="rtans" data-i="${i}">${esc(x)}</button>`).join('')}</div>
+    <p class="rt-fb" aria-live="polite">${fb || ''}</p>
+    <div class="acts"><button class="btn ghost" data-act="spzlernen">Lieber richtig lernen</button></div>`);
+}
+function rtAntwort(i) {
+if (!RTP || RTP.warte) return;
+const t = RTP.t, ok = t.opts[i] === t.a, z = rtS(); RTP.warte = true;
+document.querySelectorAll('.rt-opt').forEach((b, j) => { b.disabled = true; if (t.opts[j] === t.a) b.classList.add('ok'); else if (j === i) b.classList.add('no'); });
+const fb = document.querySelector('.rt-fb');
+if (ok) { RTP.ok++; z.richtig++; try { Sound.good(); } catch (e) { } if (fb) fb.textContent = R.pick(['Richtig! ⭐', 'Super! ✨', 'Genau! 🎉', 'Klasse! 💪']); }
+else { z.falsch++; try { Sound.bad(); } catch (e) { } if (fb) fb.innerHTML = `Fast! Richtig ist <b>${esc(t.a)}</b>.`; }
+save();
+const merk = RTP;
+setTimeout(() => {
+if (RTP !== merk) return;
+if (RTP.ok >= rtAufg()) return rtFertig();
+RTP.t = rtAufgabe(); RTP.warte = false; rtZeigen();
+}, ok ? 800 : 2000);
+}
+function rtFertig() {
+RTP = null; const z = spzS(), r = rtS(); z.left += rtTakt() * 60; r.pausen++; save();
+try { Sound.good(); } catch (e) { }
+closeOverlay();
+const go = SPZ_GO; SPZ_GO = null;
+if (go) { SPZ_PAUSE = null; toast(`✈️ Super! ${rtTakt()} Minuten Spielzeit`); return go(); }
+const P = SPZ_PAUSE; SPZ_PAUSE = null; if (P && P.run && P.run.alive) P.run.paused = P.was;
+toast(`✈️ Weiter geht's! ${rtTakt()} Minuten Spielzeit`); spzUhr();
+}
+
+
+{
+const modus0 = bzModus; bzModus = function () { if (rtAn()) return 'zeit'; return modus0(); };
+const max0 = spzMax; spzMax = function () { return rtAn() ? rtStd() * 60 : max0(); };
+const gate0 = spzGate; spzGate = function (go) {
+if (!rtAn() || bzFrei()) return gate0(go);
+const z = spzS();
+if (z.left > 0 && !spzVoll()) return go();
+if (spzVoll()) return gate0(go);
+SPZ_GO = go; rtPause();
+};
+const aus0 = spzAus; spzAus = function () {
+if (!rtAn() || spzVoll()) return aus0();
+save(); rtPause();
+};
+const info0 = spzInfoHTML; spzInfoHTML = function () {
+if (!rtAn() || bzFrei()) return info0();
+const z = spzS(), r = rtS();
+if (spzVoll()) return `<p class="spz-box">✈️ Reisetag: Für heute ist genug gespielt. Gute Reise!</p>`;
+return `<p class="spz-box on">✈️ <b>Reisetag:</b> ${z.left > 0 ? `Du hast noch <b>${spzFmt(z.left)}</b> Spielzeit.` : `Vor dem Spielen kommt eine kurze Lern-Pause.`} Alle ${rtTakt()} Minuten gibt es ${plural(rtAufg(), 'Aufgabe', 'Aufgaben')}, dann geht es weiter.${r.pausen ? ` Heute schon ${plural(r.pausen, 'Lern-Pause', 'Lern-Pausen')} geschafft! ⭐` : ''}</p>`;
+};
+const tag0 = spzTagHTML; spzTagHTML = function () { if (!rtAn() || bzFrei()) return tag0(); const z = spzS(); return `<em class="spz-tag">✈️ ${z.left > 0 && !spzVoll() ? 'noch ' + spzFmt(z.left) : 'Reisetag'}</em>`; };
+const preis0 = bzPreisText; bzPreisText = function () { if (!rtAn() || bzFrei()) return preis0(); return '✈️ Reisetag'; };
+const eltern0 = spzParentsHTML; spzParentsHTML = function () {
+const h = eltern0(), set = S.settings, an = rtAn(), r = rtS(), z = spzS();
+const seg = (act, vals, cur, lab) => `<div class="seg">${vals.map(k => `<button class="${k === cur ? 'sel' : ''}" data-act="${act}" data-k="${k}">${lab ? lab(k) : k}</button>`).join('')}</div>`;
+const block = `<div class="rt-eltern ${an ? 'on' : ''}">
+      <div class="row"><span class="lab">✈️ Reisetag<small>Für Flug, Zug und lange Autofahrten. Spielen kostet heute keine Münzen. Vor dem Spielen und dann alle ${rtTakt()} Minuten kommt eine Lern-Pause mit ${plural(rtAufg(), 'Aufgabe', 'Aufgaben')}. Geht um Mitternacht von allein aus.</small></span><button class="switch ${an ? 'on' : ''}" role="switch" aria-checked="${an}" aria-label="Reisetag" data-act="prtan"></button></div>
+      ${an ? `<p class="muted bz-stand">Heute: ${Math.round(z.used / 60)} Min. gespielt, ${plural(r.pausen, 'Lern-Pause', 'Lern-Pausen')}, ${r.richtig} Aufgaben richtig${r.falsch ? `, ${r.falsch} falsch` : ''}.</p>` : ''}
+      <div class="row"><span class="lab">Spielen höchstens<small>Stunden an diesem Tag</small></span>${seg('prtstd', [2, 3, 4, 5, 0], set.reiseStd === 0 ? 0 : (set.reiseStd || 5), k => k ? k + ' Std.' : '∞')}</div>
+      <div class="row"><span class="lab">Lern-Pause alle<small>Minuten Spielzeit</small></span>${seg('prttakt', [15, 20, 30], rtTakt(), k => k + ' Min.')}</div>
+      <div class="row"><span class="lab">Aufgaben pro Pause</span>${seg('prtaufg', [3, 5], rtAufg())}</div></div>`;
+const a = '<div class="row"><span class="lab">Bezahlart';
+return h.includes(a) ? h.replace(a, block + a) : h.replace('</section>', block + '</section>');
+};
+
+if (typeof blwInfoHTML === 'function') { const blw0 = blwInfoHTML; blwInfoHTML = function () { if (!rtAn() || bzFrei()) return blw0(); return `<p class="blw-info">✈️ <b>Reisetag:</b> Spielen kostet heute keine Münzen, zwischendurch gibt es kurze Lern-Pausen · heute gespielt: ${Math.round(spzS().used / 60)} Min. · Party-Spiele sind kostenlos</p>`; }; }
+if (typeof showArcade === 'function') { const arc0 = showArcade; showArcade = function (...a) { const r = arc0.apply(this, a); if (rtAn() && !bzFrei()) { const sp = document.querySelector('.coin-card span'); if (sp) sp.textContent = '✈️ Reisetag: Spielen kostet heute keine Münzen. Zwischendurch kommen kurze Lern-Pausen.'; } return r; }; }
+const wahl = (k, v) => t => { S.settings[k] = v(t); save(); bzKarteNeu(); };
+Object.assign(ACT, {
+rtans: t => rtAntwort(Number(t.dataset.i)),
+rtsag: () => { if (RTP && RTP.t && RTP.t.say) Speech.say(RTP.t.say, 'de-DE'); },
+prtan: () => { S.settings.reisetag = rtAn() ? '' : dayKey(); save(); bzKarteNeu(); },
+prtstd: wahl('reiseStd', t => Number(t.dataset.k)),
+prttakt: wahl('reiseTakt', t => Number(t.dataset.k)),
+prtaufg: wahl('reiseAufg', t => Number(t.dataset.k))
+});
+
+const lernen0 = ACT.spzlernen; ACT.spzlernen = function (...a) { RTP = null; return lernen0.apply(this, a); };
+}
+
+/*@@src bordbuch7440.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const BB_FUSSBALL = ['karriere', 'autoball', 'kicker', 'stadion', 'training', 'fun:traumtor', 'fun:fussball'];
+const BB_ETAPPEN = [
+{ id: 'checkin', t: 'Check-in', i: '🧳', f: '#3b7cf0', m: [
+{ k: 'zeit', g: 'run', n: 3, e: '🐧', t: 'Spiele {n} Minuten Pinguin-Run' },
+{ k: 'ok', n: 3, e: '⭐', t: 'Löse {n} Rätsel in den Pixel-Spielen richtig' },
+{ k: 'stern', g: 'adv30', n: 1, e: '✈️', t: 'Hol {n} Sterne am Flughafen (Pixel-Abenteuer, Welt 30)' },
+{ k: 'zeit', g: 'fussball', n: 3, e: '⚽', t: 'Spiele {n} Minuten ein Fußball-Spiel' },
+{ k: 'vielfalt', n: 3, e: '🎲', t: 'Probier {n} verschiedene Spiele, je 1 Minute' }],
+alt: { k: 'zeit', g: 'buch', n: 3, e: '📖', t: 'Spiele {n} Minuten im Zauberbuch' } },
+{ id: 'abflug', t: 'Abflug', i: '🛫', f: '#8a5cf6', m: [
+{ k: 'fisch', n: 30, e: '🐟', t: 'Sammle {n} Fische im Pinguin-Run' },
+{ k: 'stern', g: 'abenteuer', n: 3, e: '🌟', t: 'Hol {n} neue Sterne im Pixel-Abenteuer' },
+{ k: 'zeit', g: 'buch', n: 3, e: '📖', t: 'Spiele {n} Minuten im Zauberbuch' },
+{ k: 'ok', n: 6, e: '🧠', t: 'Löse {n} Rätsel richtig' },
+{ k: 'tore', n: 5, e: '🥅', t: 'Schieß {n} Tore im Pixel-Kicker' }],
+alt: { k: 'zeit', g: 'takt', n: 3, e: '🎵', t: 'Spiele {n} Minuten Takt-Show' } },
+{ id: 'wolken', t: 'Über den Wolken', i: '☁️', f: '#1fb5ac', m: [
+{ k: 'stern', g: 'adv30', n: 4, e: '✈️', t: 'Hol {n} Sterne am Flughafen (Welt 30)' },
+{ k: 'auftrag', n: 3, e: '🎯', t: 'Schaffe {n} Aufträge im Pinguin-Run oder Pixel-Kicker' },
+{ k: 'stern', g: 'takt', n: 2, e: '🎵', t: 'Hol {n} Sterne in der Takt-Show' },
+{ k: 'zeit', g: 'natur', n: 4, e: '🌱', t: 'Spiele {n} Minuten Naturretter' },
+{ k: 'vielfalt', n: 5, e: '🎲', t: 'Probier {n} verschiedene Spiele, je 1 Minute' }],
+alt: { k: 'lauf', n: 5, e: '🏃', t: 'Lauf {n} Mal im Pinguin-Run' } },
+{ id: 'meer', t: 'Über dem Meer', i: '🌊', f: '#ff9d2e', m: [
+{ k: 'zeit', g: 'fussball', n: 6, e: '⚽', t: 'Spiele {n} Minuten Fußball' },
+{ k: 'fisch', n: 80, e: '🐟', t: 'Sammle {n} Fische im Pinguin-Run' },
+{ k: 'ok', n: 12, e: '🧠', t: 'Löse {n} Rätsel richtig' },
+{ k: 'stern', g: 'abenteuer', n: 6, e: '🌟', t: 'Hol {n} neue Sterne im Pixel-Abenteuer' },
+{ k: 'zeit', g: 'tierfreunde', n: 4, e: '🐾', t: 'Spiele {n} Minuten Lumis Tierfreunde' }],
+alt: { k: 'zeit', g: 'kraft', n: 4, e: '✨', t: 'Spiele {n} Minuten Sternenkräfte' } },
+{ id: 'landung', t: 'Landung', i: '🏝️', f: '#ef4b4b', m: [
+{ k: 'stern', g: 'adv30', n: 9, e: '✈️', t: 'Hol {n} Sterne am Flughafen (Welt 30)' },
+{ k: 'stern', g: 'buch', n: 3, e: '📖', t: 'Hol {n} Sterne im Zauberbuch' },
+{ k: 'tore', n: 10, e: '🥅', t: 'Schieß {n} Tore im Pixel-Kicker' },
+{ k: 'ok', n: 20, e: '🧠', t: 'Löse {n} Rätsel richtig' },
+{ k: 'zeit', g: '*', n: 30, e: '⏱️', t: 'Spiele in dieser Etappe {n} Minuten' }],
+alt: { k: 'zeit', g: 'natur', n: 5, e: '🌱', t: 'Spiele {n} Minuten Naturretter' } }
+];
+const BB_START = { run: 'run', abenteuer: 'abenteuer', adv30: 'adv30', buch: 'buch', takt: 'takt', natur: 'natur', zweiweg: 'zweiweg', tierfreunde: 'tierfreunde', kraft: 'kraft', kicker: 'kicker', fussball: 'karriere' };
+
+function bbS() {
+if (!isObj(S.bb)) S.bb = {};
+const b = S.bb; b.r = Math.max(1, b.r | 0); b.e = Math.max(0, b.e | 0);
+['base', 'baseZ', 'done', 'tausch', 'zeit'].forEach(k => { if (!isObj(b[k])) b[k] = {}; });
+if (!b.gestartet) { b.gestartet = Date.now(); bbSchnapp(b); }
+return b;
+}
+const bbSpiel = id => id === 'adv30' || (typeof PX_GAMES !== 'undefined' && PX_GAMES.some(g => g.id === id));
+
+function bbMissionen(e, b) {
+b = b || bbS(); const E = BB_ETAPPEN[e]; if (!E) return [];
+const f = 1 + .5 * (b.r - 1);
+return E.m.map((m0, i) => {
+let m = b.tausch[E.id] === i ? E.alt : m0; const id = E.id + '-' + i + (b.tausch[E.id] === i ? 'b' : '');
+const braucht = m.k === 'tore' ? 'kicker' : m.k === 'fisch' || m.k === 'lauf' || m.k === 'auftrag' ? 'run' : m.g;
+if (braucht && braucht !== '*' && braucht !== 'fussball' && !bbSpiel(braucht)) m = { k: 'ok', n: 5, e: '🧠', t: 'Löse {n} Rätsel richtig' };
+const n = Math.max(1, Math.round(m.n * f));
+return Object.assign({}, m, { id, n, text: m.t.replace('{n}', n).replace(/Hol 1 Sterne/, 'Hol 1 Stern') });
+});
+}
+const bbKey = m => m.k === 'zeit' ? 'zeit:' + m.g : m.k === 'stern' ? 'stern:' + m.g : m.k;
+function bbWert(key, b) {
+b = b || bbS(); const P = pxS(), Z = b.zeit;
+const [k, g] = key.split(':');
+if (k === 'zeit') return g === '*' ? Object.values(Z).reduce((a, v) => a + (v | 0), 0) : g === 'fussball' ? BB_FUSSBALL.reduce((a, id) => a + (Z[id] | 0), 0) : (Z[g] | 0);
+if (k === 'ok') return P.ok | 0;
+if (k === 'fisch') return isObj(P.run) ? P.run.fish | 0 : 0;
+if (k === 'lauf') return isObj(P.run) ? P.run.runs | 0 : 0;
+if (k === 'tore') return isObj(P.kicker) ? P.kicker.tf | 0 : 0;
+if (k === 'auftrag') return P.auf | 0;
+if (k === 'stern') {
+try {
+if (g === 'abenteuer') return typeof pxAStars === 'function' ? pxAStars() : 0;
+if (g === 'adv30') return typeof pxAStars === 'function' ? pxAStars(30) : 0;
+const s = P[g]; return isObj(s) && Array.isArray(s.st) && typeof pxnSterne === 'function' ? pxnSterne(s) : 0;
+} catch (e) { return 0; }
+}
+return 0;
+}
+function bbSchnapp(b) {
+b.base = {}; b.baseZ = Object.assign({}, b.zeit);
+const E = BB_ETAPPEN[b.e]; if (!E) return;
+[...E.m, E.alt].forEach(m => { const k = bbKey(m); b.base[k] = bbWert(k, b); });
+b.base.ok = bbWert('ok', b);
+}
+function bbStand(m, b) {
+b = b || bbS();
+if (b.done[m.id]) return m.n;
+if (m.k === 'vielfalt') return Object.keys(b.zeit).filter(id => (b.zeit[id] | 0) - (b.baseZ[id] | 0) >= 60).length;
+const k = bbKey(m), v = bbWert(k, b) - (b.base[k] != null ? b.base[k] : bbWert(k, b));
+return Math.max(0, m.k === 'zeit' ? Math.floor(v / 60) : v);
+}
+const bbFertig = () => { const b = bbS(); return b.e >= BB_ETAPPEN.length; };
+
+function bbPruef(still) {
+const b = bbS(); if (b.e >= BB_ETAPPEN.length) return [];
+const neu = [];
+bbMissionen(b.e, b).forEach(m => { if (!b.done[m.id] && bbStand(m, b) >= m.n) { b.done[m.id] = Date.now(); neu.push(m); } });
+if (neu.length) {
+save();
+if (!still) { try { Sound.good(); } catch (e) { } neu.forEach(m => toast(`✈️ Bordbuch: Stempel! ${m.e} ${m.text}`)); }
+}
+if (bbMissionen(b.e, b).every(m => b.done[m.id])) {
+const E = BB_ETAPPEN[b.e]; b.e++; if (b.e < BB_ETAPPEN.length) bbSchnapp(b); else b.fertig = Date.now(); save();
+if (!still) { try { Sound.good(); } catch (e) { } toast(b.e >= BB_ETAPPEN.length ? '🏆 Bordbuch voll! Deine Urkunde wartet.' : `${E.i} Etappe „${E.t}“ geschafft! Weiter geht's: ${BB_ETAPPEN[b.e].i} ${BB_ETAPPEN[b.e].t}`); }
+}
+return neu;
+}
+
+
+function bbAktiv() {
+if (document.hidden || document.getElementById('overlay')) return '';
+if (typeof PXR !== 'undefined' && PXR && PXR.alive && !PXR.paused && PXR.id && document.querySelector('.px-root')) { const id = PXR.id === 'adv' ? 'abenteuer' : PXR.id; return /karte$/.test(id) ? '' : id; }
+if (typeof FUN !== 'undefined' && FUN && FUN.alive && FUN.id && document.querySelector('.fun-wrap')) return 'fun:' + FUN.id;
+return '';
+}
+let BB_TICK = 0;
+function bbTick() {
+if (!S || !S.settings) return;
+const id = bbAktiv(); if (!id) return;
+const b = bbS(); b.zeit[id] = (b.zeit[id] | 0) + 1; BB_TICK++;
+if (BB_TICK % 5 === 0) bbPruef();
+if (BB_TICK % 20 === 0) save();
+}
+
+
+function bbKarteHTML() {
+const b = bbS(); bbPruef(true);
+if (b.e >= BB_ETAPPEN.length) return `<button class="bb-karte fertig" data-act="bbopen"><span class="bb-ki" aria-hidden="true">🏆</span><span><b>Bordbuch voll!</b><small>Deine Urkunde ist fertig. Ein neues Heft wartet.</small></span></button>`;
+const E = BB_ETAPPEN[b.e], M = bbMissionen(b.e, b), n = M.filter(m => b.done[m.id]).length;
+return `<button class="bb-karte" data-act="bbopen" style="--bb:${E.f}"><span class="bb-ki" aria-hidden="true">✈️</span><span><b>Bordbuch: Etappe ${b.e + 1} ${E.i} ${esc(E.t)}</b><small>${n} von ${M.length} Stempeln · Missionen quer durch die Spiele</small></span>
+    <span class="bb-pkt" aria-hidden="true">${M.map(m => `<i class="${b.done[m.id] ? 'an' : ''}"></i>`).join('')}</span></button>`;
+}
+function showBordbuch() {
+stopTimers(); G = null; if (typeof pxStop === 'function') pxStop();
+const b = bbS(); bbPruef(true);
+const fertig = b.e >= BB_ETAPPEN.length, E = BB_ETAPPEN[Math.min(b.e, BB_ETAPPEN.length - 1)];
+const route = BB_ETAPPEN.map((x, i) => `<li class="${i < b.e ? 'ok' : i === b.e ? 'jetzt' : ''}" style="--bb:${x.f}"><span aria-hidden="true">${i < b.e ? '✓' : x.i}</span><small>${esc(x.t)}</small></li>`).join('<li class="bb-strich" aria-hidden="true"></li>');
+const M = fertig ? [] : bbMissionen(b.e, b), getauscht = b.tausch[E.id] != null;
+const mis = M.map((m, i) => { const st = Math.min(m.n, bbStand(m, b)), ok = !!b.done[m.id], los = m.g ? BB_START[m.g] || (bbSpiel(m.g) ? m.g : '') : m.k === 'fisch' || m.k === 'lauf' || m.k === 'auftrag' ? 'run' : m.k === 'tore' ? 'kicker' : '';
+const einh = m.k === 'zeit' ? ' Min.' : '';
+return `<li class="bb-m ${ok ? 'ok' : ''}"><span class="bb-me" aria-hidden="true">${ok ? '✅' : m.e}</span><div class="bb-mt"><b>${esc(m.text)}</b>
+      <span class="bb-bar" role="progressbar" aria-valuemin="0" aria-valuemax="${m.n}" aria-valuenow="${st}"><i style="width:${Math.round(st / m.n * 100)}%"></i></span><small>${ok ? 'Stempel bekommen!' : `${st}${einh} von ${m.n}${einh}`}</small></div>
+      <div class="bb-ma">${!ok && los ? `<button class="btn" data-act="bbgo" data-g="${los}">Los ▶</button>` : ''}${!ok && !getauscht ? `<button class="btn ghost bb-tausch" data-act="bbtausch" data-i="${i}" aria-label="Mission tauschen">🔄</button>` : ''}</div></li>`; }).join('');
+const pass = BB_ETAPPEN.map((x, e) => bbMissionen(e, b).map(m => { const ok = !!b.done[m.id]; return `<span class="bb-st ${ok ? 'an' : ''}" style="--bb:${x.f}" title="${esc(m.text)}">${ok ? m.e : ''}</span>`; }).join('')).join('');
+const name = S.profile && S.profile.name ? esc(S.profile.name) : '';
+setView(`<div class="bb"><header class="pagehead"><div class="wrap">${backBtn('bbback')}<div><h1>✈️ Bordbuch</h1><p>Missionen quer durch die Spiele${b.r > 1 ? ` · Heft ${b.r}` : ''}</p></div></div></header>
+    <main class="wrap">
+      <ol class="bb-route">${route}</ol>
+      ${typeof rtAn === 'function' && rtAn() ? `<p class="spz-box on">✈️ Heute ist Reisetag: Zwischendurch kommen kurze Lern-Pausen.</p>` : ''}
+      ${fertig ? `<section class="card bb-urkunde"><div class="bb-u-i" aria-hidden="true">🏆</div><h2>Urkunde</h2>
+        <p>${name ? `<b>${name}</b> hat` : 'Du hast'} das ganze Bordbuch${b.r > 1 ? ` (Heft ${b.r})` : ''} geschafft: 25 Missionen in 5 Etappen, vom Check-in bis zur Landung.</p>
+        <p class="bb-u-titel">Verliehen: die goldenen Pilotenflügel ✈️</p><p class="muted">${new Date(b.fertig || Date.now()).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })}</p>
+        <div class="acts"><button class="btn" data-act="bbneu">Neues Heft (größere Missionen)</button></div></section>`
+: `<section class="card"><h2>${E.i} Etappe ${b.e + 1}: ${esc(E.t)}</h2><p class="muted">Schaffe alle fünf Missionen, dann geht es zur nächsten Etappe. ${getauscht ? 'Du hast hier schon getauscht.' : 'Eine Mission darfst du mit 🔄 tauschen.'} Es zählt alles ab dem Start der Etappe.</p>
+        <ul class="bb-liste">${mis}</ul></section>`}
+      <section class="card"><h2>🛂 Stempel-Pass</h2><div class="bb-pass">${pass}</div><p class="muted">${Object.keys(b.done).length ? `${plural(Object.keys(b.done).length, 'Stempel', 'Stempel')} gesammelt.` : 'Noch keine Stempel. Los geht\'s!'}</p></section>
+    </main></div>`);
+}
+Object.assign(ACT, {
+bbopen: () => { Sound.tap(); showBordbuch(); },
+bbback: () => { if (typeof showPixelWelt === 'function') showPixelWelt(); else showHome(); },
+bbtausch: t => { const b = bbS(), E = BB_ETAPPEN[b.e]; if (!E || b.tausch[E.id] != null) return; b.tausch[E.id] = Number(t.dataset.i); save(); Sound.tap(); showBordbuch(); },
+bbneu: () => { const b = bbS(); b.r++; b.e = 0; b.done = {}; b.tausch = {}; b.fertig = 0; bbSchnapp(b); save(); Sound.good(); showBordbuch(); },
+bbgo: t => {
+const g = t.dataset.g; Sound.tap();
+if (g === 'adv30') return spzGate(() => { if (typeof pxAMap === 'function') pxAMap(pxAFirst(30)); });
+if (ACT.pxgo && PX_GAMES.some(x => x.id === g)) return ACT.pxgo({ dataset: { g } });
+if (typeof showPixelWelt === 'function') showPixelWelt();
+}
+});
+{
+const pw0 = showPixelWelt; showPixelWelt = function (...a) { const r = pw0.apply(this, a); const m = document.querySelector('.pxw-main'); if (m && !m.querySelector('.bb-karte')) { const box = m.querySelector('.spz-box'); if (box) box.insertAdjacentHTML('afterend', bbKarteHTML()); else m.insertAdjacentHTML('afterbegin', bbKarteHTML()); } return r; };
+setInterval(() => { try { bbTick(); } catch (e) { } }, 1000);
+}
+
+/*@@src auftrag7440.js@@*/
+
+
+
+
+
+
+
+
+
+
+let AUF = null;
+const AUF_DEF = {
+run: {
+zust: () => typeof PXR !== 'undefined' && PXR && PXR.alive && PXR.id === 'run' && PXR.pxrun ? PXR.pxrun : null,
+laeuft: Z => Z.st === 'run',
+neu: Z => Z.d < PXRUN_M * 6,
+start: Z => ({ fish: Z.fish, ok: Z.ok, d0: Z.d, hearts: Z.hearts, salto: 0, spin: 0, seg0: Z.d, seg: 0, turbo: 0 }),
+tick: (Z, s) => {
+const sp = Z.L ? Z.L.spin || 0 : 0; if (sp > s.spin + .1) s.salto++; s.spin = sp;
+if (Z.hearts < s.hearts) s.seg0 = Z.d; s.hearts = Z.hearts; s.seg = Math.max(s.seg, Z.d - s.seg0);
+if (Z.turbo > 0) s.turbo = 1;
+},
+pool: () => {
+const best = (isObj(pxS().run) && pxS().run.best) | 0, st = best >= 1200 ? 3 : best >= 600 ? 2 : best >= 250 ? 1 : 0, w = (a) => a[st];
+return [
+{ k: 'fisch', n: w([10, 20, 30, 45]), e: '🐟', t: 'Sammle {n} Fische', v: (Z, s) => Z.fish - s.fish },
+{ k: 'weit', n: w([150, 300, 500, 800]), e: '📏', t: 'Lauf {n} m weit', v: Z => Math.floor(Z.d / PXRUN_M) },
+{ k: 'salto', n: w([2, 3, 5, 8]), e: '🤸', t: 'Mach {n} Saltos (Doppelsprung)', v: (Z, s) => s.salto },
+{ k: 'tore', n: w([1, 1, 2, 3]), e: '⭐', t: 'Spring durch {n} richtige Antwort-Blasen', v: (Z, s) => Z.ok - s.ok },
+{ k: 'ohne', n: w([100, 150, 250, 400]), e: '🛡️', t: 'Lauf {n} m ohne Treffer', v: (Z, s) => Math.floor(s.seg / PXRUN_M) },
+{ k: 'turbo', n: 1, e: '🌈', t: 'Hol dir den Regenbogen-Turbo', v: (Z, s) => s.turbo }
+];
+}
+},
+kicker: {
+zust: () => typeof pxKickG !== 'undefined' && pxKickG && typeof PXR !== 'undefined' && PXR && PXR.alive && PXR.id === 'kicker' && pxKickG.run === PXR ? pxKickG : null,
+laeuft: G => ['pre', 'ready', 'play', 'goal', 'half', 'over'].includes(G.state),
+neu: G => G.half === 1 && G.score[0] + G.score[1] === 0 && (G.state === 'pre' || G.state === 'ready'),
+start: () => ({}),
+tick: () => { },
+pool: () => {
+const lv = pxKickG ? pxKickG.lv | 0 : 0;
+return [
+{ k: 'tore', n: [3, 2, 2][lv], e: '⚽', t: 'Schieß {n} Tore', v: G => G.score[0] },
+{ k: 'sieg', n: 1, e: '🏆', t: 'Gewinne das Spiel', v: G => (G.state === 'over' || G.state === 'end') && G.score[0] > G.score[1] ? 1 : 0 },
+{ k: 'fragen', n: [2, 2, 3][lv], e: '🧠', t: 'Beantworte {n} Trainer-Fragen richtig', v: G => G.okN | 0 },
+{ k: 'super', n: 1, e: '⚡', t: 'Schieß ein Tor mit dem Superschuss', v: G => (G.goals || []).some(x => x.team === 0 && x.sup) ? 1 : 0 },
+{ k: 'null', n: 1, e: '🧤', t: 'Kein Gegentor in der 1. Halbzeit', v: G => G.half >= 2 && !(G.goals || []).some(x => x.team === 1 && x.half === 1) ? 1 : 0 }
+];
+}
+}
+};
+function aufZiehen(spiel) {
+const P = AUF_DEF[spiel].pool(), out = [];
+while (out.length < 3 && P.length) { const i = Math.floor(Math.random() * P.length); out.push(Object.assign({}, P.splice(i, 1)[0], { ok: false })); }
+out.forEach(a => { a.text = a.t.replace('{n}', a.n).replace('1 richtige Antwort-Blasen', 'eine richtige Antwort-Blase').replace('Mach 1 Saltos', 'Mach einen Salto'); });
+return out;
+}
+function aufZeigen() {
+if (!AUF || !AUF.run || !AUF.run.stage) return;
+let el = AUF.run.stage.querySelector('.auf-chips');
+if (!el) { el = document.createElement('div'); el.className = 'auf-chips auf-' + AUF.spiel; el.setAttribute('aria-live', 'polite'); AUF.run.stage.appendChild(el); }
+const h = AUF.liste.map(a => `<span class="auf-chip ${a.ok ? 'ok' : ''}">${a.ok ? '✅' : a.e} ${esc(a.text)}${a.ok || a.n <= 1 ? '' : ` <b>${Math.min(a.n, Math.max(0, a.stand | 0))}/${a.n}</b>`}</span>`).join('');
+if (el.innerHTML !== h) el.innerHTML = h;
+el.hidden = !AUF.an;
+}
+function aufGeschafft(a) {
+const P = pxS(); P.auf = (P.auf | 0) + 1; const s = P[AUF.spiel]; if (isObj(s)) s.auf = (s.auf | 0) + 1; save();
+try { Sound.good(); } catch (e) { }
+if (AUF.run && AUF.run.alive) pxBurst(AUF.run, AUF.run.W / 2, 30, ['#ffd84a', '#5cc85c', '#ffffff'], 12, { v: 80, up: 30, life: .6, g: 60 });
+toast(`🎯 Auftrag geschafft: ${a.text}`);
+}
+function aufTick() {
+if (window.LW_AUF_AUS) return;
+let spiel = '', Z = null;
+for (const k in AUF_DEF) { const z = AUF_DEF[k].zust(); if (z) { spiel = k; Z = z; break; } }
+if (!Z) { AUF = null; return; }
+const D = AUF_DEF[spiel], laeuft = D.laeuft(Z);
+if (!AUF || AUF.spiel !== spiel || AUF.run !== PXR) AUF = { spiel, run: PXR, liste: [], s: null, an: false, war: false };
+if (laeuft && !AUF.war && D.neu(Z)) { AUF.liste = aufZiehen(spiel); AUF.s = D.start(Z); }
+AUF.war = laeuft; AUF.an = laeuft && AUF.liste.length > 0 && !PXR.paused;
+if (laeuft && AUF.s) {
+D.tick(Z, AUF.s);
+AUF.liste.forEach(a => { if (a.ok) return; a.stand = a.v(Z, AUF.s); if (a.stand >= a.n) { a.ok = true; aufGeschafft(a); } });
+}
+aufZeigen();
+
+if (spiel === 'run') { const m = document.getElementById('pxRunMenu'); if (m && !m.hidden && !m.querySelector('.auf-zeile') && (pxS().run || {}).auf) m.insertAdjacentHTML('beforeend', `<p class="auf-zeile">🎯 Lauf-Aufträge geschafft: <b>${pxS().run.auf}</b></p>`); }
+}
+setInterval(() => { try { aufTick(); } catch (e) { } }, 100);
 
 /*@@src druck7360.js@@*/
 
