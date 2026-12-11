@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-z63IZR45U7Iph5mFIKocjE7AIiAC3UFmpQDKvCapbk0=' 'sha256-nPqMe+7dB4zz+QfcGRoULYh742sX5pji+7w4RkKJwJ0=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-V/cw5bFyDYrxT9MUhb7/NA5n+Q9UjAeLzR103WNKPRU=' 'sha256-BGkv4ohF4zb2ZXGoXLJBfHIjRTEWO7lhbhKhFpA0Ig0=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -8051,6 +8051,16 @@ button.mau-k:disabled { cursor: default; }
 .pbr-mb:focus-visible { outline: 3px solid #ffb02e; outline-offset: 2px; }
 .pbr-rang { display: inline-block; margin: 6px auto 0; padding: 0; list-style: none; text-align: left; }
 .pbr-rang li { margin: 3px 0; }
+.px-end .px-bigt .ppa-figs { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px; font-size: 14px; margin: 2px 0 4px; }
+.ppa-fig { display: flex; flex-direction: column; align-items: center; gap: 2px; min-width: 56px; }
+.ppa-fig img { width: 60px; height: 60px; image-rendering: pixelated; background: color-mix(in srgb, var(--pc, #3b7cf0) 22%, #ffffff); border: 3px solid #1d2440; }
+.ppa-fig small { font-weight: 900; font-size: 13px; color: #1d2440; }
+.ppa-fig.ich img { background: #fff3c4; border-color: #e0a800; box-shadow: 0 0 0 3px #ffd84a; }
+.ppa-fig.ich small { color: #b07a00; }
+.px-end .ppa-zw { font-size: 16px; }
+.px-end .ppa-naechst { display: block; font-size: 17px; margin-top: 4px; }
+.px-end .ppa-naechst small { display: block; font-weight: 600; font-size: 14px; color: #4a5470; margin-top: 2px; }
+@media (max-height: 520px) { .ppa-fig img { width: 44px; height: 44px; } .px-end .ppa-naechst small { font-size: 13px; } }
 #blwInhalt .blw-nav .blw-tab.blw-pixel { background: #ffd84a; color: #1d2440; border-color: #ffd84a; }
 #blwInhalt .blw-nav .blw-tab.blw-pixel.on { background: #4fd8ff; color: #10203f; border-color: #fff; box-shadow: 0 0 0 3px rgba(79, 216, 255, .35); }
 #blwInhalt .blw-nurpixel .blw-mehr { white-space: nowrap; }
@@ -10936,8 +10946,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.47.0';
-var MAP = {"probe":0,"files":[[10926,"fehler_kern.js"],[11216,null],[11218,"data.js"],[11996,"data_more.js"],[12375,"data_su2.js"],[12605,"data_es.js"],[12978,"data_wissen.js"],[13180,"data_v21.js"],[13869,"data_v24.js"],[14360,"data_v25.js"],[14849,"data_v26.js"],[14948,"data_v29.js"],[15260,"data_v30.js"],[15621,"data_v31.js"],[15927,"data_kunst.js"],[16124,"data_v214.js"],[16227,"data_v216.js"],[16520,"schrift.js"],[16824,"eingabe.js"],[17035,"data_k34m.js"],[17556,"data_k34d.js"],[17910,"data_k34s.js"],[18368,"data_v224.js"],[19241,"data_v225w.js"],[19610,"data_v225k.js"],[20054,"data_herz.js"],[20408,"data_fb226.js"],[20551,"data_tf226.js"],[20758,"data_v227a.js"],[21863,"data_v227b.js"],[22817,"data_h28b.js"],[22857,"data_l28a.js"],[23723,"data_l28b.js"],[24903,"data_schaetz.js"],[25385,"data_party8.js"],[25435,"data_alce.js"],[26110,"data_alce2.js"],[26359,"data_alce3.js"],[26776,"data_alce4.js"],[27602,"registry.js"],[28116,"app.js"],[29461,"fun.js"],[30062,"fun2.js"],[30378,"atelier.js"],[30752,"kunst225.js"],[30942,"herz.js"],[31306,"reise.js"],[31608,"iglu.js"],[31774,"offline.js"],[31956,"party.js"],[32440,"meine.js"],[32796,"loeffel.js"],[32967,"trend.js"],[33509,"fun228a.js"],[34371,"fun228b.js"],[35048,"kueche.js"],[36087,"stimme.js"],[36142,"klassen.js"],[36295,"freunde_vorab.js"],[36316,"mut.js"],[36738,"schule.js"],[37227,"fussball226.js"],[37549,"schaetzen.js"],[37980,"party8.js"],[38599,"tiere.js"],[39058,"fussball232.js"],[39273,"party8b.js"],[39575,"weg.js"],[39796,"px.js"],[40252,"px_fein.js"],[40329,"px_data.js"],[40586,"pxwelt.js"],[40670,"px_abenteuer.js"],[41503,"px_abenteuer2.js"],[42258,"px_abenteuer3.js"],[42649,"px_abenteuer4.js"],[42859,"px_baukasten.js"],[42986,"px_abenteuer_fein.js"],[43215,"px_abenteuer_fein2.js"],[43567,"px_abenteuer5.js"],[43974,"px_abenteuer6.js"],[44251,"px_abenteuer7.js"],[44607,"px_level300.js"],[45158,"px_schwach300.js"],[45232,"px_zwei300.js"],[45346,"px_abenteuer8.js"],[45703,"px_abenteuer9.js"],[46057,"px_level660.js"],[46398,"px_abenteuer10.js"],[46547,"px_level730.js"],[46636,"px_abenteuer11.js"],[46790,"px_level740.js"],[46879,"px_geist740.js"],[46975,"px_abenteuer12.js"],[47121,"px_level760.js"],[47210,"px_abenteuer13.js"],[47346,"px_level770.js"],[47435,"px_abenteuer14.js"],[47559,"px_level7130.js"],[47648,"px_abenteuer15.js"],[47815,"px_level7180.js"],[48081,"px_abenteuer16.js"],[48312,"px_level7270.js"],[48486,"px_abenteuer17.js"],[48686,"px_level7440.js"],[48775,"px_abenteuer18.js"],[48941,"px_level7460.js"],[49030,"lumicheckt300.js"],[49223,"schreiben300.js"],[49437,"rechenkarte300.js"],[49557,"einmaleins730.js"],[49734,"lerncheck300.js"],[49957,"material300.js"],[50287,"lernweg300.js"],[50811,"px_ski.js"],[51453,"px_wurf.js"],[51982,"px_insel.js"],[53183,"px_kicker.js"],[54118,"px_eis.js"],[55104,"px_run.js"],[56420,"px_brk.js"],[57382,"px_pol.js"],[58733,"px_frog.js"],[59993,"px_angel.js"],[61308,"px_golf.js"],[62342,"px_tauch.js"],[63607,"px_hockey.js"],[64563,"px_lab.js"],[65898,"px_plopp.js"],[67104,"px_stadion.js"],[68615,"px_stadion2.js"],[68667,"px_training.js"],[69036,"cm.js"],[69526,"cmwelt.js"],[69582,"cm_baeck.js"],[70375,"cm_bahn.js"],[71139,"cm_detek.js"],[71856,"cm_markt.js"],[72569,"ff.js"],[72726,"ff_mathe.js"],[74716,"ff_deutsch.js"],[76308,"ff_sach_a.js"],[78568,"ff_sach_b.js"],[80798,"ff_sprachen.js"],[83210,"zm.js"],[84123,"tt.js"],[84336,"data_tagebuch.js"],[84379,"data_hoerspiel.js"],[84538,"leseecke.js"],[84865,"kt.js"],[85168,"comicbuch.js"],[85446,"alce.js"],[85609,"alce_aufg.js"],[85800,"formen.js"],[86251,"data_formen.js"],[86492,"data_formen2.js"],[86714,"spielzeit.js"],[86936,"data_faktmeinung.js"],[87055,"data_es248.js"],[87342,"data_en249.js"],[87581,"data_wissen249.js"],[88012,"data_kunst249.js"],[88295,"data_fussball250.js"],[88420,"data_werte252.js"],[88673,"data_lesen252.js"],[88734,"data_k34_252.js"],[88820,"art254.js"],[88938,"data_werte255.js"],[89076,"data_lesen255.js"],[89212,"forscher255.js"],[89360,"zufall250.js"],[89406,"stufe259.js"],[89416,"advent.js"],[89679,"wdh.js"],[89777,"eswarm288.js"],[89828,"abwechslung294.js"],[89903,"bilder293a.js"],[89993,"bilder293b.js"],[90123,"bilder293c.js"],[90221,"bilder293d.js"],[90343,"bilder293e.js"],[90507,"bilder293f.js"],[90588,"bilder292.js"],[91034,"denk.js"],[91071,"data_viaje265.js"],[91214,"klassenarbeit.js"],[91347,"quizduell.js"],[91470,"neu267.js"],[91735,"prog.js"],[91840,"lernstand.js"],[91907,"blatt.js"],[92009,"uebung295.js"],[92331,"schuh296.js"],[92539,"uebung297.js"],[92926,"minus298.js"],[93167,"schrift299.js"],[93295,"data_es271.js"],[93409,"plus269.js"],[93503,"schach.js"],[93735,"schachtaktik.js"],[93987,"schachreise740.js"],[94072,"fun270.js"],[94235,"data_neu274.js"],[94452,"plus272.js"],[94506,"spiele274.js"],[94629,"kasten.js"],[94733,"erklaer.js"],[94846,"apa.js"],[94927,"neu276.js"],[95068,"spiele276.js"],[95118,"neu277.js"],[95297,"spiele277.js"],[95552,"lernen278.js"],[95821,"spiele278.js"],[96164,"lernen279.js"],[96490,"lernen279b.js"],[96899,"spanisch280.js"],[97191,"spanisch283.js"],[97424,"mehr281.js"],[97570,"grafik280.js"],[97949,"tiefsee280.js"],[98227,"abenteuer280.js"],[98439,"abenteuer281.js"],[98551,"design281.js"],[98683,"party281.js"],[98814,"grafik281.js"],[99031,"traumtor292.js"],[99238,"kart293.js"],[99515,"lumi_live.js"],[99631,"sicher.js"],[99815,"stil.js"],[99869,"zurueck287.js"],[99912,"nfbilder300.js"],[100075,"formen300.js"],[100682,"musik300.js"],[100894,"lernweg300b.js"],[101017,"lernweg300c.js"],[101177,"espanol300.js"],[101283,"fabel310_bild.js"],[101534,"fabel310.js"],[101925,"eisbude310.js"],[102151,"turbo310.js"],[102356,"sumo310.js"],[102491,"beifahrer310.js"],[102566,"dreier310.js"],[102682,"ring310.js"],[102791,"loch330.js"],[103141,"reise340.js"],[103211,"fisch340.js"],[103767,"rutsche340.js"],[104178,"knobel340.js"],[104416,"frucht350.js"],[104721,"vulkan350.js"],[104964,"delfin350.js"],[105159,"musik350.js"],[105329,"arcade360.js"],[105445,"strasse360.js"],[105741,"blasen360.js"],[105949,"meer360.js"],[106118,"spirale360.js"],[106282,"sterne360.js"],[106489,"alt360a.js"],[106759,"alt360b.js"],[106952,"alt360c.js"],[107206,"alt360d.js"],[107369,"alt370a.js"],[107566,"alt370b.js"],[107770,"alt370c.js"],[107908,"gl390.js"],[108151,"lauf390.js"],[108660,"ab3_level.js"],[109005,"abenteuer400.js"],[109499,"figuren410.js"],[109594,"kart410.js"],[109947,"show410.js"],[110262,"ball410.js"],[110575,"fussball420.js"],[111000,"farbe420.js"],[111281,"flug430.js"],[111471,"sport430.js"],[111842,"insel440.js"],[112122,"buddel440.js"],[112481,"party450.js"],[112889,"tiere450.js"],[113301,"malbuch460a.js"],[113624,"malbuch460b.js"],[113883,"malbuch460c.js"],[113988,"malkunst590.js"],[114530,"malweihn7180.js"],[114941,"malweihn7230.js"],[115272,"malweich7240.js"],[115816,"malweich7250.js"],[116146,"malszene7260.js"],[116956,"airhockey470.js"],[117233,"zwei480.js"],[117267,"minigolf480.js"],[117544,"schneeball480.js"],[117842,"billard480.js"],[118067,"kissen490.js"],[118413,"gleiter490.js"],[118787,"koch490.js"],[119221,"pxzwei501.js"],[119244,"belohnung311.js"],[119405,"belohnung480.js"],[119488,"einst502.js"],[119529,"pixmal510_bilder.js"],[119841,"pixmal530_bilder.js"],[119963,"pixmal7180_bilder.js"],[120003,"pixmal510.js"],[120605,"druck311.js"],[120787,"zwei580.js"],[120974,"gym550.js"],[121298,"gym550_mathe5.js"],[121566,"gym550_deutsch5.js"],[121768,"gym550_englisch5.js"],[121879,"gym550_nawi5.js"],[122142,"gym550_gesell5.js"],[122376,"gym550_mehr5.js"],[122530,"gym600_mathe6.js"],[122776,"gym600_deutsch6.js"],[122938,"gym600_englisch6.js"],[123091,"gym600_nawi6.js"],[123379,"gym600_gesell6.js"],[123584,"gym630_mathe7.js"],[123865,"gym630_mathe8.js"],[124084,"gym630_deutsch.js"],[124356,"gym630_englisch.js"],[124576,"gym630_nawi7.js"],[124824,"gym630_nawi8.js"],[125064,"gym630_gesell.js"],[125440,"gym630_mehr.js"],[125808,"gym700_5.js"],[126343,"gym700_6a.js"],[126734,"gym700_6b.js"],[127094,"gym720_7a.js"],[127399,"gym720_7b.js"],[127788,"gym720_8a.js"],[128071,"gym720_8b.js"],[128586,"gym730_56.js"],[128803,"gym740_mehr.js"],[128972,"gym740_9.js"],[129358,"gym750_d5.js"],[129487,"gym750_e5.js"],[129693,"gym750_e67.js"],[129788,"gym750_nawi.js"],[129933,"gym750_gesell.js"],[130086,"gym750_mathe.js"],[130357,"gym790_9m.js"],[130669,"gym790_9de.js"],[131108,"gym790_9n.js"],[131521,"gym790_9g.js"],[131908,"gym790_tief.js"],[132202,"gym7100_9.js"],[132380,"gym7130_10m.js"],[132819,"gym7130_10g.js"],[133201,"gym7130_10s.js"],[133420,"k2_610.js"],[133497,"k2_sach610a.js"],[133746,"k2_sach610b.js"],[134241,"k2_deutsch610.js"],[134575,"k2_englisch610.js"],[134740,"k34_650.js"],[135017,"k34_sach650b.js"],[135326,"k34_sach650c.js"],[135755,"k34_deutsch650.js"],[136134,"k34_mehr650.js"],[136806,"lern670.js"],[136882,"werte680.js"],[137304,"kunst680.js"],[137710,"englisch680.js"],[137930,"englisch750.js"],[138128,"kunst690.js"],[138222,"hoeren690.js"],[138364,"werte700.js"],[138634,"kunst700.js"],[138966,"es710.js"],[139421,"mehr710.js"],[139778,"es720.js"],[140290,"mehr730.js"],[140557,"mehr730d.js"],[140661,"mathe740.js"],[140942,"es740.js"],[141026,"es750.js"],[141174,"deutsch740.js"],[141345,"deutsch750.js"],[141561,"spiele760.js"],[141791,"lernen770.js"],[142018,"m4_7100.js"],[142265,"k4_7100.js"],[142628,"musport_7110.js"],[143309,"fit_7130.js"],[143445,"es7130.js"],[143565,"kunst7140.js"],[143609,"lehrplan7140.js"],[143797,"merkblatt7140.js"],[144086,"ratebremse770.js"],[144142,"pixel611.js"],[144178,"px620.js"],[144365,"px_arena.js"],[144758,"px_billard.js"],[145019,"px_koch.js"],[145418,"px_kart.js"],[145778,"px640.js"],[145801,"px_kissen.js"],[146182,"px_autoball.js"],[146477,"px_buddel.js"],[146709,"px_inselab.js"],[146941,"px720.js"],[147060,"px_tennis.js"],[147453,"px_natur.js"],[148017,"px_zweiweg.js"],[148395,"px_takt.js"],[148740,"px_buch.js"],[149115,"px_dorf.js"],[149525,"px_turm770.js"],[149817,"px_schlange770.js"],[150020,"px_bloecke770.js"],[150242,"px_kraft7180.js"],[150693,"px_karriere7180.js"],[151008,"px_tierfreunde7180.js"],[151280,"px_geschichte7180.js"],[151547,"lg800_basis.js"],[151711,"lg800_garten.js"],[151936,"lg800_bahnhof.js"],[152160,"lg800_karte.js"],[152449,"gym800_koord.js"],[152599,"lg810_kombi.js"],[152834,"lg810_buecherei.js"],[153051,"uebung7190.js"],[153337,"uebung7200.js"],[153607,"uebung7210.js"],[153735,"uebung7220.js"],[154037,"uebung7280.js"],[154597,"uebung7281.js"],[154935,"klasse7320.js"],[155453,"klasse7321.js"],[155909,"klasse7322.js"],[156225,"klasse7330.js"],[156523,"klasse7331.js"],[156773,"klasse7332.js"],[157010,"aufg7340.js"],[157444,"neu7340a.js"],[157658,"neu7340b.js"],[157765,"neu7340c.js"],[157907,"lernweg7350.js"],[158003,"lernweg7351.js"],[158157,"lernweg7360.js"],[158316,"kurs7370.js"],[158720,"schreiben7380.js"],[159104,"verkehr7380.js"],[159335,"kl34_7380.js"],[159799,"dicht7390.js"],[160012,"gym7280.js"],[160385,"gym7340.js"],[160532,"gym7341.js"],[160709,"schlitten7280.js"],[161046,"px_comic7290.js"],[161183,"px_comicfig7300.js"],[161492,"px_comicfig7310.js"],[162282,"px_comicfig7320.js"],[162968,"px_kulisse7410.js"],[163181,"px_kulisse7430.js"],[163268,"data_vokabel7420.js"],[163869,"data_vokabel7430.js"],[164114,"vokabel7420.js"],[164352,"reisetag7440.js"],[164466,"bordbuch7440.js"],[164657,"auftrag7440.js"],[164785,"seil7470.js"],[165115,"farbe7470.js"],[165357,"druck7360.js"],[165470,"freunde.js"],[165607,"start.js"],[165617,null],[165627,null]]};
+var VER = '7.48.0';
+var MAP = {"probe":0,"files":[[10936,"fehler_kern.js"],[11226,null],[11228,"data.js"],[12006,"data_more.js"],[12385,"data_su2.js"],[12615,"data_es.js"],[12988,"data_wissen.js"],[13190,"data_v21.js"],[13879,"data_v24.js"],[14370,"data_v25.js"],[14859,"data_v26.js"],[14958,"data_v29.js"],[15270,"data_v30.js"],[15631,"data_v31.js"],[15937,"data_kunst.js"],[16134,"data_v214.js"],[16237,"data_v216.js"],[16530,"schrift.js"],[16834,"eingabe.js"],[17045,"data_k34m.js"],[17566,"data_k34d.js"],[17920,"data_k34s.js"],[18378,"data_v224.js"],[19251,"data_v225w.js"],[19620,"data_v225k.js"],[20064,"data_herz.js"],[20418,"data_fb226.js"],[20561,"data_tf226.js"],[20768,"data_v227a.js"],[21873,"data_v227b.js"],[22827,"data_h28b.js"],[22867,"data_l28a.js"],[23733,"data_l28b.js"],[24913,"data_schaetz.js"],[25395,"data_party8.js"],[25445,"data_alce.js"],[26120,"data_alce2.js"],[26369,"data_alce3.js"],[26786,"data_alce4.js"],[27612,"registry.js"],[28126,"app.js"],[29472,"fun.js"],[30073,"fun2.js"],[30389,"atelier.js"],[30763,"kunst225.js"],[30953,"herz.js"],[31317,"reise.js"],[31619,"iglu.js"],[31785,"offline.js"],[31967,"party.js"],[32451,"meine.js"],[32807,"loeffel.js"],[32978,"trend.js"],[33520,"fun228a.js"],[34382,"fun228b.js"],[35059,"kueche.js"],[36098,"stimme.js"],[36153,"klassen.js"],[36306,"freunde_vorab.js"],[36327,"mut.js"],[36749,"schule.js"],[37238,"fussball226.js"],[37560,"schaetzen.js"],[37991,"party8.js"],[38610,"tiere.js"],[39069,"fussball232.js"],[39284,"party8b.js"],[39586,"weg.js"],[39807,"px.js"],[40263,"px_fein.js"],[40340,"px_data.js"],[40597,"pxwelt.js"],[40681,"px_abenteuer.js"],[41514,"px_abenteuer2.js"],[42269,"px_abenteuer3.js"],[42660,"px_abenteuer4.js"],[42870,"px_baukasten.js"],[42997,"px_abenteuer_fein.js"],[43226,"px_abenteuer_fein2.js"],[43578,"px_abenteuer5.js"],[43985,"px_abenteuer6.js"],[44262,"px_abenteuer7.js"],[44618,"px_level300.js"],[45169,"px_schwach300.js"],[45243,"px_zwei300.js"],[45357,"px_abenteuer8.js"],[45714,"px_abenteuer9.js"],[46068,"px_level660.js"],[46409,"px_abenteuer10.js"],[46558,"px_level730.js"],[46647,"px_abenteuer11.js"],[46801,"px_level740.js"],[46890,"px_geist740.js"],[46986,"px_abenteuer12.js"],[47132,"px_level760.js"],[47221,"px_abenteuer13.js"],[47357,"px_level770.js"],[47446,"px_abenteuer14.js"],[47570,"px_level7130.js"],[47659,"px_abenteuer15.js"],[47826,"px_level7180.js"],[48092,"px_abenteuer16.js"],[48323,"px_level7270.js"],[48497,"px_abenteuer17.js"],[48697,"px_level7440.js"],[48786,"px_abenteuer18.js"],[48952,"px_level7460.js"],[49041,"lumicheckt300.js"],[49234,"schreiben300.js"],[49448,"rechenkarte300.js"],[49568,"einmaleins730.js"],[49745,"lerncheck300.js"],[49968,"material300.js"],[50298,"lernweg300.js"],[50822,"px_ski.js"],[51464,"px_wurf.js"],[51993,"px_insel.js"],[53194,"px_kicker.js"],[54129,"px_eis.js"],[55115,"px_run.js"],[56431,"px_brk.js"],[57393,"px_pol.js"],[58744,"px_frog.js"],[60004,"px_angel.js"],[61319,"px_golf.js"],[62353,"px_tauch.js"],[63618,"px_hockey.js"],[64574,"px_lab.js"],[65909,"px_plopp.js"],[67115,"px_stadion.js"],[68626,"px_stadion2.js"],[68678,"px_training.js"],[69047,"cm.js"],[69537,"cmwelt.js"],[69593,"cm_baeck.js"],[70386,"cm_bahn.js"],[71150,"cm_detek.js"],[71867,"cm_markt.js"],[72580,"ff.js"],[72737,"ff_mathe.js"],[74727,"ff_deutsch.js"],[76319,"ff_sach_a.js"],[78579,"ff_sach_b.js"],[80809,"ff_sprachen.js"],[83221,"zm.js"],[84134,"tt.js"],[84347,"data_tagebuch.js"],[84390,"data_hoerspiel.js"],[84549,"leseecke.js"],[84876,"kt.js"],[85179,"comicbuch.js"],[85457,"alce.js"],[85620,"alce_aufg.js"],[85811,"formen.js"],[86262,"data_formen.js"],[86503,"data_formen2.js"],[86725,"spielzeit.js"],[86947,"data_faktmeinung.js"],[87066,"data_es248.js"],[87353,"data_en249.js"],[87592,"data_wissen249.js"],[88023,"data_kunst249.js"],[88306,"data_fussball250.js"],[88431,"data_werte252.js"],[88684,"data_lesen252.js"],[88745,"data_k34_252.js"],[88831,"art254.js"],[88949,"data_werte255.js"],[89087,"data_lesen255.js"],[89223,"forscher255.js"],[89371,"zufall250.js"],[89417,"stufe259.js"],[89427,"advent.js"],[89690,"wdh.js"],[89788,"eswarm288.js"],[89839,"abwechslung294.js"],[89914,"bilder293a.js"],[90004,"bilder293b.js"],[90134,"bilder293c.js"],[90232,"bilder293d.js"],[90354,"bilder293e.js"],[90518,"bilder293f.js"],[90599,"bilder292.js"],[91045,"denk.js"],[91082,"data_viaje265.js"],[91225,"klassenarbeit.js"],[91358,"quizduell.js"],[91481,"neu267.js"],[91746,"prog.js"],[91851,"lernstand.js"],[91918,"blatt.js"],[92020,"uebung295.js"],[92342,"schuh296.js"],[92550,"uebung297.js"],[92937,"minus298.js"],[93178,"schrift299.js"],[93306,"data_es271.js"],[93420,"plus269.js"],[93514,"schach.js"],[93746,"schachtaktik.js"],[93998,"schachreise740.js"],[94083,"fun270.js"],[94246,"data_neu274.js"],[94463,"plus272.js"],[94517,"spiele274.js"],[94640,"kasten.js"],[94744,"erklaer.js"],[94857,"apa.js"],[94938,"neu276.js"],[95079,"spiele276.js"],[95129,"neu277.js"],[95308,"spiele277.js"],[95563,"lernen278.js"],[95832,"spiele278.js"],[96175,"lernen279.js"],[96501,"lernen279b.js"],[96910,"spanisch280.js"],[97202,"spanisch283.js"],[97435,"mehr281.js"],[97581,"grafik280.js"],[97960,"tiefsee280.js"],[98238,"abenteuer280.js"],[98450,"abenteuer281.js"],[98562,"design281.js"],[98694,"party281.js"],[98825,"grafik281.js"],[99042,"traumtor292.js"],[99249,"kart293.js"],[99526,"lumi_live.js"],[99642,"sicher.js"],[99826,"stil.js"],[99880,"zurueck287.js"],[99923,"nfbilder300.js"],[100086,"formen300.js"],[100693,"musik300.js"],[100905,"lernweg300b.js"],[101028,"lernweg300c.js"],[101188,"espanol300.js"],[101294,"fabel310_bild.js"],[101545,"fabel310.js"],[101936,"eisbude310.js"],[102162,"turbo310.js"],[102367,"sumo310.js"],[102502,"beifahrer310.js"],[102577,"dreier310.js"],[102693,"ring310.js"],[102802,"loch330.js"],[103152,"reise340.js"],[103222,"fisch340.js"],[103778,"rutsche340.js"],[104189,"knobel340.js"],[104427,"frucht350.js"],[104791,"vulkan350.js"],[105034,"delfin350.js"],[105229,"musik350.js"],[105399,"arcade360.js"],[105515,"strasse360.js"],[105811,"blasen360.js"],[106019,"meer360.js"],[106188,"spirale360.js"],[106352,"sterne360.js"],[106559,"alt360a.js"],[106829,"alt360b.js"],[107022,"alt360c.js"],[107276,"alt360d.js"],[107439,"alt370a.js"],[107636,"alt370b.js"],[107840,"alt370c.js"],[107978,"gl390.js"],[108221,"lauf390.js"],[108730,"ab3_level.js"],[109075,"abenteuer400.js"],[109569,"figuren410.js"],[109664,"kart410.js"],[110017,"show410.js"],[110332,"ball410.js"],[110645,"fussball420.js"],[111070,"farbe420.js"],[111351,"flug430.js"],[111541,"sport430.js"],[111912,"insel440.js"],[112192,"buddel440.js"],[112551,"party450.js"],[112959,"tiere450.js"],[113371,"malbuch460a.js"],[113694,"malbuch460b.js"],[113953,"malbuch460c.js"],[114058,"malkunst590.js"],[114600,"malweihn7180.js"],[115011,"malweihn7230.js"],[115342,"malweich7240.js"],[115886,"malweich7250.js"],[116216,"malszene7260.js"],[117026,"airhockey470.js"],[117303,"zwei480.js"],[117337,"minigolf480.js"],[117614,"schneeball480.js"],[117912,"billard480.js"],[118137,"kissen490.js"],[118483,"gleiter490.js"],[118857,"koch490.js"],[119291,"pxzwei501.js"],[119314,"belohnung311.js"],[119475,"belohnung480.js"],[119558,"einst502.js"],[119599,"pixmal510_bilder.js"],[119911,"pixmal530_bilder.js"],[120033,"pixmal7180_bilder.js"],[120073,"pixmal510.js"],[120675,"druck311.js"],[120857,"zwei580.js"],[121044,"gym550.js"],[121368,"gym550_mathe5.js"],[121636,"gym550_deutsch5.js"],[121838,"gym550_englisch5.js"],[121949,"gym550_nawi5.js"],[122212,"gym550_gesell5.js"],[122446,"gym550_mehr5.js"],[122600,"gym600_mathe6.js"],[122846,"gym600_deutsch6.js"],[123008,"gym600_englisch6.js"],[123161,"gym600_nawi6.js"],[123449,"gym600_gesell6.js"],[123654,"gym630_mathe7.js"],[123935,"gym630_mathe8.js"],[124154,"gym630_deutsch.js"],[124426,"gym630_englisch.js"],[124646,"gym630_nawi7.js"],[124894,"gym630_nawi8.js"],[125134,"gym630_gesell.js"],[125510,"gym630_mehr.js"],[125878,"gym700_5.js"],[126413,"gym700_6a.js"],[126804,"gym700_6b.js"],[127164,"gym720_7a.js"],[127469,"gym720_7b.js"],[127858,"gym720_8a.js"],[128141,"gym720_8b.js"],[128656,"gym730_56.js"],[128873,"gym740_mehr.js"],[129042,"gym740_9.js"],[129428,"gym750_d5.js"],[129557,"gym750_e5.js"],[129763,"gym750_e67.js"],[129858,"gym750_nawi.js"],[130003,"gym750_gesell.js"],[130156,"gym750_mathe.js"],[130427,"gym790_9m.js"],[130739,"gym790_9de.js"],[131178,"gym790_9n.js"],[131591,"gym790_9g.js"],[131978,"gym790_tief.js"],[132272,"gym7100_9.js"],[132450,"gym7130_10m.js"],[132889,"gym7130_10g.js"],[133271,"gym7130_10s.js"],[133490,"k2_610.js"],[133567,"k2_sach610a.js"],[133816,"k2_sach610b.js"],[134311,"k2_deutsch610.js"],[134645,"k2_englisch610.js"],[134810,"k34_650.js"],[135087,"k34_sach650b.js"],[135396,"k34_sach650c.js"],[135825,"k34_deutsch650.js"],[136204,"k34_mehr650.js"],[136876,"lern670.js"],[136952,"werte680.js"],[137374,"kunst680.js"],[137780,"englisch680.js"],[138000,"englisch750.js"],[138198,"kunst690.js"],[138292,"hoeren690.js"],[138434,"werte700.js"],[138704,"kunst700.js"],[139036,"es710.js"],[139491,"mehr710.js"],[139848,"es720.js"],[140360,"mehr730.js"],[140627,"mehr730d.js"],[140731,"mathe740.js"],[141012,"es740.js"],[141096,"es750.js"],[141244,"deutsch740.js"],[141415,"deutsch750.js"],[141631,"spiele760.js"],[141861,"lernen770.js"],[142088,"m4_7100.js"],[142335,"k4_7100.js"],[142698,"musport_7110.js"],[143379,"fit_7130.js"],[143515,"es7130.js"],[143635,"kunst7140.js"],[143679,"lehrplan7140.js"],[143867,"merkblatt7140.js"],[144156,"ratebremse770.js"],[144212,"pixel611.js"],[144248,"px620.js"],[144435,"px_arena.js"],[144828,"px_billard.js"],[145089,"px_koch.js"],[145488,"px_kart.js"],[145848,"px640.js"],[145871,"px_kissen.js"],[146252,"px_autoball.js"],[146547,"px_buddel.js"],[146779,"px_inselab.js"],[147011,"px720.js"],[147130,"px_tennis.js"],[147523,"px_natur.js"],[148087,"px_zweiweg.js"],[148465,"px_takt.js"],[148810,"px_buch.js"],[149185,"px_dorf.js"],[149595,"px_turm770.js"],[149887,"px_schlange770.js"],[150090,"px_bloecke770.js"],[150312,"px_kraft7180.js"],[150763,"px_karriere7180.js"],[151078,"px_tierfreunde7180.js"],[151350,"px_geschichte7180.js"],[151617,"lg800_basis.js"],[151781,"lg800_garten.js"],[152006,"lg800_bahnhof.js"],[152230,"lg800_karte.js"],[152519,"gym800_koord.js"],[152669,"lg810_kombi.js"],[152904,"lg810_buecherei.js"],[153121,"uebung7190.js"],[153407,"uebung7200.js"],[153677,"uebung7210.js"],[153805,"uebung7220.js"],[154107,"uebung7280.js"],[154667,"uebung7281.js"],[155005,"klasse7320.js"],[155523,"klasse7321.js"],[155979,"klasse7322.js"],[156295,"klasse7330.js"],[156593,"klasse7331.js"],[156843,"klasse7332.js"],[157080,"aufg7340.js"],[157514,"neu7340a.js"],[157728,"neu7340b.js"],[157835,"neu7340c.js"],[157977,"lernweg7350.js"],[158073,"lernweg7351.js"],[158227,"lernweg7360.js"],[158386,"kurs7370.js"],[158790,"schreiben7380.js"],[159174,"verkehr7380.js"],[159405,"kl34_7380.js"],[159869,"dicht7390.js"],[160082,"gym7280.js"],[160455,"gym7340.js"],[160602,"gym7341.js"],[160779,"schlitten7280.js"],[161116,"px_comic7290.js"],[161253,"px_comicfig7300.js"],[161562,"px_comicfig7310.js"],[162352,"px_comicfig7320.js"],[163038,"px_kulisse7410.js"],[163251,"px_kulisse7430.js"],[163338,"data_vokabel7420.js"],[163939,"data_vokabel7430.js"],[164184,"vokabel7420.js"],[164422,"reisetag7440.js"],[164536,"bordbuch7440.js"],[164727,"auftrag7440.js"],[164855,"seil7470.js"],[165185,"farbe7470.js"],[165427,"px_party7480.js"],[166412,"frucht7480.js"],[166483,"druck7360.js"],[166596,"freunde.js"],[166733,"start.js"],[166743,null],[166753,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -28117,9 +28127,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.47.0';
+const APP_VERSION = '7.48.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.48.0", d: "11.12.2026", t: ["Neues Pixel-Spiel „Pinguin-Party“ in der Pixel-Welt: eine Party-Show mit acht bunten Pinguinen in drei Runden. Erst ein Wettlauf durch einen Hindernis-Parcours mit Pendel-Hämmern, Windmühlen, Stampfern, Kanonen und Hüpfpilzen (die ersten 5 kommen weiter), dann eine Überlebensrunde auf Schmelz-Schollen oder bei der Lawine, und zum Schluss das Finale mit dem Kronen-Turm. 4 Welten mit je 5 Shows in moderner Pixel-Art mit Scheinwerfern, Lichtern und Konfetti. Vor jeder Runde gibt es eine Bonus-Frage für einen Turbo-Start oder eine Schutz-Blase.", "Neues Spiel „Rechen-Schnitt“ in der Spielhalle: Oben steht eine Rechenaufgabe, das Obst fliegt mit Zahlen hoch, und geschnitten wird nur die richtige Antwort. Bei einem Fehler wird die Lösung gezeigt, verpasste Aufgaben kommen noch einmal. 20 Level: Plus und Minus bis 20, Rechnen bis 100, Einmaleins und Geteilt."] },
 { v: "7.47.0", d: "11.12.2026", t: ["Neues Spiel „Seil-Schnitt“ in der Spielhalle (Aus den Charts): Ein Fisch hängt an Seilen. Mit dem Finger durch die Seile wischen, damit er bei Lumi landet, und unterwegs drei Sterne einsammeln. 20 Level in 4 Welten (Eisscholle, Blasen-Bucht, Windige Klippe, Kristallhöhle) mit Seil-Ringen, Blasen, Luftkissen und Stacheln, echter Schwing-Physik und weicher Zeichentrick-Grafik. Lumi macht den Schnabel auf, wenn der Fisch kommt. Jedes Level ist mit einer geprüften Lösung schaffbar, nach zwei Fehlversuchen gibt es einen Tipp.", "Neues Spiel „Farb-Eroberung“: Lumi zieht eine Farbspur über das Feld, und alles, was die Spur umschließt, wird Lumis Gebiet. Andere Pinguine wollen das auch, wer über eine fremde Spur läuft, schneidet sie durch. Finger aufs Feld halten, Lumi läuft dorthin. 20 Level in 4 Welten mit Rangliste, kleiner Karte und drei Herzen statt sofortigem Aus."] },
 { v: "7.46.0", d: "10.12.2026", t: ["Pixel-Abenteuer Welt 31 „Musikland“: sechs neue Level, die Welt öffnet sich nach dem Flughafen (auf dessen Karte führt dann ein Pfeil weiter). Auf der Klavierstraße spielt jede Landung einen Ton, Trommeln sind die Sprungfedern, und die Takt-Plattformen kommen im Rhythmus. Statt Sternen gibt es goldene Noten, Lumi trägt Kopfhörer, Gegner sind Trommelchen, Notenvögel, Triangeln und rollende Notenköpfe. Im Konzerthaus wartet die wilde Pauke, im großen Finale die Krachmacher-Tuba.", "Pinguin-Run: Für geschaffte Lauf-Aufträge gibt es jetzt Belohnungen, den Strohhut ab 5 Aufträgen, die Pilotenmütze ab 15, Kopfhörer ab 30 und den goldenen Schal ab 50. Im Menü steht, wie viele Aufträge schon geschafft sind und was als Nächstes kommt, und sobald etwas Neues frei ist, gibt es gleich eine Meldung."] },
 { v: "7.45.0", d: "10.12.2026", t: ["Pinguin-Run mit vierter Landschaft: Nach der Polarlicht-Nacht kommt jetzt der Sonnenstrand mit Palmen, Segelbooten, einer Insel am Horizont, Sonnenschirmen und Muscheln im Sand. Dort stehen Sandburgen statt Schneehaufen und Holzkisten statt Eisblöcken, es rollen Wasserbälle, über dem Wasser schwimmen Flöße und unter dem Palmendach hängen Blätter statt Zapfen. Wer schon weit läuft, bekommt dazu den Auftrag „Lauf bis zum Sonnenstrand“.", "Aufträge jetzt auch im Auto-Fußball (zum Beispiel 3 Saltos mit dem Auto, 5 Sekunden Turbo, gewinnen ohne Gegentor) und in der Fußball-Karriere (Tore schießen, gewinnen, zu null spielen, die Taktik-Frage richtig beantworten). Sie zählen auch für das Bordbuch.", "Kleinigkeiten: Im Pixel-Kicker und Auto-Fußball stehen die Aufträge unten im Bild, in der Karriere ganz oben, damit sie nichts verdecken."] },
@@ -104545,24 +104556,27 @@ x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(0, 0, W, H);
 return c;
 }
 
-function frSpiel(stage) {
+function frSpiel(stage, modus) {
+
+const RM = modus === 'rechnen' && typeof frrLevel === 'function' ? { aufg: null, alt: null, pause: .6, miss: 0, wn: 0, geloest: 0, falsch: 0, zeige: null } : null;
 const parts = grParts();
 const box = document.createElement('div'); box.className = 'tb-box lr-box'; stage.appendChild(box);
 let gesamt = 0, W = 0, H = 0, dpr = 1, R0 = 40, spr = null, bg = null, L = null, phase = 'menu', t = 0, rest = 0, zeitlupe = 0, regen = 0, hearts = 3, punkte = 0, geschnitten = 0, sorte = 0, kombis = 0, zielDa = false, sterne = 0, naechsteWelle = 0, shake = 0, flash = 0, msg = null, ruf = null, tut = 0;
 const obst = [], haelften = [], flecken = [], spuren = new Map(), texte = [], plan = [];
-const CFG = { id: 'fr', menu: () => menu(), titel: '🍉 Frucht-Schnitt', text: 'Wische mit dem Finger durch das Obst! Drei Früchte mit einem Wisch geben eine Kombi. Aber Finger weg von den Seeigeln!', welten: FR_WELTEN, n: 5,
+const CFG = RM ? { id: 'frr', menu: () => menu(), titel: '🔢 Rechen-Schnitt', text: 'Oben steht eine Aufgabe, das Obst fliegt mit Zahlen hoch. Rechne und schneide nur die Frucht mit der richtigen Antwort! Falsch geschnitten kostet ein Herz.', welten: FRR_WELTEN, n: 5,
+hilfe: 'Ein Stern öffnet das nächste Level. Je mehr Aufgaben du richtig löst, desto mehr Sterne gibt es.', start } : { id: 'fr', menu: () => menu(), titel: '🍉 Frucht-Schnitt', text: 'Wische mit dem Finger durch das Obst! Drei Früchte mit einem Wisch geben eine Kombi. Aber Finger weg von den Seeigeln!', welten: FR_WELTEN, n: 5,
 hilfe: 'Ein Stern öffnet das nächste Level. Je mehr Obst du schneidest, desto mehr Sterne gibt es.', start };
 const o = h28aCanvas(stage, oo => { W = oo.W; H = oo.H; dpr = oo.dpr; layout(); });
 const { c, x } = o;
-function layout() { if (!W) return; R0 = Math.max(30, Math.min(W, H) * .072); spr = frSprites(R0 * 2.4 * dpr); bg = frKulisse(W, H, (L ? L.welt : FR_WELTEN[Math.max(0, lvAktuell('fr', 4, 5)[0])]).art, dpr); }
+function layout() { if (!W) return; R0 = Math.max(30, Math.min(W, H) * .072); spr = frSprites(R0 * 2.4 * dpr); bg = frKulisse(W, H, (L ? L.welt : CFG.welten[Math.max(0, lvAktuell(CFG.id, 4, 5)[0])]).art, dpr); }
 function menu() { phase = 'menu'; layout(); lvKarte(box, CFG); }
 function start(w, l) {
-L = frLevel(w, l); box.style.display = 'none'; box.innerHTML = ''; layout();
+L = RM ? frrLevel(w, l) : frLevel(w, l); if (RM) Object.assign(RM, { aufg: null, alt: null, pause: .6, miss: 0, wn: 0, geloest: 0, falsch: 0, zeige: null }); box.style.display = 'none'; box.innerHTML = ''; layout();
 phase = 'bereit'; t = 0; rest = L.T; zeitlupe = 0; regen = 0; hearts = 3; punkte = 0; geschnitten = 0; sorte = 0; kombis = 0; zielDa = false; sterne = 0; naechsteWelle = .8; shake = 0; flash = 0; msg = null; ruf = null; tut = w === 0 && l === 0 ? 2.6 : 0;
 obst.length = haelften.length = flecken.length = texte.length = plan.length = 0; spuren.clear(); gesamt = 0; note(); Sound.tap();
 }
-function note() { if (!FUN) return; if (FUN.score !== punkte) funSetScore(punkte); FUN.score = punkte; FUN.note = L ? `${L.welt.n} ${L.l + 1}: ${'★'.repeat(sterne)}${'☆'.repeat(3 - sterne)} · ${plural(geschnitten, 'Frucht', 'Früchte')}` : ''; }
-const zielStand = () => L.typ === 'sorte' ? sorte : L.typ === 'kombi' ? kombis : geschnitten;
+function note() { if (!FUN) return; if (FUN.score !== punkte) funSetScore(punkte); FUN.score = punkte; FUN.note = L ? `${L.welt.n} ${L.l + 1}: ${'★'.repeat(sterne)}${'☆'.repeat(3 - sterne)} · ${RM ? RM.geloest + ' richtig' : plural(geschnitten, 'Frucht', 'Früchte')}` : ''; }
+const zielStand = () => RM ? RM.geloest : L.typ === 'sorte' ? sorte : L.typ === 'kombi' ? kombis : geschnitten;
 
 const G = () => H * 1.15;
 function wirf(art, x0, vx, hoch, extra) {
@@ -104590,6 +104604,7 @@ if (hearts <= 0) ende(); return 0; }
 if (f.art === 'gold') { f.hits++; f.vy = Math.min(f.vy, -G() * .25); f.vx *= .5; punkte++; const p = f.hits >= 8; Sound.tone(700 + f.hits * 60, 0, .08, 'triangle', .12);
 texte.push({ x: f.x, y: f.y - f.r, s: '+1', t: .7, gold: 1 }); parts.add(6, () => ({ x: f.x, y: f.y, vx: (Math.random() - .5) * 300, vy: -100 - Math.random() * 200, g: 500, life: .5, max: .5, r: 2.5, c: '#FFD84A', glow: true }));
 if (!p) { f.cool = .12; return 1; } }
+if (RM && f.zahl != null) rmSchnitt(f);
 f.weg = true; const ang = Math.atan2(by - ay, bx - ax), k = f.art === 'eis' ? 'kokos' : f.art === 'gold' ? 'ananas' : f.art === 'regen' ? 'melone' : FR_ARTEN[f.art].k, art = FR_ARTEN.find(a => a.k === k);
 const nx = -Math.sin(ang), ny = Math.cos(ang), sp = 90 + Math.random() * 60;
 [-1, 1].forEach(s => haelften.push({ k, seite: s, x: f.x, y: f.y, vx: f.vx * .6 + nx * sp * s, vy: f.vy * .5 + ny * sp * s - 60, rot: ang, vr: s * (2 + Math.random() * 2), r: f.r, t: 0 }));
@@ -104600,9 +104615,48 @@ Sound.tone(260 + Math.random() * 60, 0, .09, 'sine', .14); Sound.tone(1200, 0, .
 if (f.art === 'eis') { zeitlupe = 5; msg = { t: 'Eis-Kokosnuss! ❄️ Alles fliegt ganz langsam.', d: 1.6 }; Sound.sparkle(); }
 if (f.art === 'regen') { regen = 3.2; msg = { t: 'Regenbogen-Melone! 🌈 Obstregen!', d: 1.6 }; Sound.sparkle(); }
 if (f.art === 'gold') { msg = { t: 'Gold-Ananas! ✨ +5', d: 1.2 }; punkte += 5; }
+if (RM) return 0;
 punkte++; geschnitten++; if (f.art === L.ziel) sorte++;
 texte.push({ x: f.x, y: f.y - f.r * .6, s: '+1', t: .6 });
 return 1;
+}
+
+const rmLoesung = A => A.q.includes('?') ? A.q.replace('?', A.a) : `${A.q} = ${A.a}`;
+function rmWelleWeg(ausser) {
+for (let i = plan.length - 1; i >= 0; i--) if (plan[i].zahl) plan.splice(i, 1);
+obst.forEach(q => { if (q === ausser || q.weg || q.zahl == null) return; q.weg = true;
+parts.add(8, () => { const a = Math.random() * 7, v = 60 + Math.random() * 160; return { x: q.x, y: q.y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, g: 0, life: .45, max: .45, r: 2 + Math.random() * 2.5, c: '#FFFFFF', glow: true }; }); });
+}
+function rmSchnitt(f) {
+const A = RM.aufg; if (!A || f.welle !== RM.wn - 1) return;
+const ok = f.zahl === A.a;
+rmWelleWeg(f); RM.aufg = null; RM.miss = 0;
+if (ok) {
+RM.geloest++; punkte++; RM.pause = .5; RM.zeige = { s: rmLoesung(A), t: .9 };
+texte.push({ x: f.x, y: f.y - f.r, s: '✓ +1', t: .8, gold: 1 }); [0, 1, 2].forEach(i => Sound.tone(660 * Math.pow(1.26, i), i * .06, .11, 'triangle', .1));
+pruefeZiel();
+} else {
+RM.falsch++; hearts--; shake = .4; flash = .35; Sound.bad(); RM.pause = 1.6;
+msg = { t: hearts > 0 ? `Nicht ganz: ${rmLoesung(A)}` : `Keine Herzen mehr. ${rmLoesung(A)}`, d: 1.9 };
+if (hearts <= 0) ende();
+}
+}
+function rmWelle() {
+const A = RM.aufg, zahlen = [A.a, ...A.falsch], n = zahlen.length, wn = RM.wn++;
+for (let i = n - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [zahlen[i], zahlen[j]] = [zahlen[j], zahlen[i]]; }
+zahlen.forEach((z, k) => { const x0 = W * (n > 1 ? .16 + k * .68 / (n - 1) : .5) + (Math.random() - .5) * W * .05;
+plan.push({ zahl: true, t: t + .05 + k * .2 + Math.random() * .08, f: () => wirf(R.pick(L.sorten), x0, (W / 2 - x0) * .1 + (Math.random() - .5) * W * .03, H * (.56 + Math.random() * .16), { zahl: z, welle: wn }) }); });
+if (L.power && Math.random() < .1) plan.push({ t: t + .7, f: () => wirf('eis', W * (.35 + Math.random() * .3), (Math.random() - .5) * W * .05, H * .74) });
+}
+function rmTick(dt) {
+if (RM.zeige) { RM.zeige.t -= dt; if (RM.zeige.t <= 0) RM.zeige = null; }
+if (RM.pause > 0) { RM.pause -= dt; if (RM.pause <= 0) { if (!RM.aufg) RM.aufg = frrAufgabe(L, RM.alt); RM.alt = RM.aufg; rmWelle(); } return; }
+if (!RM.aufg) { RM.pause = .4; return; }
+const lebt = plan.some(q => q.zahl) || obst.some(q => q.zahl != null && !q.weg);
+if (lebt) return;
+RM.miss++;
+if (RM.miss >= 2) { msg = { t: `Die Lösung: ${rmLoesung(RM.aufg)}`, d: 2 }; RM.aufg = null; RM.miss = 0; RM.pause = 1.7; }
+else { msg = { t: 'Verpasst! Die Aufgabe kommt nochmal.', d: 1.3 }; RM.pause = .7; }
 }
 function pruefeZiel() { if (!zielDa && zielStand() >= L.n) { zielDa = true; msg = { t: 'Ziel geschafft! ⭐ Schneide weiter für mehr Sterne!', d: 2 }; Sound.win(); } }
 function wisch(sp, x1, y1) {
@@ -104633,21 +104687,21 @@ if (phase !== 'lauf' && phase !== 'bereit') return; phase = 'ende'; spuren.clear
 sterne = !zielDa ? 0 : punkte >= L.s[1] ? 3 : punkte >= L.s[0] ? 2 : 1; note();
 if (!msg || hearts > 0) msg = { t: zielDa ? 'Zeit um! 🎉' : 'Zeit um!', d: 3 };
 h28aLater(() => { if (phase !== 'ende') return; phase = 'fertig'; const fehlt = L.n - zielStand();
-lvErgebnis(box, CFG, L.w, L.l, sterne, `<p>${punkte} Punkte · ${plural(geschnitten, 'Frucht', 'Früchte')} · ${plural(kombis, 'Kombi', 'Kombis')}</p>${!zielDa ? `<p>Es fehlten nur noch ${fehlt}${L.typ === 'kombi' ? (fehlt === 1 ? ' Kombi' : ' Kombis') : L.typ === 'sorte' ? ' ' + FR_ARTEN[L.ziel].n : (fehlt === 1 ? ' Frucht' : ' Früchte')}.</p>` : sterne < 3 ? `<p class="muted">Für ${sterne === 1 ? '★★' : '★★★'} brauchst du ${L.s[sterne === 1 ? 0 : 1]} Punkte. Kombis geben Extrapunkte!</p>` : ''}`,
-'Wisch lange Striche quer durch mehrere Früchte, das gibt Kombis.'); note(); }, 1500);
+lvErgebnis(box, CFG, L.w, L.l, sterne, RM ? `<p>${plural(RM.geloest, 'Aufgabe', 'Aufgaben')} richtig · ${RM.falsch} falsch</p>${!zielDa ? `<p>Es fehlten nur noch ${plural(fehlt, 'Aufgabe', 'Aufgaben')}.</p>` : sterne < 3 ? `<p class="muted">Für ${sterne === 1 ? '★★' : '★★★'} brauchst du ${L.s[sterne === 1 ? 0 : 1]} richtige Aufgaben.</p>` : ''}` : `<p>${punkte} Punkte · ${plural(geschnitten, 'Frucht', 'Früchte')} · ${plural(kombis, 'Kombi', 'Kombis')}</p>${!zielDa ? `<p>Es fehlten nur noch ${fehlt}${L.typ === 'kombi' ? (fehlt === 1 ? ' Kombi' : ' Kombis') : L.typ === 'sorte' ? ' ' + FR_ARTEN[L.ziel].n : (fehlt === 1 ? ' Frucht' : ' Früchte')}.</p>` : sterne < 3 ? `<p class="muted">Für ${sterne === 1 ? '★★' : '★★★'} brauchst du ${L.s[sterne === 1 ? 0 : 1]} Punkte. Kombis geben Extrapunkte!</p>` : ''}`,
+RM ? 'Erst rechnen, dann nur durch die richtige Zahl wischen. Verpasst ist nicht schlimm, falsch kostet ein Herz.' : 'Wisch lange Striche quer durch mehrere Früchte, das gibt Kombis.'); note(); }, 1500);
 }
 
 function update(dt) {
-t += dt; const f = zeitlupe > 0 ? .45 : 1, d = dt * f;
+t += dt; const f = (zeitlupe > 0 ? .45 : 1) * (RM && L ? .8 - L.w * .03 : 1), d = dt * f;
 if (phase === 'lauf') {
 rest -= dt; if (rest <= 0) { rest = 0; ende(); }
 zeitlupe = Math.max(0, zeitlupe - dt); regen = Math.max(0, regen - dt);
 for (let i = plan.length - 1; i >= 0; i--) if (plan[i].t <= t) { plan[i].f(); plan.splice(i, 1); }
-naechsteWelle -= dt * (regen > 0 ? 3 : 1);
-if (naechsteWelle <= 0) { const n = regen > 0 ? (wirf(R.pick(L.sorten), W * (.1 + Math.random() * .8), 0, H * (.5 + Math.random() * .3)), 1) : welle(); naechsteWelle = Math.max(.55, n / L.rate * (1 - Math.min(1, t / L.T) * .25)); }
+if (RM) rmTick(dt); else naechsteWelle -= dt * (regen > 0 ? 3 : 1);
+if (!RM && naechsteWelle <= 0) { const n = regen > 0 ? (wirf(R.pick(L.sorten), W * (.1 + Math.random() * .8), 0, H * (.5 + Math.random() * .3)), 1) : welle(); naechsteWelle = Math.max(.55, n / L.rate * (1 - Math.min(1, t / L.T) * .25)); }
 }
 if (phase === 'bereit' && tut > 0) tut -= dt;
-for (let i = obst.length - 1; i >= 0; i--) { const q = obst[i]; q.vy += G() * d; q.x += q.vx * d; q.y += q.vy * d; q.rot += q.vr * d; if (q.cool > 0) q.cool -= dt; if (q.weg || (q.vy > 0 && q.y > H + q.r * 1.5)) obst.splice(i, 1); }
+for (let i = obst.length - 1; i >= 0; i--) { const q = obst[i]; q.alter = (q.alter || 0) + d; q.vy += G() * d; q.x += q.vx * d; q.y += q.vy * d; q.rot += q.vr * d; if (q.cool > 0) q.cool -= dt; if (q.weg || (q.vy > 0 && q.y > H + q.r * 1.5)) obst.splice(i, 1); }
 for (let i = haelften.length - 1; i >= 0; i--) { const q = haelften[i]; q.vy += G() * d; q.x += q.vx * d; q.y += q.vy * d; q.rot += q.vr * d; q.t += dt; if (q.y > H + q.r * 2) haelften.splice(i, 1); }
 for (let i = flecken.length - 1; i >= 0; i--) { flecken[i].t -= dt; if (flecken[i].t <= 0) flecken.splice(i, 1); }
 for (let i = texte.length - 1; i >= 0; i--) { texte[i].t -= dt; texte[i].y -= dt * 50; if (texte[i].t <= 0) texte.splice(i, 1); }
@@ -104668,6 +104722,9 @@ haelften.forEach(q => { const im = (q.seite < 0 ? spr.oben : spr.unten)[q.k]; if
 obst.forEach(q => { const im = q.art === 'igel' ? spr.igel : q.art === 'eis' ? spr.eis : q.art === 'gold' ? spr.gold : q.art === 'regen' ? spr.regen : spr.ganz[FR_ARTEN[q.art].k]; const s = P * q.r / R0;
 x.save(); x.translate(q.x, q.y); x.rotate(q.art === 'igel' ? q.rot * .3 : q.rot); x.drawImage(im, -s / 2, -s / 2, s, s); x.restore(); });
 }
+if (RM && phase !== 'menu') obst.forEach(q => { if (q.zahl == null || q.weg) return; const br = Math.max(14, q.r * .47), txt = String(q.zahl);
+x.fillStyle = 'rgba(255,255,255,.95)'; x.beginPath(); x.arc(q.x, q.y, br, 0, 7); x.fill(); x.lineWidth = Math.max(2.5, br * .14); x.strokeStyle = L.welt.farbe; x.stroke();
+x.fillStyle = '#12324A'; x.font = h28aFont(br * (txt.length > 2 ? .9 : txt.length > 1 ? 1.08 : 1.25)); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(txt, q.x, q.y + br * .06); });
 parts.draw(x);
 
 const kl = (L ? L.welt : FR_WELTEN[0]).klinge;
@@ -104680,7 +104737,7 @@ x.restore();
 if (flash > 0) { x.fillStyle = `rgba(230,60,80,${flash * .6})`; x.fillRect(0, 0, W, H); }
 if (phase === 'menu' || !L) return;
 hud();
-if (phase === 'bereit') { h28aBanner(x, W, H, [`${L.welt.i} ${L.welt.n}, Level ${L.l + 1}`, L.txt, `${L.T} Sekunden · ★★ ab ${L.s[0]} Punkten · ★★★ ab ${L.s[1]}`, 'Tippe, um loszulegen!'], false, H * .42); if (tut > -99) hand(); }
+if (phase === 'bereit') { h28aBanner(x, W, H, [`${L.welt.i} ${L.welt.n}, Level ${L.l + 1}`, L.txt, RM ? `${L.T} Sekunden · ★★ ab ${L.s[0]} richtigen · ★★★ ab ${L.s[1]}` : `${L.T} Sekunden · ★★ ab ${L.s[0]} Punkten · ★★★ ab ${L.s[1]}`, 'Tippe, um loszulegen!'], false, H * .42); if (tut > -99) hand(); }
 else if (msg) { x.globalAlpha = Math.min(1, msg.d * 3); h28aBanner(x, W, H, [msg.t], false, H * .2); x.globalAlpha = 1; }
 }
 function hand() { const p = (t % 1.6) / 1.6, hx = W * (.3 + p * .4), hy = H * .7 - Math.sin(p * Math.PI) * H * .08; x.globalAlpha = .9; x.font = `${Math.max(40, R0 * 1.3)}px ${H28A_EMOJI_FONT}`; x.textAlign = 'center'; x.fillText('👆', hx, hy); x.globalAlpha = 1;
@@ -104690,9 +104747,9 @@ const fs = Math.max(17, Math.min(26, W / 30)), pad = 10;
 const herz = (a, b, r, voll) => { x.beginPath(); x.moveTo(a, b + r * .9); x.bezierCurveTo(a - r * 1.3, b, a - r * .9, b - r * 1.1, a, b - r * .35); x.bezierCurveTo(a + r * .9, b - r * 1.1, a + r * 1.3, b, a, b + r * .9); x.fillStyle = voll ? '#E8334A' : 'rgba(200,200,210,.8)'; x.fill(); };
 const pw = fs * 9.6; x.fillStyle = 'rgba(255,255,255,.92)'; h28aRR(x, pad, pad, pw, fs * 2.6, fs * .5); x.fill();
 for (let k = 0; k < 3; k++) herz(pad + fs * (.75 + k * 1.15), pad + fs * .85, fs * .45, k < hearts);
-x.textBaseline = 'middle'; x.textAlign = 'left'; x.fillStyle = '#12324A'; x.font = h28aFont(fs * .9); x.fillText(`${punkte}`, pad + fs * 4.1, pad + fs * .9); x.font = h28aFont(fs * .55); x.fillText('Punkte', pad + fs * 4.1 + x.measureText(`${punkte}`).width * 1.7 + 4, pad + fs * .95);
+x.textBaseline = 'middle'; x.textAlign = 'left'; x.fillStyle = '#12324A'; x.font = h28aFont(fs * .9); x.fillText(`${punkte}`, pad + fs * 4.1, pad + fs * .9); x.font = h28aFont(fs * .55); x.fillText(RM ? 'richtig' : 'Punkte', pad + fs * 4.1 + x.measureText(`${punkte}`).width * 1.7 + 4, pad + fs * .95);
 const zs = Math.min(L.n, zielStand()); x.font = h28aFont(fs * .62); x.fillStyle = zielDa ? '#1E8A4A' : '#12324A';
-const zt = L.typ === 'sorte' ? FR_ARTEN[L.ziel].n : L.typ === 'kombi' ? 'Kombis' : 'Früchte'; x.fillText(`${zielDa ? '✓ ' : ''}${zt}: ${zs} von ${L.n}`, pad + fs * .5, pad + fs * 2.05);
+const zt = RM ? 'Aufgaben' : L.typ === 'sorte' ? FR_ARTEN[L.ziel].n : L.typ === 'kombi' ? 'Kombis' : 'Früchte'; x.fillText(`${zielDa ? '✓ ' : ''}${zt}: ${zs} von ${L.n}`, pad + fs * .5, pad + fs * 2.05);
 
 const rr = fs * 1.35, cx = W - pad - rr - 4, cy = pad + rr + 4; x.fillStyle = 'rgba(255,255,255,.92)'; x.beginPath(); x.arc(cx, cy, rr + 4, 0, 7); x.fill();
 x.strokeStyle = rest < 10 ? '#E2483A' : L.welt.farbe; x.lineWidth = 5; x.beginPath(); x.arc(cx, cy, rr - 2, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * (rest / L.T)); x.stroke();
@@ -104701,10 +104758,23 @@ x.fillStyle = '#12324A'; x.textAlign = 'center'; x.font = h28aFont(fs * .85); x.
 const bw = Math.min(220, W * .3), bx = W / 2 - bw / 2, by = pad + 6; x.fillStyle = 'rgba(255,255,255,.85)'; h28aRR(x, bx - 8, pad, bw + 16, fs * 1.5, fs * .5); x.fill();
 x.fillStyle = '#DCE5EE'; h28aRR(x, bx, by + fs * .55, bw, 8, 4); x.fill(); const q = Math.min(1, punkte / (L.s[1] * 1.08)); x.fillStyle = '#FFB02E'; h28aRR(x, bx, by + fs * .55, Math.max(8, bw * q), 8, 4); x.fill();
 [0, 1].forEach(j => { const m = bx + bw * L.s[j] / (L.s[1] * 1.08); x.fillStyle = punkte >= L.s[j] && zielDa ? '#F0A000' : '#A9B6C4'; x.font = h28aFont(fs * .55); x.fillText(j ? '★★★' : '★★', m, by + fs * .2); });
+if (RM && (RM.aufg || RM.zeige) && phase === 'lauf') {
+const ok = !RM.aufg, s = ok ? `✓ ${RM.zeige.s}` : RM.aufg.q.includes('?') ? RM.aufg.q.replace('?', '□') : `${RM.aufg.q} = ?`, fz = Math.max(26, Math.min(46, Math.min(W, H) * .065));
+x.font = h28aFont(fz); const tw = x.measureText(s).width + fz * 1.4, ty = pad + fs * 2.9 + 6;
+x.fillStyle = ok ? 'rgba(225,250,232,.96)' : 'rgba(255,255,255,.96)'; h28aRR(x, W / 2 - tw / 2, ty, tw, fz * 1.5, fz * .5); x.fill();
+x.lineWidth = 4; x.strokeStyle = ok ? '#1E8A4A' : L.welt.farbe; x.stroke();
+x.fillStyle = ok ? '#1E8A4A' : '#12324A'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(s, W / 2, ty + fz * .78);
+}
 if (zeitlupe > 0 || regen > 0) { x.font = `${fs}px ${H28A_EMOJI_FONT}`; x.fillText(zeitlupe > 0 ? '❄️' : '🌈', pad + fs, pad + fs * 3.6); }
 }
 FUN.score = 0;
-FUN.dbg = { get phase() { return phase; }, start, menu, get L() { return L; }, get obst() { return obst; }, st: () => ({ phase, punkte, geschnitten, sorte, kombis, hearts, rest, zielDa, sterne, obst: obst.length, gesamt }),
+FUN.dbg = { get phase() { return phase; }, start, menu, get rm() { return RM && { aufg: RM.aufg, geloest: RM.geloest, falsch: RM.falsch, wn: RM.wn, miss: RM.miss, pause: RM.pause }; },
+
+rmSchneide: richtig => { if (!RM || !RM.aufg) return false; const q = obst.find(o => !o.weg && o.zahl != null && o.welle === RM.wn - 1 && (o.zahl === RM.aufg.a) === !!richtig); if (!q) return false; schneide(q, q.x - 20, q.y, q.x + 20, q.y); pruefeZiel(); return true; },
+rmSim: (sec, reakt = 1, quote = 1) => { if (phase === 'bereit') phase = 'lauf'; for (let k = 0; k < sec * 60 && phase === 'lauf'; k++) { update(1 / 60);
+if (RM.aufg) { const q = obst.find(o => !o.weg && o.zahl != null && o.welle === RM.wn - 1 && o.zahl === RM.aufg.a && (o.alter || 0) >= reakt && o.y < H * .85 && o.y > 0);
+if (q) { const w = Math.random() < quote ? q : obst.find(o => !o.weg && o.zahl != null && o.welle === RM.wn - 1 && o.zahl !== RM.aufg.a) || q; schneide(w, w.x - 20, w.y, w.x + 20, w.y); pruefeZiel(); } } }
+return { geloest: RM.geloest, falsch: RM.falsch, hearts, zielDa, sterne, s: L.s, n: L.n, phase }; }, get L() { return L; }, get obst() { return obst; }, st: () => ({ phase, punkte, geschnitten, sorte, kombis, hearts, rest, zielDa, sterne, obst: obst.length, gesamt }),
 set rest(v) { rest = v; }, los: () => { if (phase === 'bereit') phase = 'lauf'; },
 
 sim: (sec, alles = true, trefferQuote = 1) => { if (phase === 'bereit') phase = 'lauf'; const sp = { pts: [], kombi: 0, lastHit: 0 };
@@ -165353,6 +165423,1062 @@ h28aLoop(dt => { if (!h28aOverlayOpen()) update(dt); zeichne(); });
 }
 FUN_GAMES.farbeneroberung = { c: 'hits', t: 'Farb-Eroberung', d: 'Zieh mit Lumi Farbspuren und erobere das Feld, bevor die anderen Pinguine es tun! 20 Level in 4 Welten.', i: '🎨' };
 FUN_IMPL.farbeneroberung = eroSpiel;
+
+/*@@src px_party7480.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+const PPA_WELTEN = [{ n: 'Eis-Party', i: '🧊' }, { n: 'Bonbon-Show', i: '🍭' }, { n: 'Strand-Party', i: '🏖️' }, { n: 'Neon-Nacht', i: '🌃' }];
+const PPA_NAMEN = [['Erste Party', 'Rutsch-Spaß', 'Hammer-Zeit', 'Schneeball-Show', 'Eis-Finale'],
+['Zuckerwatte', 'Wackel-Pudding', 'Bonbon-Mühle', 'Lolli-Lauf', 'Süßes Finale'],
+['Sandburg-Start', 'Wasserball-Wirbel', 'Palmen-Pendel', 'Wellen-Rennen', 'Strand-Finale'],
+['Neon-Start', 'Disko-Lichter', 'Laser-Mühle', 'Leucht-Lawine', 'Kronen-Nacht']];
+const PPA_KUGEL = ['Schneeball', 'Bonbon', 'Wasserball', 'Leuchtkugel'];
+const PPA = { G: 560, SPR: 208, V: 80, WY: 174, GY: 148 };
+const PPA_MIT = ['pia', 'paul', 'pino', 'polly', 'pepe', 'flocke', 'puenktchen'];
+
+const PPA_POOL = [['luecke', 'treppe', 'pendel', 'eis', 'kanone', 'wackel', 'pilz', 'muehle'],
+['pilz', 'luecke', 'band', 'muehle', 'hoch', 'stampf', 'pendel', 'wackel'],
+['luecke', 'wackel', 'kanone', 'hoch', 'pendel', 'band', 'muehle', 'pilz'],
+['treppe', 'muehle', 'stampf', 'kanone', 'pendel', 'band', 'hoch', 'pilz', 'wackel']];
+const PPA_PAL = [
+{ h: ['#4ea6ec', '#9bd4f8', '#e6f6ff'], sonne: '255,250,225', wolke: '#ffffff', fern: ['#a9cdf0', '#cfe6fa', '#ffffff'],
+trib: ['#2f5fae', '#3b74c8', '#24498a'], volk: ['#ffd84a', '#ff8ad8', '#ffffff', '#5cc85c', '#ff9b26', '#8fd0ff'], fahne: ['#ff7ab8', '#ffd23f', '#5cc85c', '#ffffff'],
+blk: ['#ffffff', '#cfeaff', '#9ccbef', '#5f94c8'], rand: '#2a3f74', akz: '#ff7ab8', akz2: '#ffd23f', neon: null,
+wasser: ['#6ad8f4', '#2a9ad0', '#155c96'], schaum: '#effcff', licht: '255,246,210', strahl: ['255,255,235'], nacht: false },
+{ h: ['#ff8cc6', '#ffc2e2', '#fff2f9'], sonne: '255,240,250', wolke: '#fff4fb', fern: ['#ffb3da', '#ffd3ea', '#ffffff'],
+trib: ['#b8448a', '#d6589e', '#8f3270'], volk: ['#ffffff', '#ffe066', '#7ad8c8', '#c8a8ff', '#ff9b26'], fahne: ['#7ad8c8', '#ffe066', '#ffffff', '#c8a8ff'],
+blk: ['#fff7fc', '#ffd2ec', '#f7a3d0', '#d070a8'], rand: '#7a2a5c', akz: '#5ccfbf', akz2: '#ffe066', neon: null,
+wasser: ['#c9a2ff', '#9a6ae8', '#6a40c0'], schaum: '#f3e8ff', licht: '255,236,250', strahl: ['255,245,250'], nacht: false },
+{ h: ['#2f9cf0', '#86d0fa', '#fff0c8'], sonne: '255,236,170', wolke: '#ffffff', fern: ['#3fb8d8', '#7ad0e0', '#ffffff'],
+trib: ['#d9661a', '#f08a3a', '#a94a10'], volk: ['#ffffff', '#ffd84a', '#3fd1c8', '#ff6a5a', '#5cc85c'], fahne: ['#ff6a5a', '#ffffff', '#3fd1c8', '#ffd84a'],
+blk: ['#fff3cf', '#f4d68e', '#dcae62', '#b07a3a'], rand: '#6b4425', akz: '#ff6a5a', akz2: '#3fd1c8', neon: null,
+wasser: ['#4fe0d8', '#1aa8c0', '#0a6e94'], schaum: '#f2fffd', licht: '255,240,200', strahl: ['255,250,225'], nacht: false },
+{ h: ['#07062a', '#1e0f52', '#4a1670'], sonne: null, wolke: null, fern: ['#241650', '#33205f', '#ff3ad8'],
+trib: ['#1a1440', '#241a56', '#100c2c'], volk: ['#3af0ff', '#ff3ad8', '#b4ff3a', '#ffd23f', '#ffffff'], fahne: ['#3af0ff', '#ff3ad8', '#b4ff3a', '#ffd23f'],
+blk: ['#3a3478', '#2a2660', '#1e1a4a', '#141036'], rand: '#07061a', akz: '#ff3ad8', akz2: '#3af0ff', neon: ['#3af0ff', '#ff3ad8', '#b4ff3a'],
+wasser: ['#3a1a8a', '#22106a', '#120848'], schaum: '#9af6ff', licht: '140,240,255', strahl: ['255,58,216', '58,240,255', '180,255,58'], nacht: true }];
+
+function ppaLevel(w, l) {
+const d = Math.min(1, (w * 5 + l) / 19);
+return { w, l, d, name: PPA_NAMEN[w][l], seed: 7480 + w * 101 + l * 17, module: 5 + Math.round(d * 4),
+skill: .28 + d * .6, tempo: .83 + d * .14, ueber: (w + l) % 2 ? 'lawine' : 'schollen' };
+}
+let PPA_G = null;
+const PPA_O = {
+id: 'pparty', titel: 'Pinguin-Party', big: '🐧 🏁 👑',
+tipp: 'Eine Party-Show mit drei Runden: Lauf mit ◀ ▶ und spring mit ⬆. Nach jeder Runde scheiden welche aus. Wer im Finale zuerst die Krone berührt, gewinnt!',
+welten: PPA_WELTEN, lvName: (w, l) => PPA_NAMEN[w][l], duo: null,
+note: '❓ Vor jeder Runde kommt eine Bonus-Frage: richtig = Turbo-Start oder Schutz-Blase!',
+start: (w, l) => ppaShow(PPA_G, w, l), menu: () => ppaMenu(PPA_G)
+};
+const ppaRundenName = (w, art) => art === 'lauf' ? 'Wettlauf' : art === 'finale' ? 'Finale' : art === 'schollen' ? 'Schmelz-Schollen' : PPA_KUGEL[w] + '-Lawine';
+
+
+function ppaStart() {
+const run = pxView({ id: 'pparty', title: 'Pinguin-Party', H: 192, pad: 'none', portrait: 'top', ratio: .78, minW: 240, fein: true });
+const G = PPA_G = { run, A: null, S: null, msg: null, okN: 0, askN: 0 };
+G.tasten = { u: [[' ', 'ArrowUp', 'w', 'W'], ['w', 'W'], ['ArrowUp']] };
+pxnTasten(G);
+run.onTap = () => { };
+pxLoop(run, dt => ppaUpdate(G, dt), g => ppaDraw(G, g));
+px72Leiste(ppaStart);
+ppaMenu(G);
+}
+function ppaMenu(G) { const s = pxnSave('pparty'); G.S = null; G.msg = null; pxnPads(G, 0, []); ppaDemo(G, s.w); pxnMenu(G, PPA_O); }
+function ppaDemo(G, w) { const L = ppaLevel(w, 2); L.seed = (Math.random() * 1e6) | 0; G.A = ppaBauen(G, L, 'lauf', ['lumi', ...PPA_MIT], true, 0); }
+function ppaShow(G, w, l) {
+G.okN = 0; G.askN = 0; G.msg = null;
+G.S = { w, l, L: ppaLevel(w, l), rd: 0, teil: ['lumi', ...PPA_MIT], erg: [] };
+pxnPads(G, 1, [['u', '⬆', 'Springen', true]], { stick: false });
+ppaRunde(G, 0);
+}
+function ppaRunde(G, rd) {
+const S = G.S; S.rd = rd; G.msg = null; G.run.parts = [];
+G.A = ppaBauen(G, S.L, rd === 0 ? 'lauf' : rd === 1 ? S.L.ueber : 'finale', S.teil.slice(), false, rd);
+Sound.tap();
+}
+
+
+function ppaPeng(fk, demo) {
+const fig = PXN_FIG[fk] || PXN_FIG.lumi;
+return { fk, fig, k: fig.k, n: fig.n, c: fig.c, ich: fk === 'lumi', x: 0, y: 0, vx: 0, vy: 0, boden: false, unter: null, face: 1, stun: 0, hitCd: 0, koyote: 0, puffer: 0,
+weg: 0, raus: false, fertig: 0, platz: 0, boost: 0, schild: 0, turbo: false, anim: Math.random() * 4, tempo: 1, tempo0: 1, skill: .5, cp: 0, jubel: 0, spur: [], spurT: 0, krone: false, blink: 0,
+ki: { vor: 6, ballT: .22, luft: 1, luftT: 0, denk: 0, halt: 0, mutig: false, zoegern: 0, dir: Math.random() < .5 ? 1 : -1, zx: 128, sx: 0, st: 0 } };
+}
+function ppaBauen(G, L, art, figs, demo, rd) {
+const A = { L, w: L.w, art, demo, rd, auto: demo, t: 0, pt: 0, rt: 0, phase: demo ? 'lauf' : 'intro', solids: [], obs: [], cps: [], kugeln: [], fx: [], peng: [], ziel: [], raus: [], weiter: null,
+zielX: 0, len: 0, krone: null, aw: 0, mitte: 128, cam: { x: 0 }, d: Math.min(1, L.d + (art === 'finale' ? .12 : 0)), qual: 0, rausZiel: 0, lumiZeit: 0, schuss: 2.2, kan: [0, 0], wackel: 0, sieger: null, ok: false, rett: 0, schmelz: false };
+const R = pxnRnd(L.seed + rd * 977 + 13);
+if (art === 'lauf' || art === 'finale') ppaKurs(A, R); else ppaArena(A, art);
+const bots = figs.filter(k => k !== 'lumi');
+for (let i = bots.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [bots[i], bots[j]] = [bots[j], bots[i]]; }
+const reihe = bots.slice(); if (figs.includes('lumi')) reihe.splice(Math.min(3, reihe.length), 0, 'lumi');
+reihe.forEach(fk => {
+const p = ppaPeng(fk, demo);
+p.skill = pxnCl(L.skill + (art === 'finale' ? .08 : 0) + (R() - .5) * .3, .08, .96);
+p.tempo0 = p.tempo = pxnCl(L.tempo + (art === 'finale' ? .03 : 0) + (R() - .5) * .07, .78, 1);
+if (p.ich) { p.tempo0 = p.tempo = 1; p.skill = demo ? .8 : .75; }
+A.peng.push(p);
+});
+A.lumi = A.peng.find(p => p.ich) || null;
+ppaAufstellen(A);
+const n = A.peng.length;
+if (art === 'lauf') A.qual = Math.max(1, Math.min(5, n - 3));
+else if (art === 'finale') A.qual = 1;
+else A.rausZiel = Math.max(1, n - 3);
+A.cam.x = A.aw ? (A.aw - G.run.W) / 2 : demo ? -30 : Math.max(0, A.len - G.run.W);
+return A;
+}
+function ppaAufstellen(A) {
+const P = A.peng, n = P.length;
+P.forEach((p, i) => {
+if (A.art === 'schollen') { p.x = 26 + i * (204 / Math.max(1, n - 1)); p.y = 80; }
+else if (A.art === 'lawine') { p.x = 62 + i * (132 / Math.max(1, n - 1)); p.y = 140; }
+else { p.x = 2 + i * 9; p.y = PPA.GY; }
+p.ki.sx = p.x; p.vx = p.vy = 0; p.boden = true; p.face = A.art === 'lawine' || A.art === 'schollen' ? (p.x < 128 ? 1 : -1) : 1;
+});
+}
+function ppaB(A, x, y, w, typ = 'b', h) { const s = { x, y, w, h: h || (PPA.WY + 26 - y), typ, an: true, y0: y, t: 0, riss: 0, sq: 0, weg: 0, pop: 0, vb: 0 }; A.solids.push(s); return s; }
+
+const PPA_BAU = {
+luecke(A, x, R, d) { const n = d > .4 ? 2 : 1; let p = x; ppaB(A, p, PPA.GY, 46); p += 46;
+for (let k = 0; k < n; k++) { p += Math.round(20 + d * 16 + R() * 6); const w = k < n - 1 ? 34 : 44; ppaB(A, p, PPA.GY, w); p += w; } return p; },
+treppe(A, x, R, d) { const GY = PPA.GY; ppaB(A, x, GY, 34); ppaB(A, x + 34, GY - 14, 28); ppaB(A, x + 62, GY - 28, 40);
+if (d > .5) { ppaB(A, x + 124, GY - 14, 26); ppaB(A, x + 150, GY, 34); return x + 184; }
+ppaB(A, x + 102, GY - 14, 28); ppaB(A, x + 130, GY, 34); return x + 164; },
+pendel(A, x, R, d) { ppaB(A, x, PPA.GY, 176);
+for (let k = 0; k < 2; k++) A.obs.push({ typ: 'pendel', px: x + 56 + k * 70, py: PPA.GY - 78, len: 62, amp: .75 + d * .35, w: 1.8 + d * .9 + R() * .3, ph: R() * 6.28 });
+return x + 176; },
+muehle(A, x, R, d) { ppaB(A, x, PPA.GY, 160); A.obs.push({ typ: 'muehle', cx: x + 80, cy: PPA.GY - 42, len: 38, n: 2, w: (.95 + d * .6) * (R() < .5 ? 1 : -1), ph: R() * 6.28 }); return x + 160; },
+stampf(A, x, R, d) { const n = d > .6 ? 3 : 2, w = 56 + n * 48; ppaB(A, x, PPA.GY, w);
+for (let k = 0; k < n; k++) A.obs.push({ typ: 'stampf', x: x + 40 + k * 48, w: 24, per: 2.5 - d * .5, ph: R() * 3 }); return x + w; },
+kanone(A, x, R, d) { ppaB(A, x, PPA.GY, 196); ppaB(A, x + 196, PPA.GY - 18, 40); ppaB(A, x + 236, PPA.GY, 30);
+A.obs.push({ typ: 'kanone', x: x + 216, y: PPA.GY - 18, per: 2.2 - d * .7, schuss: .6 + R() * 1.2, v: 68 + d * 40, x0: x, rauch: 0 }); return x + 266; },
+pilz(A, x, R, d) { ppaB(A, x, PPA.GY, 50); ppaB(A, x + 30, PPA.GY - 6, 18, 'pilz', 6); const g = 60 + Math.round(d * 10); ppaB(A, x + 50 + g, PPA.GY, 50); return x + 100 + g; },
+wackel(A, x, R, d) { ppaB(A, x, PPA.GY, 40); let p = x + 40; const n = 3 + (d > .5 ? 1 : 0), g = 12 + Math.round(d * 6);
+for (let k = 0; k < n; k++) { p += g; ppaB(A, p, PPA.GY + 3, 26, 'wack', 7); p += 26; }
+p += g; ppaB(A, p, PPA.GY, 40); return p + 40; },
+band(A, x, R, d) { const v = -(26 + d * 22); ppaB(A, x, PPA.GY, 30); ppaB(A, x + 30, PPA.GY, 80, 'band').vb = v; ppaB(A, x + 110, PPA.GY - 12, 20); ppaB(A, x + 130, PPA.GY, 80, 'band').vb = v; ppaB(A, x + 210, PPA.GY, 30); return x + 240; },
+eis(A, x, R, d) { ppaB(A, x, PPA.GY, 84, 'e'); const g = 18 + Math.round(d * 12); ppaB(A, x + 84 + g, PPA.GY, 84, 'e'); return x + 168 + g; },
+hoch(A, x, R, d) { ppaB(A, x, PPA.GY, 34); let p = x + 34; [14, 28, 14].forEach(h => { p += 18 + Math.round(d * 4); ppaB(A, p, PPA.GY - h, 30, 'p', 8); p += 30; }); p += 18; ppaB(A, p, PPA.GY, 36); return p + 36; },
+krone(A, x) { const GY = PPA.GY; ppaB(A, x, GY, 40); ppaB(A, x + 40, GY - 16, 24); ppaB(A, x + 64, GY - 32, 24); ppaB(A, x + 88, GY - 48, 46); A.krone = { x: x + 114, y: GY - 61, weg: false }; return x + 134; }
+};
+function ppaKurs(A, R) {
+const L = A.L, pool = PPA_POOL[A.w], fin = A.art === 'finale', n = L.module + (fin ? 1 : 0), leicht = Math.min(pool.length, 3 + L.l + L.w + (fin ? 1 : 0)), m = [];
+for (let i = 0; i < n; i++) { let t, v = 0; do { t = pool[Math.floor(R() * leicht)]; } while ((t === m[m.length - 1] || m.filter(q => q === t).length >= 2) && v++ < 20); m.push(t); }
+ppaB(A, -40, PPA.GY, 150); A.solids.push({ x: -60, y: -200, w: 20, h: 500, typ: 'wand', an: true });
+A.cps.push({ x: 4, y: PPA.GY });
+let x = 110;
+m.forEach(t => { A.cps.push({ x, y: PPA.GY }); x = PPA_BAU[t](A, x, R, A.d); });
+A.cps.push({ x, y: PPA.GY });
+if (fin) { x = PPA_BAU.krone(A, x); A.zielX = A.krone.x; }
+else { ppaB(A, x, PPA.GY, 210); A.zielX = x + 50; x += 210; }
+A.solids.push({ x, y: -200, w: 20, h: 500, typ: 'wand', an: true });
+A.len = x; A.mods = m;
+}
+function ppaArena(A, art) {
+A.aw = 256; A.mitte = 128;
+A.solids.push({ x: -30, y: -200, w: 32, h: 500, typ: 'wand', an: true }, { x: 254, y: -200, w: 32, h: 500, typ: 'wand', an: true });
+if (art === 'schollen') [80, 118, 156].forEach((y, f) => { for (let i = 0; i < 18; i++) A.solids.push({ x: 2 + i * 14, y, w: 14, h: 6, typ: 'sch', an: true, y0: y, t: 0, riss: 0, f, vy: 0, fall: false }); });
+else ppaB(A, 40, 140, 176);
+}
+
+
+function ppaUpdate(G, dt) {
+const A = G.A; if (!A) return;
+A.t += dt; pxnMsgStep(G, dt); if (A.wackel > 0) A.wackel -= dt;
+if (A.phase === 'intro') { A.pt += dt; if (pxnHit(G, 0, 'u') || A.pt > (A.aw ? 2.2 : 2.9)) ppaFrage(G, A); }
+else if (A.phase === 'count') {
+const c0 = Math.ceil(3 - A.pt); A.pt += dt; const c1 = Math.ceil(3 - A.pt);
+if (c1 !== c0) { if (c1 > 0) pxSfx.t(660, 0, .16, 'square', .05); else ppaLos(G, A); }
+}
+if (A.phase === 'lauf' || A.phase === 'aus') A.rt += dt;
+ppaHindernisse(A, dt);
+A.peng.forEach(p => ppaPengSchritt(G, A, p, dt));
+ppaRempeln(A);
+if (A.phase === 'lauf') ppaRegeln(G, A, dt);
+ppaFxSchritt(A, dt);
+ppaKamera(G, A, dt);
+ppaHud(G, A);
+}
+function ppaFrage(G, A) {
+if (A.phase !== 'intro') return;
+if (A.demo) { A.phase = 'lauf'; return; }
+A.phase = 'frage'; pxnHitsWeg(G);
+const turbo = A.art === 'lauf' || A.art === 'finale';
+pxnFrage(G, 'pparty', '❓ Bonus-Frage', turbo ? 'Richtig = Turbo-Start!' : 'Richtig = Schutz-Blase: Sie rettet dich einmal!', ok => {
+if (G.A !== A) return; pxnHitsWeg(G);
+if (ok && A.lumi) { if (turbo) A.lumi.turbo = true; else A.lumi.schild = 1; }
+A.phase = 'count'; A.pt = 0;
+});
+}
+function ppaLos(G, A) {
+A.phase = 'lauf'; A.rt = 0; pxnHitsWeg(G); pxSfx.t(1320, 0, .32, 'square', .06);
+const ich = A.lumi;
+if (ich && ich.turbo) { ich.boost = 2.6; pxnMsg(G, 'TURBO-START!', '#ffd84a', 1.1, 3); }
+else pxnMsg(G, 'LOS!', '#5cc85c', .9, 4);
+if (ich && ich.schild) pxnMsg(G, 'LOS!', '#5cc85c', .9, 4, 'MIT SCHUTZ-BLASE');
+}
+function ppaEingabe(G) { return { x: pxnRicht(G, 0).x, sprung: pxnHit(G, 0, 'u') }; }
+
+function ppaPengSchritt(G, A, p, dt) {
+if (p.raus) return;
+p.anim += dt; if (p.jubel > 0) p.jubel -= dt; if (p.blink > 0) p.blink -= dt;
+if (p.weg > 0) { p.weg -= dt; if (p.weg <= 0) ppaZurueck(A, p); return; }
+const frei = A.phase === 'lauf' || A.phase === 'aus', spieler = p.ich && !A.auto;
+let ein = { x: 0, sprung: false };
+if (frei) ein = spieler ? ppaEingabe(G) : p.fertig ? ppaNachZiel(A, p) : ppaKI(A, p, dt);
+p.boost = Math.max(0, p.boost - dt); p.hitCd = Math.max(0, p.hitCd - dt); if (p.stun > 0) p.stun -= dt;
+ppaSteuer(A, p, ein, dt, spieler);
+const vy0 = p.vy, warBoden = p.boden;
+p.vy = Math.min(430, p.vy + PPA.G * dt);
+ppaBewege(A, p, p.vx * dt, p.vy * dt, spieler);
+if (p.boden && !warBoden && vy0 > 170) ppaStaub(A, p.x, p.y, 4);
+if (p.x < -34) { p.x = -34; p.vx = Math.max(0, p.vx); }
+if (p.boden && p.unter) { const s = p.unter; if (s.typ === 'wack') s.t += dt; else if (s.typ === 'sch' && A.phase === 'lauf') ppaRiss(A, p, s, dt); }
+
+p.spurT += dt; if (p.spurT > .045) { p.spurT = 0; p.spur.push([p.x, p.y]); if (p.spur.length > 4) p.spur.shift(); }
+
+if (frei && p.hitCd <= 0) {
+for (const h of A.obs) if (h.typ !== 'kanone' && Math.abs(ppaHX(h) - p.x) < 72 && ppaGefahr(A, h, p.x, p.y, A.t)) { ppaStoss(A, p, h, spieler); break; }
+for (const b of A.kugeln) if (p.hitCd <= 0 && (b.x - p.x) ** 2 + (b.y - p.y + 7) ** 2 < (b.r + 6) ** 2) ppaTreffer(A, p, (b.vx >= 0 ? 1 : -1) * (A.art === 'lawine' ? 95 + Math.min(45, A.rt * .8) : 125 + A.d * 25), A.art === 'lawine' ? -130 : -145, A.art === 'lawine' ? .3 : .4, spieler);
+}
+if (p.y > PPA.WY + 8) { ppaWasser(G, A, p, spieler); return; }
+
+if (A.cps.length) while (p.cp + 1 < A.cps.length && p.boden && p.x > A.cps[p.cp + 1].x + 6) p.cp++;
+if (A.phase === 'lauf' && !p.fertig) {
+if (A.art === 'lauf' && p.x >= A.zielX) ppaImZiel(G, A, p);
+if (A.art === 'finale' && A.krone && !A.krone.weg && (p.x - A.krone.x) ** 2 + (p.y - 7 - A.krone.y) ** 2 < 13 * 13) { A.krone.weg = true; p.krone = true; p.fertig = A.t; p.platz = 1; A.sieger = p; p.jubel = 6; ppaKonfetti(A, A.krone.x, A.krone.y, 70); }
+}
+if (p.boden && Math.abs(p.vx) > 55 && Math.random() < dt * 7) ppaStaub(A, p.x - p.face * 4, p.y, 1);
+}
+function ppaSteuer(A, p, ein, dt, spieler) {
+const s = p.boden ? p.unter : null, eis = !!s && (s.typ === 'e' || (A.w === 0 && s.typ === 'sch')), band = s && s.typ === 'band' ? s.vb : 0;
+p.koyote = p.boden ? .1 : Math.max(0, p.koyote - dt); p.puffer = Math.max(0, p.puffer - dt);
+if (p.stun > 0) { if (p.boden) p.vx *= Math.pow(.03, dt); return; }
+const vmax = PPA.V * p.tempo * (p.boost > 0 ? 1.4 : 1);
+if (ein.x) {
+const soll = ein.x * vmax + band, d = soll - p.vx, ac = p.boden ? (eis ? 210 : 900) : 520;
+p.vx += Math.sign(d) * Math.min(Math.abs(d), ac * dt); p.face = ein.x > 0 ? 1 : -1;
+} else if (p.boden) { const d = band - p.vx; p.vx += Math.sign(d) * Math.min(Math.abs(d), (eis ? 80 : 1100) * dt); }
+else p.vx -= Math.sign(p.vx) * Math.min(Math.abs(p.vx), 260 * dt);
+if (ein.sprung) p.puffer = .14;
+if (p.puffer > 0 && p.koyote > 0) {
+p.vy = -PPA.SPR; p.boden = false; p.koyote = 0; p.puffer = 0;
+if (spieler) pxSfx.jump(); ppaStaub(A, p.x, p.y, 2);
+}
+}
+
+function ppaBewege(A, p, dx, dy, spieler) {
+p.x += dx;
+for (const s of A.solids) {
+if (!s.an || s.typ === 'pilz') continue;
+if (p.x + 5 > s.x && p.x - 5 < s.x + s.w && p.y > s.y + .5 && p.y - 14 < s.y + s.h) {
+if (p.boden && s.y >= p.y - 4.5) { p.y = s.y; continue; }
+if (dx > 0) p.x = s.x - 5; else if (dx < 0) p.x = s.x + s.w + 5; else p.x = p.x < s.x + s.w / 2 ? s.x - 5 : s.x + s.w + 5;
+p.vx = 0;
+}
+}
+const y0 = p.y; p.y += dy; p.boden = false;
+for (const s of A.solids) {
+if (!s.an) continue;
+if (p.x + 5 > s.x && p.x - 5 < s.x + s.w && p.y > s.y && p.y - 14 < s.y + s.h) {
+if (s.typ === 'pilz') {
+if (p.vy >= 0 && y0 <= s.y + 7) { p.y = s.y; p.vy = -PPA.SPR * 1.52; if (p.face > 0 || p.vx > 0) p.vx = Math.max(p.vx, 95); s.sq = .3; ppaFunken(A, s.x + s.w / 2, s.y, P_PILZ, 6); if (spieler || Math.abs(p.x - A.cam.x - 128) < 200) pxSfx.spring(); }
+continue;
+}
+if (dy >= 0 && y0 <= s.y + 1.5) { p.y = s.y; p.vy = 0; p.boden = true; p.unter = s; }
+else if (dy < 0 && y0 - 14 >= s.y + s.h - 1) { p.y = s.y + s.h + 14; p.vy = 0; }
+else if (dy >= 0) { p.y = s.y; p.vy = 0; p.boden = true; p.unter = s; }
+}
+}
+if (!p.boden) p.unter = null;
+}
+const P_PILZ = '255,240,250';
+function ppaFrei(A, x, y) { for (const s of A.solids) if (s.an && s.typ !== 'pilz' && x + 5 > s.x && x - 5 < s.x + s.w && y > s.y + .5 && y - 14 < s.y + s.h) return false; return true; }
+function ppaStuetze(A, x, y, tief = 40) { for (const s of A.solids) if (s.an && s.typ !== 'wand' && x >= s.x && x <= s.x + s.w && s.y >= y - 3 && s.y <= y + tief && !(s.typ === 'sch' && s.riss > 0 && s.riss < .45)) return true; return false; }
+function ppaWandVor(A, p, dist) { for (const s of A.solids) if (s.an && s.typ !== 'pilz' && s.x >= p.x + 4 && s.x <= p.x + 5 + dist && s.y < p.y - 1 && s.y + s.h > p.y - 14) return true; return false; }
+
+function ppaRiss(A, p, s, dt) {
+if (Math.abs(p.vx) > 8) { p.steh = 0; return; }
+p.steh = (p.steh || 0) + dt; if (p.steh < 1.4) return; p.steh = 0;
+for (const q of A.solids) if (q.typ === 'sch' && q.an && q.f === s.f && !q.riss && q.x < p.x + 5 && q.x + q.w > p.x - 5) q.riss = .9;
+}
+function ppaRempeln(A) {
+const P = A.peng;
+for (let i = 0; i < P.length; i++) for (let j = i + 1; j < P.length; j++) {
+const a = P[i], b = P[j]; if (a.raus || b.raus || a.weg > 0 || b.weg > 0) continue;
+const dx = b.x - a.x; if (Math.abs(dx) >= 8 || Math.abs(b.y - a.y) > 4) continue;
+const s = dx >= 0 ? 1 : -1, o = (8 - Math.abs(dx)) * .25;
+if (ppaFrei(A, a.x - s * o, a.y)) a.x -= s * o; if (ppaFrei(A, b.x + s * o, b.y)) b.x += s * o;
+}
+}
+function ppaWasser(G, A, p, spieler) {
+ppaSpritzer(A, p.x, PPA.WY, p.c);
+if (spieler) { pxSfx.t(240, 0, .16, 'triangle', .08); pxSfx.t(160, .08, .2, 'triangle', .07); }
+p.vx = 0; p.vy = 0; p.stun = 0; p.y = PPA.WY + 8;
+if (A.art === 'lauf' || A.art === 'finale' || A.phase !== 'lauf') { p.weg = .9; return; }
+if (p.schild > 0) { p.schild = 0; p.weg = .5; p.rett = true; return; }
+if (A.raus.length >= A.rausZiel) { p.weg = .9; return; }
+p.raus = true; A.raus.push(p);
+if (!A.demo && !p.ich) pxnMsg(G, `${p.n} IST RAUS!`, '#ffffff', 1.1, 2);
+}
+function ppaZurueck(A, p) {
+if (A.aw) {
+let ziel = null;
+if (A.art === 'schollen') { const heil = A.solids.filter(s => s.typ === 'sch' && s.an && !s.riss); if (heil.length) { const f = Math.min(...heil.map(s => s.f)), oben = heil.filter(s => s.f === f); ziel = oben[Math.floor(Math.random() * oben.length)]; } }
+p.x = ziel ? ziel.x + 7 : A.mitte; p.y = (ziel ? ziel.y : 140) - 26;
+} else {
+const cp = A.cps[Math.min(p.cp, A.cps.length - 1)] || { x: 4, y: PPA.GY };
+p.x = cp.x + 8 + Math.random() * 10; p.y = cp.y - 22;
+}
+p.vx = 0; p.vy = 0; p.stun = 0; p.hitCd = 1.1; p.blink = 1.1; p.boden = false; p.ki.st = 0; p.ki.sx = p.x;
+ppaBlase(A, p);
+if (p.rett) { p.rett = false; if (PPA_G && PPA_G.A === A && p.ich) pxnMsg(PPA_G, 'GERETTET!', '#8ef3ff', 1.1, 3, 'DIE BLASE HAT DICH GEFANGEN'); }
+}
+function ppaNachZiel(A, p) { const stop = A.zielX + 40 + p.platz * 11; return { x: p.x < stop ? 1 : 0, sprung: false }; }
+function ppaImZiel(G, A, p) {
+p.fertig = A.t; A.ziel.push(p); p.platz = A.ziel.length; p.jubel = 4;
+const drin = p.platz <= A.qual;
+if (drin) ppaKonfetti(A, A.zielX, PPA.GY - 56, p.ich ? 60 : 16);
+if (A.demo) return;
+if (p.ich) { if (drin) { pxSfx.win(); pxnMsg(G, 'QUALIFIZIERT!', '#ffd84a', 1.6, 3, `PLATZ ${p.platz}`); } }
+else if (Math.abs(p.x - A.cam.x - G.run.W / 2) < G.run.W) pxSfx.coin();
+}
+
+
+function ppaRegeln(G, A, dt) {
+const ich = A.lumi, nachFortschritt = () => A.peng.filter(p => !p.fertig).sort((a, b) => b.x - a.x);
+if (A.art === 'lauf') {
+if (A.ziel.length >= A.qual) return ppaRundeAus(G, A, A.ziel.slice(0, A.qual));
+if (ich && ich.fertig && !A.demo) { A.lumiZeit += dt; if (A.lumiZeit > 1.8) return ppaRundeAus(G, A, A.ziel.concat(nachFortschritt()).slice(0, A.qual)); }
+if (A.rt > (A.demo ? 70 : 160)) return ppaRundeAus(G, A, A.ziel.concat(nachFortschritt()).slice(0, A.qual));
+} else if (A.art === 'finale') {
+if (A.sieger) return ppaRundeAus(G, A, [A.sieger]);
+if (A.rt > 180) { A.sieger = nachFortschritt()[0]; return ppaRundeAus(G, A, [A.sieger]); }
+} else {
+if (A.raus.length >= A.rausZiel || (ich && ich.raus)) return ppaRundeAus(G, A, A.peng.filter(p => !p.raus));
+if (A.art === 'schollen' && A.rt > 60 && !A.schmelz) { A.schmelz = true; A.solids.forEach(s => { if (s.typ === 'sch' && s.an && !s.riss) s.riss = .6 + Math.random() * 2.5; }); pxnMsg(G, 'ALLES SCHMILZT!', '#ff8ad8', 1.4, 3); }
+if (A.rt > 95) return ppaRundeAus(G, A, A.peng.filter(p => !p.raus));
+}
+}
+function ppaRundeAus(G, A, weiter) {
+if (A.phase !== 'lauf') return;
+A.phase = 'aus'; A.weiter = weiter; A.pt = 0;
+weiter.forEach(p => { p.jubel = 4; });
+if (A.demo) { pxAfter(G.run, 1600, () => { if (G.A === A) ppaDemo(G, A.w); }); return; }
+const ich = A.lumi, ok = weiter.includes(ich); A.ok = ok;
+if (A.art === 'finale') {
+if (ok) { pxSfx.win(); pxnMsg(G, 'DIE KRONE GEHÖRT DIR!', '#ffd84a', 2.4, 2); }
+else { pxSfx.bad(); pxnMsg(G, `${A.sieger ? A.sieger.n : 'JEMAND'} HAT DIE KRONE`, '#ffffff', 2.4, 2); }
+} else if (ok) { if (A.art !== 'lauf' || !ich.fertig) pxSfx.win(); if (A.art !== 'lauf' || !ich.fertig) pxnMsg(G, 'QUALIFIZIERT!', '#ffd84a', 2, 3, A.art === 'lauf' ? '' : 'DU HAST ÜBERLEBT'); }
+else { pxSfx.bad(); pxnMsg(G, 'AUSGESCHIEDEN', '#ff8a8a', 2.2, 3, 'BEIM NÄCHSTEN MAL!'); }
+if (G.S) G.S.erg[A.rd] = { art: A.art, ok, platz: ich ? ich.platz : 0 };
+pxAfter(G.run, 2500, () => { if (G.A === A) ppaNachRunde(G, A); });
+}
+function ppaFigHTML(liste) {
+return `<div class="ppa-figs">${liste.map(p => `<span class="ppa-fig ${p.ich ? 'ich' : ''}" style="--pc:${p.c}"><img src="${pxSprURL('pxnp_' + p.k + 'h_0', 3)}" alt="" draggable="false"><small>${esc(p.ich ? 'Du' : p.n)}</small></span>`).join('')}</div>`;
+}
+function ppaNachRunde(G, A) {
+const S = G.S; if (!S) return;
+if (!A.ok) return ppaShowEnde(G, A.rd);
+if (A.art === 'finale') return ppaShowEnde(G, 3);
+S.teil = A.weiter.map(p => p.fk);
+const nr = A.rd + 1, art = nr === 1 ? S.L.ueber : 'finale', raus = A.peng.filter(p => !A.weiter.includes(p));
+const was = art === 'schollen' ? 'Die Platten brechen unter den Füßen weg. Bleib in Bewegung und spring über die Löcher! Die ersten zwei im Wasser scheiden aus.'
+: art === 'lawine' ? `${PPA_KUGEL[S.w]}-Kugeln rollen und hüpfen über die Insel. Spring drüber und bleib in der Mitte! Die ersten zwei im Wasser scheiden aus.`
+: 'Am Ende wartet ein Turm mit der Krone. Wer sie zuerst berührt, gewinnt die Show!';
+pxEnd(G.run, { title: `Runde ${A.rd + 1} geschafft!`, big: ppaFigHTML(A.weiter),
+lines: [`<span class="ppa-zw">${A.weiter.length} sind weiter${raus.length ? `, raus sind ${esc(raus.map(p => p.n).join(', '))}` : ''}.</span>`, `<span class="ppa-naechst">Runde ${nr + 1}: <b>${esc(ppaRundenName(S.w, art))}</b><br><small>${esc(was)}</small></span>`],
+btns: [[`▶ Runde ${nr + 1}`, () => ppaRunde(G, nr), true], ['☰ Menü', () => ppaMenu(G)]] });
+}
+function ppaShowEnde(G, st) {
+const S = G.S, L = S.L, s = pxnSave('pparty');
+if (st >= 3) { s.siege = (s.siege | 0) + 1; save(); }
+const titel = st >= 3 ? 'Die Krone gehört dir! 👑' : st === 2 ? 'Bis ins Finale!' : st === 1 ? 'Runde 1 geschafft!' : 'Fast geschafft!';
+const zeilen = [];
+S.erg.forEach((e, i) => { if (!e) return; zeilen.push(`Runde ${i + 1}, ${esc(ppaRundenName(S.w, e.art))}: ${e.art === 'finale' ? (e.ok ? 'Krone geholt! 👑' : 'knapp verpasst') : e.ok ? (e.art === 'lauf' && e.platz ? `Platz ${e.platz}, weiter ✓` : 'überlebt ✓') : 'ausgeschieden'}`); });
+if (G.askN) zeilen.push(`${G.okN} von ${G.askN} Bonus-Fragen richtig`);
+const tipp = st >= 3 ? '' : st === 0 ? 'Bei den Hämmern und Mühlen kurz warten, bis der Weg frei ist. Hüpfpilze schleudern dich über große Lücken.'
+: st === 1 ? 'Beim Überleben nie stehen bleiben! Lauf dorthin, wo noch viele Platten heil sind.' : 'Im Finale zählt jede Sekunde: Die Turbo-Frage vor der Runde hilft!';
+pxnEnde(G, PPA_O, { w: L.w, l: L.l, zwei: false, st, titel, big: `${PPA_WELTEN[L.w].i} ${esc(L.name)}`, zeilen, tipp });
+}
+
+
+function ppaKI(A, p, dt) {
+if (A.art === 'schollen') return ppaKISchollen(A, p, dt);
+if (A.art === 'lawine') return ppaKILawine(A, p, dt);
+const k = p.ki, ein = { x: 1, sprung: false };
+if (!p.boden && p.stun <= 0) { k.luftT -= dt; if (k.luftT <= 0) { k.luftT = .1; k.luft = ppaFlugZiel(A, p); } return { x: k.luft, sprung: false }; }
+k.luftT = 0;
+if (!A.demo && A.lumi && !p.ich) { const v = p.x - A.lumi.x; p.tempo = p.tempo0 * (v > 160 ? .9 : v < -160 ? 1.06 : 1); }
+k.denk -= dt;
+if (k.denk <= 0) { k.denk = .1; const h = k.st > 3 ? 0 : ppaVorschau(A, p); if (h && !k.halt) k.mutig = Math.random() < (1 - p.skill) * .4; k.halt = h; }
+if (k.halt && !k.mutig) ein.x = k.halt === 2 ? -.7 : 0;
+if (k.zoegern > 0) { k.zoegern -= dt; ein.x = 0; }
+else if (Math.random() < dt * (1 - p.skill) * .12) k.zoegern = .2 + Math.random() * .35;
+if (p.boden && ein.x > 0) {
+const wand = ppaWandVor(A, p, 10), luecke = !ppaStuetze(A, p.x + k.vor, p.y);
+if (luecke && !wand && k.st < 4 && !ppaLandung(A, p)) ein.x = 0;
+else if (wand || luecke) { ein.sprung = true; ppaKIWuerfel(p); }
+}
+if (p.boden) for (const b of A.kugeln) {
+if (b.vx >= 0 || b.x < p.x || Math.abs(b.y + b.r - p.y) > 10) continue;
+const tti = (b.x - b.r - p.x - 5) / Math.max(30, p.vx - b.vx);
+if (tti > 0 && tti < k.ballT) { ein.sprung = true; ppaKIWuerfel(p); break; }
+}
+k.st += dt; if (p.x > k.sx + 6) { k.sx = p.x; k.st = 0; } else if (k.st > 2.2 && p.boden && !k.halt) { ein.sprung = true; }
+if (k.st > 5) { k.st = 0; k.sx = p.x; }
+return ein;
+}
+function ppaFlugZiel(A, p) {
+const nah = A.solids.filter(s => s.an && s.typ !== 'wand' && s.x < p.x + 150 && s.x + s.w > p.x - 70 && s.y > p.y - 60), vmax = PPA.V * p.tempo * (p.boost > 0 ? 1.4 : 1), dt = 1 / 30;
+const probe = e => { let x = p.x, y = p.y, vx = p.vx, vy = p.vy;
+for (let i = 0; i < 66; i++) {
+if (e) { const d = e * vmax - vx; vx += Math.sign(d) * Math.min(Math.abs(d), 520 * dt); } else vx -= Math.sign(vx) * Math.min(Math.abs(vx), 260 * dt);
+vy = Math.min(430, vy + PPA.G * dt); const y0 = y; x += vx * dt; y += vy * dt;
+if (vy > 0) for (const s of nah) if (x + 5 > s.x && x - 5 < s.x + s.w && y0 <= s.y + 1 && y >= s.y) return !(s.typ === 'wack' && s.t > .5);
+if (y > PPA.WY + 8) return false;
+}
+return false; };
+for (const e of [1, 0, -1]) if (probe(e)) return e;
+return 1;
+}
+function ppaLandung(A, p) {
+for (const s of A.solids) if (s.an && s.typ !== 'wand' && s.x + s.w > p.x + 14 && s.x < p.x + 62 && s.y > p.y - 36 && s.y < p.y + 30 && !(s.typ === 'wack' && s.t > .55)) return true;
+return false;
+}
+function ppaKIWuerfel(p) {
+const k = p.ki, s = p.skill;
+k.vor = Math.random() < (1 - s) * .3 ? 26 + Math.random() * 18 : 3 + Math.random() * (6 + (1 - s) * 6);
+k.ballT = .21 + (Math.random() - .5) * (.06 + (1 - s) * .36);
+}
+function ppaKISchollen(A, p, dt) {
+const k = p.ki, unten = p.y > 150;
+k.denk -= dt;
+if (k.denk <= 0) {
+k.denk = .5 + Math.random() * .8 * (1.2 - p.skill);
+let li = 0, re = 0;
+for (const s of A.solids) if (s.typ === 'sch' && s.an && !s.riss && Math.abs(s.y - p.y) < 3 && Math.abs(s.x + 7 - p.x) < 110) { if (s.x + 7 < p.x) li++; else re++; }
+if ((li || re) && Math.random() < .4 + p.skill * .55) k.dir = re >= li ? 1 : -1;
+}
+if (p.x < 16) k.dir = 1; if (p.x > A.aw - 16) k.dir = -1;
+const ein = { x: k.dir, sprung: false };
+if (p.boden && !ppaStuetze(A, p.x + k.dir * (k.vor + 4), p.y, 4)) {
+if (ppaStuetze(A, p.x + k.dir * 26, p.y, 4) || ppaStuetze(A, p.x + k.dir * 38, p.y, 4)) { ein.sprung = true; ppaKIWuerfel(p); }
+else if (ppaStuetze(A, p.x - k.dir * 14, p.y, 4) && Math.random() < (unten ? .55 + p.skill * .45 : .25 + p.skill * .4)) { k.dir *= -1; ein.x = k.dir; }
+}
+return ein;
+}
+function ppaKILawine(A, p, dt) {
+const k = p.ki, ein = { x: 0, sprung: false };
+k.denk -= dt; if (k.denk <= 0) { k.denk = .7 + Math.random() * 1.1; k.zx = A.mitte + (Math.random() - .5) * (40 + (1 - p.skill) * 80); }
+const dx = k.zx - p.x; ein.x = Math.abs(dx) > 5 ? Math.sign(dx) * Math.min(1, Math.abs(dx) / 24) : 0;
+for (const b of A.kugeln) {
+const rel = b.x - p.x;
+if (b.vy < -20 || b.y < p.y - 46) { if (Math.abs(rel) < 22 && b.vy > 0 && Math.random() < p.skill) ein.x = rel > 0 ? -1 : 1; continue; }
+if (Math.abs(b.y + b.r - p.y) > 12 || rel * b.vx > 0) continue;
+const tti = (Math.abs(rel) - b.r - 5) / Math.max(30, Math.abs(b.vx));
+if (p.boden && tti > 0 && tti < k.ballT) { ein.sprung = true; ppaKIWuerfel(p); break; }
+}
+return ein;
+}
+
+function ppaVorschau(A, p) {
+const nah = A.obs.filter(h => h.typ !== 'kanone' && ppaHX(h) > p.x - 50 && ppaHX(h) < p.x + 120); if (!nah.length) return 0;
+const v = Math.max(45, PPA.V * p.tempo * .95), trifft = vx => { for (let i = 1; i <= 15; i++) { const tt = i * .06, fx = p.x + vx * tt; for (const h of nah) if (ppaGefahr(A, h, fx, p.y, A.t + tt)) return true; } return false; };
+if (!trifft(v)) return 0;
+if (!trifft(0)) return 1;
+if (!trifft(-v * .7)) return 2;
+return 0;
+}
+
+
+const ppaHX = h => h.typ === 'pendel' ? h.px : h.typ === 'muehle' ? h.cx : h.x + (h.w || 0) / 2;
+function ppaPendel(h, t) { const a = h.amp * Math.sin(h.w * t + h.ph); return [h.px + Math.sin(a) * h.len, h.py + Math.cos(a) * h.len, a]; }
+function ppaStampfY(h, t) {
+const u = ((((t + h.ph) % h.per) + h.per) % h.per) / h.per, hoch = PPA.GY - 44, tief = PPA.GY;
+if (u < .4) return hoch; if (u < .47) { const q = (u - .4) / .07; return hoch + (tief - hoch) * q * q; }
+if (u < .66) return tief; return tief - (tief - hoch) * Math.min(1, (u - .66) / .3);
+}
+function ppaSegAbst(px, py, ax, ay, bx, by) { const dx = bx - ax, dy = by - ay, l2 = dx * dx + dy * dy, q = l2 ? Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / l2)) : 0; return Math.hypot(px - ax - dx * q, py - ay - dy * q); }
+function ppaGefahr(A, h, x, y, t) {
+const cy = y - 7;
+if (h.typ === 'pendel') { const [hx, hy] = ppaPendel(h, t); return (x - hx) ** 2 + (cy - hy) ** 2 < 15 * 15; }
+if (h.typ === 'muehle') { const a0 = h.w * t + h.ph; for (let k = 0; k < h.n; k++) { const a = a0 + k * 6.2832 / h.n; if (ppaSegAbst(x, cy, h.cx, h.cy, h.cx + Math.cos(a) * h.len, h.cy + Math.sin(a) * h.len) < 9) return true; } return false; }
+if (h.typ === 'stampf') { const yb = ppaStampfY(h, t); return x + 5 > h.x && x - 5 < h.x + h.w && y > yb - 26 && y - 14 < yb; }
+return false;
+}
+function ppaStoss(A, p, h, spieler) {
+let vx = -120, vy = -140, stun = .5;
+if (h.typ === 'pendel') { const ph = h.w * A.t + h.ph, a = h.amp * Math.sin(ph), hvx = Math.cos(a) * h.len * h.amp * h.w * Math.cos(ph); vx = (hvx >= 0 ? 1 : -1) * 135; vy = -145; }
+else if (h.typ === 'muehle') { const dx = p.x - h.cx, dy = p.y - 7 - h.cy; vx = -dy * h.w * 1.6; vy = Math.min(-110, dx * h.w * 1.6); if (Math.abs(vx) < 90) vx = dx < 0 ? -110 : 110; vx = pxnCl(vx, -150, 150); }
+else if (h.typ === 'stampf') { const li = p.x < h.x + h.w / 2; p.x = li ? h.x - 6 : h.x + h.w + 6; vx = li ? -100 : 100; vy = -70; stun = .3; }
+ppaTreffer(A, p, vx, vy, stun, spieler);
+}
+function ppaTreffer(A, p, vx, vy, stun, spieler) {
+if (p.schild > 0) { p.schild = 0; ppaBlase(A, p); vx *= .3; vy = Math.max(vy, -70); stun = 0; if (spieler && PPA_G) pxnMsg(PPA_G, 'BLASE GEPLATZT!', '#8ef3ff', 1, 2); }
+p.vx = vx; p.vy = vy; p.boden = false; p.stun = stun; p.hitCd = Math.max(p.hitCd, .7); p.ki.st = 0; p.ki.sx = p.x; p.ki.mutig = false; p.ki.halt = 0;
+ppaFunken(A, p.x, p.y - 10, '255,236,120', 6);
+if (spieler) { pxSfx.hurt(); A.wackel = .22; }
+else if (PPA_G && Math.abs(p.x - A.cam.x - PPA_G.run.W / 2) < PPA_G.run.W * .6) pxSfx.t(200, 0, .07, 'square', .03);
+}
+function ppaHindernisse(A, dt) {
+const los = A.phase === 'lauf' || A.phase === 'aus';
+A.obs.forEach(h => {
+if (h.typ !== 'kanone') return;
+if (h.rauch > 0) h.rauch -= dt;
+if (!los) return;
+h.schuss -= dt;
+if (h.schuss <= 0) { h.schuss = h.per * (.85 + Math.random() * .3); if (A.peng.some(p => !p.weg && Math.abs(p.x - h.x) < 320)) { ppaKugel(A, h.x - 12, h.y - 8, -h.v, -20, h.x0); h.rauch = .45; } }
+});
+if ((A.art === 'lawine' || A.art === 'schollen') && A.phase === 'lauf') {
+A.schuss -= dt;
+if (A.art === 'schollen') {
+if (A.schuss <= 0) {
+A.schuss = Math.max(.16, 1 - A.rt * .017) * (.7 + Math.random() * .6) / (1 + A.d * .5);
+const heil = A.solids.filter(q => q.typ === 'sch' && q.an && !q.riss), wer = A.peng.filter(q => !q.raus && !q.weg && q.boden);
+let z = null;
+if (wer.length && Math.random() < .45) { const q = wer[Math.floor(Math.random() * wer.length)]; z = heil.find(t => Math.abs(t.y - q.y) < 3 && t.x < q.x + 5 && t.x + t.w > q.x - 5) || null; }
+if (!z && heil.length) z = heil[Math.floor(Math.random() * heil.length)];
+if (z) z.riss = .9;
+}
+} else {
+if (A.schuss <= 0) {
+const f = Math.min(1, A.rt / 55), li = Math.random() < .5, s = li ? 1 : -1, v = 60 + f * 44 + A.d * 18;
+A.schuss = Math.max(.55, 2.1 - f * 1.3 - A.d * .3) * (.8 + Math.random() * .4);
+if (Math.random() < .25 + f * .3) ppaKugel(A, li ? 26 : A.aw - 26, 98, s * v * .75, -150 - Math.random() * 60);
+else ppaKugel(A, li ? 26 : A.aw - 26, 104, s * v, -40);
+A.kan[li ? 0 : 1] = .45;
+}
+}
+}
+A.kan[0] = Math.max(0, A.kan[0] - dt); A.kan[1] = Math.max(0, A.kan[1] - dt);
+for (let i = A.kugeln.length - 1; i >= 0; i--) if (!ppaKugelSchritt(A, A.kugeln[i], dt)) { const b = A.kugeln[i]; if (b.y < PPA.WY) ppaFunken(A, b.x, b.y, '255,255,255', 5); else ppaSpritzer(A, b.x, PPA.WY, '#ffffff'); A.kugeln.splice(i, 1); }
+for (const s of A.solids) {
+if (s.sq > 0) s.sq -= dt; if (s.pop > 0) s.pop -= dt;
+if (s.typ === 'wack') {
+if (s.weg > 0) { s.weg -= dt; if (s.weg <= 0) { s.y = s.y0; s.an = true; s.t = 0; s.pop = .35; } }
+else if (s.t > .8) { s.y += 17 * dt; if (s.y > PPA.WY + 1) { s.an = false; s.weg = 2.2; ppaSpritzer(A, s.x + s.w / 2, PPA.WY, '#ffffff'); } }
+} else if (s.typ === 'sch') {
+if (s.an && s.riss > 0) { s.riss -= dt; if (s.riss <= 0) { s.riss = -1; s.an = false; s.fall = true; s.vy = 0; } }
+else if (s.fall) { s.vy += 420 * dt; s.y += s.vy * dt; if (s.y > PPA.WY + 24) { s.fall = false; s.weg = A.schmelz ? 0 : 3.5 + A.rt * .1; } }
+else if (!s.an && s.weg > 0) { s.weg -= dt; if (s.weg <= 0 && !A.schmelz) { s.y = s.y0; s.an = true; s.riss = 0; s.pop = .35; } }
+}
+}
+}
+function ppaKugel(A, x, y, vx, vy, x0) { A.kugeln.push({ x, y, vx, vy, r: 7, rot: 0, life: 0, x0: x0 == null ? null : x0 }); }
+function ppaKugelSchritt(A, b, dt) {
+b.vy = Math.min(420, b.vy + PPA.G * .9 * dt); b.x += b.vx * dt; b.rot += b.vx * dt / b.r; b.life += dt;
+const y0 = b.y; b.y += b.vy * dt;
+for (const s of A.solids) {
+if (!s.an || s.typ === 'wand') continue;
+if (b.vy >= 0 && b.x > s.x - 1 && b.x < s.x + s.w + 1 && b.y + b.r > s.y && y0 + b.r <= s.y + 6) { b.y = s.y - b.r; b.vy = b.vy > 90 ? -b.vy * .55 : 0; continue; }
+const vorn = b.vx < 0 ? (s.x + s.w <= b.x + 2 && b.x - b.r < s.x + s.w) : (s.x >= b.x - 2 && b.x + b.r > s.x);
+if (vorn && b.y + b.r > s.y + 3 && b.y - b.r < s.y + s.h) return false;
+}
+return !(b.y > PPA.WY + 14 || b.life > 14 || (b.x0 != null && b.x < b.x0 + 4));
+}
+
+
+function ppaStaub(A, x, y, n) { for (let i = 0; i < n; i++) A.fx.push({ typ: 's', x: x + (Math.random() - .5) * 6, y: y - 1, vx: (Math.random() - .5) * 30, vy: -10 - Math.random() * 18, g: 30, life: .4, max: .4, r: 1.2 + Math.random() }); }
+function ppaFunken(A, x, y, rgb, n) { for (let i = 0; i < n; i++) { const a = Math.random() * 6.3, v = 30 + Math.random() * 60; A.fx.push({ typ: 'f', x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 20, g: 120, life: .5, max: .5, rgb }); } }
+function ppaSpritzer(A, x, y, c) { for (let i = 0; i < 12; i++) A.fx.push({ typ: 'w', x: x + (Math.random() - .5) * 8, y, vx: (Math.random() - .5) * 80, vy: -60 - Math.random() * 90, g: 380, life: .7, max: .7, c: i % 3 ? PPA_PAL[0].schaum : c }); A.fx.push({ typ: 'r', x, y, life: .6, max: .6 }); }
+function ppaBlase(A, p) { A.fx.push({ typ: 'b', x: p.x, y: p.y - 8, life: .45, max: .45 }); ppaFunken(A, p.x, p.y - 8, '160,240,255', 8); }
+function ppaKonfetti(A, x, y, n) { const F = ['#ff7ab8', '#ffd23f', '#5cc85c', '#3fb8e0', '#a46bff', '#ffffff', '#ff9b26']; for (let i = 0; i < n; i++) { const a = -Math.PI / 2 + (Math.random() - .5) * 2.2, v = 60 + Math.random() * 120; A.fx.push({ typ: 'k', x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, g: 90, life: 2.2 + Math.random(), max: 3.2, c: F[i % F.length], rot: Math.random() * 6, vr: (Math.random() - .5) * 14 }); } }
+function ppaFxSchritt(A, dt) {
+for (let i = A.fx.length - 1; i >= 0; i--) { const f = A.fx[i]; f.life -= dt; if (f.life <= 0) { A.fx.splice(i, 1); continue; } if (f.vx != null) { f.vy += (f.g || 0) * dt; f.x += f.vx * dt; f.y += f.vy * dt; if (f.typ === 'k') { f.vx *= Math.pow(.4, dt); f.rot += f.vr * dt; } } }
+if (A.fx.length > 280) A.fx.splice(0, A.fx.length - 280);
+}
+function ppaKamera(G, A, dt) {
+const W = G.run.W;
+if (A.aw) { A.cam.x = (A.aw - W) / 2; return; }
+if (A.phase === 'intro') { const q = Math.min(1, A.pt / 2.5), e = q * q * (3 - 2 * q); A.cam.x = Math.max(0, A.len - W) * (1 - e) - 30 * e; return; }
+let f = A.lumi;
+if (A.demo || !f) f = A.peng.reduce((a, b) => (b.weg > 0 ? a : !a || b.x > a.x ? b : a), null) || A.peng[0];
+const ziel = f.x - W * .4;
+A.cam.x += (ziel - A.cam.x) * Math.min(1, dt * 4.5);
+A.cam.x = Math.max(-30, Math.min(A.len - W + 12, A.cam.x));
+}
+function ppaHud(G, A) {
+if (A.demo || !G.S) { pxHud(''); return; }
+const info = A.art === 'lauf' ? `Im Ziel ${Math.min(A.ziel.length, A.qual)}/${A.qual}` : A.art === 'finale' ? '👑 Finale' : `Raus ${A.raus.length}/${A.rausZiel}`;
+pxHud(`<span>Runde ${A.rd + 1}/3 · ${info}</span>`);
+}
+
+
+
+
+function ppaRR(g, x, y, w, h, r, c) {
+if (PX_K > 1) { g.fillStyle = c; g.beginPath(); if (g.roundRect) g.roundRect(x, y, w, h, Math.max(0, Math.min(r, w / 2, h / 2))); else g.rect(x, y, w, h); g.fill(); }
+else pxRect(g, x, y, w, h, c);
+}
+function ppaHimmel(g, w, h, P) {
+px72Verlauf(g, 0, 0, w, h, P.h);
+const R = pxRnd(91);
+if (P.nacht) {
+for (let i = 0; i < 70; i++) { const x = R() * w, y = R() * 110, a = .3 + R() * .7; g.globalAlpha = a; pxRect(g, x, y, R() < .15 ? 1.5 : 1, R() < .15 ? 1.5 : 1, i % 7 ? '#ffffff' : '#9af6ff'); }
+g.globalAlpha = 1;
+
+const sx = w * .5, sy = 104, r = 30;
+px72Licht(g, sx, sy, r * 2.4, '255,58,216', .45);
+if (PX_K > 1) { const gr = g.createLinearGradient(0, sy - r, 0, sy + r); gr.addColorStop(0, '#ffd23f'); gr.addColorStop(.55, '#ff6a8a'); gr.addColorStop(1, '#ff3ad8'); g.fillStyle = gr; g.beginPath(); g.arc(sx, sy, r, 0, Math.PI * 2); g.fill(); }
+else px72Kreis(g, sx, sy, r, '#ff6a8a');
+for (let k = 0; k < 6; k++) pxRect(g, sx - r, sy + 2 + k * 5, r * 2, 1 + k * .5, P.h[2]);
+} else {
+if (P.sonne) { px72Licht(g, w * .8, 30, 52, P.sonne, .8); px72Kreis(g, w * .8, 30, 12, '#fffbe6'); }
+for (let i = 0; i < 7; i++) { const x = R() * w, y = 14 + R() * 50, s = 10 + R() * 14; g.globalAlpha = .75; px72Ell(g, x - s, y, s * 2, s * .7, P.wolke); px72Ell(g, x - s * .5, y - s * .3, s * 1.1, s * .75, P.wolke); g.globalAlpha = 1; }
+}
+}
+function ppaFerne(g, w, h, P) {
+const R = pxRnd(17 + P.h[0].charCodeAt(2)), [a, b, c] = P.fern;
+if (P.nacht) {
+for (let x = 0; x < w; x += 0) { const bw = 14 + R() * 22, bh = 26 + R() * 46, y = 110 - bh; pxRect(g, x, y, bw, bh + 10, R() < .5 ? a : b); pxRect(g, x, y, bw, 1, c); for (let yy = y + 4; yy < 108; yy += 5) for (let xx = x + 3; xx < x + bw - 2; xx += 4) if (R() < .45) pxRect(g, xx, yy, 1.5, 1.5, R() < .7 ? '#ffd23f' : '#3af0ff'); x += bw + 2 + R() * 6; }
+return;
+}
+if (P === PPA_PAL[2]) {
+pxRect(g, 0, 98, w, 20, a); pxRect(g, 0, 98, w, 1, c);
+[[80, 30], [300, 22], [430, 16]].forEach(([x, s]) => { px72Ell(g, x - s, 92, s * 2, 12, '#e8c87a'); pxRect(g, x - 1, 76, 2, 18, '#8a5a32'); [[-8, -2], [8, -2], [-5, -5], [5, -5]].forEach(([dx, dy]) => px72Ell(g, x + dx - 6 + (dx > 0 ? 4 : 0), 74 + dy, 10, 4, '#2f8f46')); });
+return;
+}
+
+const bon = P === PPA_PAL[1];
+for (let i = 0; i < 9; i++) {
+const x = i * w / 9 + R() * 20, s = 34 + R() * 30, y = 108 - s * (bon ? .7 : 1.05);
+if (bon) { px72Ell(g, x - s, y, s * 2, s * 1.4, i % 2 ? a : b); for (let k = -2; k <= 2; k++) { g.globalAlpha = .35; px72Ell(g, x + k * s * .35 - 3, y + 6, 6, s * .6, c); g.globalAlpha = 1; } if (i % 3 === 1) { pxRect(g, x - .5, y - 26, 1.5, 26, '#ffffff'); px72Kreis(g, x, y - 30, 7, i % 2 ? '#ff7ab8' : '#7ad8c8'); px72Kreis(g, x, y - 30, 4, '#ffffff'); px72Kreis(g, x, y - 30, 2, i % 2 ? '#ff7ab8' : '#7ad8c8'); } }
+else { pxTri(g, x - s, 110, x, y, x + s, 110, i % 2 ? a : b); pxTri(g, x - s * .32, y + s * .32, x, y, x + s * .32, y + s * .32, c); }
+}
+}
+function ppaTribuene(g, w, h, P) {
+const R = pxRnd(5 + P.trib[0].charCodeAt(3)), [t0, t1, t2] = P.trib, top = 96;
+pxRect(g, 0, top, w, 70, t2);
+for (let r = 0; r < 5; r++) { const y = top + 4 + r * 9; pxRect(g, 0, y, w, 8, r % 2 ? t0 : t1); pxRect(g, 0, y, w, 1, 'rgba(255,255,255,.18)');
+for (let x = 1 + (r % 2) * 2; x < w; x += 4) { if (R() < .12) continue; const c = P.volk[Math.floor(R() * P.volk.length)]; pxRect(g, x, y + 2, 2, 2, c); pxRect(g, x, y + 4, 2, 3, px72Mix(c, '#000000', .35)); if (R() < .2) pxRect(g, x + (R() < .5 ? -1 : 2), y, 1, 2, c); } }
+pxRect(g, 0, top - 2, w, 3, P.rand);
+
+for (let x = 0; x < w; x += 8) pxTri(g, x, top - 1, x + 7, top - 1, x + 3.5, top + 5, P.fahne[(x / 8) % P.fahne.length]);
+
+[128, 384].forEach(x => { pxRect(g, x - 1, 40, 2, 56, P.rand); pxRect(g, x - 8, 36, 16, 7, P.rand); for (let k = 0; k < 3; k++) pxRect(g, x - 6 + k * 5, 38, 3, 3, '#fff6c8'); });
+
+[[40, P.fahne[0]], [232, P.fahne[1]], [470, P.fahne[2]]].forEach(([x, c]) => { pxRect(g, x, top + 30, 30, 10, c); pxRect(g, x, top + 30, 30, 1, '#ffffff'); for (let k = 0; k < 5; k++) pxRect(g, x + 3 + k * 6, top + 33, 3, 3, '#ffffff'); });
+}
+function ppaStreifen(g, c, off, W, H) { const o = -(((off % 512) + 512) % 512); for (let x = o; x < W; x += 512) g.drawImage(c, x, 0, 512, H); }
+
+function ppaDraw(G, g) {
+const A = G.A, run = G.run; if (!A) return;
+const W = run.W, H = run.H, P = PPA_PAL[A.w], fx = px72Fx(run), t = A.t;
+const cam = pxR(A.cam.x + (A.wackel > 0 ? Math.sin(t * 90) * A.wackel * 5 : 0));
+px72BildMalen(g, run, px72Bild(run, 'ppah' + A.w, (gg, w, h) => ppaHimmel(gg, w, h, P)));
+if (P.nacht && fx) for (let i = 0; i < 8; i++) px72Licht(g, (i * 71 + 23) % W, (i * 37 + 11) % 90, 3, '255,255,255', .3 + .3 * Math.sin(t * 3 + i));
+ppaStreifen(g, px72Bild(run, 'ppaf' + A.w, (gg, w, h) => ppaFerne(gg, w, h, P), 512, H), cam * .15, W, H);
+ppaStreifen(g, px72Bild(run, 'ppat' + A.w, (gg, w, h) => ppaTribuene(gg, w, h, P), 512, H), cam * .42, W, H);
+if (fx) {
+const o = ((cam * .42) % 256 + 256) % 256;
+for (let x = 128 - o; x < W + 40; x += 256) px72Licht(g, x, 39, 20 + Math.sin(t * 4 + x) * 2, P.licht, .7);
+ppaScheinwerfer(g, P, W, t);
+}
+
+px72Verlauf(g, 0, PPA.WY - 2, W, H - PPA.WY + 2, P.wasser);
+g.save(); g.translate(-cam, 0);
+const sichtbar = (x0, x1) => x1 > cam - 30 && x0 < cam + W + 30;
+
+A.obs.forEach(h => { if (sichtbar(ppaHX(h) - 70, ppaHX(h) + 70)) ppaGeruest(g, A, h, P); });
+if (!A.aw) ppaStartZiel(g, A, P, t, fx, true);
+A.solids.forEach(s => { if (s.an || s.fall || s.typ === 'wack') if (sichtbar(s.x, s.x + s.w)) ppaBlock(g, A, s, P, t, fx); });
+if (A.aw) ppaBuehne(g, A, P, t, fx);
+A.obs.forEach(h => { if (sichtbar(ppaHX(h) - 70, ppaHX(h) + 70)) ppaHindernisMalen(g, A, h, P, t, fx); });
+A.kugeln.forEach(b => ppaKugelMalen(g, A, b, fx));
+if (A.krone && !A.krone.weg) ppaKroneMalen(g, A.krone.x, A.krone.y + Math.sin(t * 3) * 1.5, t, fx, true);
+A.peng.forEach(p => { if (!p.ich) ppaPengMalen(g, A, p, fx, t); });
+if (A.lumi) ppaPengMalen(g, A, A.lumi, fx, t);
+if (!A.aw) ppaStartZiel(g, A, P, t, fx, false);
+ppaFxMalen(g, A, fx);
+g.restore();
+
+g.globalAlpha = .5; pxRect(g, 0, PPA.WY + 2, W, H - PPA.WY, P.wasser[1]); g.globalAlpha = 1;
+for (let x = -((cam * 1) % 8 + 8) % 8 - 8; x < W + 8; x += 8) { const y = PPA.WY + Math.sin((x + cam) * .09 + t * 2.4) * 1.3; pxRect(g, x, y, 6, 1.3, P.schaum); g.globalAlpha = .4; pxRect(g, x + 2, y + 3, 4, 1, P.schaum); g.globalAlpha = 1; }
+if (fx) for (let i = 0; i < 5; i++) { const gx = ((i * 97 - cam * .8 + t * 9) % (W + 20) + W + 20) % (W + 20) - 10; px72Licht(g, gx, PPA.WY + 6 + (i % 3) * 4, 4, '255,255,255', .25 + .2 * Math.sin(t * 5 + i)); }
+if (fx) px72BildMalen(g, run, px72Bild(run, 'ppav' + (P.nacht ? 1 : 0), (gg, w, h) => { if (PX_K <= 1) return; const gr = gg.createRadialGradient(w / 2, h * .45, h * .3, w / 2, h * .5, h * .95); gr.addColorStop(0, 'rgba(10,8,40,0)'); gr.addColorStop(1, `rgba(10,8,40,${P.nacht ? .5 : .24})`); gg.fillStyle = gr; gg.fillRect(0, 0, w, h); }));
+ppaUI(G, g, A, P, W, H, fx, t);
+}
+function ppaScheinwerfer(g, P, W, t) {
+g.save(); g.globalCompositeOperation = 'lighter';
+for (let k = 0; k < 3; k++) {
+const ox = W * (.16 + k * .34), a = Math.sin(t * .55 + k * 2.1) * .48, L = 230, ex = ox + Math.sin(a) * L, ey = Math.cos(a) * L, nx = Math.cos(a) * 24, ny = -Math.sin(a) * 24, rgb = P.strahl[k % P.strahl.length];
+const gr = g.createLinearGradient(ox, 0, ex, ey); gr.addColorStop(0, `rgba(${rgb},${P.nacht ? .3 : .2})`); gr.addColorStop(1, `rgba(${rgb},0)`);
+g.fillStyle = gr; g.beginPath(); g.moveTo(ox - 2, -2); g.lineTo(ox + 2, -2); g.lineTo(ex + nx, ey + ny); g.lineTo(ex - nx, ey - ny); g.closePath(); g.fill();
+}
+g.restore();
+}
+function ppaBlock(g, A, s, P, t, fx) {
+if (s.typ === 'wand') return;
+let x = s.x, y = s.y; const w = s.w, rand = P.rand;
+if (s.typ === 'pilz') {
+const q = s.sq > 0 ? Math.sin(s.sq / .3 * Math.PI) : 0, hh = 7 * (1 - q * .45), ww = w + q * 4;
+pxRect(g, x + w / 2 - 2, y + 2, 4, 5, '#fff3c4');
+px72Ell(g, x + w / 2 - ww / 2 - 1, y + 6 - hh - 1, ww + 2, hh * 2 + 1, rand); px72Ell(g, x + w / 2 - ww / 2, y + 6 - hh, ww, hh * 2, P.akz);
+pxRect(g, x + 1, y + 5.5, w - 2, 2, rand);
+[[.3, .35], [.62, .25], [.48, .6]].forEach(([a, b]) => px72Kreis(g, x + w / 2 - ww / 2 + ww * a, y + 6 - hh + hh * b * 1.4, 1.3, '#ffffff'));
+if (fx) px72Licht(g, x + w / 2, y + 2, 12, P.nacht ? '255,58,216' : '255,255,255', .25 + .15 * Math.sin(t * 5));
+return;
+}
+if (s.typ === 'sch') {
+const f = s.f, farbe = [P.akz, P.akz2, P.blk[1]][f], riss = s.riss > 0 ? 1 - s.riss / .9 : 0;
+if (!s.an && !s.fall) return; if (s.pop > 0) { g.globalAlpha = 1 - s.pop / .35; y += s.pop * 14; }
+if (s.fall) g.globalAlpha = Math.max(0, 1 - (s.y - s.y0) / 60);
+if (riss > 0) x += Math.sin(t * 60 + s.x) * riss * .8;
+ppaRR(g, x + .5, y - .5, w - 1, 7, 2, rand); ppaRR(g, x + 1, y, w - 2, 5.5, 1.6, riss > .5 && Math.floor(t * 14) % 2 ? '#ffffff' : farbe);
+pxRect(g, x + 2.5, y + .8, w - 5, 1, 'rgba(255,255,255,.65)');
+if (riss > .2) { pxRect(g, x + 4, y + 2, 1, 2.5, rand); pxRect(g, x + 5, y + 3.5, 3, 1, rand); pxRect(g, x + 9, y + 1.5, 1, 2, rand); }
+if (P.neon && fx) px72Licht(g, x + w / 2, y + 2, 9, f === 1 ? '58,240,255' : '255,58,216', .25);
+g.globalAlpha = 1; return;
+}
+if (s.typ === 'p' || s.typ === 'wack') {
+if (s.typ === 'wack') { if (!s.an && s.weg > 0) return; if (s.t > .3) x += Math.sin(t * 40 + s.x) * .7; if (s.pop > 0) y += s.pop * 10; }
+px72Schatten(g, x + w / 2, PPA.WY, w * .8, .18);
+const hh = s.typ === 'wack' ? 7 : 8, c0 = s.typ === 'wack' ? (A.w === 2 ? '#c98a4a' : P.blk[0]) : P.blk[0], c1 = s.typ === 'wack' ? (A.w === 2 ? '#a96a32' : P.blk[1]) : P.blk[2];
+ppaRR(g, x - 1, y - 1, w + 2, hh + 2, 3, rand); ppaRR(g, x, y, w, hh, 2.5, c1); ppaRR(g, x, y, w, 3.5, 2, c0);
+pxRect(g, x + 2, y + .8, w - 4, 1, 'rgba(255,255,255,.7)');
+if (s.typ === 'wack') { if (A.w === 2) for (let k = 5; k < w - 2; k += 6) pxRect(g, x + k, y + 1, 1, hh - 1, '#8a5a32'); if (s.t > .3) { pxRect(g, x + w * .4, y + 1, 1, 4, rand); pxRect(g, x + w * .4, y + 3, 4, 1, rand); } }
+else for (let k = 4; k < w - 2; k += 9) px72Kreis(g, x + k, y + 5.5, .9, P.akz);
+if (P.neon) { g.globalAlpha = .4; pxRect(g, x, y - 1.5, w, 3, P.neon[0]); g.globalAlpha = 1; pxRect(g, x + 1, y - .5, w - 2, 1, '#e8ffff'); if (fx) px72Licht(g, x + w / 2, y + hh + 2, w * .7, '58,240,255', .3); }
+return;
+}
+
+const hh = Math.min(s.h, PPA.WY + 10 - y), eis = s.typ === 'e', band = s.typ === 'band';
+const b1 = eis ? '#cfefff' : P.blk[1], b2 = eis ? '#9fd8f4' : P.blk[2], kopf = eis ? '#ffffff' : P.blk[0];
+ppaRR(g, x - 1, y - 1, w + 2, hh + 2, 3, rand); ppaRR(g, x, y, w, hh, 2.5, b2);
+for (let k = x + 3; k < x + w - 3; k += 8) pxRect(g, k, y + 6, 4, hh - 6, b1);
+if (fx) { g.globalAlpha = .35; px72Verlauf(g, x, y + hh - 16, w, 16, ['rgba(0,0,0,0)', P.wasser[2]]); g.globalAlpha = 1; }
+if (band) {
+ppaRR(g, x - .5, y, w + 1, 5, 2, '#3a4250'); pxRect(g, x, y + 4, w, 1.2, '#1d2440');
+const o = ((t * s.vb) % 10 + 10) % 10;
+for (let k = x + o; k < x + w - 2; k += 10) { pxRect(g, k + 1, y + 2, 2, 1, P.akz2); pxRect(g, k + 2, y + 1, 2, 1, P.akz2); pxRect(g, k + 2, y + 3, 2, 1, P.akz2); }
+[x + 2, x + w - 3].forEach(cx => px72Kreis(g, cx, y + 2.5, 2, '#9aa7b8'));
+} else {
+ppaRR(g, x - .5, y, w + 1, 5, 2, kopf); pxRect(g, x + 2, y + 1, w - 4, 1, 'rgba(255,255,255,.8)'); pxRect(g, x, y + 5, w, 1.3, 'rgba(0,0,0,.16)');
+if (eis) for (let k = x + 6; k < x + w - 4; k += 14) { pxRect(g, k, y + 8, 1, 1, '#ffffff'); pxRect(g, k + 1, y + 9, 1, 1, '#ffffff'); }
+else for (let k = x + 5; k < x + w - 3; k += 11) px72Kreis(g, k, y + 2.6, .9, P.akz);
+}
+if (P.neon) {
+const nc = P.neon[Math.floor(s.x / 50) % 3];
+g.globalAlpha = .35; pxRect(g, x - 1, y - 1.5, w + 2, 3.5, nc); g.globalAlpha = 1; pxRect(g, x, y - .5, w, 1, '#f2ffff');
+pxRect(g, x, y + 4, 1, hh - 4, nc); pxRect(g, x + w - 1, y + 4, 1, hh - 4, nc);
+if (fx) px72Licht(g, x + w / 2, y, Math.min(40, w * .6), P.licht, .22);
+}
+}
+function ppaBuehne(g, A, P, t, fx) {
+
+[[-16, 1], [254, -1]].forEach(([x, s], k) => {
+ppaRR(g, x - 1, 40, 19, PPA.WY - 38, 3, P.rand); ppaRR(g, x, 41, 17, PPA.WY - 40, 2, P.blk[2]);
+for (let y = 46; y < PPA.WY; y += 10) pxRect(g, x + 2, y, 13, 5, P.blk[1]);
+for (let y = 48; y < PPA.WY; y += 10) { const an = Math.floor(t * 6 + y / 10 + k * 3) % 4 === 0; pxRect(g, x + 7.5, y, 2, 2, an ? '#ffffff' : P.akz2); if (an && fx) px72Licht(g, x + 8.5, y + 1, 5, P.licht, .6); }
+if (A.art === 'lawine') {
+const kx = s > 0 ? x + 14 : x + 3, k2 = A.kan[k] > 0 ? A.kan[k] / .45 : 0;
+ppaRR(g, kx - 7 - s * k2 * 2, 90, 14, 10, 4, P.rand); ppaRR(g, kx - 6 - s * k2 * 2, 91, 12, 8, 3, '#5d6878');
+ppaRR(g, kx + s * 4 - 3 - s * k2 * 2, 92, 7, 6, 2, '#3a4250');
+if (k2 > .5 && fx) px72Licht(g, kx + s * 9, 95, 10, '255,236,170', k2 * .7);
+}
+});
+if (A.art === 'lawine' && fx) px72Licht(g, A.mitte, 142, 70, P.licht, .12);
+}
+function ppaGeruest(g, A, h, P) {
+if (h.typ === 'pendel') {
+const y = h.py - 4, xa = h.px - 22, xb = h.px + 22;
+pxRect(g, xa - 1.5, y, 3, PPA.GY - y, P.rand); pxRect(g, xb - 1.5, y, 3, PPA.GY - y, P.rand);
+ppaRR(g, xa - 4, y - 3, xb - xa + 8, 6, 2, P.rand); ppaRR(g, xa - 3, y - 2, xb - xa + 6, 4, 2, P.blk[3]);
+for (let k = xa; k < xb; k += 6) pxRect(g, k, y - 1, 3, 2, P.akz2);
+} else if (h.typ === 'stampf') {
+pxRect(g, h.x + 3, 0, 2, PPA.GY - 20, 'rgba(29,36,64,.5)'); pxRect(g, h.x + h.w - 5, 0, 2, PPA.GY - 20, 'rgba(29,36,64,.5)');
+} else if (h.typ === 'muehle') {
+pxTri(g, h.cx - 10, PPA.GY, h.cx, h.cy, h.cx + 10, PPA.GY, P.rand); pxTri(g, h.cx - 7, PPA.GY, h.cx, h.cy + 3, h.cx + 7, PPA.GY, P.blk[3]);
+}
+}
+function ppaHindernisMalen(g, A, h, P, t, fx) {
+const K = P.rand;
+if (h.typ === 'pendel') {
+const [hx, hy, a] = ppaPendel(h, t);
+px72Strich(g, h.px, h.py, hx, hy, K, 2.4); px72Strich(g, h.px, h.py, hx, hy, '#9aa7b8', 1);
+px72Kreis(g, h.px, h.py, 2.5, K);
+if (PX_K > 1) {
+g.save(); g.translate(hx, hy); g.rotate(-a);
+ppaRR(g, -12, -7.5, 24, 15, 5, K); ppaRR(g, -11, -6.5, 22, 13, 4.5, P.akz);
+for (let k = -7; k <= 7; k += 7) pxRect(g, k - 1.5, -6.5, 3, 13, 'rgba(255,255,255,.55)');
+ppaRR(g, -10, -6, 20, 3, 2, 'rgba(255,255,255,.45)');
+g.restore();
+if (fx) px72Licht(g, hx, hy, 18, P.nacht ? '255,58,216' : '255,255,255', P.nacht ? .45 : .15);
+} else { px72Kreis(g, hx, hy, 9, K); px72Kreis(g, hx, hy, 8, P.akz); }
+if (hy > PPA.GY - 24) px72Schatten(g, hx, PPA.GY, 14, .18);
+} else if (h.typ === 'muehle') {
+const a0 = h.w * t + h.ph;
+for (let k = 0; k < h.n; k++) { const a = a0 + k * 6.2832 / h.n, ex = h.cx + Math.cos(a) * h.len, ey = h.cy + Math.sin(a) * h.len;
+px72Strich(g, h.cx, h.cy, ex, ey, K, 7); px72Strich(g, h.cx, h.cy, ex, ey, k % 2 ? P.akz : P.akz2, 5);
+px72Strich(g, h.cx + Math.cos(a) * 12, h.cy + Math.sin(a) * 12, h.cx + Math.cos(a) * 18, h.cy + Math.sin(a) * 18, '#ffffff', 5);
+px72Kreis(g, ex, ey, 3.2, K); px72Kreis(g, ex, ey, 2.2, '#ffffff'); }
+px72Kreis(g, h.cx, h.cy, 6, K); px72Kreis(g, h.cx, h.cy, 4.8, P.akz2); px72Kreis(g, h.cx - 1, h.cy - 1, 1.5, '#ffffff');
+if (fx) px72Licht(g, h.cx, h.cy, 16, P.licht, .5);
+} else if (h.typ === 'stampf') {
+const yb = ppaStampfY(h, t), y = yb - 26, x = h.x, w = h.w, unten = yb >= PPA.GY - .5;
+px72Schatten(g, x + w / 2, PPA.GY, w * (1 - (PPA.GY - yb) / 60), .3);
+ppaRR(g, x - 1, y - 1, w + 2, 28, 4, K); ppaRR(g, x, y, w, 26, 3.5, P.nacht ? '#5a2a9a' : '#8a5cf6'); ppaRR(g, x, y, w, 5, 3, P.nacht ? '#8a4ad8' : '#b48cff');
+pxRect(g, x + 2, y + 1, w - 4, 1, 'rgba(255,255,255,.5)');
+for (let k = 3; k < w - 2; k += 5) pxRect(g, x + k, yb - 3, 2, 3, '#e6d8ff');
+const blick = unten ? 1 : 0; [7, 17].forEach((ex, i) => { pxRect(g, x + ex - 3, y + 9, 6, 6, '#ffffff'); pxRect(g, x + ex - 1 + (i ? -1 : 1) * 0, y + 11 + blick, 2.5, 2.5, K); pxRect(g, x + ex - 4, y + 7 + (i ? 1 : 0), 7, 1.5, K); });
+pxRect(g, x + 8, y + 18, 8, 1.5, K);
+if (unten && fx) px72Licht(g, x + w / 2, PPA.GY, 16, '255,255,255', .3);
+} else if (h.typ === 'kanone') {
+const r = h.rauch > 0 ? h.rauch / .45 : 0, x = h.x + r * 3, y = h.y;
+ppaRR(g, x - 13, y - 13, 22, 11, 4, K); ppaRR(g, x - 12, y - 12, 20, 9, 3.5, '#5d6878'); pxRect(g, x - 10, y - 11, 16, 1.5, '#9aa7b8');
+ppaRR(g, x - 15, y - 14, 5, 13, 2, K); ppaRR(g, x - 14, y - 13, 3, 11, 1.5, P.akz);
+px72Kreis(g, x + 2, y - 2, 5, K); px72Kreis(g, x + 2, y - 2, 4, '#8a5a32'); px72Kreis(g, x + 2, y - 2, 1.4, K);
+if (r > 0) { g.globalAlpha = r; px72Kreis(g, x - 20 - (1 - r) * 8, y - 9, 4 + (1 - r) * 6, '#ffffff'); g.globalAlpha = 1; if (fx) px72Licht(g, x - 18, y - 9, 14, '255,236,170', r * .8); }
+}
+}
+function ppaKugelMalen(g, A, b, fx) {
+const K = PPA_PAL[A.w].rand, art = A.w;
+if (b.y < PPA.WY && b.vy === 0) px72Schatten(g, b.x, b.y + b.r, b.r * 1.6, .2);
+if (art === 3 && fx) px72Licht(g, b.x, b.y, b.r * 3, '58,240,255', .6);
+px72Kreis(g, b.x, b.y, b.r + 1, K);
+if (art === 0) { px72Kreis(g, b.x, b.y, b.r, '#ffffff'); px72Kreis(g, b.x + 1.5, b.y + 1.5, b.r * .6, '#d6ecfa'); px72Kreis(g, b.x - 2, b.y - 2.5, 1.6, '#ffffff'); for (let k = 0; k < 3; k++) { const a = b.rot + k * 2.1; pxRect(g, b.x + Math.cos(a) * 4, b.y + Math.sin(a) * 4, 1, 1, '#a8d4f0'); } }
+else if (art === 1) { px72Kreis(g, b.x, b.y, b.r, '#ff5a8a'); if (PX_K > 1) for (let k = 0; k < 3; k++) { const a = b.rot + k * 2.094; g.strokeStyle = '#ffffff'; g.lineWidth = 1.6; g.beginPath(); g.arc(b.x + Math.cos(a) * 2, b.y + Math.sin(a) * 2, 3.6, a, a + 2.2); g.stroke(); } px72Kreis(g, b.x, b.y, 1.4, '#ffffff'); }
+else if (art === 2) { const F = ['#ff5a4a', '#ffffff', '#3f8af0', '#ffd23f']; if (PX_K > 1) for (let k = 0; k < 4; k++) { g.fillStyle = F[k]; g.beginPath(); g.moveTo(b.x, b.y); g.arc(b.x, b.y, b.r, b.rot + k * 1.571, b.rot + (k + 1) * 1.571); g.closePath(); g.fill(); } else px72Kreis(g, b.x, b.y, b.r, F[0]); px72Kreis(g, b.x, b.y, 2, '#ffffff'); }
+else { px72Kreis(g, b.x, b.y, b.r, '#1e5aa8'); px72Kreis(g, b.x, b.y, b.r - 1.5, '#3af0ff'); px72Kreis(g, b.x, b.y, b.r - 3.5, '#e8ffff'); }
+if (art !== 3) { g.globalAlpha = .6; px72Kreis(g, b.x - b.r * .35, b.y - b.r * .4, b.r * .28, '#ffffff'); g.globalAlpha = 1; }
+}
+function ppaKroneMalen(g, x, y, t, fx, strahlen) {
+if (fx && strahlen) {
+g.save(); g.globalCompositeOperation = 'lighter'; g.translate(x, y);
+for (let k = 0; k < 8; k++) { const a = t * .6 + k * .785; g.fillStyle = 'rgba(255,220,90,.13)'; g.beginPath(); g.moveTo(0, 0); g.lineTo(Math.cos(a - .12) * 40, Math.sin(a - .12) * 40); g.lineTo(Math.cos(a + .12) * 40, Math.sin(a + .12) * 40); g.closePath(); g.fill(); }
+g.restore(); px72Licht(g, x, y, 26, '255,220,90', .7 + .2 * Math.sin(t * 4));
+}
+pxDraw(g, 'ppakrone', x - 8.5, y - 6);
+if (fx && strahlen) for (let k = 0; k < 3; k++) { const a = t * 2 + k * 2.1; px72Licht(g, x + Math.cos(a) * 12, y + Math.sin(a) * 7, 3, '255,255,220', .8); }
+}
+function ppaStartZiel(g, A, P, t, fx, hinten) {
+const K = P.rand;
+if (hinten) {
+
+A.cps.forEach((c, i) => { if (i < 1 || i >= A.cps.length - (A.art === 'finale' ? 1 : 0) || c.x < A.cam.x - 20 || c.x > A.cam.x + 400) return; const da = A.lumi && A.lumi.cp >= i;
+pxRect(g, c.x + 3, c.y - 22, 1.5, 22, K); pxTri(g, c.x + 4.5, c.y - 22, c.x + 13, c.y - 18.5, c.x + 4.5, c.y - 15, da ? '#5cc85c' : '#d0d8e4'); if (da && fx) px72Licht(g, c.x + 8, c.y - 18, 8, '120,255,140', .45); });
+
+const sx = 76; pxRect(g, sx, PPA.GY, 3, 4, '#ffffff');
+const auf = A.phase === 'lauf' || A.phase === 'aus' ? Math.min(1, A.rt * 3) : 0;
+pxRect(g, sx - 1, PPA.GY - 26, 3, 26, K); ppaRR(g, sx - 1, PPA.GY - 22 + auf * 20, 3, 18 * (1 - auf) + 2, 1, auf < 1 ? '#ff5a4a' : K);
+if (A.art === 'lauf') {
+const zx = A.zielX;
+[zx - 22, zx + 18].forEach(px => { ppaRR(g, px - 1, PPA.GY - 60, 6, 60, 2, K); ppaRR(g, px, PPA.GY - 59, 4, 59, 1.5, P.akz); });
+}
+return;
+}
+if (A.art !== 'lauf') return;
+const zx = A.zielX, y = PPA.GY - 66;
+for (let k = 0; k < 2; k++) for (let j = 0; j < 3; j++) pxRect(g, zx - 2 + k * 2, PPA.GY + j * 1.7, 2, 1.7, (k + j) % 2 ? '#1d2440' : '#ffffff');
+ppaRR(g, zx - 26, y - 1, 52, 14, 3, K);
+for (let k = 0; k < 13; k++) for (let j = 0; j < 3; j++) pxRect(g, zx - 25 + k * 4, y + j * 4, 4, 4, (k + j) % 2 ? '#1d2440' : '#ffffff');
+ppaRR(g, zx - 14, y + 2, 28, 8, 2, P.akz2); pxText(g, 'ZIEL', zx, y + 3, '#1d2440', 1, 'c');
+for (let k = 0; k < 11; k++) { const an = Math.floor(t * 10 - k) % 3 === 0, bx = zx - 24 + k * 4.8; px72Kreis(g, bx, y + 13.5, .9, an ? '#ffffff' : P.akz); if (an && fx) px72Licht(g, bx, y + 13.5, 4, P.licht, .7); }
+}
+function ppaPengMalen(g, A, p, fx, t) {
+if (p.raus || p.weg > 0) return;
+if (p.blink > 0 && Math.floor(t * 16) % 2) return;
+let pose = 'i', fr = Math.floor(p.anim * 3) % 3;
+if (p.stun > 0) { pose = 'f'; fr = 0; }
+else if (!p.boden) { pose = p.vy < 0 ? 'j' : 'f'; fr = 0; }
+else if (Math.abs(p.vx) > 10 && !(p.jubel > 0 && p.fertig)) { pose = 'w'; fr = Math.floor(p.anim * (4 + Math.abs(p.vx) / 9)) % 4; }
+else if (p.jubel > 0) { pose = Math.floor(p.anim * 4) % 2 ? 'c' : 'h'; fr = 0; }
+const name = 'pxnp_' + p.k + pose + '_' + fr, flip = p.face < 0;
+if (p.boden) px72Schatten(g, p.x, p.y, 12, .22);
+if (p.boost > 0) { p.spur.forEach((q, i) => pxDraw(g, name, q[0] - 10, q[1] - 18, flip, .12 + i * .07)); if (fx) px72Licht(g, p.x, p.y - 8, 16, '255,220,90', .5); }
+if (p.ich && fx && !A.demo) px72Licht(g, p.x, p.y - 8, 14, '255,255,255', .18);
+pxDraw(g, name, p.x - 10, p.y - 18 + (pose === 'c' ? -1 : 0), flip);
+if (p.krone) pxDraw(g, 'ppakrone', p.x - 8.5 + (flip ? -1 : 1), p.y - 27);
+if (p.schild > 0) { g.globalAlpha = .22; px72Kreis(g, p.x, p.y - 8, 12, '#8ef3ff'); g.globalAlpha = .7; pxnRing(g, p.x, p.y - 8, 12, '#d8fbff'); g.globalAlpha = 1; if (fx) px72Licht(g, p.x - 4, p.y - 13, 4, '255,255,255', .7); }
+if (p.stun > 0) for (let k = 0; k < 3; k++) { const a = t * 9 + k * 2.1; const sx = p.x + Math.cos(a) * 7, sy = p.y - 21 + Math.sin(a) * 2.5; pxRect(g, sx - 2, sy - .5, 4, 1, '#ffd84a'); pxRect(g, sx - .5, sy - 2, 1, 4, '#ffd84a'); if (fx) px72Licht(g, sx, sy, 3, '255,230,120', .6); }
+if (p.ich && !A.demo && !A.auto) {
+const y = p.y - (p.krone ? 34 : 25) + Math.sin(t * 5) * 1.2;
+if (fx) px72Licht(g, p.x, y - 2, 7, '255,216,74', .6);
+pxTri(g, p.x - 3.5, y - 3, p.x + 3.5, y - 3, p.x, y + 1, PXC.k); pxTri(g, p.x - 2.5, y - 2.5, p.x + 2.5, y - 2.5, p.x, y, '#ffd84a');
+} else if (A.art === 'finale' && !A.demo && A.phase === 'lauf' && !p.krone) pxnTextO(g, p.n.toUpperCase(), p.x, p.y - 30, p.fig.h || '#ffffff', 1, PXC.k);
+}
+function ppaFxMalen(g, A, fx) {
+A.fx.forEach(f => {
+const a = Math.max(0, f.life / f.max);
+if (f.typ === 's') { g.globalAlpha = a * .6; px72Kreis(g, f.x, f.y, f.r * (1.5 - a * .5), '#ffffff'); g.globalAlpha = 1; }
+else if (f.typ === 'f') { if (fx) px72Licht(g, f.x, f.y, 3.5, f.rgb, a); else pxRect(g, f.x, f.y, 1, 1, '#ffffff'); }
+else if (f.typ === 'w') { g.globalAlpha = Math.min(1, a * 1.5); pxRect(g, f.x, f.y, 1.6, 1.6, f.c); g.globalAlpha = 1; }
+else if (f.typ === 'r') { g.globalAlpha = a; pxnRing(g, f.x, f.y, 4 + (1 - a) * 14, '#ffffff'); g.globalAlpha = 1; }
+else if (f.typ === 'b') { g.globalAlpha = a; pxnRing(g, f.x, f.y, 8 + (1 - a) * 12, '#8ef3ff'); g.globalAlpha = 1; }
+else if (f.typ === 'k') { g.globalAlpha = Math.min(1, a * 2); const w = Math.abs(Math.cos(f.rot)) * 2.4 + .5; pxRect(g, f.x - w / 2, f.y - 1, w, 2, f.c); g.globalAlpha = 1; }
+});
+}
+function ppaUI(G, g, A, P, W, H, fx, t) {
+
+if (!A.demo && !A.aw && A.phase !== 'intro') {
+const x0 = W * .2, x1 = W * .8, y = 6, start = 0, ende = A.zielX || A.len;
+ppaRR(g, x0 - 4, y - 3, x1 - x0 + 8, 7, 3.5, 'rgba(20,20,52,.5)'); ppaRR(g, x0, y, x1 - x0, 1.5, 1, 'rgba(255,255,255,.55)');
+for (let k = 0; k < 4; k++) pxRect(g, x1 + 1, y - 2 + k * 1.5, 3, 1.5, k % 2 ? '#1d2440' : '#ffffff');
+const L = A.peng.filter(p => !p.ich).concat(A.lumi ? [A.lumi] : []);
+L.forEach(p => { const q = pxnCl((p.x - start) / Math.max(1, ende - start), 0, 1), cx = x0 + (x1 - x0) * q, r = p.ich ? 3.2 : 2.2;
+if (p.ich && fx) px72Licht(g, cx, y + .7, 7, '255,216,74', .7); px72Kreis(g, cx, y + .7, r + .8, PXC.k); px72Kreis(g, cx, y + .7, r, p.ich ? '#ffd84a' : p.c); });
+}
+if (A.demo) return;
+
+if (A.phase === 'intro' || A.phase === 'frage') {
+const q = A.phase === 'intro' ? Math.min(1, A.pt / .35) : 1, e = 1 - (1 - q) ** 3, off = (1 - e) * -W, y = H * .32;
+g.save(); g.translate(off, 0);
+const neig = 10;
+g.fillStyle = 'rgba(20,16,52,.55)'; g.beginPath(); g.moveTo(0, y - 4 + neig); g.lineTo(W, y - 4); g.lineTo(W, y + 46); g.lineTo(0, y + 46 + neig); g.closePath(); g.fill();
+g.fillStyle = P.akz; g.beginPath(); g.moveTo(0, y - 6 + neig); g.lineTo(W, y - 6); g.lineTo(W, y - 3); g.lineTo(0, y - 3 + neig); g.closePath(); g.fill();
+g.fillStyle = P.akz2; g.beginPath(); g.moveTo(0, y + 45 + neig); g.lineTo(W, y + 45); g.lineTo(W, y + 48); g.lineTo(0, y + 48 + neig); g.closePath(); g.fill();
+g.restore();
+const S = G.S, titel = ppaRundenName(A.w, A.art).toUpperCase(), sub = A.art === 'lauf' ? `DIE ERSTEN ${A.qual} KOMMEN WEITER` : A.art === 'finale' ? 'WER ZUERST DIE KRONE BERÜHRT, GEWINNT!' : `BLEIB OBEN! ${A.rausZiel} SCHEIDEN AUS`;
+const cx = W / 2 + off;
+pxnTextO(g, `RUNDE ${A.rd + 1} VON 3`, cx, y + 2, P.akz2, 1, PXC.k);
+pxnTextO(g, titel, cx, y + 13, '#ffffff', pxTextW(titel, 3) > W - 20 ? 2 : 3, PXC.k);
+pxnTextO(g, sub, cx, y + 37, '#fff3c4', 1, PXC.k);
+if (A.phase === 'intro' && A.pt > .8 && Math.floor(t * 2) % 2) pxnTextO(g, 'TIPP AUF ↑ ZUM ÜBERSPRINGEN', W / 2, H - 22, '#ffffff', 1, PXC.k);
+if (S && fx) px72Licht(g, cx, y + 18, 60, P.licht, .12);
+}
+if (A.phase === 'count') {
+const n = Math.ceil(3 - A.pt), f = (3 - A.pt) % 1, sc = 4 + Math.round(f * 2);
+if (fx) px72Licht(g, W / 2, H * .4, 36 + f * 20, P.nacht ? '255,58,216' : '255,236,120', .55);
+if (n > 0) pxnTextO(g, String(n), W / 2, H * .4 - 4 * sc, n === 1 ? '#5cc85c' : n === 2 ? '#ffd84a' : '#ff7ab8', sc, PXC.k);
+}
+pxnMsgDraw(g, G, W / 2, H * .38);
+}
+
+
+PXGEN.ppakrone = () => pxStrSpr(`
+..k.....k.....k..
+.kyk...kyk...kyk.
+.kyk...kyk...kyk.
+kyyyk.kyyyk.kyyyk
+kytyykyyyyykyyyyk
+kytyyyyyyyyyyyyyk
+kyyrryyyeeyyyrryk
+kyyrryyyeeyyyrryk
+kyyyyyyyyyyyyyyyk
+kYYYYYYYYYYYYYYYk
+kYtYtYtYtYtYtYtYk
+kkkkkkkkkkkkkkkkk`);
+PXGEN.ppakarte = () => {
+const [c, g] = pxCanvas(28, 24);
+pxRect(g, 0, 0, 28, 24, '#4a2aa8'); pxRect(g, 0, 0, 28, 7, '#6a4ad8');
+pxTri(g, 3, 0, -2, 17, 9, 17, '#7a5ae8'); pxTri(g, 25, 0, 19, 17, 30, 17, '#7a5ae8');
+for (let x = 0; x < 28; x += 2) pxRect(g, x, 13 + (x % 4 ? 1 : 0), 1, 1, ['#ffd84a', '#ff8ad8', '#5cc85c', '#ffffff'][(x / 2) % 4]);
+pxRect(g, 0, 18, 28, 6, '#ff8ad8'); pxRect(g, 0, 18, 28, 1.5, '#ffd0ec'); for (let x = 1; x < 28; x += 5) pxRect(g, x, 20, 2, 4, '#e86ab8');
+g.drawImage(pxSpr('ppakrone'), 11, 1);
+g.drawImage(pxSpr('pxnp_lj_0'), -3, 2);
+return c;
+};
+
+
+function ppaSim(sec, auto = true) {
+const G = PPA_G; if (!G || !G.A) return null; const A = G.A;
+if (auto) A.auto = true;
+for (let i = 0; i < sec * 60 && G.A === A && !PXASK && !G.run.paused && A.phase !== 'aus'; i++) ppaUpdate(G, 1 / 60);
+return ppaInfo();
+}
+function ppaInfo() {
+const G = PPA_G, A = G && G.A; if (!A) return null; const l = A.lumi;
+return { art: A.art, phase: A.phase, rd: A.rd, rt: Math.round(A.rt * 10) / 10, demo: A.demo, ziel: A.ziel.length, qual: A.qual, raus: A.raus.length, rausZiel: A.rausZiel, len: A.len, mods: A.mods || null,
+lumi: l && { x: Math.round(l.x), y: Math.round(l.y), fertig: !!l.fertig, raus: l.raus, platz: l.platz, turbo: l.turbo, schild: l.schild }, weiter: A.weiter && A.weiter.map(p => p.fk), sieger: A.sieger && A.sieger.fk,
+peng: A.peng.map(p => ({ k: p.fk, x: Math.round(p.x), y: Math.round(p.y), fertig: !!p.fertig, raus: p.raus })) };
+}
+
+Object.assign(PX_NEW, { pparty: 'Neu' });
+pxReg({ id: 'pparty', t: 'Pinguin-Party', d: 'Eine Party-Show mit acht Pinguinen: Wettlauf mit Hämmern und Hüpfpilzen, Überleben auf schmelzenden Schollen und das große Kronen-Finale!', e: '👑', i: 'ppakarte_a_0', tag: 'Rennen', o: 1.5,
+start: ppaStart, prog: () => { const s = pxS().pparty; const p = pxnProg('pparty'); return isObj(s) && s.siege ? `${p} · 👑 ${s.siege}` : p; } });
+
+/*@@src frucht7480.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+const FRR_WELTEN = [
+{ n: 'Plus-Strand', i: '➕', farbe: '#1f9fc4', art: 'strand', klinge: '120,220,255' },
+{ n: 'Minus-Plantage', i: '➖', farbe: '#3a9a3a', art: 'plantage', klinge: '200,255,120' },
+{ n: 'Hunderter-Markt', i: '💯', farbe: '#d9661a', art: 'markt', klinge: '255,210,120' },
+{ n: 'Einmaleins-Vulkan', i: '✖️', farbe: '#b8322a', art: 'vulkan', klinge: '255,140,80' }];
+const FRR_ARTEN = [['plus10', 'plus20', 'plus20u', 'doppel', 'plus3'], ['minus10', 'minus20', 'minus20u', 'ergaenz', 'pm20'],
+['zehner', 'ze_e', 'ze_z', 'ze_eu', 'ze_ze'], ['mal2510', 'mal34', 'malalle', 'geteilt', 'malgeteilt']];
+const FRR_TEXT = [['Plus bis 10', 'Plus bis 20', 'Plus mit Zehner-Sprung', 'Verdoppeln', 'Drei Zahlen plus'],
+['Minus bis 10', 'Minus bis 20', 'Minus mit Zehner-Sprung', 'Ergänzen', 'Plus und Minus'],
+['Mit Zehnern', 'Zehner und Einer', 'Plus und minus Zehner', 'Über den Zehner', 'Zwei Zahlen bis 100'],
+['Einmaleins mit 2, 5 und 10', 'Einmaleins mit 3 und 4', 'Das ganze Einmaleins', 'Geteilt', 'Mal und geteilt']];
+function frrLevel(w, l) {
+const n = [6, 6, 5, 5][w] + l, plus = w >= 2 ? 3 : 4;
+return { w, l, welt: FRR_WELTEN[w], T: 60 + w * 8, rate: 1, igel: 0, typ: 'rechnen', art: FRR_ARTEN[w][l], thema: FRR_TEXT[w][l],
+sorten: [[0, 1, 2, 3, 4], [2, 4, 7, 3, 5], [6, 5, 1, 10, 0, 7], [9, 8, 7, 4, 2, 0]][w], ziel: -1, power: l >= 1, n, s: [n + plus, n + plus * 2],
+falsch: l < 2 ? 2 : 3, txt: `${FRR_TEXT[w][l]}: Löse ${n} Aufgaben!` };
+}
+
+function frrAufgabe(L, alt) {
+const z = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+let q = '', a = 0, say = '';
+for (let v = 0; v < 30; v++) {
+const art = L.art;
+if (art === 'plus10') { const x = z(1, 9), y = z(1, 10 - x); q = `${x} + ${y}`; a = x + y; }
+else if (art === 'plus20') { const x = z(11, 18), y = z(1, 19 - x); q = Math.random() < .5 ? `${x} + ${y}` : `${y} + ${x}`; a = x + y; }
+else if (art === 'plus20u') { const x = z(3, 9), y = z(11 - x, 9); q = `${x} + ${y}`; a = x + y; }
+else if (art === 'doppel') { if (Math.random() < .6) { const x = z(2, 10); q = `${x} + ${x}`; a = 2 * x; } else { const x = z(3, 9), y = x + (Math.random() < .5 ? 1 : -1); q = `${x} + ${y}`; a = x + y; } }
+else if (art === 'plus3') { const x = z(2, 7), y = z(1, 6), w = z(1, Math.max(1, 20 - x - y)); q = `${x} + ${y} + ${w}`; a = x + y + w; }
+else if (art === 'minus10') { const x = z(3, 10), y = z(1, x - 1); q = `${x} − ${y}`; a = x - y; }
+else if (art === 'minus20') { const x = z(12, 19), y = z(1, x - 11); q = `${x} − ${y}`; a = x - y; }
+else if (art === 'minus20u') { const x = z(11, 17), y = z(x - 9, 9); q = `${x} − ${y}`; a = x - y; }
+else if (art === 'ergaenz') { const x = z(3, 12), s = z(Math.max(x + 2, 10), 20); q = `${x} + ? = ${s}`; a = s - x; }
+else if (art === 'pm20') { if (Math.random() < .5) { const x = z(4, 12), y = z(2, 20 - x); q = `${x} + ${y}`; a = x + y; } else { const x = z(8, 20), y = z(2, Math.min(9, x - 1)); q = `${x} − ${y}`; a = x - y; } }
+else if (art === 'zehner') { const x = z(1, 8) * 10; if (Math.random() < .5) { const y = z(1, 9 - x / 10) * 10; q = `${x} + ${y}`; a = x + y; } else { const x2 = x + 10, y = z(1, x2 / 10 - 1) * 10; q = `${x2} − ${y}`; a = x2 - y; } }
+else if (art === 'ze_e') { const t = z(2, 9) * 10, e = z(1, 7), y = z(1, 9 - e); if (Math.random() < .5) { q = `${t + e} + ${y}`; a = t + e + y; } else { const e2 = z(3, 9), y2 = z(1, e2 - 1); q = `${t + e2} − ${y2}`; a = t + e2 - y2; } }
+else if (art === 'ze_z') { const x = z(12, 79), y = z(1, Math.min(9 - Math.floor(x / 10), 6)) * 10; if (Math.random() < .5 || x < 30) { q = `${x} + ${y}`; a = x + y; } else { const y2 = z(1, Math.floor(x / 10) - 1) * 10; q = `${x} − ${y2}`; a = x - y2; } }
+else if (art === 'ze_eu') { if (Math.random() < .5) { const t = z(1, 8) * 10, e = z(4, 9), y = z(10 - e, 9); q = `${t + e} + ${y}`; a = t + e + y; } else { const t = z(2, 9) * 10, e = z(1, 6), y = z(e + 1, 9); q = `${t + e} − ${y}`; a = t + e - y; } }
+else if (art === 'ze_ze') { if (Math.random() < .5) { const x1 = z(1, 6), y1 = z(1, 8 - x1), x0 = z(0, 6), y0 = z(1, 9 - x0); q = `${x1 * 10 + x0} + ${y1 * 10 + y0}`; a = (x1 + y1) * 10 + x0 + y0; } else { const x1 = z(3, 9), y1 = z(1, x1 - 1), x0 = z(2, 9), y0 = z(1, x0); q = `${x1 * 10 + x0} − ${y1 * 10 + y0}`; a = (x1 - y1) * 10 + x0 - y0; } }
+else if (art === 'mal2510' || art === 'mal34' || art === 'malalle') { const R = art === 'mal2510' ? [2, 5, 10] : art === 'mal34' ? [3, 4] : [2, 3, 4, 5, 6, 7, 8, 9, 10], r = R[z(0, R.length - 1)], x = z(1, 10); q = Math.random() < .5 ? `${x} · ${r}` : `${r} · ${x}`; a = x * r; }
+else if (art === 'geteilt') { const r = [2, 5, 10, 3, 4][z(0, 4)], x = z(1, 10); q = `${x * r} : ${r}`; a = x; }
+else { if (Math.random() < .5) { const r = z(2, 10), x = z(2, 10); q = `${x} · ${r}`; a = x * r; } else { const r = z(2, 10), x = z(1, 10); q = `${x * r} : ${r}`; a = x; } }
+if (!alt || q !== alt.q) break;
+}
+say = q.replace(/−/g, 'minus').replace(/\+/g, 'plus').replace(/·/g, 'mal').replace(/:/g, 'geteilt durch').replace('?', 'wie viel').replace('=', 'gleich');
+return { q, a, say, falsch: frrFalsch(L, a, q) };
+}
+
+function frrFalsch(L, a, q) {
+const k = [a + 1, a - 1, a + 2, a - 2], mal = /·/.test(q), m = /(\d+) · (\d+)/.exec(q);
+if (a >= 20 || L.w >= 2) k.push(a + 10, a - 10);
+if (m) { const x = +m[1], y = +m[2]; k.push(a + x, a - x, a + y, a - y); }
+if (a >= 12 && a % 10 !== Math.floor(a / 10) % 10 && a < 100) k.push((a % 10) * 10 + Math.floor(a / 10));
+const ok = [...new Set(k)].filter(v => v >= 0 && v !== a && v <= (mal ? 110 : 100));
+const aus = []; while (aus.length < L.falsch && ok.length) aus.push(ok.splice(Math.floor(Math.random() * ok.length), 1)[0]);
+return aus;
+}
+FUN_GAMES.rechenschnitt = { c: 'hits', t: 'Rechen-Schnitt', d: 'Oben steht eine Rechenaufgabe, das Obst fliegt mit Zahlen hoch: Schneide nur die richtige Antwort! Plus, Minus, bis 100 und Einmaleins in 20 Leveln.', i: '🔢' };
+FUN_IMPL.rechenschnitt = stage => frSpiel(stage, 'rechnen');
 
 /*@@src druck7360.js@@*/
 
