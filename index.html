@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-IqgKuUouFu/+utiLm4RRgtThvUXr9oLUTHD4J5eNip4=' 'sha256-UuzU9ONraygTQPjNj2YAk2crhLPmoG+HJLkNcuFJbHE=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-lXipetMrgI0WujqjNg7I4auzMSt+Rj3sV8G7O7o+hUE=' 'sha256-hdvGA7+gpk7dzwA/Dt3wR1C3FUGXgk5pAHX5DBAE7rE=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -5525,6 +5525,12 @@ background: linear-gradient(180deg, #fffcf4, #f6e6c8); box-shadow: 0 8px 0 #d9b9
 .fkt-maskott svg { width: 86px; height: auto; display: block; }
 .fkt-neu { display: flex; align-items: center; gap: 10px; text-align: left; margin: 8px 0; padding: 8px 12px; border-radius: 16px; background: #e8f4ff; box-shadow: inset 0 -2px 0 #c6dcf2; font-weight: 700; color: #23406e; }
 .fkt-neu img { width: 46px; height: 46px; flex: none; }
+.fkt-lv.hart:not(.gesperrt) { background: radial-gradient(circle at 35% 30%, #f3e2ff, #b77cf0 60%, #7a3fc0); color: #fff; box-shadow: 0 5px 0 #5a2a9a, 0 8px 14px rgba(0, 0, 0, .25); }
+.fkt-lv.hart:not(.gesperrt) small { color: #fff3a0; }
+.fkt-lv.hart::after { content: '💪'; position: absolute; top: -10px; right: -6px; font-size: 18px; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .3)); }
+.fkt-hartzeile { margin: 4px 0 8px; padding: 6px 12px; border-radius: 14px; background: #f1e4ff; color: #5a2a9a; font-weight: 800; }
+.fkt-karte2.hart { box-shadow: 0 0 0 4px #b77cf0, 0 12px 30px rgba(0, 0, 0, .3); }
+.fkt-truhe-auf.hart { background: #f1e4ff; box-shadow: inset 0 -2px 0 #d8bdf5; }
 .gw-row.n4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 @media (max-width: 1100px) { .gw-row.n4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .gw-row.n4 { grid-template-columns: 1fr; } }
@@ -11186,8 +11192,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.56.1';
-var MAP = {"probe":0,"files":[[11176,"fehler_kern.js"],[11466,null],[11468,"data.js"],[12277,"data_more.js"],[12656,"data_su2.js"],[12886,"data_es.js"],[13259,"data_wissen.js"],[13461,"data_v21.js"],[14150,"data_v24.js"],[14647,"data_v25.js"],[15138,"data_v26.js"],[15237,"data_v29.js"],[15549,"data_v30.js"],[15910,"data_v31.js"],[16216,"data_kunst.js"],[16413,"data_v214.js"],[16516,"data_v216.js"],[16809,"schrift.js"],[17113,"eingabe.js"],[17324,"data_k34m.js"],[17847,"data_k34d.js"],[18201,"data_k34s.js"],[18659,"data_v224.js"],[19534,"data_v225w.js"],[19903,"data_v225k.js"],[20347,"data_herz.js"],[20701,"data_fb226.js"],[20844,"data_tf226.js"],[21051,"data_v227a.js"],[22159,"data_v227b.js"],[23113,"data_h28b.js"],[23153,"data_l28a.js"],[24019,"data_l28b.js"],[25199,"data_schaetz.js"],[25681,"data_party8.js"],[25731,"data_alce.js"],[26406,"data_alce2.js"],[26655,"data_alce3.js"],[27072,"data_alce4.js"],[27898,"registry.js"],[28412,"app.js"],[29771,"fun.js"],[30372,"fun2.js"],[30688,"atelier.js"],[31062,"kunst225.js"],[31252,"herz.js"],[31616,"reise.js"],[31918,"iglu.js"],[32084,"offline.js"],[32266,"party.js"],[32750,"meine.js"],[33106,"loeffel.js"],[33277,"trend.js"],[33819,"fun228a.js"],[34681,"fun228b.js"],[35358,"kueche.js"],[36397,"stimme.js"],[36452,"klassen.js"],[36605,"freunde_vorab.js"],[36626,"mut.js"],[37048,"schule.js"],[37537,"fussball226.js"],[37859,"schaetzen.js"],[38290,"party8.js"],[38909,"tiere.js"],[39368,"fussball232.js"],[39583,"party8b.js"],[39885,"weg.js"],[40106,"px.js"],[40562,"px_fein.js"],[40639,"px_data.js"],[40896,"pxwelt.js"],[40980,"px_abenteuer.js"],[41813,"px_abenteuer2.js"],[42568,"px_abenteuer3.js"],[42959,"px_abenteuer4.js"],[43169,"px_baukasten.js"],[43296,"px_abenteuer_fein.js"],[43525,"px_abenteuer_fein2.js"],[43877,"px_abenteuer5.js"],[44284,"px_abenteuer6.js"],[44561,"px_abenteuer7.js"],[44917,"px_level300.js"],[45468,"px_schwach300.js"],[45542,"px_zwei300.js"],[45656,"px_abenteuer8.js"],[46013,"px_abenteuer9.js"],[46367,"px_level660.js"],[46708,"px_abenteuer10.js"],[46857,"px_level730.js"],[46946,"px_abenteuer11.js"],[47100,"px_level740.js"],[47189,"px_geist740.js"],[47285,"px_abenteuer12.js"],[47431,"px_level760.js"],[47520,"px_abenteuer13.js"],[47656,"px_level770.js"],[47745,"px_abenteuer14.js"],[47869,"px_level7130.js"],[47958,"px_abenteuer15.js"],[48125,"px_level7180.js"],[48391,"px_abenteuer16.js"],[48622,"px_level7270.js"],[48796,"px_abenteuer17.js"],[48996,"px_level7440.js"],[49085,"px_abenteuer18.js"],[49251,"px_level7460.js"],[49340,"lumicheckt300.js"],[49533,"schreiben300.js"],[49747,"rechenkarte300.js"],[49867,"einmaleins730.js"],[50044,"lerncheck300.js"],[50267,"material300.js"],[50597,"lernweg300.js"],[51121,"px_ski.js"],[51763,"px_wurf.js"],[52292,"px_insel.js"],[53493,"px_kicker.js"],[54428,"px_eis.js"],[55414,"px_run.js"],[56730,"px_brk.js"],[57692,"px_pol.js"],[59043,"px_frog.js"],[60303,"px_angel.js"],[61618,"px_golf.js"],[62652,"px_tauch.js"],[63917,"px_hockey.js"],[64873,"px_lab.js"],[66208,"px_plopp.js"],[67414,"px_stadion.js"],[68925,"px_stadion2.js"],[68977,"px_training.js"],[69346,"cm.js"],[69836,"cmwelt.js"],[69892,"cm_baeck.js"],[70685,"cm_bahn.js"],[71449,"cm_detek.js"],[72166,"cm_markt.js"],[72879,"ff.js"],[73036,"ff_mathe.js"],[75026,"ff_deutsch.js"],[76618,"ff_sach_a.js"],[78878,"ff_sach_b.js"],[81108,"ff_sprachen.js"],[83520,"zm.js"],[84433,"tt.js"],[84646,"data_tagebuch.js"],[84689,"data_hoerspiel.js"],[84848,"leseecke.js"],[85175,"kt.js"],[85478,"comicbuch.js"],[85756,"alce.js"],[85919,"alce_aufg.js"],[86110,"formen.js"],[86561,"data_formen.js"],[86802,"data_formen2.js"],[87024,"spielzeit.js"],[87246,"data_faktmeinung.js"],[87365,"data_es248.js"],[87652,"data_en249.js"],[87891,"data_wissen249.js"],[88322,"data_kunst249.js"],[88605,"data_fussball250.js"],[88730,"data_werte252.js"],[88983,"data_lesen252.js"],[89044,"data_k34_252.js"],[89130,"art254.js"],[89248,"data_werte255.js"],[89386,"data_lesen255.js"],[89522,"forscher255.js"],[89670,"zufall250.js"],[89716,"stufe259.js"],[89726,"advent.js"],[89989,"wdh.js"],[90087,"eswarm288.js"],[90138,"abwechslung294.js"],[90213,"bilder293a.js"],[90303,"bilder293b.js"],[90433,"bilder293c.js"],[90531,"bilder293d.js"],[90653,"bilder293e.js"],[90817,"bilder293f.js"],[90898,"bilder292.js"],[91344,"denk.js"],[91381,"data_viaje265.js"],[91524,"klassenarbeit.js"],[91657,"quizduell.js"],[91780,"neu267.js"],[92045,"prog.js"],[92150,"lernstand.js"],[92217,"blatt.js"],[92319,"uebung295.js"],[92641,"schuh296.js"],[92849,"uebung297.js"],[93236,"minus298.js"],[93477,"schrift299.js"],[93605,"data_es271.js"],[93719,"plus269.js"],[93813,"schach.js"],[94045,"schachtaktik.js"],[94297,"schachreise740.js"],[94382,"fun270.js"],[94545,"data_neu274.js"],[94762,"plus272.js"],[94816,"spiele274.js"],[94939,"kasten.js"],[95043,"erklaer.js"],[95156,"apa.js"],[95237,"neu276.js"],[95378,"spiele276.js"],[95428,"neu277.js"],[95607,"spiele277.js"],[95862,"lernen278.js"],[96133,"spiele278.js"],[96476,"lernen279.js"],[96802,"lernen279b.js"],[97211,"spanisch280.js"],[97503,"spanisch283.js"],[97736,"mehr281.js"],[97882,"grafik280.js"],[98261,"tiefsee280.js"],[98539,"abenteuer280.js"],[98751,"abenteuer281.js"],[98863,"design281.js"],[98995,"party281.js"],[99126,"grafik281.js"],[99343,"traumtor292.js"],[99550,"kart293.js"],[99827,"lumi_live.js"],[99943,"sicher.js"],[100127,"stil.js"],[100181,"zurueck287.js"],[100224,"nfbilder300.js"],[100387,"formen300.js"],[100998,"musik300.js"],[101210,"lernweg300b.js"],[101333,"lernweg300c.js"],[101493,"espanol300.js"],[101599,"fabel310_bild.js"],[101850,"fabel310.js"],[102241,"eisbude310.js"],[102467,"turbo310.js"],[102672,"sumo310.js"],[102807,"beifahrer310.js"],[102882,"dreier310.js"],[102998,"ring310.js"],[103107,"loch330.js"],[103457,"reise340.js"],[103527,"fisch340.js"],[104083,"rutsche340.js"],[104494,"knobel340.js"],[104732,"frucht350.js"],[105096,"vulkan350.js"],[105339,"delfin350.js"],[105534,"musik350.js"],[105704,"arcade360.js"],[105820,"strasse360.js"],[106116,"blasen360.js"],[106324,"meer360.js"],[106493,"spirale360.js"],[106657,"sterne360.js"],[106864,"alt360a.js"],[107134,"alt360b.js"],[107327,"alt360c.js"],[107581,"alt360d.js"],[107744,"alt370a.js"],[107941,"alt370b.js"],[108145,"alt370c.js"],[108283,"gl390.js"],[108526,"lauf390.js"],[109035,"ab3_level.js"],[109380,"abenteuer400.js"],[109874,"figuren410.js"],[109969,"kart410.js"],[110322,"show410.js"],[110637,"ball410.js"],[110950,"fussball420.js"],[111375,"farbe420.js"],[111656,"flug430.js"],[111846,"sport430.js"],[112217,"insel440.js"],[112497,"buddel440.js"],[112856,"party450.js"],[113264,"tiere450.js"],[113676,"malbuch460a.js"],[113999,"malbuch460b.js"],[114258,"malbuch460c.js"],[114363,"malkunst590.js"],[114905,"malweihn7180.js"],[115316,"malweihn7230.js"],[115647,"malweich7240.js"],[116191,"malweich7250.js"],[116521,"malszene7260.js"],[117331,"airhockey470.js"],[117608,"zwei480.js"],[117642,"minigolf480.js"],[117919,"schneeball480.js"],[118217,"billard480.js"],[118442,"kissen490.js"],[118788,"gleiter490.js"],[119162,"koch490.js"],[119596,"pxzwei501.js"],[119619,"belohnung311.js"],[119780,"belohnung480.js"],[119863,"einst502.js"],[119904,"pixmal510_bilder.js"],[120216,"pixmal530_bilder.js"],[120338,"pixmal7180_bilder.js"],[120378,"pixmal510.js"],[120980,"druck311.js"],[121162,"zwei580.js"],[121349,"gym550.js"],[121673,"gym550_mathe5.js"],[121941,"gym550_deutsch5.js"],[122145,"gym550_englisch5.js"],[122256,"gym550_nawi5.js"],[122519,"gym550_gesell5.js"],[122753,"gym550_mehr5.js"],[122907,"gym600_mathe6.js"],[123153,"gym600_deutsch6.js"],[123315,"gym600_englisch6.js"],[123468,"gym600_nawi6.js"],[123756,"gym600_gesell6.js"],[123961,"gym630_mathe7.js"],[124242,"gym630_mathe8.js"],[124461,"gym630_deutsch.js"],[124733,"gym630_englisch.js"],[124953,"gym630_nawi7.js"],[125201,"gym630_nawi8.js"],[125441,"gym630_gesell.js"],[125817,"gym630_mehr.js"],[126185,"gym700_5.js"],[126720,"gym700_6a.js"],[127111,"gym700_6b.js"],[127471,"gym720_7a.js"],[127776,"gym720_7b.js"],[128165,"gym720_8a.js"],[128448,"gym720_8b.js"],[128963,"gym730_56.js"],[129180,"gym740_mehr.js"],[129349,"gym740_9.js"],[129735,"gym750_d5.js"],[129864,"gym750_e5.js"],[130070,"gym750_e67.js"],[130165,"gym750_nawi.js"],[130310,"gym750_gesell.js"],[130463,"gym750_mathe.js"],[130734,"gym790_9m.js"],[131046,"gym790_9de.js"],[131485,"gym790_9n.js"],[131898,"gym790_9g.js"],[132285,"gym790_tief.js"],[132579,"gym7100_9.js"],[132757,"gym7130_10m.js"],[133196,"gym7130_10g.js"],[133578,"gym7130_10s.js"],[133797,"k2_610.js"],[133876,"k2_sach610a.js"],[134125,"k2_sach610b.js"],[134620,"k2_deutsch610.js"],[134954,"k2_englisch610.js"],[135119,"k34_650.js"],[135396,"k34_sach650b.js"],[135705,"k34_sach650c.js"],[136134,"k34_deutsch650.js"],[136513,"k34_mehr650.js"],[137185,"lern670.js"],[137261,"werte680.js"],[137683,"kunst680.js"],[138089,"englisch680.js"],[138309,"englisch750.js"],[138507,"kunst690.js"],[138601,"hoeren690.js"],[138743,"werte700.js"],[139013,"kunst700.js"],[139345,"es710.js"],[139800,"mehr710.js"],[140157,"es720.js"],[140669,"mehr730.js"],[140936,"mehr730d.js"],[141040,"mathe740.js"],[141321,"es740.js"],[141405,"es750.js"],[141553,"deutsch740.js"],[141724,"deutsch750.js"],[141940,"spiele760.js"],[142170,"lernen770.js"],[142397,"m4_7100.js"],[142644,"k4_7100.js"],[143007,"musport_7110.js"],[143688,"fit_7130.js"],[143824,"es7130.js"],[143944,"kunst7140.js"],[143988,"lehrplan7140.js"],[144176,"merkblatt7140.js"],[144465,"ratebremse770.js"],[144521,"pixel611.js"],[144557,"px620.js"],[144744,"px_arena.js"],[145137,"px_billard.js"],[145398,"px_koch.js"],[145797,"px_kart.js"],[146157,"px640.js"],[146180,"px_kissen.js"],[146561,"px_autoball.js"],[146856,"px_buddel.js"],[147088,"px_inselab.js"],[147320,"px720.js"],[147439,"px_tennis.js"],[147832,"px_natur.js"],[148396,"px_zweiweg.js"],[148774,"px_takt.js"],[149119,"px_buch.js"],[149494,"px_dorf.js"],[149904,"px_turm770.js"],[150196,"px_schlange770.js"],[150399,"px_bloecke770.js"],[150621,"px_kraft7180.js"],[151072,"px_karriere7180.js"],[151387,"px_tierfreunde7180.js"],[151659,"px_geschichte7180.js"],[151926,"lg800_basis.js"],[152090,"lg800_garten.js"],[152315,"lg800_bahnhof.js"],[152539,"lg800_karte.js"],[152828,"gym800_koord.js"],[152978,"lg810_kombi.js"],[153213,"lg810_buecherei.js"],[153430,"uebung7190.js"],[153716,"uebung7200.js"],[153986,"uebung7210.js"],[154114,"uebung7220.js"],[154416,"uebung7280.js"],[154976,"uebung7281.js"],[155314,"klasse7320.js"],[155832,"klasse7321.js"],[156288,"klasse7322.js"],[156604,"klasse7330.js"],[156902,"klasse7331.js"],[157152,"klasse7332.js"],[157389,"aufg7340.js"],[157823,"neu7340a.js"],[158037,"neu7340b.js"],[158144,"neu7340c.js"],[158286,"lernweg7350.js"],[158382,"lernweg7351.js"],[158536,"lernweg7360.js"],[158695,"kurs7370.js"],[159099,"schreiben7380.js"],[159483,"verkehr7380.js"],[159714,"kl34_7380.js"],[160178,"dicht7390.js"],[160391,"gym7280.js"],[160764,"gym7340.js"],[160911,"gym7341.js"],[161088,"schlitten7280.js"],[161425,"px_comic7290.js"],[161562,"px_comicfig7300.js"],[161871,"px_comicfig7310.js"],[162661,"px_comicfig7320.js"],[163347,"px_kulisse7410.js"],[163560,"px_kulisse7430.js"],[163647,"data_vokabel7420.js"],[164248,"data_vokabel7430.js"],[164493,"vokabel7420.js"],[164731,"reisetag7440.js"],[164845,"bordbuch7440.js"],[165036,"auftrag7440.js"],[165164,"seil7470.js"],[165494,"farbe7470.js"],[165736,"px_party7480.js"],[166721,"frucht7480.js"],[166792,"px_rallye7490.js"],[167277,"px_leucht7490.js"],[167645,"px_turbo7500.js"],[168061,"px_jetpack7500.js"],[168425,"px_flipper7500.js"],[168687,"px_suw7510_kern.js"],[169572,"px_suw7510_gegner.js"],[169949,"px_suw7510_figuren.js"],[170293,"px_suw7510_bild.js"],[170796,"px_suw7510_musik.js"],[170914,"px_suw7510_karte.js"],[171308,"px_suw7520_extra.js"],[171457,"px_suw7510_level.js"],[171598,"px_leg7520_welt.js"],[171658,"px_leg7520_figuren.js"],[172017,"px_leg7520_gegner.js"],[172219,"px_leg7520_kern.js"],[172854,"px_leg7520_bild.js"],[173289,"formen7530.js"],[173470,"lern7530_mathe.js"],[173711,"lern7530_deutsch.js"],[173898,"lern7530_englisch.js"],[173980,"lern7530_sach.js"],[174124,"lern7530_gym5.js"],[174204,"lern7530.js"],[174501,"funkel7560_kern.js"],[174881,"funkel7560_level.js"],[175015,"funkel7560_bild.js"],[175325,"funkel7560.js"],[175810,"druck7360.js"],[175923,"freunde.js"],[176060,"start.js"],[176070,null],[176080,null]]};
+var VER = '7.57.0';
+var MAP = {"probe":0,"files":[[11182,"fehler_kern.js"],[11472,null],[11474,"data.js"],[12283,"data_more.js"],[12662,"data_su2.js"],[12892,"data_es.js"],[13265,"data_wissen.js"],[13467,"data_v21.js"],[14156,"data_v24.js"],[14653,"data_v25.js"],[15144,"data_v26.js"],[15243,"data_v29.js"],[15555,"data_v30.js"],[15916,"data_v31.js"],[16222,"data_kunst.js"],[16419,"data_v214.js"],[16522,"data_v216.js"],[16815,"schrift.js"],[17119,"eingabe.js"],[17330,"data_k34m.js"],[17853,"data_k34d.js"],[18207,"data_k34s.js"],[18665,"data_v224.js"],[19540,"data_v225w.js"],[19909,"data_v225k.js"],[20353,"data_herz.js"],[20707,"data_fb226.js"],[20850,"data_tf226.js"],[21057,"data_v227a.js"],[22165,"data_v227b.js"],[23119,"data_h28b.js"],[23159,"data_l28a.js"],[24025,"data_l28b.js"],[25205,"data_schaetz.js"],[25687,"data_party8.js"],[25737,"data_alce.js"],[26412,"data_alce2.js"],[26661,"data_alce3.js"],[27078,"data_alce4.js"],[27904,"registry.js"],[28418,"app.js"],[29778,"fun.js"],[30379,"fun2.js"],[30695,"atelier.js"],[31069,"kunst225.js"],[31259,"herz.js"],[31623,"reise.js"],[31925,"iglu.js"],[32091,"offline.js"],[32273,"party.js"],[32757,"meine.js"],[33113,"loeffel.js"],[33284,"trend.js"],[33826,"fun228a.js"],[34688,"fun228b.js"],[35365,"kueche.js"],[36404,"stimme.js"],[36459,"klassen.js"],[36612,"freunde_vorab.js"],[36633,"mut.js"],[37055,"schule.js"],[37544,"fussball226.js"],[37866,"schaetzen.js"],[38297,"party8.js"],[38916,"tiere.js"],[39375,"fussball232.js"],[39590,"party8b.js"],[39892,"weg.js"],[40113,"px.js"],[40569,"px_fein.js"],[40646,"px_data.js"],[40903,"pxwelt.js"],[40987,"px_abenteuer.js"],[41820,"px_abenteuer2.js"],[42575,"px_abenteuer3.js"],[42966,"px_abenteuer4.js"],[43176,"px_baukasten.js"],[43303,"px_abenteuer_fein.js"],[43532,"px_abenteuer_fein2.js"],[43884,"px_abenteuer5.js"],[44291,"px_abenteuer6.js"],[44568,"px_abenteuer7.js"],[44924,"px_level300.js"],[45475,"px_schwach300.js"],[45549,"px_zwei300.js"],[45663,"px_abenteuer8.js"],[46020,"px_abenteuer9.js"],[46374,"px_level660.js"],[46715,"px_abenteuer10.js"],[46864,"px_level730.js"],[46953,"px_abenteuer11.js"],[47107,"px_level740.js"],[47196,"px_geist740.js"],[47292,"px_abenteuer12.js"],[47438,"px_level760.js"],[47527,"px_abenteuer13.js"],[47663,"px_level770.js"],[47752,"px_abenteuer14.js"],[47876,"px_level7130.js"],[47965,"px_abenteuer15.js"],[48132,"px_level7180.js"],[48398,"px_abenteuer16.js"],[48629,"px_level7270.js"],[48803,"px_abenteuer17.js"],[49003,"px_level7440.js"],[49092,"px_abenteuer18.js"],[49258,"px_level7460.js"],[49347,"lumicheckt300.js"],[49540,"schreiben300.js"],[49754,"rechenkarte300.js"],[49874,"einmaleins730.js"],[50051,"lerncheck300.js"],[50274,"material300.js"],[50604,"lernweg300.js"],[51128,"px_ski.js"],[51770,"px_wurf.js"],[52299,"px_insel.js"],[53500,"px_kicker.js"],[54435,"px_eis.js"],[55421,"px_run.js"],[56737,"px_brk.js"],[57699,"px_pol.js"],[59050,"px_frog.js"],[60310,"px_angel.js"],[61625,"px_golf.js"],[62659,"px_tauch.js"],[63924,"px_hockey.js"],[64880,"px_lab.js"],[66215,"px_plopp.js"],[67421,"px_stadion.js"],[68932,"px_stadion2.js"],[68984,"px_training.js"],[69353,"cm.js"],[69843,"cmwelt.js"],[69899,"cm_baeck.js"],[70692,"cm_bahn.js"],[71456,"cm_detek.js"],[72173,"cm_markt.js"],[72886,"ff.js"],[73043,"ff_mathe.js"],[75033,"ff_deutsch.js"],[76625,"ff_sach_a.js"],[78885,"ff_sach_b.js"],[81115,"ff_sprachen.js"],[83527,"zm.js"],[84440,"tt.js"],[84653,"data_tagebuch.js"],[84696,"data_hoerspiel.js"],[84855,"leseecke.js"],[85182,"kt.js"],[85485,"comicbuch.js"],[85763,"alce.js"],[85926,"alce_aufg.js"],[86117,"formen.js"],[86568,"data_formen.js"],[86809,"data_formen2.js"],[87031,"spielzeit.js"],[87253,"data_faktmeinung.js"],[87372,"data_es248.js"],[87659,"data_en249.js"],[87898,"data_wissen249.js"],[88329,"data_kunst249.js"],[88612,"data_fussball250.js"],[88737,"data_werte252.js"],[88990,"data_lesen252.js"],[89051,"data_k34_252.js"],[89137,"art254.js"],[89255,"data_werte255.js"],[89393,"data_lesen255.js"],[89529,"forscher255.js"],[89677,"zufall250.js"],[89723,"stufe259.js"],[89733,"advent.js"],[89996,"wdh.js"],[90094,"eswarm288.js"],[90145,"abwechslung294.js"],[90220,"bilder293a.js"],[90310,"bilder293b.js"],[90440,"bilder293c.js"],[90538,"bilder293d.js"],[90660,"bilder293e.js"],[90824,"bilder293f.js"],[90905,"bilder292.js"],[91351,"denk.js"],[91388,"data_viaje265.js"],[91531,"klassenarbeit.js"],[91664,"quizduell.js"],[91787,"neu267.js"],[92052,"prog.js"],[92157,"lernstand.js"],[92224,"blatt.js"],[92326,"uebung295.js"],[92648,"schuh296.js"],[92856,"uebung297.js"],[93243,"minus298.js"],[93484,"schrift299.js"],[93612,"data_es271.js"],[93726,"plus269.js"],[93820,"schach.js"],[94052,"schachtaktik.js"],[94304,"schachreise740.js"],[94389,"fun270.js"],[94552,"data_neu274.js"],[94769,"plus272.js"],[94823,"spiele274.js"],[94946,"kasten.js"],[95050,"erklaer.js"],[95163,"apa.js"],[95244,"neu276.js"],[95385,"spiele276.js"],[95435,"neu277.js"],[95614,"spiele277.js"],[95869,"lernen278.js"],[96140,"spiele278.js"],[96483,"lernen279.js"],[96809,"lernen279b.js"],[97218,"spanisch280.js"],[97510,"spanisch283.js"],[97743,"mehr281.js"],[97889,"grafik280.js"],[98268,"tiefsee280.js"],[98546,"abenteuer280.js"],[98758,"abenteuer281.js"],[98870,"design281.js"],[99002,"party281.js"],[99133,"grafik281.js"],[99350,"traumtor292.js"],[99557,"kart293.js"],[99834,"lumi_live.js"],[99950,"sicher.js"],[100134,"stil.js"],[100188,"zurueck287.js"],[100231,"nfbilder300.js"],[100394,"formen300.js"],[101005,"musik300.js"],[101217,"lernweg300b.js"],[101340,"lernweg300c.js"],[101500,"espanol300.js"],[101606,"fabel310_bild.js"],[101857,"fabel310.js"],[102248,"eisbude310.js"],[102474,"turbo310.js"],[102679,"sumo310.js"],[102814,"beifahrer310.js"],[102889,"dreier310.js"],[103005,"ring310.js"],[103114,"loch330.js"],[103464,"reise340.js"],[103534,"fisch340.js"],[104090,"rutsche340.js"],[104501,"knobel340.js"],[104739,"frucht350.js"],[105103,"vulkan350.js"],[105346,"delfin350.js"],[105541,"musik350.js"],[105711,"arcade360.js"],[105827,"strasse360.js"],[106123,"blasen360.js"],[106331,"meer360.js"],[106500,"spirale360.js"],[106664,"sterne360.js"],[106871,"alt360a.js"],[107141,"alt360b.js"],[107334,"alt360c.js"],[107588,"alt360d.js"],[107751,"alt370a.js"],[107948,"alt370b.js"],[108152,"alt370c.js"],[108290,"gl390.js"],[108533,"lauf390.js"],[109042,"ab3_level.js"],[109387,"abenteuer400.js"],[109881,"figuren410.js"],[109976,"kart410.js"],[110329,"show410.js"],[110644,"ball410.js"],[110957,"fussball420.js"],[111382,"farbe420.js"],[111663,"flug430.js"],[111853,"sport430.js"],[112224,"insel440.js"],[112504,"buddel440.js"],[112863,"party450.js"],[113271,"tiere450.js"],[113683,"malbuch460a.js"],[114006,"malbuch460b.js"],[114265,"malbuch460c.js"],[114370,"malkunst590.js"],[114912,"malweihn7180.js"],[115323,"malweihn7230.js"],[115654,"malweich7240.js"],[116198,"malweich7250.js"],[116528,"malszene7260.js"],[117338,"airhockey470.js"],[117615,"zwei480.js"],[117649,"minigolf480.js"],[117926,"schneeball480.js"],[118224,"billard480.js"],[118449,"kissen490.js"],[118795,"gleiter490.js"],[119169,"koch490.js"],[119603,"pxzwei501.js"],[119626,"belohnung311.js"],[119787,"belohnung480.js"],[119870,"einst502.js"],[119911,"pixmal510_bilder.js"],[120223,"pixmal530_bilder.js"],[120345,"pixmal7180_bilder.js"],[120385,"pixmal510.js"],[120987,"druck311.js"],[121169,"zwei580.js"],[121356,"gym550.js"],[121680,"gym550_mathe5.js"],[121948,"gym550_deutsch5.js"],[122152,"gym550_englisch5.js"],[122263,"gym550_nawi5.js"],[122526,"gym550_gesell5.js"],[122760,"gym550_mehr5.js"],[122914,"gym600_mathe6.js"],[123160,"gym600_deutsch6.js"],[123322,"gym600_englisch6.js"],[123475,"gym600_nawi6.js"],[123763,"gym600_gesell6.js"],[123968,"gym630_mathe7.js"],[124249,"gym630_mathe8.js"],[124468,"gym630_deutsch.js"],[124740,"gym630_englisch.js"],[124960,"gym630_nawi7.js"],[125208,"gym630_nawi8.js"],[125448,"gym630_gesell.js"],[125824,"gym630_mehr.js"],[126192,"gym700_5.js"],[126727,"gym700_6a.js"],[127118,"gym700_6b.js"],[127478,"gym720_7a.js"],[127783,"gym720_7b.js"],[128172,"gym720_8a.js"],[128455,"gym720_8b.js"],[128970,"gym730_56.js"],[129187,"gym740_mehr.js"],[129356,"gym740_9.js"],[129742,"gym750_d5.js"],[129871,"gym750_e5.js"],[130077,"gym750_e67.js"],[130172,"gym750_nawi.js"],[130317,"gym750_gesell.js"],[130470,"gym750_mathe.js"],[130741,"gym790_9m.js"],[131053,"gym790_9de.js"],[131492,"gym790_9n.js"],[131905,"gym790_9g.js"],[132292,"gym790_tief.js"],[132586,"gym7100_9.js"],[132764,"gym7130_10m.js"],[133203,"gym7130_10g.js"],[133585,"gym7130_10s.js"],[133804,"k2_610.js"],[133883,"k2_sach610a.js"],[134132,"k2_sach610b.js"],[134627,"k2_deutsch610.js"],[134961,"k2_englisch610.js"],[135126,"k34_650.js"],[135403,"k34_sach650b.js"],[135712,"k34_sach650c.js"],[136141,"k34_deutsch650.js"],[136520,"k34_mehr650.js"],[137192,"lern670.js"],[137268,"werte680.js"],[137690,"kunst680.js"],[138096,"englisch680.js"],[138316,"englisch750.js"],[138514,"kunst690.js"],[138608,"hoeren690.js"],[138750,"werte700.js"],[139020,"kunst700.js"],[139352,"es710.js"],[139807,"mehr710.js"],[140164,"es720.js"],[140676,"mehr730.js"],[140943,"mehr730d.js"],[141047,"mathe740.js"],[141328,"es740.js"],[141412,"es750.js"],[141560,"deutsch740.js"],[141731,"deutsch750.js"],[141947,"spiele760.js"],[142177,"lernen770.js"],[142404,"m4_7100.js"],[142651,"k4_7100.js"],[143014,"musport_7110.js"],[143695,"fit_7130.js"],[143831,"es7130.js"],[143951,"kunst7140.js"],[143995,"lehrplan7140.js"],[144183,"merkblatt7140.js"],[144472,"ratebremse770.js"],[144528,"pixel611.js"],[144564,"px620.js"],[144751,"px_arena.js"],[145144,"px_billard.js"],[145405,"px_koch.js"],[145804,"px_kart.js"],[146164,"px640.js"],[146187,"px_kissen.js"],[146568,"px_autoball.js"],[146863,"px_buddel.js"],[147095,"px_inselab.js"],[147327,"px720.js"],[147446,"px_tennis.js"],[147839,"px_natur.js"],[148403,"px_zweiweg.js"],[148781,"px_takt.js"],[149126,"px_buch.js"],[149501,"px_dorf.js"],[149911,"px_turm770.js"],[150203,"px_schlange770.js"],[150406,"px_bloecke770.js"],[150628,"px_kraft7180.js"],[151079,"px_karriere7180.js"],[151394,"px_tierfreunde7180.js"],[151666,"px_geschichte7180.js"],[151933,"lg800_basis.js"],[152097,"lg800_garten.js"],[152322,"lg800_bahnhof.js"],[152546,"lg800_karte.js"],[152835,"gym800_koord.js"],[152985,"lg810_kombi.js"],[153220,"lg810_buecherei.js"],[153437,"uebung7190.js"],[153723,"uebung7200.js"],[153993,"uebung7210.js"],[154121,"uebung7220.js"],[154423,"uebung7280.js"],[154983,"uebung7281.js"],[155321,"klasse7320.js"],[155839,"klasse7321.js"],[156295,"klasse7322.js"],[156611,"klasse7330.js"],[156909,"klasse7331.js"],[157159,"klasse7332.js"],[157396,"aufg7340.js"],[157830,"neu7340a.js"],[158044,"neu7340b.js"],[158151,"neu7340c.js"],[158293,"lernweg7350.js"],[158389,"lernweg7351.js"],[158543,"lernweg7360.js"],[158702,"kurs7370.js"],[159106,"schreiben7380.js"],[159490,"verkehr7380.js"],[159721,"kl34_7380.js"],[160185,"dicht7390.js"],[160398,"gym7280.js"],[160771,"gym7340.js"],[160918,"gym7341.js"],[161095,"schlitten7280.js"],[161432,"px_comic7290.js"],[161569,"px_comicfig7300.js"],[161878,"px_comicfig7310.js"],[162668,"px_comicfig7320.js"],[163354,"px_kulisse7410.js"],[163567,"px_kulisse7430.js"],[163654,"data_vokabel7420.js"],[164255,"data_vokabel7430.js"],[164500,"vokabel7420.js"],[164738,"reisetag7440.js"],[164852,"bordbuch7440.js"],[165043,"auftrag7440.js"],[165171,"seil7470.js"],[165501,"farbe7470.js"],[165743,"px_party7480.js"],[166728,"frucht7480.js"],[166799,"px_rallye7490.js"],[167284,"px_leucht7490.js"],[167652,"px_turbo7500.js"],[168068,"px_jetpack7500.js"],[168432,"px_flipper7500.js"],[168694,"px_suw7510_kern.js"],[169579,"px_suw7510_gegner.js"],[169956,"px_suw7510_figuren.js"],[170300,"px_suw7510_bild.js"],[170803,"px_suw7510_musik.js"],[170921,"px_suw7510_karte.js"],[171315,"px_suw7520_extra.js"],[171464,"px_suw7510_level.js"],[171605,"px_leg7520_welt.js"],[171665,"px_leg7520_figuren.js"],[172024,"px_leg7520_gegner.js"],[172226,"px_leg7520_kern.js"],[172861,"px_leg7520_bild.js"],[173296,"formen7530.js"],[173477,"lern7530_mathe.js"],[173718,"lern7530_deutsch.js"],[173905,"lern7530_englisch.js"],[173987,"lern7530_sach.js"],[174131,"lern7530_gym5.js"],[174211,"lern7530.js"],[174508,"funkel7560_kern.js"],[174928,"funkel7560_level.js"],[175270,"funkel7560_bild.js"],[175649,"funkel7570_motive.js"],[175912,"funkel7560.js"],[176430,"druck7360.js"],[176543,"freunde.js"],[176680,"start.js"],[176690,null],[176700,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -28413,9 +28419,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.56.1';
+const APP_VERSION = '7.57.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.57.0", d: "12.12.2026", t: ["Funkel-Tausch hat jetzt 400 Level: 300 neue Level in 30 neuen Welten, vom Korallenriff über Bonbonland, Bauernhof, Wüstenoase, Dschungel, Jahrmarkt, Kristallhöhle und Mondstation bis zum Sternenfest.", "Neue Hindernisse: bunte Blasen platzen bei einer Reihe ihrer Farbe direkt daneben, große Schatzkisten über vier Felder brauchen mehrere Treffer, und Zauberstaub verteilt sich mit jeder Reihe, die ihn berührt.", "Neue Aufträge: Spezialsteine bauen, zum Beispiel vier Raketen, zwei Kracher oder eine Regenbogenkugel.", "Zwölf neue Spielfelder, zum Beispiel Stern, Pilz, Krone, Diamant, Turm, Fenster und Brücke.", "Knifflige Level sind auf der Karte lila. Sie sind etwas schwerer, dafür gibt es beim ersten Schaffen einen Extra-Booster.", "Jede neue Welt hat ihre eigene Kulisse mit Wetter, etwa Blasen unter Wasser, Konfetti auf dem Jahrmarkt und Glühwürmchen im Nachtdschungel. Alle neuen Level hat der Computer-Spieler vorher viele Male durchgespielt, damit die Zugzahl fair ist."] },
 { v: "7.56.1", d: "12.12.2026", t: ["Pixel-Abenteuer: Die vier Schalter-Häuser lassen sich jetzt auch beim Nochmal-Spielen bis zum Ende spielen. Vorher war der große Schalter dann schon gedrückt, und das Level ging nicht weiter."] },
 { v: "7.56.0", d: "12.12.2026", t: ["Neu in der Spielhalle: Funkel-Tausch. Tausche zwei Steine, drei gleiche verschwinden. 100 Level in 10 Welten.", "Spezialsteine: Rakete, Papierflieger, Kracher und Regenbogenkugel, dazu starke Kombis aus zwei Spezialsteinen.", "Hindernisse: Holzkisten, Ketten, Schnee und Geschenke, die nach unten gebracht werden.", "Booster: Hammer, Schlitten, Schneekanone, Zauberhut, Start-Booster und Extra-Züge, neue gibt es in Truhen und als Tagesgeschenk.", "Jede Welt wird mit jedem Stern weiter geschmückt. Am Ende jedes Levels gibt es eine Raketen-Party.", "Jedes Level wurde vorher von einem Computer-Spieler viele Male durchgespielt, damit die Zugzahl fair ist."] },
 { v: "7.55.0", d: "12.12.2026", t: ["Deutsch und Mathe von Klasse 2 bis 5 durchgesehen: Rund 44.000 Aufgaben aus allen Deutsch- und Mathespielen und 11.700 Aufgaben vom Gymnasium Klasse 5 wurden erzeugt, gelesen und automatisch nachgerechnet. Gefundene Fehler sind korrigiert.", "Einzahl nach 1: „1 Minute“, „es bleibt 1 € übrig“ und „Es fehlt noch 1“, auch in den Hinweisen beim Antworten.", "Zeitformen-Profi mit ganzen Sätzen, Hund, Katze und Baby nur noch mit passenden Tätigkeiten. Auch beim Satz-Umstellen backt keine Katze mehr im Park.", "Zeitspannen passen zur Tätigkeit: kein Fußballtraining von 13 bis 17 Uhr und keine Uhrzeiten mitten in der Nacht.", "Diagramme mit passendem Maßstab: Bei großen Zahlen heißt es „an unserer Schule“ statt „Klasse 3a“.", "Doppelte und holprige Erklärungen geglättet, zum Beispiel „1 m = 100 cm. 1 m = 100 cm“ und „bei den Hunderter“.", "Weitere Korrekturen: Pinguin trennt man Pin-gu-in, „Erdbeereis“ statt „Erdbeere-Eis“, beim Markieren keine Satzzeichen mehr in der Lösung.", "In Rechengeschichten steht der eigene Name statt „sie“, das passt für Mädchen und Jungen.", "Gymnasium Klasse 5: keine doppelten Antworten mehr bei Potenzen und Spiegelpunkten, ganze Sätze bei den Zeitformen."] },
@@ -174514,6 +174521,9 @@ TROPHIES.push(
 
 
 
+
+
+
 const FKT_RH = 1, FKT_RV = 2, FKT_BOMBE = 3, FKT_FLIEGER = 4, FKT_KUGEL = 5;
 const FKT_FARBNAMEN = ['rote Herzen', 'blaue Tropfen', 'grüne Blätter', 'gelbe Sterne', 'lila Monde', 'orange Blüten'];
 function fktZufall(seed) {
@@ -174525,23 +174535,33 @@ function fktMischListe(a, rnd) { for (let i = a.length - 1; i > 0; i--) { const 
 
 
 
+
 function fktNeu(L, seed) {
 const H = L.map.length, W = L.map[0].length, N = W * H;
 const E = { W, H, N, L, rnd: fktZufall(seed === undefined ? (Math.random() * 4294967295) >>> 0 : seed), f: L.f.slice(), leer: new Uint8Array(N), t: new Array(N).fill(null),
 kiste: new Int8Array(N), kette: new Uint8Array(N), schnee: new Int8Array(N), ausgang: new Int32Array(W).fill(-1), id: 1, zuege: L.m, zugNr: 0, punkte: 0, kombo: 0,
-got: [0, 0, 0, 0, 0, 0], kisteRest: 0, ketteRest: 0, schneeRest: 0, geschenkGot: 0, geschenkSoll: 0, geschenkNoch: 0, seitGeschenk: 0, gemacht: [0, 0, 0, 0, 0, 0], bewegt: new Set() };
+got: [0, 0, 0, 0, 0, 0], kisteRest: 0, ketteRest: 0, schneeRest: 0, geschenkGot: 0, geschenkSoll: 0, geschenkNoch: 0, seitGeschenk: 0, gemacht: [0, 0, 0, 0, 0, 0], bewegt: new Set(),
+blase: new Int8Array(N).fill(-1), blaseRest: 0, schatz: new Int32Array(N).fill(-1), schatzHP: new Int16Array(N), schatzRest: 0, staub: new Uint8Array(N), staubRest: 0, staubAn: false };
+const anker = [];
 const spz = { R: FKT_RH, V: FKT_RV, B: FKT_BOMBE, F: FKT_FLIEGER, K: FKT_KUGEL };
 for (let r = 0; r < H; r++) for (let c = 0; c < W; c++) {
 const i = r * W + c, ch = L.map[r][c] || '.';
 if (ch === '.') { E.leer[i] = 1; continue; }
 if (ch >= '1' && ch <= '3') { E.kiste[i] = +ch; E.kisteRest++; continue; }
+if (ch >= '4' && ch <= '9') { E.blase[i] = ch.charCodeAt(0) - 52; E.blaseRest++; continue; }
+if (ch === 'X') { anker.push(i); continue; }
+if (ch === 'x') continue;
+if (ch === 'z') E.staub[i] = 1;
 if (ch === 'c') { E.kette[i] = 1; E.ketteRest++; }
 if (ch === 's' || ch === 'S') { E.schnee[i] = ch === 's' ? 1 : 2; E.schneeRest++; }
 if (ch === 'g') { E.t[i] = fktStein(E, -1, 0, true); continue; }
 if (spz[ch]) { E.t[i] = fktStein(E, -1, spz[ch]); continue; }
 }
+anker.forEach(a => { if (a % W === W - 1 || a + W + 1 >= N) return; [a, a + 1, a + W, a + W + 1].forEach(j => { E.schatz[j] = a; E.t[j] = null; }); E.schatzHP[a] = L.sx || 8; E.schatzRest++; });
 for (let c = 0; c < W; c++) for (let r = H - 1; r >= 0; r--) if (!E.leer[r * W + c]) { E.ausgang[c] = r * W + c; break; }
 const ziele = L.g || [];
+E.staubAn = ziele.some(z => z[0] === 'staub');
+if (E.staubAn) for (let i = 0; i < N; i++) if (!E.leer[i] && !E.staub[i]) E.staubRest++;
 const gz = ziele.find(z => z[0] === 'geschenk');
 if (gz) { E.geschenkSoll = gz[1]; let da = 0; E.t.forEach(x => { if (x && x.gift) da++; }); E.geschenkNoch = Math.max(0, gz[1] - da); }
 fktFuellen(E);
@@ -174551,9 +174571,9 @@ return E;
 function fktStein(E, c, sp, gift) { return { id: E.id++, c, sp: sp || 0, gift: !!gift }; }
 const fktR = (E, i) => (i / E.W) | 0, fktC = (E, i) => i % E.W;
 function fktFarbe(E, i) { const s = E.t[i]; return s && !s.sp && !s.gift && s.c >= 0 ? s.c : -1; }
-function fktTraegt(E, i) { return !E.leer[i] && !E.kiste[i]; }
-function fktFest(E, i) { return E.kiste[i] > 0 || (!!E.t[i] && E.kette[i] > 0); }
-function fktTauschbar(E, i) { return i >= 0 && i < E.N && !!E.t[i] && !E.kette[i] && !E.kiste[i]; }
+function fktTraegt(E, i) { return !E.leer[i] && !E.kiste[i] && E.blase[i] < 0 && E.schatz[i] < 0; }
+function fktFest(E, i) { return E.kiste[i] > 0 || E.blase[i] >= 0 || E.schatz[i] >= 0 || (!!E.t[i] && E.kette[i] > 0); }
+function fktTauschbar(E, i) { return i >= 0 && i < E.N && !!E.t[i] && !E.kette[i] && !E.kiste[i] && E.blase[i] < 0 && E.schatz[i] < 0; }
 function fktNachbar(E, a, b) { const ra = fktR(E, a), rb = fktR(E, b), ca = fktC(E, a), cb = fktC(E, b); return Math.abs(ra - rb) + Math.abs(ca - cb) === 1; }
 function fktNachbarn(E, i) { const r = fktR(E, i), c = fktC(E, i), o = []; if (r > 0) o.push(i - E.W); if (r < E.H - 1) o.push(i + E.W); if (c > 0) o.push(i - 1); if (c < E.W - 1) o.push(i + 1); return o; }
 
@@ -174630,10 +174650,12 @@ return false;
 
 
 
-function fktTreff(E, i, art, hits, neu, schon) {
+function fktTreff(E, i, art, hits, neu, schon, farbe) {
 if (i < 0 || i >= E.N || E.leer[i]) return;
+if (E.schatz[i] >= 0) { const a = E.schatz[i]; if (schon) { if (schon.has(-1 - a)) return; schon.add(-1 - a); } fktSchatzTreff(E, a, hits); return; }
 if (schon) { if (schon.has(i)) return; schon.add(i); }
 if (E.kiste[i] > 0) { E.kiste[i]--; E.punkte += 30; hits.push({ i, art: 'kiste', rest: E.kiste[i] }); if (!E.kiste[i]) E.kisteRest--; return; }
+if (E.blase[i] >= 0) { if (art === 'nah' && farbe !== E.blase[i]) return; const c = E.blase[i]; E.blase[i] = -1; E.blaseRest--; E.punkte += 40; hits.push({ i, art: 'blase', c }); return; }
 if (art === 'nah') return;
 const s = E.t[i];
 if (s && s.gift) return;
@@ -174644,6 +174666,18 @@ if (s.sp) { hits.push({ i, art: 'zuend', stein: s }); neu.push({ i, sp: s.sp, st
 else { E.got[s.c]++; E.punkte += 10 * (1 + Math.min(6, E.kombo)); hits.push({ i, art: 'stein', stein: s }); }
 }
 if (E.schnee[i] > 0 && (s || art === 'knall')) { E.schnee[i]--; E.punkte += 30; hits.push({ i, art: 'schnee', rest: E.schnee[i] }); if (!E.schnee[i]) E.schneeRest--; }
+}
+
+function fktSchatzTreff(E, a, hits) {
+if (E.schatz[a] !== a || E.schatzHP[a] <= 0) return;
+E.schatzHP[a]--; E.punkte += 30;
+if (E.schatzHP[a] > 0) { hits.push({ i: a, art: 'schatz', rest: E.schatzHP[a] }); return; }
+[a, a + 1, a + E.W, a + E.W + 1].forEach(j => { E.schatz[j] = -1; }); E.schatzRest--; E.punkte += 300; hits.push({ i: a, art: 'schatzauf' });
+}
+
+function fktStaub(E, zellen, hits) {
+if (!E.staubAn || !zellen.some(i => E.staub[i])) return;
+zellen.forEach(i => { if (i >= 0 && i < E.N && !E.leer[i] && !E.staub[i]) { E.staub[i] = 1; E.staubRest--; E.punkte += 20; hits.push({ i, art: 'staub' }); } });
 }
 function* fktTreffer(E, gruppen, tausch) {
 const hits = [], neu = [], baue = [];
@@ -174658,9 +174692,12 @@ p = L.slice().sort((a, b) => fktR(E, b) - fktR(E, a) || Math.abs(fktC(E, a) - mc
 }
 }
 const schon = new Set();
+fktStaub(E, g.zellen, hits);
 g.zellen.forEach(i => fktTreff(E, i, 'reihe', hits, neu, schon));
-const nah = new Set(); g.zellen.forEach(i => fktNachbarn(E, i).forEach(j => { if (E.kiste[j] > 0 && !schon.has(j)) nah.add(j); }));
-nah.forEach(j => fktTreff(E, j, 'nah', hits, neu, null));
+const nah = new Set(), anker = new Set();
+g.zellen.forEach(i => fktNachbarn(E, i).forEach(j => { if (schon.has(j)) return; if (E.kiste[j] > 0 || (E.blase[j] >= 0 && E.blase[j] === g.c)) nah.add(j); else if (E.schatz[j] >= 0) anker.add(E.schatz[j]); }));
+nah.forEach(j => fktTreff(E, j, 'nah', hits, neu, null, g.c));
+anker.forEach(a => fktSchatzTreff(E, a, hits));
 if (p >= 0) baue.push({ p, sp: g.sp, zellen: g.zellen });
 }
 const made = baue.map(b => { const s = fktStein(E, -1, b.sp); E.t[b.p] = s; E.gemacht[b.sp]++; E.punkte += 60; return { i: b.p, stein: s, zellen: b.zellen }; });
@@ -174674,10 +174711,13 @@ const stufen = [[], [], [], []];
 for (let i = 0; i < E.N; i++) {
 if (E.leer[i] || nicht.has(i)) continue;
 if (E.kiste[i] > 0) { stufen[braucht('kiste') ? 0 : 2].push(i); continue; }
+if (E.schatz[i] >= 0) { stufen[braucht('schatz') ? 0 : 2].push(i); continue; }
+if (E.blase[i] >= 0) { stufen[braucht('blase') ? 0 : 2].push(i); continue; }
 const s = E.t[i];
 if (E.kette[i] && s) { stufen[braucht('kette') ? 0 : 2].push(i); continue; }
 if (E.schnee[i] > 0 && braucht('schnee')) { stufen[0].push(i); continue; }
 if (s && !s.gift && !s.sp && farbOffen.has(s.c)) { stufen[1].push(i); continue; }
+if (s && !s.gift && E.staubAn && !E.staub[i]) { stufen[1].push(i); continue; }
 if (s && !s.gift && !s.sp) stufen[3].push(i);
 }
 if (braucht('geschenk')) for (let i = 0; i < E.N; i++) if (E.t[i] && E.t[i].gift) { const u = i + E.W; if (u < E.N && !nicht.has(u) && (E.kiste[u] || (E.t[u] && !E.t[u].gift))) stufen[0].push(u); }
@@ -174712,6 +174752,7 @@ jetzt.forEach(a => { if (E.t[a.i] && E.t[a.i] === a.stein) E.t[a.i] = null; });
 for (const a of jetzt) {
 if (a.verwandeln) { a.verwandeln.forEach(([i, sp]) => { const s = E.t[i]; if (s && !s.sp && !s.gift) { E.t[i] = null; if (E.kette[i]) { E.kette[i] = 0; E.ketteRest--; hits.push({ i, art: 'kette' }); } const n = fktStein(E, -1, sp); hits.push({ i, art: 'wandel', stein: n, alt: s }); E.got[s.c]++; neu.push({ i, sp, stein: n }); } }); fx.push({ art: 'kugel', i: a.i, ziele: a.verwandeln.map(v => v[0]), farbe: a.farbe, wandel: true }); continue; }
 const z = fktBereich(E, a, fx, ziele);
+fktStaub(E, z.concat([a.i]), hits);
 z.forEach(i => fktTreff(E, i, 'knall', hits, neu, schon));
 if (a.weiter) weiter.push(a.weiter);
 }
@@ -174828,13 +174869,15 @@ const FKT_BOOSTER = { hammer: 'hammer', reihe: 'zeile', spalte: 'spalte' };
 function fktBoosterGeht(E, art, i) {
 if (art === 'mischen') return true;
 if (i < 0 || i >= E.N || E.leer[i]) return false;
-if (art === 'hammer') return E.kiste[i] > 0 || (!!E.t[i] && !E.t[i].gift) || E.schnee[i] > 0;
+if (art === 'hammer') return E.kiste[i] > 0 || E.blase[i] >= 0 || E.schatz[i] >= 0 || (!!E.t[i] && !E.t[i].gift) || E.schnee[i] > 0;
 return true;
 }
 function* fktBooster(E, art, i) {
 if (art === 'mischen') { fktMischen(E); yield { t: 'mischen', booster: true }; return; }
 const hits = [], neu = [], schon = new Set(), fx = [];
-fktBereich(E, { i, sp: FKT_BOOSTER[art] }, fx, new Set()).forEach(j => fktTreff(E, j, 'knall', hits, neu, schon));
+const z = fktBereich(E, { i, sp: FKT_BOOSTER[art] }, fx, new Set());
+fktStaub(E, z, hits);
+z.forEach(j => fktTreff(E, j, 'knall', hits, neu, schon));
 yield { t: 'feuer', fx, hits, booster: art };
 if (neu.length) yield* fktFeuer(E, neu);
 yield* fktKaskade(E);
@@ -174854,6 +174897,10 @@ if (z[0] === 'kiste') return { art: 'kiste', rest: E.kisteRest };
 if (z[0] === 'kette') return { art: 'kette', rest: E.ketteRest };
 if (z[0] === 'schnee') return { art: 'schnee', rest: E.schneeRest };
 if (z[0] === 'geschenk') return { art: 'geschenk', soll: z[1], rest: Math.max(0, z[1] - E.geschenkGot) };
+if (z[0] === 'blase') return { art: 'blase', rest: E.blaseRest };
+if (z[0] === 'schatz') return { art: 'schatz', rest: E.schatzRest };
+if (z[0] === 'staub') return { art: 'staub', rest: E.staubRest };
+if (z[0] === 'bau') { const n = z[1] === FKT_RH ? E.gemacht[FKT_RH] + E.gemacht[FKT_RV] : E.gemacht[z[1]]; return { art: 'bau', sp: z[1], soll: z[2], rest: Math.max(0, z[2] - n) }; }
 return { art: '?', rest: 0 };
 });
 }
@@ -174876,7 +174923,7 @@ yield* fktFeuer(E, Q.slice(0, 20)); yield* fktKaskade(E);
 }
 
 function fktLauf(gen) { let n = 0; for (const e of gen) { n++; if (n > 20000) throw new Error('Endlosschleife'); } return n; }
-if (typeof module !== 'undefined' && module.exports) module.exports = { fktNeu, fktZug, fktBooster, fktZuege, fktGruppen, fktZiele, fktGeschafft, fktSterne, fktParty, fktLauf, fktTipp, fktStartBooster, fktMischen, fktZufall, fktBoosterGeht, FKT_RH, FKT_RV, FKT_BOMBE, FKT_FLIEGER, FKT_KUGEL };
+if (typeof module !== 'undefined' && module.exports) module.exports = { fktNeu, fktZug, fktBooster, fktZuege, fktGruppen, fktZiele, fktGeschafft, fktSterne, fktParty, fktLauf, fktTipp, fktStartBooster, fktMischen, fktZufall, fktBoosterGeht, fktTreffer, fktKaskade, fktFallen, FKT_RH, FKT_RV, FKT_BOMBE, FKT_FLIEGER, FKT_KUGEL };
 
 /*@@src funkel7560_level.js@@*/
 
@@ -174894,7 +174941,38 @@ const FKT_WELTEN = [
 { n: 'Sonnenstrand', farbe: '#e08a1e', himmel: ['#5cc3f0', '#a9e1f7', '#fff1c9'], boden: '#f6dca0', motiv: 'strand' },
 { n: 'Herbstwald', farbe: '#c25e1d', himmel: ['#f3b780', '#f7d6a6', '#fbecd0'], boden: '#d79a55', motiv: 'herbst' },
 { n: 'Zauberschloss', farbe: '#a94bc6', himmel: ['#53307a', '#9a5fb5', '#f0b8d6'], boden: '#e9dff2', motiv: 'schloss' },
-{ n: 'Sternenhimmel', farbe: '#2f4fb0', himmel: ['#070c2a', '#1b2a66', '#4b3f8f'], boden: '#c9d3f0', motiv: 'sterne' }
+{ n: 'Sternenhimmel', farbe: '#2f4fb0', himmel: ['#070c2a', '#1b2a66', '#4b3f8f'], boden: '#c9d3f0', motiv: 'sterne' },
+
+{ n: 'Korallenriff', farbe: '#1f9bb5', himmel: ['#8fe6f2', '#3cbadb', '#1a7fb3'], boden: '#f2dfa6', motiv: 'riff', wetter: 'blasen', huegel: ['#e2c886', '#f2dfa6'] },
+{ n: 'Bonbonland', farbe: '#e0559a', himmel: ['#ffbfd8', '#ffe0ec', '#fff4e0'], boden: '#ffe8f2', motiv: 'suess', wetter: 'konfetti', huegel: ['#ff9cc5', '#ffd0e3'] },
+{ n: 'Bauernhof', farbe: '#5a9a2e', himmel: ['#8fd0f5', '#c3e7fa', '#eef9e4'], boden: '#9fd36a', motiv: 'hof', wetter: 'blueten', huegel: ['#7dbf4f', '#a6d77f'] },
+{ n: 'Wüstenoase', farbe: '#d28a2a', himmel: ['#8fcdf0', '#f1e7c7', '#ffe2a8'], boden: '#f3d08c', motiv: 'wueste', wetter: 'sand', huegel: ['#e9b866', '#f3d08c'] },
+{ n: 'Wolkeninsel', farbe: '#4f8de0', himmel: ['#6fb8f3', '#bfe0fb', '#f2f8ff'], boden: '#ffffff', motiv: 'wolken', wetter: 'funken', huegel: ['#e3eefa', '#ffffff'] },
+{ n: 'Dschungel', farbe: '#2c8a4a', himmel: ['#8fdcbc', '#c9f0d5', '#eafbe9'], boden: '#5aa84a', motiv: 'dschungel', wetter: 'blaetter', huegel: ['#3f8f45', '#5aa84a'] },
+{ n: 'Leuchtturmbucht', farbe: '#2a6fb0', himmel: ['#86c6f2', '#c8e7fa', '#fff4d8'], boden: '#f1dca8', motiv: 'leuchtturm', wetter: 'funken', huegel: ['#d9c48a', '#f1dca8'] },
+{ n: 'Jahrmarkt', farbe: '#d8452f', himmel: ['#86ccf5', '#d0ecfb', '#fff2d6'], boden: '#c9e08a', motiv: 'jahrmarkt', wetter: 'konfetti', huegel: ['#9ccc6a', '#c9e08a'] },
+{ n: 'Kristallhöhle', farbe: '#7a4fd0', himmel: ['#1b1035', '#3a2470', '#6a3fa0'], boden: '#4a3470', motiv: 'kristall', wetter: 'funken', huegel: ['#33244f', '#4a3470'] },
+{ n: 'Dino-Tal', farbe: '#7a9a2a', himmel: ['#f5c58a', '#f8e0b0', '#eef6d0'], boden: '#9cc35a', motiv: 'dino', wetter: 'blaetter', huegel: ['#7aa64a', '#9cc35a'] },
+{ n: 'Pilzwald', farbe: '#c0392b', himmel: ['#a3e0d2', '#d5f2e8', '#f2fbf0'], boden: '#7cbf5a', motiv: 'pilz', wetter: 'blueten', huegel: ['#5ea64a', '#7cbf5a'] },
+{ n: 'Regenbogental', farbe: '#e0a020', himmel: ['#78c4f8', '#bfe3fb', '#f4fbff'], boden: '#8fd16a', motiv: 'regenbogen', wetter: 'blueten', huegel: ['#6fbf5a', '#8fd16a'] },
+{ n: 'Savanne', farbe: '#d97a1e', himmel: ['#f6b860', '#fbe0a0', '#fff3d0'], boden: '#e6c06a', motiv: 'savanne', wetter: 'sand', huegel: ['#d4a650', '#e6c06a'] },
+{ n: 'Mondstation', farbe: '#5a6a9a', himmel: ['#050816', '#121a40', '#2a2f60'], boden: '#b8bcc8', motiv: 'mond', sterne: true, wetter: 'funken', huegel: ['#8a8e9c', '#b8bcc8'] },
+{ n: 'Eispalast', farbe: '#3aa0d8', himmel: ['#b5e2fa', '#e3f4fd', '#f7fcff'], boden: '#eaf6ff', motiv: 'schloss', v: 1, wetter: 'schnee', huegel: ['#cfe8f7', '#eaf6ff'] },
+{ n: 'Tiefsee', farbe: '#1c3f8a', himmel: ['#145a8a', '#0c2f5c', '#06142e'], boden: '#2a3f6a', motiv: 'riff', v: 1, wetter: 'blasen', huegel: ['#1d3560', '#2a3f6a'] },
+{ n: 'Lebkuchenstadt', farbe: '#a5642a', himmel: ['#f4c39a', '#fbe3c8', '#fff4e6'], boden: '#fff8ee', motiv: 'suess', v: 1, wetter: 'schnee', huegel: ['#e8c9a8', '#fff8ee'] },
+{ n: 'Kürbisfeld', farbe: '#e0701e', himmel: ['#ee8a5a', '#f7b880', '#fbe2b0'], boden: '#b8863a', motiv: 'hof', v: 1, wetter: 'blaetter', huegel: ['#a87a35', '#c9944a'] },
+{ n: 'Sternenwüste', farbe: '#3a4fa0', himmel: ['#0b1036', '#2a2a6a', '#8a5a7a'], boden: '#c9a070', motiv: 'wueste', v: 1, sterne: true, wetter: 'funken', huegel: ['#9a7a5a', '#c9a070'] },
+{ n: 'Himmelsschloss', farbe: '#c0609a', himmel: ['#f39ab4', '#fbd0c8', '#fff0d8'], boden: '#ffffff', motiv: 'wolken', v: 1, wetter: 'funken', huegel: ['#f7e6f0', '#ffffff'] },
+{ n: 'Glühwürmchen-Dschungel', farbe: '#1f6a4a', himmel: ['#0c2430', '#164a3a', '#2a6a4a'], boden: '#2f5a3a', motiv: 'dschungel', v: 1, sterne: true, wetter: 'gluehwuermchen', huegel: ['#1f4a30', '#2f5a3a'] },
+{ n: 'Laternenhafen', farbe: '#2a3f8a', himmel: ['#0e1840', '#24306e', '#4a4a8a'], boden: '#8a8aa0', motiv: 'leuchtturm', v: 1, sterne: true, wetter: 'funken', huegel: ['#5a5a7a', '#8a8aa0'] },
+{ n: 'Lichterjahrmarkt', farbe: '#9a3fd0', himmel: ['#120e3a', '#3a1f6a', '#7a3f8a'], boden: '#5a4a7a', motiv: 'jahrmarkt', v: 1, sterne: true, wetter: 'konfetti', huegel: ['#3f3560', '#5a4a7a'] },
+{ n: 'Edelsteinmine', farbe: '#c08a20', himmel: ['#24160c', '#4a2e18', '#7a4a20'], boden: '#6a4a2a', motiv: 'kristall', v: 1, wetter: 'funken', huegel: ['#4a3018', '#6a4a2a'] },
+{ n: 'Vulkaninsel', farbe: '#d04a2a', himmel: ['#ee7a4a', '#f7a870', '#fbd8a0'], boden: '#7a9a4a', motiv: 'dino', v: 1, wetter: 'funken', huegel: ['#5a7a3a', '#7a9a4a'] },
+{ n: 'Leuchtpilzwald', farbe: '#2a8ab0', himmel: ['#0a1a30', '#14304a', '#24506a'], boden: '#2a4a4a', motiv: 'pilz', v: 1, sterne: true, wetter: 'gluehwuermchen', huegel: ['#1f3a3a', '#2a4a4a'] },
+{ n: 'Regenbogenfälle', farbe: '#e0507a', himmel: ['#f59cbc', '#fbd0e0', '#fff0f4'], boden: '#7fc87a', motiv: 'regenbogen', v: 1, wetter: 'funken', huegel: ['#5fb06a', '#7fc87a'] },
+{ n: 'Abendsavanne', farbe: '#b0402a', himmel: ['#5a2a6a', '#d0603a', '#f8b060'], boden: '#c08a40', motiv: 'savanne', v: 1, wetter: 'sand', huegel: ['#8a5a30', '#c08a40'] },
+{ n: 'Planetenring', farbe: '#6a4ad0', himmel: ['#0a0620', '#241650', '#4a2a7a'], boden: '#9a90b8', motiv: 'mond', v: 1, sterne: true, wetter: 'funken', huegel: ['#6a6088', '#9a90b8'] },
+{ n: 'Lumis Sternenfest', farbe: '#e8a010', himmel: ['#0b0f33', '#2a1f5e', '#6a3f7a'], boden: '#eef3fb', motiv: 'markt', v: 1, sterne: true, wetter: 'schnee', huegel: ['#c9d6ea', '#eef3fb'] }
 ];
 const FKT_FORMEN = {
 voll: Array(9).fill('oooooooo'),
@@ -174909,7 +174987,20 @@ inseln: Array(9).fill('ooo..ooo'),
 treppe: ['ooo.....', 'oooo....', 'ooooo...', 'oooooo..', 'ooooooo.', 'oooooooo', 'oooooooo', 'oooooooo', 'oooooooo'],
 u: ['oo....oo', 'oo....oo', 'oo....oo', 'oooooooo', 'oooooooo', 'oooooooo', 'oooooooo', 'oooooooo', 'oooooooo'],
 tor: ['oooooooo', 'oooooooo', 'oooooooo', 'oooooooo', 'oooooooo', 'oo....oo', 'oo....oo', 'oo....oo', 'oo....oo'],
-rahmen: ['oooooooo', 'oooooooo', 'oo....oo', 'oo....oo', 'oo....oo', 'oo....oo', 'oooooooo', 'oooooooo', 'oooooooo']
+rahmen: ['oooooooo', 'oooooooo', 'oo....oo', 'oo....oo', 'oo....oo', 'oo....oo', 'oooooooo', 'oooooooo', 'oooooooo'],
+
+stern: ['...oo...', '..oooo..', 'oooooooo', '.oooooo.', '..oooo..', '.oooooo.', 'oooooooo', '..oooo..', '...oo...'],
+pilz: ['..oooo..', '.oooooo.', 'oooooooo', 'oooooooo', '.oooooo.', '...oo...', '..oooo..', '..oooo..', '.oooooo.'],
+breit: Array(9).fill('ooooooooo'),
+schmal: Array(9).fill('ooooooo'),
+turm: Array(9).fill('oooooo'),
+zickzack: ['ooooo...', 'oooooo..', '.oooooo.', '..oooooo', '...ooooo', '..oooooo', '.oooooo.', 'oooooo..', 'ooooo...'],
+fenster: ['oooooooo', 'o..oo..o', 'o..oo..o', 'oooooooo', 'oooooooo', 'o..oo..o', 'o..oo..o', 'oooooooo', 'oooooooo'],
+pyramide: ['...oo...', '..oooo..', '..oooo..', '.oooooo.', '.oooooo.', 'oooooooo', 'oooooooo', 'oooooooo', 'oooooooo'],
+bruecke: ['oooooooo', 'oooooooo', 'oooooooo', 'oooooooo', 'oo.oo.oo', 'oo.oo.oo', 'oooooooo', 'oooooooo', 'oooooooo'],
+diamant: ['....o....', '...ooo...', '..ooooo..', '.ooooooo.', 'ooooooooo', '.ooooooo.', '..ooooo..', '...ooo...', '....o....'],
+krone: ['o..oo..o', 'oo.oo.oo', 'oooooooo', 'oooooooo', 'oooooooo', 'oooooooo', 'oooooooo', '.oooooo.', '.oooooo.'],
+baum: ['...oo...', '..oooo..', '.oooooo.', '..oooo..', '.oooooo.', 'oooooooo', 'oooooooo', '...oo...', '..oooo..']
 };
 
 const FKT_PLAN = [
@@ -174952,7 +175043,127 @@ const FKT_PLAN = [
 
 { s: 'voll', k: 5, schnee: ['alles', 2], kette: ['zufall10'] }, { s: 'tor', k: 5, kiste: ['zufall10', 2], gifts: 2 }, { s: 'kreuz', k: 6, z: [[1, 24], [4, 24]], kette: ['zufall10'] }, { s: 'herz', k: 5, kiste: ['boden2', 2], schnee: ['unten3', 2] },
 { s: 'seiten', k: 5, gifts: 1, schnee: ['unten3', 1] }, { s: 'treppe', k: 5, kiste: ['mitte', 3], kette: ['zufall12'] }, { s: 'u', k: 6, schnee: ['alles', 1], gifts: 2 }, { s: 'ecken', k: 5, kiste: ['zufall12', 3], kette: ['kreuz'] },
-{ s: 'sanduhr', k: 5, kiste: ['ring', 2], schnee: ['alles', 1], gifts: 2 }, { s: 'voll', k: 5, kiste: ['schachbrett', 2], kette: ['reihe4'], schnee: ['unten3', 1], gifts: 2 }
+{ s: 'sanduhr', k: 5, kiste: ['ring', 2], schnee: ['alles', 1], gifts: 2 }, { s: 'voll', k: 5, kiste: ['schachbrett', 2], kette: ['reihe4'], schnee: ['unten3', 1], gifts: 2 },
+
+{ s: 'voll', blase: ['reihe4', 2], k: 4 }, { s: 'seiten', gifts: 1, blase: ['zufall12', 2], z: [[3, 16]], k: 5 }, { s: 'tor', blase: ['zufall9', 2], k: 5 }, { s: 'herz', kiste: ['zufall8', 1], schnee: ['alles', 1], k: 5 },
+{ s: 'treppe', blase: ['zufall9', 2], gifts: 2, schnee: ['spalte2', 1], k: 5 }, { s: 'raute', kette: ['zufall6'], z: [[0, 16], [3, 16]], gifts: 2, k: 5, hart: 1 }, { s: 'tor', kiste: ['schachbrett', 1], schnee: ['band', 1], k: 5 }, { s: 'inseln', blase: ['reihe4', 2], gifts: 1, k: 4 },
+{ s: 'stern', blase: ['reihe4', 2], z: [[1, 23], [4, 23]], k: 5 }, { s: 'rahmen', z: [[1, 18]], kette: ['zufall10'], schnee: ['spalte2', 1], k: 5 },
+
+{ s: 'ecken', bau: [[1, 3]], k: 4 }, { s: 'breit', bau: [[1, 7]], schnee: ['spalte2', 1], k: 5 }, { s: 'stern', bau: [[3, 2]], kette: ['reihe4'], k: 5 }, { s: 'ecken', z: [[4, 27]], k: 5 },
+{ s: 'pilz', bau: [[4, 3]], z: [[3, 14], [4, 14]], k: 5 }, { s: 'inseln', bau: [[1, 3]], kette: ['mitte'], k: 5, hart: 1 }, { s: 'voll', blase: ['punkte', 2], schnee: ['alles', 1], z: [[5, 16]], k: 5 }, { s: 'ecken', bau: [[3, 2]], blase: ['zufall12', 2], k: 5 },
+{ s: 'herz', schnee: ['alles', 1], bau: [[4, 3]], k: 5 }, { s: 'pilz', blase: ['ring', 2], schnee: ['unten3', 1], kette: ['punkte'], k: 4 },
+
+{ s: 'breit', schatz: [1, 5, 'mitte'], k: 4 }, { s: 'tor', z: [[4, 17]], bau: [[3, 2]], k: 5 }, { s: 'pilz', schatz: [1, 6, 'oben'], bau: [[1, 3]], k: 5 }, { s: 'ecken', bau: [[4, 5]], z: [[0, 15], [5, 15]], k: 5 },
+{ s: 'treppe', schatz: [1, 9, 'mitte'], kette: ['zufall6'], k: 5 }, { s: 'herz', z: [[2, 23]], blase: ['streifen', 2], k: 5, hart: 1 }, { s: 'sanduhr', schatz: [1, 6, 'oben'], z: [[3, 26], [0, 26]], k: 5 }, { s: 'loch', schatz: [1, 6, 'mitte'], schnee: ['unten3', 1], k: 5 },
+{ s: 'u', schatz: [1, 6, 'unten'], blase: ['punkte', 2], k: 5 }, { s: 'raute', z: [[2, 19]], schnee: ['rand', 1], gifts: 2, k: 5 },
+
+{ s: 'voll', staub: ['band'], k: 4 }, { s: 'schmal', bau: [[4, 5]], z: [[1, 15], [2, 15]], k: 5 }, { s: 'loch', staub: ['band'], blase: ['streifen', 2], k: 5 }, { s: 'tor', z: [[1, 15], [0, 15]], k: 5 },
+{ s: 'u', staub: ['band'], z: [[5, 10], [2, 10]], schatz: [1, 5, 'unten'], k: 5 }, { s: 'raute', staub: ['band'], bau: [[5, 1]], k: 5, hart: 1 }, { s: 'krone', z: [[1, 18]], blase: ['reihe4', 2], k: 5 }, { s: 'pilz', staub: ['kern'], blase: ['zufall7', 2], k: 5 },
+{ s: 'ecken', z: [[5, 15], [1, 15]], blase: ['zufall8', 2], schnee: ['band', 1], k: 5 }, { s: 'tor', staub: ['band'], blase: ['reihe4', 2], gifts: 1, k: 4 },
+
+{ s: 'baum', blase: ['diagonal', 2], kette: ['zufall8'], k: 5 }, { s: 'voll', z: [[1, 22]], k: 5 }, { s: 'pyramide', staub: ['unten1'], k: 5 }, { s: 'stern', kette: ['reihe2'], schatz: [1, 10, 'oben'], k: 4 },
+{ s: 'baum', schnee: ['rand', 1], schatz: [1, 7, 'zufall'], k: 5 }, { s: 'kreuz', staub: ['ecken1'], kiste: ['ecken4', 2], blase: ['reihe4', 2], k: 5, hart: 1 }, { s: 'seiten', bau: [[5, 1]], k: 5 }, { s: 'diamant', bau: [[1, 5]], k: 5 },
+{ s: 'baum', schnee: ['rand', 2], gifts: 1, k: 4 }, { s: 'u', schnee: ['unten3', 1], kiste: ['ecken4', 1], schatz: [1, 9, 'mitte'], k: 5 },
+
+{ s: 'tor', gifts: 1, k: 5 }, { s: 'kreuz', schnee: ['rand', 1], blase: ['ring', 2], k: 4 }, { s: 'pyramide', schatz: [1, 7, 'oben'], staub: ['zufall3'], blase: ['streifen', 2], k: 5 }, { s: 'krone', blase: ['zufall8', 2], gifts: 1, k: 5 },
+{ s: 'pilz', staub: ['zufall2'], blase: ['streifen', 2], k: 5 }, { s: 'baum', kiste: ['zufall10', 2], schnee: ['band', 1], kette: ['kreuz'], k: 5, hart: 1 }, { s: 'pilz', staub: ['band'], kiste: ['ecken4', 1], k: 4 }, { s: 'treppe', kiste: ['boden2', 1], schnee: ['mitte', 1], blase: ['streifen', 2], k: 5 },
+{ s: 'u', kiste: ['boden1', 1], gifts: 2, k: 5 }, { s: 'bruecke', staub: ['band'], z: [[5, 18], [0, 18]], k: 5 },
+
+{ s: 'inseln', schatz: [1, 5, 'mitte'], bau: [[1, 2]], k: 5 }, { s: 'pyramide', staub: ['kern'], k: 5 }, { s: 'diamant', kette: ['schachbrett'], k: 4, z: [[0, 34]] }, { s: 'schmal', schatz: [2, 7, 'zufall'], blase: ['zufall12', 2], k: 5 },
+{ s: 'fenster', kiste: ['zufall8', 1], gifts: 1, kette: ['reihe2'], k: 4 }, { s: 'pilz', schatz: [3, 7, 'mitte'], bau: [[1, 3]], k: 5, hart: 1 }, { s: 'pyramide', kette: ['zufall10'], schatz: [3, 5, 'unten'], k: 5 }, { s: 'stern', gifts: 2, bau: [[3, 2]], k: 5 },
+{ s: 'sanduhr', schatz: [1, 7, 'mitte'], gifts: 1, k: 5 }, { s: 'krone', schatz: [2, 9, 'oben'], kette: ['mitte'], schnee: ['unten3', 1], k: 5 },
+
+{ s: 'ecken', schatz: [1, 7, 'unten'], staub: ['zufall2'], z: [[0, 18]], k: 5 }, { s: 'diamant', blase: ['ring', 2], k: 4 }, { s: 'zickzack', staub: ['zufall3'], bau: [[1, 3]], k: 5 }, { s: 'loch', blase: ['zufall12', 2], k: 5 },
+{ s: 'u', bau: [[3, 2]], gifts: 1, k: 5 }, { s: 'schmal', kiste: ['boden1', 1], schnee: ['rand', 1], schatz: [2, 7, 'mitte'], k: 5, hart: 1 }, { s: 'inseln', schatz: [1, 5, 'mitte'], kette: ['kreuz'], k: 4 }, { s: 'schmal', bau: [[1, 7]], blase: ['streifen', 2], k: 5 },
+{ s: 'treppe', staub: ['zufall2'], bau: [[4, 3]], k: 5 }, { s: 'bruecke', schatz: [1, 9, 'oben'], staub: ['ecken1'], blase: ['punkte', 2], k: 5 },
+
+{ s: 'turm', gifts: 1, kette: ['zufall10'], k: 5 }, { s: 'breit', bau: [[4, 6]], z: [[5, 18]], k: 5 }, { s: 'pyramide', bau: [[5, 1]], k: 5 }, { s: 'krone', blase: ['ring', 2], k: 5 },
+{ s: 'pilz', kette: ['kreuz'], kiste: ['zufall10', 2], k: 5 }, { s: 'breit', blase: ['streifen', 2], kiste: ['ecken4', 1], schatz: [2, 7, 'unten'], k: 5, hart: 1 }, { s: 'rahmen', gifts: 1, schnee: ['rand', 1], k: 4 }, { s: 'inseln', z: [[3, 16], [5, 16]], kiste: ['mitte', 1], gifts: 1, k: 5 },
+{ s: 'raute', bau: [[1, 4]], schnee: ['alles', 1], k: 5 }, { s: 'voll', kette: ['zufall6'], blase: ['ring', 2], kiste: ['zufall12', 2], k: 5 },
+
+{ s: 'krone', schatz: [2, 8, 'mitte'], kiste: ['punkte', 2], k: 5 }, { s: 'pyramide', gifts: 1, schnee: ['alles', 1], k: 5 }, { s: 'u', schatz: [2, 8, 'unten'], k: 5 }, { s: 'breit', staub: ['kern'], bau: [[5, 1]], k: 5 },
+{ s: 'zickzack', z: [[4, 21], [1, 21]], kette: ['kreuz'], k: 5 }, { s: 'sanduhr', staub: ['zufall2'], bau: [[1, 4]], k: 5, hart: 1 }, { s: 'schmal', gifts: 1, bau: [[4, 4]], k: 5 }, { s: 'treppe', kiste: ['ring', 2], schatz: [1, 8, 'zufall'], k: 5 },
+{ s: 'pilz', staub: ['zufall2'], k: 5 }, { s: 'voll', kette: ['reihe2'], bau: [[4, 5]], k: 5 },
+
+{ s: 'sanduhr', schatz: [1, 8, 'oben'], k: 5 }, { s: 'stern', kiste: ['streifen', 3], z: [[2, 43]], k: 4 }, { s: 'kreuz', gifts: 3, blase: ['diagonal', 2], k: 5 }, { s: 'herz', staub: ['ecken1'], kette: ['mitte'], k: 5 },
+{ s: 'inseln', gifts: 2, k: 5 }, { s: 'treppe', bau: [[4, 6]], schnee: ['band', 1], k: 5, hart: 1 }, { s: 'raute', kiste: ['schachbrett', 2], gifts: 2, schnee: ['alles', 1], k: 5 }, { s: 'fenster', bau: [[4, 4]], z: [[4, 19]], k: 5 },
+{ s: 'turm', staub: ['unten1'], schatz: [3, 8, 'oben'], k: 5 }, { s: 'loch', z: [[4, 20], [0, 20]], bau: [[1, 5]], k: 5 },
+
+{ s: 'ecken', z: [[3, 29], [5, 29]], k: 5 }, { s: 'herz', bau: [[3, 4]], kiste: ['zufall8', 1], k: 5 }, { s: 'diamant', z: [[5, 19]], bau: [[4, 4]], k: 5 }, { s: 'rahmen', bau: [[4, 1]], staub: ['band'], k: 5 },
+{ s: 'turm', bau: [[4, 4]], schnee: ['rand', 1], k: 5 }, { s: 'fenster', bau: [[4, 4]], gifts: 2, k: 5, hart: 1 }, { s: 'tor', kiste: ['punkte', 2], k: 5 }, { s: 'voll', z: [[2, 43]], k: 5 },
+{ s: 'fenster', schnee: ['band', 1], kiste: ['streifen', 2], k: 5 }, { s: 'baum', gifts: 2, blase: ['ring', 2], staub: ['kern'], k: 4 },
+
+{ s: 'krone', blase: ['zufall10', 2], gifts: 2, k: 5 }, { s: 'breit', kette: ['reihe2'], staub: ['zufall2'], k: 5 }, { s: 'pyramide', z: [[1, 19]], gifts: 1, k: 5 }, { s: 'rahmen', kiste: ['schachbrett', 1], schnee: ['unten3', 1], k: 4 },
+{ s: 'tor', kiste: ['zufall8', 2], k: 5 }, { s: 'sanduhr', gifts: 2, kiste: ['boden1', 2], k: 5, hart: 1 }, { s: 'loch', staub: ['zufall3'], gifts: 1, k: 5 }, { s: 'diamant', blase: ['zufall10', 2], z: [[4, 19]], k: 5 },
+{ s: 'schmal', bau: [[4, 4]], gifts: 3, k: 5 }, { s: 'stern', schatz: [1, 10, 'oben'], kiste: ['ecken4', 1], z: [[2, 20], [4, 20]], k: 5 },
+
+{ s: 'kreuz', z: [[5, 26]], kette: ['reihe4'], k: 5 }, { s: 'baum', kiste: ['ecken4', 2], kette: ['punkte'], schnee: ['rand', 1], k: 5 }, { s: 'pyramide', kette: ['diagonal'], staub: ['zufall3'], k: 5 }, { s: 'voll', gifts: 3, k: 5 },
+{ s: 'breit', bau: [[5, 1]], kiste: ['zufall10', 1], k: 5 }, { s: 'tor', schatz: [2, 8, 'mitte'], bau: [[4, 4]], k: 5, hart: 1 }, { s: 'u', blase: ['reihe4', 3], k: 5, z: [[4, 20]] }, { s: 'rahmen', staub: ['zufall3'], k: 5 },
+{ s: 'bruecke', kiste: ['boden1', 2], k: 5 }, { s: 'tor', staub: ['band'], bau: [[1, 1]], k: 4 },
+
+{ s: 'kreuz', blase: ['streifen', 2], kiste: ['ecken4', 3], z: [[1, 18], [3, 18]], k: 5 }, { s: 'schmal', z: [[0, 20]], kiste: ['punkte', 3], k: 5 }, { s: 'zickzack', blase: ['punkte', 2], bau: [[3, 2]], k: 5 }, { s: 'u', bau: [[4, 4]], k: 5 },
+{ s: 'kreuz', kette: ['zufall6'], kiste: ['boden2', 2], k: 5 }, { s: 'herz', schatz: [2, 8, 'zufall'], schnee: ['mitte', 1], kette: ['zufall8'], k: 5, hart: 1 }, { s: 'breit', staub: ['zufall2'], kiste: ['mitte', 2], k: 5 }, { s: 'raute', bau: [[1, 4]], schnee: ['rand', 1], k: 5 },
+{ s: 'u', schatz: [2, 8, 'mitte'], staub: ['ecken1'], k: 5 }, { s: 'raute', blase: ['punkte', 2], z: [[2, 23]], kette: ['mitte'], k: 5 },
+
+{ s: 'pyramide', schatz: [2, 9, 'mitte'], z: [[5, 20]], k: 6 }, { s: 'tor', schatz: [1, 7, 'mitte'], kette: ['mitte'], k: 5 }, { s: 'pilz', bau: [[3, 2]], kette: ['zufall6'], k: 5 }, { s: 'treppe', schatz: [3, 5, 'zufall'], staub: ['kern'], k: 5 },
+{ s: 'stern', schatz: [1, 9, 'unten'], schnee: ['mitte', 2], k: 5 }, { s: 'voll', bau: [[3, 5]], gifts: 2, k: 5, hart: 1 }, { s: 'ecken', schatz: [3, 9, 'oben'], k: 5 }, { s: 'loch', schnee: ['alles', 1], k: 5 },
+{ s: 'ecken', z: [[3, 34]], k: 5 }, { s: 'herz', schatz: [3, 9, 'mitte'], staub: ['band'], z: [[1, 21], [3, 21]], k: 5 },
+
+{ s: 'krone', bau: [[1, 6]], k: 5 }, { s: 'tor', bau: [[4, 4]], z: [[1, 18], [4, 18]], k: 5 }, { s: 'diamant', staub: ['unten1'], kette: ['reihe4'], blase: ['diagonal', 2], k: 4 }, { s: 'rahmen', gifts: 1, schnee: ['spalte2', 2], k: 5 },
+{ s: 'diamant', kiste: ['punkte', 2], schatz: [2, 9, 'mitte'], k: 5 }, { s: 'herz', bau: [[5, 1]], kette: ['kreuz'], k: 5, hart: 1 }, { s: 'treppe', blase: ['diagonal', 2], k: 5 }, { s: 'sanduhr', bau: [[1, 6]], z: [[0, 20]], k: 5 },
+{ s: 'bruecke', schatz: [3, 5, 'zufall'], k: 5 }, { s: 'seiten', schatz: [2, 11, 'zufall'], z: [[2, 23]], kette: ['punkte'], k: 5 },
+
+{ s: 'u', gifts: 2, kiste: ['punkte', 1], z: [[1, 21]], k: 5 }, { s: 'herz', staub: ['ecken1'], k: 5 }, { s: 'stern', schatz: [2, 5, 'mitte'], gifts: 1, k: 5 }, { s: 'loch', gifts: 2, z: [[4, 21]], k: 5 },
+{ s: 'u', z: [[1, 21]], blase: ['streifen', 3], k: 5 }, { s: 'ecken', blase: ['zufall8', 2], schatz: [2, 9, 'oben'], z: [[0, 21], [4, 21]], k: 5, hart: 1 }, { s: 'sanduhr', schatz: [3, 5, 'unten'], k: 5 }, { s: 'breit', gifts: 3, schnee: ['mitte', 2], k: 5 },
+{ s: 'krone', schnee: ['spalte2', 2], k: 5, z: [[1, 20]] }, { s: 'rahmen', gifts: 1, z: [[5, 22], [0, 22]], kette: ['reihe4'], k: 5 },
+
+{ s: 'diamant', schatz: [2, 9, 'zufall'], blase: ['zufall8', 3], k: 5 }, { s: 'fenster', kiste: ['saeulen', 1], staub: ['band'], k: 4 }, { s: 'loch', bau: [[4, 4]], kiste: ['schachbrett', 1], k: 5 }, { s: 'bruecke', z: [[0, 19], [4, 19]], schnee: ['band', 1], k: 5 },
+{ s: 'diamant', gifts: 2, kette: ['mitte'], k: 5 }, { s: 'inseln', schatz: [1, 5, 'mitte'], staub: ['band'], k: 4, hart: 1 }, { s: 'krone', staub: ['unten1'], k: 5 }, { s: 'treppe', schatz: [1, 5, 'mitte'], kiste: ['mitte', 2], k: 5 },
+{ s: 'herz', schatz: [2, 9, 'zufall'], k: 5 }, { s: 'sanduhr', staub: ['zufall3'], bau: [[1, 5]], k: 5 },
+
+{ s: 'krone', bau: [[1, 4]], kiste: ['zufall8', 3], k: 5 }, { s: 'herz', kiste: ['zufall12', 2], gifts: 1, k: 5 }, { s: 'tor', kiste: ['zufall10', 1], blase: ['streifen', 2], k: 5 }, { s: 'ecken', staub: ['ecken1'], bau: [[1, 4]], k: 5 },
+{ s: 'tor', kette: ['mitte'], kiste: ['punkte', 2], schnee: ['band', 1], k: 5 }, { s: 'voll', z: [[4, 21], [3, 21]], schnee: ['alles', 2], k: 5, hart: 1 }, { s: 'loch', blase: ['diagonal', 2], k: 5 }, { s: 'turm', staub: ['zufall2'], k: 5 },
+{ s: 'krone', schatz: [1, 9, 'mitte'], k: 5 }, { s: 'herz', bau: [[4, 5]], schatz: [2, 11, 'zufall'], k: 5 },
+
+{ s: 'u', schnee: ['alles', 1], gifts: 2, k: 5 }, { s: 'sanduhr', schatz: [1, 9, 'mitte'], k: 5 }, { s: 'rahmen', blase: ['ring', 2], kette: ['zufall6'], k: 4 }, { s: 'stern', kiste: ['saeulen', 1], bau: [[5, 1]], k: 4 },
+{ s: 'sanduhr', bau: [[1, 4]], kiste: ['boden2', 1], k: 5 }, { s: 'diamant', blase: ['zufall10', 3], bau: [[1, 4]], k: 5, hart: 1 }, { s: 'schmal', bau: [[4, 4]], kiste: ['saeulen', 3], k: 5 }, { s: 'herz', gifts: 1, kette: ['reihe2'], k: 5 },
+{ s: 'rahmen', blase: ['zufall9', 2], schatz: [1, 5, 'mitte'], k: 4 }, { s: 'u', kette: ['kreuz'], schnee: ['unten3', 1], kiste: ['boden1', 1], k: 5 },
+
+{ s: 'ecken', bau: [[1, 4]], k: 5 }, { s: 'treppe', schatz: [2, 10, 'mitte'], k: 5 }, { s: 'breit', blase: ['zufall10', 3], k: 5 }, { s: 'treppe', schnee: ['alles', 1], schatz: [2, 6, 'mitte'], k: 5 },
+{ s: 'seiten', blase: ['zufall7', 2], schnee: ['rand', 1], k: 4 }, { s: 'treppe', bau: [[5, 1]], kette: ['zufall6'], k: 5, hart: 1 }, { s: 'pilz', blase: ['zufall9', 2], kette: ['schachbrett'], kiste: ['ring', 1], k: 4 }, { s: 'baum', kiste: ['zufall8', 3], gifts: 2, k: 4 },
+{ s: 'breit', z: [[3, 20], [1, 20]], staub: ['zufall3'], k: 5 }, { s: 'raute', schatz: [2, 12, 'oben'], gifts: 1, z: [[4, 23], [2, 23]], k: 5 },
+
+{ s: 'schmal', schnee: ['alles', 1], kiste: ['mitte', 2], k: 5 }, { s: 'seiten', kiste: ['ring', 3], k: 5 }, { s: 'fenster', bau: [[1, 5]], k: 5 }, { s: 'kreuz', schatz: [3, 8, 'zufall'], gifts: 1, k: 5 },
+{ s: 'loch', staub: ['kern'], blase: ['zufall8', 2], k: 5 }, { s: 'tor', schnee: ['unten3', 1], schatz: [3, 6, 'mitte'], k: 5, hart: 1 }, { s: 'sanduhr', schnee: ['mitte', 1], gifts: 2, k: 5 }, { s: 'seiten', gifts: 1, k: 4 },
+{ s: 'turm', gifts: 2, z: [[0, 22]], k: 5 }, { s: 'seiten', schatz: [1, 6, 'unten'], staub: ['band'], kiste: ['zufall8', 1], k: 4 },
+
+{ s: 'kreuz', schnee: ['alles', 1], z: [[1, 20], [5, 20]], k: 5 }, { s: 'treppe', blase: ['streifen', 2], kiste: ['schachbrett', 1], k: 5 }, { s: 'diamant', kiste: ['boden1', 2], z: [[2, 22]], k: 5 }, { s: 'sanduhr', kette: ['reihe2'], gifts: 2, blase: ['punkte', 2], k: 5 },
+{ s: 'inseln', gifts: 1, bau: [[1, 1]], k: 5 }, { s: 'u', gifts: 2, schnee: ['alles', 1], z: [[2, 25]], k: 5, hart: 1 }, { s: 'baum', blase: ['diagonal', 2], schnee: ['rand', 1], kette: ['zufall6'], k: 5 }, { s: 'krone', bau: [[1, 5]], blase: ['streifen', 2], k: 5 },
+{ s: 'herz', z: [[2, 22]], blase: ['ring', 2], k: 5 }, { s: 'baum', bau: [[3, 4]], gifts: 2, k: 4 },
+
+{ s: 'zickzack', blase: ['zufall8', 3], z: [[4, 23]], schnee: ['spalte2', 1], k: 6 }, { s: 'raute', schatz: [3, 10, 'mitte'], k: 5 }, { s: 'seiten', blase: ['reihe4', 3], k: 5 }, { s: 'schmal', staub: ['zufall3'], k: 5 },
+{ s: 'voll', staub: ['kern'], blase: ['reihe4', 3], k: 5 }, { s: 'raute', schatz: [2, 10, 'oben'], staub: ['kern'], blase: ['zufall10', 3], k: 5, hart: 1 }, { s: 'bruecke', z: [[3, 23]], k: 6 }, { s: 'zickzack', z: [[0, 21], [2, 21]], k: 6 },
+{ s: 'sanduhr', staub: ['unten1'], k: 5 }, { s: 'u', z: [[4, 12], [5, 12]], kiste: ['ecken4', 1], staub: ['band'], k: 4 },
+
+{ s: 'ecken', staub: ['kern'], bau: [[4, 5]], k: 5 }, { s: 'breit', schatz: [1, 10, 'oben'], schnee: ['band', 1], k: 5 }, { s: 'kreuz', staub: ['unten1'], blase: ['zufall12', 3], k: 5 }, { s: 'treppe', bau: [[1, 5]], schatz: [2, 10, 'oben'], k: 5 },
+{ s: 'bruecke', z: [[0, 21], [4, 21]], k: 6 }, { s: 'stern', kiste: ['boden1', 2], z: [[2, 23], [4, 23]], schatz: [2, 10, 'mitte'], k: 5, hart: 1 }, { s: 'voll', kiste: ['zufall8', 2], schatz: [2, 5, 'mitte'], gifts: 2, k: 5 }, { s: 'pilz', z: [[4, 23]], bau: [[1, 5]], k: 5 },
+{ s: 'turm', z: [[4, 27], [5, 27]], k: 5 }, { s: 'sanduhr', bau: [[5, 1]], staub: ['band'], k: 5 },
+
+{ s: 'herz', blase: ['zufall10', 2], gifts: 2, k: 5 }, { s: 'pyramide', staub: ['zufall2'], blase: ['diagonal', 2], k: 5 }, { s: 'zickzack', staub: ['kern'], k: 5 }, { s: 'seiten', z: [[4, 23]], k: 5 },
+{ s: 'krone', blase: ['zufall12', 3], bau: [[4, 5]], k: 5 }, { s: 'raute', kette: ['zufall10'], blase: ['streifen', 2], kiste: ['schachbrett', 3], k: 5, hart: 1 }, { s: 'voll', kette: ['zufall6'], schatz: [3, 10, 'unten'], k: 5 }, { s: 'raute', gifts: 2, schnee: ['alles', 1], k: 5 },
+{ s: 'diamant', bau: [[1, 5]], kette: ['kreuz'], k: 5 }, { s: 'kreuz', schatz: [3, 12, 'oben'], z: [[1, 27]], staub: ['zufall2'], k: 5 },
+
+{ s: 'pyramide', schatz: [1, 11, 'unten'], k: 5 }, { s: 'krone', staub: ['kern'], z: [[1, 21], [2, 21]], kiste: ['streifen', 2], k: 5 }, { s: 'seiten', gifts: 1, staub: ['band'], blase: ['zufall7', 2], k: 4 }, { s: 'breit', kette: ['punkte'], z: [[0, 21], [3, 21]], blase: ['reihe4', 3], k: 6 },
+{ s: 'krone', schnee: ['rand', 1], bau: [[4, 5]], k: 5 }, { s: 'herz', kette: ['diagonal'], bau: [[3, 3]], k: 5, hart: 1 }, { s: 'rahmen', z: [[1, 21], [3, 21]], k: 5 }, { s: 'inseln', kette: ['zufall10'], k: 5 },
+{ s: 'breit', blase: ['streifen', 2], schatz: [3, 11, 'oben'], k: 5 }, { s: 'voll', kiste: ['ecken4', 2], bau: [[4, 6]], k: 5 },
+
+{ s: 'kreuz', bau: [[1, 5]], blase: ['ring', 2], k: 5 }, { s: 'treppe', staub: ['zufall3'], blase: ['punkte', 2], k: 5 }, { s: 'breit', staub: ['zufall3'], z: [[1, 22], [0, 22]], k: 5 }, { s: 'herz', kette: ['zufall10'], blase: ['zufall8', 3], k: 5 },
+{ s: 'ecken', kette: ['zufall10'], gifts: 2, k: 5 }, { s: 'schmal', staub: ['zufall3'], kiste: ['schachbrett', 2], k: 5, hart: 1 }, { s: 'pilz', z: [[1, 22], [2, 22]], staub: ['ecken1'], kette: ['kreuz'], k: 5 }, { s: 'krone', schatz: [2, 11, 'zufall'], k: 5 },
+{ s: 'zickzack', z: [[5, 24]], kette: ['schachbrett'], k: 5 }, { s: 'sanduhr', z: [[1, 25], [4, 25]], schnee: ['alles', 1], kette: ['zufall6'], k: 5 },
+
+{ s: 'fenster', z: [[3, 18], [2, 18]], schnee: ['spalte2', 1], kette: ['zufall6'], k: 5 }, { s: 'rahmen', bau: [[1, 4]], z: [[3, 22], [1, 22]], k: 5 }, { s: 'inseln', kiste: ['zufall10', 1], z: [[3, 22], [1, 22]], k: 5 }, { s: 'turm', kiste: ['mitte', 3], k: 5 },
+{ s: 'voll', z: [[0, 22], [3, 22]], gifts: 2, k: 6 }, { s: 'diamant', schnee: ['rand', 1], kiste: ['streifen', 3], z: [[4, 34]], k: 4, hart: 1 }, { s: 'treppe', bau: [[4, 5]], schnee: ['mitte', 1], k: 5 }, { s: 'pyramide', schatz: [3, 11, 'mitte'], kiste: ['punkte', 2], k: 5 },
+{ s: 'treppe', blase: ['streifen', 3], schatz: [3, 11, 'oben'], k: 5 }, { s: 'fenster', bau: [[4, 4]], kette: ['mitte'], k: 5 }
 ];
 
 const FKT_ZUEGE = [
@@ -174960,7 +175171,22 @@ const FKT_ZUEGE = [
 16, 30, 50, 37, 30, 48, 22, 27, 48, 36, 36, 35, 22, 40, 50, 35, 40, 20, 26, 46,
 50, 24, 33, 20, 49, 40, 44, 31, 41, 46, 33, 20, 33, 32, 33, 50, 27, 41, 45, 49,
 41, 47, 36, 45, 36, 47, 22, 30, 37, 50, 46, 50, 40, 37, 50, 46, 48, 40, 31, 50,
-30, 50, 50, 47, 35, 48, 43, 36, 50, 50, 40, 50, 35, 40, 37, 50, 50, 42, 50, 50
+30, 50, 50, 47, 35, 48, 43, 36, 50, 50, 40, 50, 35, 40, 37, 50, 50, 42, 50, 50,
+15, 45, 46, 31, 42, 23, 38, 20, 26, 38, 15, 23, 41, 20, 22, 36, 36, 28, 27, 25,
+15, 37, 20, 20, 26, 20, 23, 31, 32, 31, 15, 23, 41, 20, 42, 25, 20, 48, 20, 27,
+32, 20, 33, 20, 40, 36, 41, 26, 27, 32, 36, 28, 38, 30, 38, 39, 23, 26, 31, 37,
+50, 33, 20, 41, 23, 25, 36, 35, 22, 50, 35, 23, 36, 40, 32, 28, 25, 27, 38, 47,
+23, 22, 45, 50, 40, 40, 25, 41, 31, 45, 37, 31, 45, 28, 20, 35, 21, 36, 41, 22,
+21, 20, 40, 38, 46, 32, 41, 40, 35, 28, 21, 37, 25, 50, 21, 41, 42, 23, 31, 32,
+41, 30, 22, 30, 31, 37, 43, 32, 32, 23, 20, 30, 33, 28, 31, 32, 22, 48, 42, 26,
+41, 22, 33, 22, 46, 26, 38, 23, 47, 28, 41, 42, 40, 45, 46, 41, 30, 33, 25, 43,
+20, 27, 30, 32, 40, 28, 35, 27, 27, 36, 40, 35, 28, 38, 22, 36, 40, 42, 21, 38,
+38, 38, 30, 21, 28, 32, 40, 40, 28, 33, 32, 33, 35, 31, 50, 33, 41, 28, 23, 31,
+37, 21, 46, 22, 35, 25, 42, 23, 35, 22, 20, 30, 21, 32, 35, 36, 27, 32, 37, 36,
+32, 41, 35, 47, 48, 47, 28, 25, 31, 37, 28, 30, 25, 41, 38, 45, 43, 23, 36, 26,
+46, 35, 21, 32, 35, 49, 32, 36, 42, 28, 28, 21, 41, 27, 32, 39, 33, 26, 21, 45,
+37, 47, 40, 20, 27, 47, 47, 33, 30, 41, 38, 43, 37, 35, 32, 31, 35, 36, 42, 37,
+48, 35, 36, 31, 23, 33, 37, 33, 37, 35, 27, 43, 45, 43, 38, 25, 25, 47, 31, 50
 ];
 function fktMuster(name, r, c, W, H) {
 const mc = Math.floor(W / 2);
@@ -174979,6 +175205,14 @@ case 'reihe4': return r === 4 && c % 2 === 0;
 case 'reihe2': return (r === 2 || r === 6) && c % 2 === 1;
 case 'kreuz': return (r === 4 && c % 2 === 0) || (c === mc && r % 2 === 0);
 case 'rand': return r === 0 || r === H - 1 || c === 0 || c === W - 1;
+
+case 'diagonal': return r >= 1 && (r === c + 1 || r === W - c);
+case 'punkte': return r % 3 === 1 && c % 3 === 1;
+case 'kern': return r === 4 && (c === mc - 1 || c === mc);
+case 'ecken1': return (r === 1 || r === H - 1) && (c === 0 || c === W - 1);
+case 'band': return r === 3 || r === 5;
+case 'spalte2': return r >= 2 && (c === mc - 1 || c === mc);
+case 'unten1': return r === H - 1;
 }
 return false;
 }
@@ -174991,13 +175225,31 @@ const name = spec[0], m = /^zufall(\d+)$/.exec(name), frei = [];
 for (let r = 0; r < H; r++) for (let c = 0; c < W; c++) if (map[r][c] === 'o') frei.push([r, c]);
 let ziel = m ? [] : frei.filter(([r, c]) => fktMuster(name, r, c, W, H));
 if (m || !ziel.length) ziel = fktMischListe(frei.filter(([r]) => r >= nurZufallAb), rnd).slice(0, m ? +m[1] : 8);
-ziel.forEach(([r, c]) => { map[r][c] = zeichen; });
+ziel.forEach(([r, c], k) => { map[r][c] = typeof zeichen === 'function' ? zeichen(k, r, c) : zeichen; });
 return ziel.length;
 };
 const g = [];
 (p.z || []).forEach(([k, n]) => g.push(['farbe', k, n]));
 if (setze(p.kiste, String(p.kiste ? p.kiste[1] : 1), 2)) g.push(['kiste']);
 if (setze(p.kette, 'c', 2)) g.push(['kette']);
+
+const blasen = [];
+if (p.blase) setze(p.blase, (k, r, c) => { blasen.push([r, c, k]); return '?'; }, 1);
+if (p.schatz) {
+const [anz, , wo] = p.schatz, kand = [];
+for (let r = 1; r < H - 1; r++) for (let c = 0; c < W - 1; c++) if (map[r][c] === 'o' && map[r][c + 1] === 'o' && map[r + 1][c] === 'o' && map[r + 1][c + 1] === 'o') kand.push([r, c]);
+const band = wo === 'unten' ? kand.filter(([r]) => r >= H - 3) : wo === 'mitte' ? kand.filter(([r]) => r >= 3 && r <= 5) : wo === 'oben' ? kand.filter(([r]) => r <= 3) : kand;
+const L2 = band.length ? band : kand, gew = [];
+for (let k = 0; k < anz; k++) {
+const zc = (W - 2) * (k + .5) / anz;
+const frei = L2.filter(([r, c]) => gew.every(([r2, c2]) => Math.max(Math.abs(r - r2), Math.abs(c - c2)) >= 3));
+if (!frei.length) break;
+frei.sort((a, b) => Math.abs(a[1] - zc) - Math.abs(b[1] - zc) || (wo === 'unten' ? b[0] - a[0] : rnd() - .5));
+gew.push(frei[0]);
+}
+gew.forEach(([r, c]) => { map[r][c] = 'X'; map[r][c + 1] = 'x'; map[r + 1][c] = 'x'; map[r + 1][c + 1] = 'x'; });
+if (gew.length) g.push(['schatz']);
+}
 if (setze(p.schnee, p.schnee && p.schnee[1] === 2 ? 'S' : 's', 0)) g.push(['schnee']);
 if (p.gifts) {
 g.push(['geschenk', p.gifts]);
@@ -175007,7 +175259,10 @@ fktMischListe(oben, rnd).slice(0, Math.min(2, p.gifts)).forEach(([r, c]) => { ma
 const ziel = (p.z || []).map(z => z[0]), rest = fktMischListe([0, 1, 2, 3, 4, 5].filter(k => !ziel.includes(k)), rnd);
 const f = ziel.concat(rest).slice(0, p.k).sort((a, b) => a - b);
 const welt = Math.floor((nr - 1) / 10);
-return { nr, w: welt, l: (nr - 1) % 10, map: map.map(z => z.join('')), f, g, m: FKT_ZUEGE[nr - 1] || 25 + welt };
+if (blasen.length) { const fb = fktMischListe(f.slice(), rnd).slice(0, p.blase[1] || 2); blasen.forEach(([r, c, k]) => { map[r][c] = String.fromCharCode(52 + fb[k % fb.length]); }); g.push(['blase']); }
+if (p.staub) { if (setze(p.staub, 'z', 0)) g.push(['staub']); }
+(p.bau || []).forEach(([sp, n]) => g.push(['bau', sp, n]));
+return { nr, w: welt, l: (nr - 1) % 10, map: map.map(z => z.join('')), f, g, m: FKT_ZUEGE[nr - 1] || 25 + welt, sx: p.schatz ? p.schatz[1] : 0, hart: !!p.hart };
 }
 const FKT_N = FKT_PLAN.length;
 if (typeof module !== 'undefined' && module.exports) Object.assign(module.exports, { fktLevel, FKT_PLAN, FKT_N, FKT_WELTEN, FKT_FORMEN });
@@ -175178,6 +175433,62 @@ x.fillStyle = 'rgba(255,255,255,.35)'; fktRR(x, -30, -10, 18, 40, 6); x.fill();
 });
 }
 
+function fktRGBA(hex, a) { const n = parseInt(hex.slice(1), 16); return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${a})`; }
+
+function fktBlaseBild(P, k) {
+return fktBild(P, x => {
+const F = k >= 0 ? FKT_FARB[k] : { b: '#b99cff', h: '#ffffff', d: '#5a3fb0', i: '#ffffff' };
+x.fillStyle = 'rgba(20,30,60,.2)'; x.beginPath(); x.ellipse(0, 42, 30, 6, 0, 0, Math.PI * 2); x.fill();
+const g = x.createRadialGradient(-14, -16, 3, 0, 0, 46); g.addColorStop(0, 'rgba(255,255,255,.95)'); g.addColorStop(.4, fktRGBA(F.h, .45)); g.addColorStop(.82, fktRGBA(F.b, .5)); g.addColorStop(1, fktRGBA(F.d, .85));
+x.fillStyle = g; x.beginPath(); x.arc(0, 0, 44, 0, Math.PI * 2); x.fill();
+if (k >= 0) { x.save(); x.translate(0, 3); x.scale(.5, .5); fktKoerper(x, FKT_FORM[k], F); fktSymbol(x, k, F); fktGlanz(x, FKT_FORM[k], F); x.restore(); }
+else { const fb = ['#ff4b4b', '#ff9a1f', '#ffd21a', '#3fcf5a', '#2f8cff', '#a05cff']; fb.forEach((c, q) => { x.fillStyle = c; x.beginPath(); x.arc(Math.cos(q * Math.PI / 3) * 18, Math.sin(q * Math.PI / 3) * 18 + 2, 9, 0, Math.PI * 2); x.fill(); }); }
+x.strokeStyle = fktRGBA(F.d, .9); x.lineWidth = 3.5; x.beginPath(); x.arc(0, 0, 44, 0, Math.PI * 2); x.stroke();
+x.strokeStyle = 'rgba(255,255,255,.85)'; x.lineWidth = 3; x.beginPath(); x.arc(0, 0, 38, Math.PI * .95, Math.PI * 1.45); x.stroke();
+x.fillStyle = 'rgba(255,255,255,.9)'; x.beginPath(); x.ellipse(-19, -22, 10, 5.5, -.65, 0, Math.PI * 2); x.fill();
+x.beginPath(); x.arc(22, 20, 3.5, 0, Math.PI * 2); x.fill();
+});
+}
+
+function fktSchatzBild(P2, stufe) {
+return fktBild(P2, x => {
+x.fillStyle = 'rgba(20,20,40,.3)'; fktRR(x, -42, -26, 88, 74, 12); x.fill();
+const holz = (y0, y1) => { const g = x.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, '#d9893f'); g.addColorStop(1, '#8a4a1c'); return g; };
+
+x.fillStyle = '#5e2f0f'; fktRR(x, -45, -10, 90, 54, 9); x.fill(); x.fillStyle = holz(-8, 42); fktRR(x, -42, -7, 84, 48, 7); x.fill();
+x.strokeStyle = 'rgba(94,47,15,.55)'; x.lineWidth = 2; [8, 24].forEach(y => { x.beginPath(); x.moveTo(-40, y); x.lineTo(40, y); x.stroke(); });
+
+x.save();
+if (stufe >= 2) { x.translate(-44, -10); x.rotate(-.22); x.translate(44, 10);
+const gl = x.createRadialGradient(0, -10, 2, 0, -10, 50); gl.addColorStop(0, 'rgba(255,240,150,.95)'); gl.addColorStop(1, 'rgba(255,220,100,0)'); x.restore(); x.fillStyle = gl; x.fillRect(-50, -50, 100, 60);
+x.fillStyle = '#ffd23a'; [[-24, -12], [-10, -15], [6, -13], [20, -16], [30, -11]].forEach(([a, b]) => { x.beginPath(); x.ellipse(a, b, 7, 4, 0, 0, Math.PI * 2); x.fill(); }); x.save(); x.translate(-44, -10); x.rotate(-.22); x.translate(44, 10); }
+x.fillStyle = '#5e2f0f'; x.beginPath(); x.moveTo(-45, -8); x.lineTo(-45, -22); x.quadraticCurveTo(-45, -46, -20, -46); x.lineTo(20, -46); x.quadraticCurveTo(45, -46, 45, -22); x.lineTo(45, -8); x.closePath(); x.fill();
+x.fillStyle = holz(-44, -10); x.beginPath(); x.moveTo(-42, -10); x.lineTo(-42, -22); x.quadraticCurveTo(-42, -43, -20, -43); x.lineTo(20, -43); x.quadraticCurveTo(42, -43, 42, -22); x.lineTo(42, -10); x.closePath(); x.fill();
+const gold = x.createLinearGradient(-6, 0, 6, 0); gold.addColorStop(0, '#c98a00'); gold.addColorStop(.5, '#fff1a0'); gold.addColorStop(1, '#c98a00');
+x.fillStyle = gold; [-30, 22].forEach(a => { x.fillRect(a, -44, 8, 34); });
+if (stufe >= 1) { x.strokeStyle = '#3a1a06'; x.lineWidth = 2.2; x.beginPath(); x.moveTo(-14, -42); x.lineTo(-8, -32); x.lineTo(-14, -24); x.lineTo(-6, -16); x.stroke(); x.beginPath(); x.moveTo(10, -43); x.lineTo(14, -34); x.lineTo(8, -28); x.stroke(); }
+x.restore();
+x.fillStyle = gold; [-30, 22].forEach(a => { x.fillRect(a, -8, 8, 50); }); x.fillRect(-45, -12, 90, 6);
+
+x.fillStyle = '#8a5a00'; fktRR(x, -11, -18, 22, 24, 5); x.fill(); x.fillStyle = gold; fktRR(x, -9, -16, 18, 20, 4); x.fill();
+x.fillStyle = '#3a2a10'; x.beginPath(); x.arc(0, -9, 3.5, 0, Math.PI * 2); x.fill(); x.fillRect(-1.6, -8, 3.2, 8);
+[[-36, 18, '#e8383d'], [36, 18, '#2f7de1'], [0, 28, '#38b24a']].forEach(([a, b, c]) => { x.fillStyle = c; x.beginPath(); x.moveTo(a, b - 6); x.lineTo(a + 5, b); x.lineTo(a, b + 6); x.lineTo(a - 5, b); x.closePath(); x.fill(); x.fillStyle = 'rgba(255,255,255,.7)'; x.beginPath(); x.arc(a - 1.5, b - 2, 1.6, 0, Math.PI * 2); x.fill(); });
+if (stufe >= 1) { x.strokeStyle = '#3a1a06'; x.lineWidth = 2; x.beginPath(); x.moveTo(-28, 12); x.lineTo(-20, 22); x.lineTo(-24, 34); x.stroke(); }
+x.fillStyle = 'rgba(255,255,255,.28)'; fktRR(x, -38, -40, 60, 5, 2.5); x.fill();
+});
+}
+
+function fktStaubBild(P) {
+return fktBild(P, x => {
+const g = x.createRadialGradient(-10, -12, 4, 0, 0, 72); g.addColorStop(0, '#fffbea'); g.addColorStop(.55, '#ffe9a8'); g.addColorStop(1, '#ffc6b0');
+x.fillStyle = g; fktRR(x, -50, -50, 100, 100, 12); x.fill();
+x.strokeStyle = 'rgba(255,255,255,.65)'; x.lineWidth = 3; fktRR(x, -47, -47, 94, 94, 11); x.stroke();
+const r = fktZufall(5); x.fillStyle = '#ffffff';
+for (let k = 0; k < 9; k++) { x.globalAlpha = .55 + r() * .45; fktStern(x, -40 + r() * 80, -40 + r() * 80, 3 + r() * 4, 1.2, 4, 0); x.fill(); }
+x.globalAlpha = 1; x.fillStyle = 'rgba(255,110,190,.45)'; for (let k = 0; k < 6; k++) { x.beginPath(); x.arc(-40 + r() * 80, -40 + r() * 80, 2 + r() * 2, 0, Math.PI * 2); x.fill(); }
+});
+}
+
 function fktBoosterBild(art, P) {
 if (art === 'rakete') return fktRaketeBild(P, false);
 if (art === 'kracher') return fktKracherBild(P);
@@ -175221,15 +175532,19 @@ function fktSprites(P) {
 P = Math.max(16, Math.round(P)); const k = 'sp' + P; let s = FKT_SPR.get(k); if (s) return s;
 FKT_SPR.clear();
 s = { P, stein: FKT_FARB.map((_, i) => fktSteinBild(i, P)), sp: [null, fktRaketeBild(P, false), fktRaketeBild(P, true), fktKracherBild(P), fktFliegerBild(P), fktKugelBild(P)],
-kiste: [null, fktKisteBild(P, 1), fktKisteBild(P, 2), fktKisteBild(P, 3)], kette: fktKetteBild(P), schnee: [null, fktSchneeBild(P, 1), fktSchneeBild(P, 2)], geschenk: fktGeschenkBild(P) };
+kiste: [null, fktKisteBild(P, 1), fktKisteBild(P, 2), fktKisteBild(P, 3)], kette: fktKetteBild(P), schnee: [null, fktSchneeBild(P, 1), fktSchneeBild(P, 2)], geschenk: fktGeschenkBild(P),
+blase: FKT_FARB.map((_, k) => fktBlaseBild(P, k)), schatz: [0, 1, 2].map(k => fktSchatzBild(P * 2, k)), staub: fktStaubBild(P) };
 FKT_SPR.set(k, s); return s;
 }
 const FKT_ICON = new Map();
 
 function fktIcon(art, k) {
 const key = art + ':' + k; let u = FKT_ICON.get(key); if (u) return u;
-const P = 96, c = art === 'stein' ? fktSteinBild(k, P) : art === 'kiste' ? fktKisteBild(P, 1) : art === 'kette' ? fktKetteBild(P) : art === 'schnee' ? fktSchneeBild(P, 1) : art === 'geschenk' ? fktGeschenkBild(P) : fktBoosterBild(k, P);
-if (art === 'kette') { const [c2, x2] = fktLeinwand(P); x2.drawImage(fktSteinBild(1, P), 0, 0); x2.drawImage(c, 0, 0); u = c2.toDataURL(); } else u = c.toDataURL();
+const P = 96, c = art === 'stein' ? fktSteinBild(k, P) : art === 'kiste' ? fktKisteBild(P, 1) : art === 'kette' ? fktKetteBild(P) : art === 'schnee' ? fktSchneeBild(P, 1) : art === 'geschenk' ? fktGeschenkBild(P)
+: art === 'blase' ? fktBlaseBild(P, k === 0 ? -1 : k) : art === 'schatz' ? fktSchatzBild(P, 0) : art === 'staub' ? fktStaubBild(P) : fktBoosterBild(k, P);
+if (art === 'kette') { const [c2, x2] = fktLeinwand(P); x2.drawImage(fktSteinBild(1, P), 0, 0); x2.drawImage(c, 0, 0); u = c2.toDataURL(); }
+else if (art === 'staub') { const [c2, x2] = fktLeinwand(P); x2.drawImage(c, 0, 0); x2.drawImage(fktSteinBild(3, P), P * .18, P * .18, P * .64, P * .64); u = c2.toDataURL(); }
+else u = c.toDataURL();
 FKT_ICON.set(key, u); return u;
 }
 
@@ -175277,28 +175592,36 @@ x.fillStyle = '#d93a3a'; x.fillRect(a - s * .18, b - s * .92, s * .36, s * .06);
 function fktKulisse(W, H, welt, deko, dpr) {
 const [c, x] = fktLeinwand(W * dpr, H * dpr); x.scale(dpr, dpr);
 const h = welt.himmel, g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, h[0]); g.addColorStop(.55, h[1]); g.addColorStop(1, h[2]); x.fillStyle = g; x.fillRect(0, 0, W, H);
-const m = welt.motiv, nacht = m === 'polar' || m === 'sterne' || m === 'markt', gy = H * .78;
-if (nacht) { const r = fktZufall(7); x.fillStyle = '#fff'; for (let k = 0; k < 90; k++) { x.globalAlpha = .3 + r() * .7; x.beginPath(); x.arc(r() * W, r() * H * .6, r() * 1.6 + .3, 0, Math.PI * 2); x.fill(); } x.globalAlpha = 1;
+const m = welt.motiv, M = typeof FKT_MOTIVE !== 'undefined' ? FKT_MOTIVE[m] : null, nacht = !!welt.sterne || (!M && (m === 'polar' || m === 'sterne' || m === 'markt')), gy = H * .78;
+if (nacht && M && M.ohneMond) { const r = fktZufall(7); x.fillStyle = '#fff'; for (let k = 0; k < 110; k++) { x.globalAlpha = .3 + r() * .7; x.beginPath(); x.arc(r() * W, r() * H * .65, r() * 1.6 + .3, 0, Math.PI * 2); x.fill(); } x.globalAlpha = 1; }
+else if (nacht) { const r = fktZufall(7); x.fillStyle = '#fff'; for (let k = 0; k < 90; k++) { x.globalAlpha = .3 + r() * .7; x.beginPath(); x.arc(r() * W, r() * H * .6, r() * 1.6 + .3, 0, Math.PI * 2); x.fill(); } x.globalAlpha = 1;
 x.fillStyle = '#fff6d0'; x.beginPath(); x.arc(W * .82, H * .14, Math.min(W, H) * .05, 0, Math.PI * 2); x.fill(); x.fillStyle = h[0]; x.beginPath(); x.arc(W * .82 + Math.min(W, H) * .02, H * .13, Math.min(W, H) * .045, 0, Math.PI * 2); x.fill(); }
-else { const sg = x.createRadialGradient(W * .78, H * .18, 4, W * .78, H * .18, Math.min(W, H) * .3); sg.addColorStop(0, m === 'herbst' || m === 'dorf' ? 'rgba(255,236,190,.95)' : 'rgba(255,250,215,.95)'); sg.addColorStop(1, 'rgba(255,250,215,0)'); x.fillStyle = sg; x.fillRect(0, 0, W, H); }
+else if (!(M && M.ohneSonne)) { const sg = x.createRadialGradient(W * .78, H * .18, 4, W * .78, H * .18, Math.min(W, H) * .3); sg.addColorStop(0, m === 'herbst' || m === 'dorf' ? 'rgba(255,236,190,.95)' : 'rgba(255,250,215,.95)'); sg.addColorStop(1, 'rgba(255,250,215,0)'); x.fillStyle = sg; x.fillRect(0, 0, W, H); }
+if (M && M.himmel) M.himmel(x, W, H, gy, welt);
+if (welt.v && m === 'markt') fktFeuerwerk(x, W, H);
 if (m === 'polar') { for (let k = 0; k < 3; k++) { const ag = x.createLinearGradient(0, H * .1, 0, H * .5); ag.addColorStop(0, 'rgba(90,255,170,0)'); ag.addColorStop(.5, ['rgba(90,255,170,.35)', 'rgba(120,200,255,.3)', 'rgba(200,120,255,.25)'][k]); ag.addColorStop(1, 'rgba(90,255,170,0)'); x.fillStyle = ag; x.beginPath(); x.moveTo(0, H * (.2 + k * .06)); for (let a = 0; a <= W; a += 10) x.lineTo(a, H * (.2 + k * .06) + Math.sin(a / W * 6 + k) * H * .06); for (let a = W; a >= 0; a -= 10) x.lineTo(a, H * (.42 + k * .05) + Math.sin(a / W * 5 + k * 2) * H * .05); x.fill(); } }
 if (m === 'sterne') { x.fillStyle = '#e0a060'; x.beginPath(); x.arc(W * .14, H * .2, Math.min(W, H) * .045, 0, Math.PI * 2); x.fill(); x.strokeStyle = 'rgba(255,220,170,.7)'; x.lineWidth = 3; x.beginPath(); x.ellipse(W * .14, H * .2, Math.min(W, H) * .08, Math.min(W, H) * .02, -.3, 0, Math.PI * 2); x.stroke(); }
+const hFarbe = welt.huegel || { dorf: ['#dfe9f6', '#f4f8ff'], markt: ['#c9d6ea', '#eef3fb'], see: ['#cfe6f3', '#e9f6fc'], berg: ['#d5e3ef', '#f6f9fc'], polar: ['#9fb6d8', '#dfe8f5'], garten: ['#7cc06a', '#a6d77f'], strand: ['#efd08f', '#f6dca0'], herbst: ['#c98a45', '#d79a55'], schloss: ['#c6b3dc', '#e9dff2'], sterne: ['#8f9ccc', '#c9d3f0'] }[m] || ['#ddd', '#eee'];
+if (M) {
+if (M.fern) M.fern(x, W, H, gy, welt);
+fktHuegel(x, W, gy - H * .04, H * .035, hFarbe[0], 1.3);
+M.rand(x, W, H, gy, welt, fktZufall(welt.n.length * 13 + 5), deko);
+} else {
 
 if (m === 'berg' || m === 'see' || m === 'polar' || m === 'dorf') fktBerge(x, W, gy - H * .1, H * .32, m === 'polar' ? '#2b4f86' : '#a9c3e0', true, welt.n.length);
-if (m === 'schloss') { x.fillStyle = 'rgba(70,40,110,.55)'; const a = W * .5, b = gy - H * .08, s = Math.min(W, H) * .32; x.fillRect(a - s * .5, b - s * .5, s, s * .5); [-.5, -.1, .3].forEach(u => { x.fillRect(a + u * s, b - s * .85, s * .2, s * .85); x.beginPath(); x.moveTo(a + u * s - s * .03, b - s * .85); x.lineTo(a + u * s + s * .1, b - s * 1.1); x.lineTo(a + u * s + s * .23, b - s * .85); x.fill(); }); }
+if (m === 'schloss') { x.fillStyle = welt.v ? 'rgba(110,165,220,.6)' : 'rgba(70,40,110,.55)'; const a = W * .5, b = gy - H * .08, s = Math.min(W, H) * .32; x.fillRect(a - s * .5, b - s * .5, s, s * .5); [-.5, -.1, .3].forEach(u => { x.fillRect(a + u * s, b - s * .85, s * .2, s * .85); x.beginPath(); x.moveTo(a + u * s - s * .03, b - s * .85); x.lineTo(a + u * s + s * .1, b - s * 1.1); x.lineTo(a + u * s + s * .23, b - s * .85); x.fill(); }); }
 if (m === 'strand') { x.fillStyle = '#2fa8d8'; x.fillRect(0, gy - H * .14, W, H * .16); x.fillStyle = 'rgba(255,255,255,.5)'; for (let k = 0; k < 12; k++) x.fillRect((k * 97) % W, gy - H * .1 + (k % 3) * 8, 30, 2); }
-const hFarbe = { dorf: ['#dfe9f6', '#f4f8ff'], markt: ['#c9d6ea', '#eef3fb'], see: ['#cfe6f3', '#e9f6fc'], berg: ['#d5e3ef', '#f6f9fc'], polar: ['#9fb6d8', '#dfe8f5'], garten: ['#7cc06a', '#a6d77f'], strand: ['#efd08f', '#f6dca0'], herbst: ['#c98a45', '#d79a55'], schloss: ['#c6b3dc', '#e9dff2'], sterne: ['#8f9ccc', '#c9d3f0'] }[m] || ['#ddd', '#eee'];
 fktHuegel(x, W, gy - H * .04, H * .035, hFarbe[0], 1.3);
 if (m === 'see' || m === 'polar') { x.fillStyle = m === 'see' ? 'rgba(170,220,245,.9)' : 'rgba(140,190,230,.8)'; x.beginPath(); x.ellipse(W * .5, gy + H * .03, W * .45, H * .05, 0, 0, Math.PI * 2); x.fill(); x.strokeStyle = 'rgba(255,255,255,.7)'; x.lineWidth = 2; x.stroke(); }
 
 const r = fktZufall(welt.n.length * 13 + 5), rand = [[.02, .18], [.82, .98]];
-const baumF = m === 'herbst' ? '#d9641e' : m === 'garten' ? '#3d9a4a' : m === 'strand' ? '#3d9a4a' : m === 'schloss' ? '#5b4a8a' : '#2e6b4f';
+const baumF = m === 'herbst' ? '#d9641e' : m === 'garten' ? '#3d9a4a' : m === 'strand' ? '#3d9a4a' : m === 'schloss' ? (welt.v ? '#4f86b0' : '#5b4a8a') : '#2e6b4f', winter = ['dorf', 'markt', 'see', 'berg', 'polar'].includes(m) || (m === 'schloss' && welt.v);
 rand.forEach(([u0, u1], seite) => {
 for (let k = 0; k < 3; k++) {
 const a = W * (u0 + (u1 - u0) * (k + .5) / 3), s = Math.min(W * .14, H * .16) * (.8 + r() * .4), b = gy + H * .02 + k * 3;
 if ((m === 'dorf' || m === 'berg' || m === 'markt') && k === 1) fktHaus(x, a, b, s * .9, s * .6, ['#f2c9a0', '#e8b4b4', '#c9dbe9'][seite + (k % 2)], ['#b0453a', '#6d4a8a', '#3a6aa5'][(seite + k) % 3], true, deko >= 2 || nacht);
 else if (m === 'strand') { x.strokeStyle = '#8a5a2b'; x.lineWidth = s * .08; x.beginPath(); x.moveTo(a, b); x.quadraticCurveTo(a + s * .2, b - s * .6, a + s * .1, b - s * 1.1); x.stroke(); x.fillStyle = '#3d9a4a'; for (let q = 0; q < 5; q++) { x.beginPath(); x.ellipse(a + s * .1 + Math.cos(q * 1.25) * s * .25, b - s * 1.1 + Math.sin(q * 1.25) * s * .08, s * .28, s * .07, q * 1.25, 0, Math.PI * 2); x.fill(); } }
-else fktBaum(x, a, b, s * 1.1, baumF, ['dorf', 'markt', 'see', 'berg', 'polar'].includes(m), deko >= 3 && k === 1);
+else fktBaum(x, a, b, s * 1.1, baumF, winter, deko >= 3 && k === 1);
 }
 });
 
@@ -175308,19 +175631,283 @@ x.fillStyle = '#ffd66b'; for (let q = 0; q < 5; q++) { x.beginPath(); x.arc(a - 
 if (m === 'garten') { const fb = ['#ff6b8a', '#ffd21a', '#ff9a1f', '#b06bff', '#ffffff']; const r3 = fktZufall(31); for (let k = 0; k < 26; k++) { const a = k < 13 ? r3() * W * .2 : W * .8 + r3() * W * .2, b = gy + H * .02 + r3() * H * .08; x.strokeStyle = '#3d8a3a'; x.lineWidth = 1.5; x.beginPath(); x.moveTo(a, b + 8); x.lineTo(a, b); x.stroke(); x.fillStyle = fb[k % 5]; for (let q = 0; q < 5; q++) { x.beginPath(); x.arc(a + Math.cos(q * 1.26) * 3.2, b + Math.sin(q * 1.26) * 3.2, 2.6, 0, Math.PI * 2); x.fill(); } x.fillStyle = '#ffd21a'; x.beginPath(); x.arc(a, b, 1.8, 0, Math.PI * 2); x.fill(); }
 x.strokeStyle = '#f4f1ea'; x.lineWidth = 3; [[0, W * .2], [W * .8, W]].forEach(([a0, a1]) => { x.beginPath(); x.moveTo(a0, gy + H * .01); x.lineTo(a1, gy + H * .01); x.stroke(); for (let a = a0 + 6; a < a1; a += 14) { x.beginPath(); x.moveTo(a, gy + H * .03); x.lineTo(a, gy - H * .02); x.stroke(); } }); }
 if (m === 'strand') { const a = W * .12, b = gy + H * .1, s = Math.min(W, H) * .16; x.strokeStyle = '#7a5a3a'; x.lineWidth = 3; x.beginPath(); x.moveTo(a, b); x.lineTo(a + s * .1, b - s); x.stroke(); for (let q = 0; q < 6; q++) { x.fillStyle = q % 2 ? '#ffffff' : '#ff5a5a'; x.beginPath(); x.moveTo(a + s * .1, b - s); x.arc(a + s * .1, b - s * .72, s * .55, Math.PI + q * Math.PI / 6, Math.PI + (q + 1) * Math.PI / 6); x.closePath(); x.fill(); } }
-if (m === 'schloss') { x.fillStyle = '#ffd6f0'; [[.3, .2], [.7, .14], [.55, .3]].forEach(([u, v]) => { fktStern(x, W * u, H * v, 5, 2, 4, 0); x.fill(); }); }
+if (m === 'schloss') { x.fillStyle = welt.v ? '#ffffff' : '#ffd6f0'; [[.3, .2], [.7, .14], [.55, .3]].forEach(([u, v]) => { fktStern(x, W * u, H * v, 5, 2, 4, 0); x.fill(); }); }
+}
 
 const bg = x.createLinearGradient(0, gy, 0, H); bg.addColorStop(0, hFarbe[1]); bg.addColorStop(1, welt.boden); x.fillStyle = bg; fktHuegel(x, W, gy + H * .03, H * .015, hFarbe[1], 2.1);
 
 if (deko >= 1) fktLichterkette(x, W, H * .05, H * .06);
 if (deko >= 2) { fktLaterne(x, W * .06, gy + H * .12, Math.min(W, H) * .12); fktLaterne(x, W * .94, gy + H * .12, Math.min(W, H) * .12); }
-if (deko >= 4) { if (['dorf', 'markt', 'see', 'berg', 'polar'].includes(m)) fktSchneemann(x, W * .9, gy + H * .16, Math.min(W, H) * .11); else { const fb = ['#ff6b8a', '#ffd21a', '#ff9a1f', '#b06bff']; for (let k = 0; k < 14; k++) { x.fillStyle = fb[k % 4]; const a = (k < 7 ? W * .02 : W * .84) + (k % 7) * W * .02, b = gy + H * .15 + (k % 2) * 6; x.beginPath(); x.arc(a, b, 4, 0, Math.PI * 2); x.fill(); } } }
+if (deko >= 4) { if (['dorf', 'markt', 'see', 'berg', 'polar'].includes(m) || (m === 'schloss' && welt.v) || (m === 'suess' && welt.v)) fktSchneemann(x, W * .9, gy + H * .16, Math.min(W, H) * .11); else { const fb = ['#ff6b8a', '#ffd21a', '#ff9a1f', '#b06bff']; for (let k = 0; k < 14; k++) { x.fillStyle = fb[k % 4]; const a = (k < 7 ? W * .02 : W * .84) + (k % 7) * W * .02, b = gy + H * .15 + (k % 2) * 6; x.beginPath(); x.arc(a, b, 4, 0, Math.PI * 2); x.fill(); } } }
 if (deko >= 5) { const r2 = fktZufall(99); for (let k = 0; k < 40; k++) { x.fillStyle = `rgba(255,${200 + r2() * 55 | 0},${120 + r2() * 100 | 0},.8)`; fktStern(x, r2() * W, r2() * H * .45, 2 + r2() * 3, 1, 4, 0); x.fill(); } }
 return c;
 }
 
-function fktWetter(motiv) { return { dorf: 'schnee', markt: 'schnee', see: 'schnee', berg: 'schnee', polar: 'funken', garten: 'blueten', strand: 'funken', herbst: 'blaetter', schloss: 'funken', sterne: 'funken' }[motiv] || 'schnee'; }
+function fktWetter(motiv) { if (motiv && typeof motiv === 'object') { if (motiv.wetter) return motiv.wetter; motiv = motiv.motiv; } return { dorf: 'schnee', markt: 'schnee', see: 'schnee', berg: 'schnee', polar: 'funken', garten: 'blueten', strand: 'funken', herbst: 'blaetter', schloss: 'funken', sterne: 'funken' }[motiv] || 'schnee'; }
 function fktSpIcon(sp) { const k = 'sp:' + sp; let u = FKT_ICON.get(k); if (u) return u; const P = 96, c = sp === 1 ? fktRaketeBild(P, false) : sp === 2 ? fktKugelBild(P) : sp === 3 ? fktKracherBild(P) : sp === 4 ? fktFliegerBild(P) : fktKugelBild(P); u = c.toDataURL(); FKT_ICON.set(k, u); return u; }
+
+/*@@src funkel7570_motive.js@@*/
+
+
+
+
+
+
+const fktPI2 = Math.PI * 2;
+function fktKreis(x, a, b, r, f) { x.fillStyle = f; x.beginPath(); x.arc(a, b, Math.max(.1, r), 0, fktPI2); x.fill(); }
+function fktEll(x, a, b, rx, ry, w, f) { x.fillStyle = f; x.beginPath(); x.ellipse(a, b, Math.max(.1, rx), Math.max(.1, ry), w || 0, 0, fktPI2); x.fill(); }
+function fktGlow(x, a, b, r, farbe) { const g = x.createRadialGradient(a, b, 0, a, b, r); g.addColorStop(0, farbe); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(a - r, b - r, r * 2, r * 2); }
+function fktWolke(x, a, b, s, farbe) { [[0, 0, .5], [.46, .1, .38], [-.46, .12, .36], [.18, -.26, .36], [-.2, -.2, .3]].forEach(([u, v, r]) => fktKreis(x, a + u * s, b + v * s, r * s, farbe)); }
+function fktPalme(x, a, b, s, blatt) {
+x.strokeStyle = '#8a5a2b'; x.lineWidth = s * .08; x.beginPath(); x.moveTo(a, b); x.quadraticCurveTo(a + s * .2, b - s * .6, a + s * .1, b - s * 1.1); x.stroke();
+for (let q = 0; q < 6; q++) fktEll(x, a + s * .1 + Math.cos(q * 1.05) * s * .25, b - s * 1.1 + Math.sin(q * 1.05) * s * .08, s * .3, s * .07, q * 1.05, blatt || '#3d9a4a');
+}
+function fktFeuerwerk(x, W, H) {
+const r = fktZufall(404), fb = ['#ffd34d', '#ff6b8a', '#6fd0ff', '#b9f59a', '#c79bff'];
+for (let k = 0; k < 6; k++) { const a = W * (.1 + r() * .8), b = H * (.08 + r() * .3), R = Math.min(W, H) * (.05 + r() * .05), c = fb[k % 5];
+fktGlow(x, a, b, R * 1.4, 'rgba(255,240,200,.25)'); x.strokeStyle = c; x.lineWidth = Math.max(1, R * .06);
+for (let q = 0; q < 14; q++) { const w = q * fktPI2 / 14; x.beginPath(); x.moveTo(a + Math.cos(w) * R * .3, b + Math.sin(w) * R * .3); x.lineTo(a + Math.cos(w) * R, b + Math.sin(w) * R); x.stroke(); fktKreis(x, a + Math.cos(w) * R * 1.08, b + Math.sin(w) * R * 1.08, R * .05, c); } }
+}
+
+function fktRaender(W, H, gy, r, fn) { [[.02, .18], [.82, .98]].forEach(([u0, u1], seite) => { for (let k = 0; k < 3; k++) { const a = W * (u0 + (u1 - u0) * (k + .5) / 3), s = Math.min(W * .14, H * .16) * (.8 + r() * .4), b = gy + H * .02 + k * 3; fn(a, b, s, k, seite); } }); }
+function fktKoralle(x, a, b, s, farbe) {
+x.strokeStyle = farbe; x.lineCap = 'round';
+const ast = (px, py, w, l, t) => { if (t > 3 || l < s * .06) return; const qx = px + Math.cos(w) * l, qy = py + Math.sin(w) * l; x.lineWidth = Math.max(1, s * (.1 - t * .02)); x.beginPath(); x.moveTo(px, py); x.lineTo(qx, qy); x.stroke(); fktKreis(x, qx, qy, x.lineWidth * .6, farbe); ast(qx, qy, w - .45, l * .72, t + 1); ast(qx, qy, w + .45, l * .72, t + 1); };
+ast(a, b, -Math.PI / 2, s * .42, 0);
+}
+function fktSeegras(x, a, b, s, farbe, ph) { x.strokeStyle = farbe; x.lineWidth = Math.max(1.5, s * .07); for (let q = 0; q < 3; q++) { x.beginPath(); x.moveTo(a + q * s * .12, b); for (let y = 0; y < 8; y++) x.lineTo(a + q * s * .12 + Math.sin(y * .9 + ph + q) * s * .08, b - y * s * .14); x.stroke(); } }
+function fktFisch(x, a, b, s, farbe, dir) { x.save(); x.translate(a, b); x.scale(dir || 1, 1); fktEll(x, 0, 0, s * .32, s * .18, 0, farbe); x.fillStyle = farbe; x.beginPath(); x.moveTo(-s * .26, 0); x.lineTo(-s * .5, -s * .16); x.lineTo(-s * .5, s * .16); x.closePath(); x.fill(); fktKreis(x, s * .16, -s * .04, s * .05, '#fff'); fktKreis(x, s * .17, -s * .04, s * .025, '#1d2440'); x.restore(); }
+function fktQualle(x, a, b, s, farbe) { fktGlow(x, a, b, s * .7, fktRGBA(farbe, .35)); x.fillStyle = fktRGBA(farbe, .8); x.beginPath(); x.arc(a, b, s * .28, Math.PI, 0); x.closePath(); x.fill(); x.strokeStyle = fktRGBA(farbe, .7); x.lineWidth = Math.max(1, s * .04); for (let q = -2; q <= 2; q++) { x.beginPath(); x.moveTo(a + q * s * .1, b); x.quadraticCurveTo(a + q * s * .1 + s * .08, b + s * .25, a + q * s * .1, b + s * .5); x.stroke(); } }
+function fktLolli(x, a, b, s, f1, f2) { x.fillStyle = '#f4f1ea'; x.fillRect(a - s * .03, b - s * .8, s * .06, s * .8); fktKreis(x, a, b - s * .95, s * .26, f1); x.strokeStyle = f2; x.lineWidth = s * .06; x.beginPath(); for (let w = 0; w < 14; w += .3) x.lineTo(a + Math.cos(w) * w * s * .018, b - s * .95 + Math.sin(w) * w * s * .018); x.stroke(); fktKreis(x, a - s * .08, b - s * 1.04, s * .05, 'rgba(255,255,255,.7)'); }
+function fktZuckerstange(x, a, b, s) { x.lineCap = 'butt'; for (let q = 0; q < 2; q++) { x.strokeStyle = q ? '#e8383d' : '#ffffff'; x.lineWidth = s * .12; x.setLineDash(q ? [s * .1, s * .1] : []); x.beginPath(); x.moveTo(a, b); x.lineTo(a, b - s * .8); x.arc(a + s * .15, b - s * .8, s * .15, Math.PI, 0); x.stroke(); } x.setLineDash([]); x.lineCap = 'round'; }
+function fktLebkuchenhaus(x, a, b, w, h) {
+fktHaus(x, a, b, w, h, '#b9773e', '#7a4719', false, true);
+x.strokeStyle = '#ffffff'; x.lineWidth = Math.max(1.2, w * .05); x.beginPath(); for (let q = 0; q <= 8; q++) { const u = q / 8; x.lineTo(a - w * .62 + w * 1.24 * u, b - h - (u < .5 ? u : 1 - u) * w + (q % 2 ? w * .05 : 0)); } x.stroke();
+[[-.25, -.85, '#e8383d'], [.2, -.8, '#38b24a'], [0, -.95, '#ffd21a']].forEach(([u, v, c]) => fktKreis(x, a + u * w, b + v * h, w * .05, c));
+}
+function fktScheune(x, a, b, s, farbe) {
+const w = s * 1.1, h = s * .7; x.fillStyle = farbe; x.fillRect(a - w / 2, b - h, w, h);
+x.fillStyle = '#7a2a1f'; x.beginPath(); x.moveTo(a - w * .6, b - h); x.lineTo(a - w * .3, b - h - w * .35); x.lineTo(a + w * .3, b - h - w * .35); x.lineTo(a + w * .6, b - h); x.closePath(); x.fill();
+x.fillStyle = '#ffffff'; x.fillRect(a - w * .16, b - h * .62, w * .32, h * .62); x.strokeStyle = farbe; x.lineWidth = Math.max(1, w * .03); x.beginPath(); x.moveTo(a - w * .16, b - h * .62); x.lineTo(a + w * .16, b); x.moveTo(a + w * .16, b - h * .62); x.lineTo(a - w * .16, b); x.stroke();
+x.fillStyle = '#ffffff'; x.fillRect(a - w * .08, b - h - w * .2, w * .16, w * .12);
+}
+function fktMuehle(x, a, b, s) {
+x.fillStyle = '#efe3cf'; x.beginPath(); x.moveTo(a - s * .2, b); x.lineTo(a - s * .12, b - s * 1.1); x.lineTo(a + s * .12, b - s * 1.1); x.lineTo(a + s * .2, b); x.closePath(); x.fill();
+x.fillStyle = '#b0453a'; x.beginPath(); x.moveTo(a - s * .16, b - s * 1.1); x.lineTo(a, b - s * 1.3); x.lineTo(a + s * .16, b - s * 1.1); x.closePath(); x.fill();
+x.strokeStyle = '#8a6a4a'; x.lineWidth = Math.max(1, s * .04); for (let q = 0; q < 4; q++) { const w = q * Math.PI / 2 + .4; x.beginPath(); x.moveTo(a, b - s * 1.12); x.lineTo(a + Math.cos(w) * s * .6, b - s * 1.12 + Math.sin(w) * s * .6); x.stroke(); x.save(); x.translate(a, b - s * 1.12); x.rotate(w); x.fillStyle = 'rgba(255,255,255,.85)'; x.fillRect(s * .15, 0, s * .42, s * .1); x.restore(); }
+fktKreis(x, a, b - s * 1.12, s * .05, '#5a3a2a');
+}
+function fktKuerbis(x, a, b, s) { [[-.22, '#d9641e'], [.22, '#d9641e'], [0, '#f08a2a']].forEach(([u, c]) => fktEll(x, a + u * s, b - s * .25, s * .28, s * .26, 0, c)); x.fillStyle = '#3d7a2a'; x.fillRect(a - s * .04, b - s * .62, s * .08, s * .14); }
+function fktKaktus(x, a, b, s) {
+const f = '#3f9a4f'; x.fillStyle = f; fktRR(x, a - s * .1, b - s, s * .2, s, s * .1); x.fill();
+fktRR(x, a - s * .38, b - s * .7, s * .14, s * .36, s * .07); x.fill(); fktRR(x, a - s * .38, b - s * .4, s * .3, s * .12, s * .06); x.fill();
+fktRR(x, a + s * .24, b - s * .8, s * .14, s * .42, s * .07); x.fill(); fktRR(x, a + s * .06, b - s * .5, s * .3, s * .12, s * .06); x.fill();
+x.strokeStyle = 'rgba(255,255,255,.35)'; x.lineWidth = 1; x.beginPath(); x.moveTo(a, b - s * .95); x.lineTo(a, b - s * .05); x.stroke();
+}
+function fktBallon(x, a, b, s, f1, f2) { x.strokeStyle = '#7a5a3a'; x.lineWidth = Math.max(1, s * .02); x.beginPath(); x.moveTo(a - s * .14, b - s * .3); x.lineTo(a - s * .08, b); x.moveTo(a + s * .14, b - s * .3); x.lineTo(a + s * .08, b); x.stroke(); x.fillStyle = '#a5642a'; x.fillRect(a - s * .09, b, s * .18, s * .12);
+for (let q = 0; q < 4; q++) { x.fillStyle = q % 2 ? f2 : f1; x.beginPath(); x.ellipse(a, b - s * .62, s * .36 * (1 - q * .25), s * .4, 0, 0, fktPI2); x.fill(); } fktKreis(x, a - s * .12, b - s * .78, s * .06, 'rgba(255,255,255,.6)'); }
+function fktInsel(x, a, b, s, gras) { x.fillStyle = '#9a6a3a'; x.beginPath(); x.moveTo(a - s * .5, b); x.lineTo(a + s * .5, b); x.lineTo(a + s * .1, b + s * .45); x.lineTo(a - s * .05, b + s * .5); x.closePath(); x.fill(); fktEll(x, a, b, s * .52, s * .1, 0, gras); fktBaum(x, a + s * .15, b, s * .5, '#3d9a4a', false, false); }
+function fktBlatt(x, a, b, s, w, farbe) { x.save(); x.translate(a, b); x.rotate(w); fktEll(x, 0, -s * .5, s * .22, s * .5, 0, farbe); x.strokeStyle = 'rgba(0,0,0,.2)'; x.lineWidth = Math.max(1, s * .03); x.beginPath(); x.moveTo(0, 0); x.lineTo(0, -s * .95); x.stroke(); x.restore(); }
+function fktLeuchtturm(x, a, b, s, nacht) {
+if (nacht) { const lg = x.createLinearGradient(a, 0, a - s * 2.6, 0); lg.addColorStop(0, 'rgba(255,240,170,.45)'); lg.addColorStop(1, 'rgba(255,240,170,0)'); x.fillStyle = lg; x.beginPath(); x.moveTo(a, b - s * 1.55); x.lineTo(a - s * 2.6, b - s * 2.1); x.lineTo(a - s * 2.6, b - s * 1.1); x.closePath(); x.fill(); fktGlow(x, a, b - s * 1.55, s * .5, 'rgba(255,240,170,.7)'); }
+fktEll(x, a, b, s * .45, s * .1, 0, '#6a6a7a');
+for (let q = 0; q < 5; q++) { const y0 = b - q * s * .27, w0 = s * (.22 - q * .02); x.fillStyle = q % 2 ? '#e8383d' : '#ffffff'; x.beginPath(); x.moveTo(a - w0, y0); x.lineTo(a - w0 + s * .02, y0 - s * .27); x.lineTo(a + w0 - s * .02, y0 - s * .27); x.lineTo(a + w0, y0); x.closePath(); x.fill(); }
+x.fillStyle = '#3a3a4a'; x.fillRect(a - s * .15, b - s * 1.42, s * .3, s * .06); x.fillStyle = nacht ? '#fff2a0' : '#bfe3ff'; x.fillRect(a - s * .1, b - s * 1.6, s * .2, s * .18);
+x.fillStyle = '#e8383d'; x.beginPath(); x.moveTo(a - s * .14, b - s * 1.6); x.lineTo(a, b - s * 1.75); x.lineTo(a + s * .14, b - s * 1.6); x.closePath(); x.fill();
+}
+function fktBoot(x, a, b, s, segel) { x.fillStyle = '#8a5a2b'; x.beginPath(); x.moveTo(a - s * .4, b - s * .1); x.lineTo(a + s * .4, b - s * .1); x.lineTo(a + s * .28, b + s * .08); x.lineTo(a - s * .28, b + s * .08); x.closePath(); x.fill(); x.fillStyle = segel; x.beginPath(); x.moveTo(a, b - s * .12); x.lineTo(a, b - s * .7); x.lineTo(a + s * .32, b - s * .14); x.closePath(); x.fill(); }
+function fktMoewe(x, a, b, s) { x.strokeStyle = 'rgba(40,50,70,.7)'; x.lineWidth = Math.max(1, s * .04); x.beginPath(); x.moveTo(a - s * .2, b); x.quadraticCurveTo(a - s * .1, b - s * .1, a, b); x.quadraticCurveTo(a + s * .1, b - s * .1, a + s * .2, b); x.stroke(); }
+function fktRiesenrad(x, a, b, R, nacht) {
+x.strokeStyle = nacht ? '#c9b6ff' : '#6a7a96'; x.lineWidth = Math.max(1, R * .04);
+x.beginPath(); x.moveTo(a - R * .5, b + R * 1.25); x.lineTo(a, b); x.lineTo(a + R * .5, b + R * 1.25); x.stroke();
+x.beginPath(); x.arc(a, b, R, 0, fktPI2); x.stroke();
+const fb = ['#e8383d', '#2f7de1', '#ffc21a', '#38b24a', '#9a55d3', '#ff8a1c'];
+for (let q = 0; q < 12; q++) { const w = q * fktPI2 / 12; x.beginPath(); x.moveTo(a, b); x.lineTo(a + Math.cos(w) * R, b + Math.sin(w) * R); x.stroke(); if (q % 2 === 0) { const ga = a + Math.cos(w) * R, gb = b + Math.sin(w) * R; x.fillStyle = fb[q / 2]; fktRR(x, ga - R * .1, gb, R * .2, R * .16, R * .04); x.fill(); } if (nacht) fktGlow(x, a + Math.cos(w) * R, b + Math.sin(w) * R, R * .12, 'rgba(255,230,140,.9)'); }
+fktKreis(x, a, b, R * .08, nacht ? '#ffe36b' : '#4a5670');
+}
+function fktZelt(x, a, b, s, f1, nacht) {
+const w = s * .9, h = s * .55;
+for (let q = 0; q < 6; q++) { x.fillStyle = q % 2 ? '#ffffff' : f1; x.beginPath(); x.moveTo(a - w / 2 + q * w / 6, b); x.lineTo(a - w / 2 + (q + 1) * w / 6, b); x.lineTo(a - w / 2 + (q + 1) * w / 6, b - h); x.lineTo(a - w / 2 + q * w / 6, b - h); x.fill(); }
+for (let q = 0; q < 6; q++) { x.fillStyle = q % 2 ? '#ffffff' : f1; x.beginPath(); x.moveTo(a, b - h - s * .5); x.lineTo(a - w * .55 + q * w * 1.1 / 6, b - h); x.lineTo(a - w * .55 + (q + 1) * w * 1.1 / 6, b - h); x.closePath(); x.fill(); }
+x.fillStyle = '#2a1f3a'; x.beginPath(); x.moveTo(a - w * .12, b); x.lineTo(a, b - h * .7); x.lineTo(a + w * .12, b); x.closePath(); x.fill();
+x.fillStyle = '#ffd21a'; x.beginPath(); x.moveTo(a, b - h - s * .5); x.lineTo(a + s * .18, b - h - s * .58); x.lineTo(a, b - h - s * .66); x.closePath(); x.fill();
+if (nacht) fktGlow(x, a, b - h * .4, s * .7, 'rgba(255,210,120,.35)');
+}
+function fktWimpel(x, W, y, d) { const fb = ['#e8383d', '#ffc21a', '#2f7de1', '#38b24a', '#9a55d3']; x.strokeStyle = 'rgba(60,50,40,.6)'; x.lineWidth = 1.2;
+for (let s = 0; s < 2; s++) { const a0 = W * s / 2, a1 = W * (s + 1) / 2; x.beginPath(); x.moveTo(a0, y); x.quadraticCurveTo((a0 + a1) / 2, y + d, a1, y); x.stroke();
+for (let k = 1; k < 12; k++) { const t = k / 12, a = a0 + (a1 - a0) * t, b = y + d * 2 * t * (1 - t); x.fillStyle = fb[k % 5]; x.beginPath(); x.moveTo(a - W * .012, b); x.lineTo(a + W * .012, b); x.lineTo(a, b + Math.max(5, d * .45)); x.closePath(); x.fill(); } } }
+function fktKristall(x, a, b, s, f1, f2, glanz) {
+if (glanz) fktGlow(x, a, b - s * .4, s * .9, fktRGBA(f1, .35));
+[[-.28, .7, -.35], [0, 1, 0], [.26, .62, .32], [.12, .45, .55], [-.14, .4, -.6]].forEach(([u, h, w]) => { x.save(); x.translate(a + u * s, b); x.rotate(w * .5); const g = x.createLinearGradient(-s * .1, 0, s * .1, 0); g.addColorStop(0, f1); g.addColorStop(.5, '#ffffff'); g.addColorStop(1, f2);
+x.fillStyle = g; x.beginPath(); x.moveTo(-s * .09, 0); x.lineTo(-s * .09, -h * s * .7); x.lineTo(0, -h * s * .95); x.lineTo(s * .09, -h * s * .7); x.lineTo(s * .09, 0); x.closePath(); x.fill(); x.restore(); });
+}
+function fktFarn(x, a, b, s, farbe) { x.strokeStyle = farbe; x.lineWidth = Math.max(1, s * .03); for (let q = -3; q <= 3; q++) { const w = -Math.PI / 2 + q * .32, ex = a + Math.cos(w) * s * .7, ey = b + Math.sin(w) * s * .7; x.beginPath(); x.moveTo(a, b); x.quadraticCurveTo(a + Math.cos(w) * s * .4, b + Math.sin(w) * s * .5 - s * .05, ex, ey); x.stroke();
+for (let k = 1; k < 6; k++) { const t = k / 6, px = a + (ex - a) * t, py = b + (ey - b) * t; fktEll(x, px, py, s * .07, s * .025, w + 1.2, farbe); } } }
+function fktDino(x, a, b, s, farbe) {
+x.fillStyle = farbe; fktEll(x, a, b - s * .32, s * .42, s * .2, 0, farbe);
+x.lineWidth = s * .12; x.strokeStyle = farbe; x.beginPath(); x.moveTo(a + s * .3, b - s * .4); x.quadraticCurveTo(a + s * .5, b - s * .9, a + s * .62, b - s * 1.02); x.stroke(); fktEll(x, a + s * .68, b - s * 1.05, s * .11, s * .07, .2, farbe);
+x.beginPath(); x.moveTo(a - s * .35, b - s * .35); x.quadraticCurveTo(a - s * .75, b - s * .3, a - s * .95, b - s * .12); x.lineWidth = s * .08; x.stroke();
+[-.2, -.05, .15, .28].forEach(u => { x.fillRect(a + u * s, b - s * .2, s * .08, s * .2); });
+}
+function fktVulkan(x, a, b, s, glut) {
+x.fillStyle = glut ? '#5a3a3a' : '#7a6a6a'; x.beginPath(); x.moveTo(a - s, b); x.lineTo(a - s * .2, b - s * .7); x.lineTo(a + s * .2, b - s * .7); x.lineTo(a + s, b); x.closePath(); x.fill();
+if (glut) { fktGlow(x, a, b - s * .72, s * .5, 'rgba(255,140,60,.75)'); x.strokeStyle = '#ff8a2a'; x.lineWidth = Math.max(1.5, s * .04); [[-.1, .3], [.08, .45]].forEach(([u, l]) => { x.beginPath(); x.moveTo(a + u * s, b - s * .7); x.quadraticCurveTo(a + u * s * 2, b - s * (.7 - l / 2), a + u * s * 3, b - s * (.7 - l)); x.stroke(); }); }
+[[0, 1, .16], [.12, 1.12, .12], [-.05, 1.24, .1]].forEach(([u, v, r]) => fktKreis(x, a + u * s, b - s * v * .82, s * r, glut ? 'rgba(120,100,110,.7)' : 'rgba(230,230,235,.85)'));
+}
+function fktPilz(x, a, b, s, kappe, punkte, leuchten) {
+if (leuchten) fktGlow(x, a, b - s * .8, s * .9, fktRGBA(kappe, .45));
+x.fillStyle = '#f4ecd8'; fktRR(x, a - s * .1, b - s * .7, s * .2, s * .7, s * .08); x.fill();
+x.fillStyle = kappe; x.beginPath(); x.ellipse(a, b - s * .7, s * .42, s * .32, 0, Math.PI, 0); x.closePath(); x.fill();
+x.fillStyle = 'rgba(0,0,0,.12)'; x.fillRect(a - s * .42, b - s * .72, s * .84, s * .04);
+if (punkte) [[-.2, -.82], [.05, -.92], [.25, -.8], [-.05, -.76]].forEach(([u, v]) => fktKreis(x, a + u * s, b + v * s, s * .05, punkte));
+}
+function fktRegenbogen(x, a, b, R, alpha) { const fb = ['#ff4b4b', '#ff9a1f', '#ffd21a', '#3fcf5a', '#2f8cff', '#a05cff']; x.globalAlpha = alpha; fb.forEach((c, q) => { x.strokeStyle = c; x.lineWidth = R * .07; x.beginPath(); x.arc(a, b, R * (1 - q * .07), Math.PI, 0); x.stroke(); }); x.globalAlpha = 1; }
+function fktAkazie(x, a, b, s, farbe, stamm) { x.strokeStyle = stamm; x.lineWidth = s * .07; x.beginPath(); x.moveTo(a, b); x.lineTo(a, b - s * .5); x.lineTo(a - s * .25, b - s * .85); x.moveTo(a, b - s * .5); x.lineTo(a + s * .25, b - s * .82); x.stroke(); fktEll(x, a, b - s * .9, s * .55, s * .13, 0, farbe); fktEll(x, a - s * .2, b - s * .97, s * .3, s * .09, 0, farbe); }
+function fktKuppel(x, a, b, s, licht) { x.fillStyle = '#d7dbe6'; x.beginPath(); x.arc(a, b, s * .4, Math.PI, 0); x.closePath(); x.fill(); x.strokeStyle = '#8a90a6'; x.lineWidth = Math.max(1, s * .03); x.beginPath(); x.arc(a, b, s * .4, Math.PI, 0); x.stroke(); x.beginPath(); x.moveTo(a, b - s * .4); x.lineTo(a, b); x.stroke();
+[[-.2, -.14], [.18, -.16]].forEach(([u, v]) => { x.fillStyle = licht ? '#ffe36b' : '#9fd0ff'; x.beginPath(); x.arc(a + u * s, b + v * s, s * .06, 0, fktPI2); x.fill(); }); }
+function fktRaumschiff(x, a, b, s) { x.fillStyle = '#5a6278'; x.fillRect(a - s * .3, b - s * .02, s * .6, s * .04);
+x.fillStyle = '#e8383d'; x.beginPath(); x.moveTo(a - s * .16, b - s * .3); x.lineTo(a - s * .28, b - s * .02); x.lineTo(a - s * .1, b - s * .12); x.fill(); x.beginPath(); x.moveTo(a + s * .16, b - s * .3); x.lineTo(a + s * .28, b - s * .02); x.lineTo(a + s * .1, b - s * .12); x.fill();
+x.fillStyle = '#f4f6fb'; x.beginPath(); x.moveTo(a - s * .14, b - s * .1); x.lineTo(a - s * .14, b - s * .75); x.quadraticCurveTo(a, b - s * 1.1, a + s * .14, b - s * .75); x.lineTo(a + s * .14, b - s * .1); x.closePath(); x.fill();
+fktKreis(x, a, b - s * .62, s * .07, '#6fb8f3'); }
+
+function fktWasserfall(x, a, y0, y1, w, fels, wasser) {
+x.fillStyle = fels; x.beginPath(); x.moveTo(a - w * 2.6, y1); x.quadraticCurveTo(a - w * 2.9, y0 + (y1 - y0) * .15, a - w * 1.3, y0 - w * .2); x.quadraticCurveTo(a, y0 - w * .6, a + w * 1.3, y0 - w * .2); x.quadraticCurveTo(a + w * 2.9, y0 + (y1 - y0) * .15, a + w * 2.6, y1); x.closePath(); x.fill();
+x.strokeStyle = 'rgba(0,0,0,.12)'; x.lineWidth = Math.max(1, w * .12); [[-1.9, .3], [1.7, .45], [-1.5, .7], [2, .75]].forEach(([u, v]) => { x.beginPath(); x.moveTo(a + u * w, y0 + (y1 - y0) * v); x.lineTo(a + u * w * .8, y0 + (y1 - y0) * (v + .12)); x.stroke(); });
+const g = x.createLinearGradient(0, y0, 0, y1); g.addColorStop(0, wasser); g.addColorStop(1, 'rgba(255,255,255,.95)');
+x.fillStyle = g; x.beginPath(); x.moveTo(a - w * .55, y0); x.lineTo(a + w * .55, y0); x.lineTo(a + w * .75, y1); x.lineTo(a - w * .75, y1); x.closePath(); x.fill();
+x.strokeStyle = 'rgba(255,255,255,.75)'; x.lineWidth = Math.max(1, w * .09); for (let q = -2; q <= 2; q++) { x.beginPath(); x.moveTo(a + q * w * .2, y0 + (y1 - y0) * (.05 + (q + 2) % 3 * .1)); x.lineTo(a + q * w * .26, y1 - (y1 - y0) * .05); x.stroke(); }
+for (let q = -3; q <= 3; q++) fktKreis(x, a + q * w * .3, y1 - w * .1, w * (.35 - Math.abs(q) * .05), 'rgba(255,255,255,.92)');
+}
+const FKT_MOTIVE = {
+riff: {
+ohneSonne: true,
+himmel(x, W, H, gy, w) {
+if (w.v) { const r = fktZufall(21); for (let k = 0; k < 60; k++) fktKreis(x, r() * W, r() * H * .8, r() * 1.8 + .4, `rgba(140,255,230,${.2 + r() * .5})`); return; }
+for (let k = 0; k < 5; k++) { x.fillStyle = 'rgba(255,255,255,.13)'; const a = W * (.1 + k * .2); x.beginPath(); x.moveTo(a, 0); x.lineTo(a + W * .06, 0); x.lineTo(a + W * .16, H * .75); x.lineTo(a + W * .02, H * .75); x.closePath(); x.fill(); }
+},
+fern(x, W, H, gy, w) { fktBerge(x, W, gy - H * .02, H * .18, w.v ? '#123056' : '#3a95b8', false, 3); if (!w.v) for (let k = 0; k < 4; k++) fktFisch(x, W * (.3 + k * .13), H * (.3 + (k % 2) * .12), Math.min(W, H) * .07, ['#ffc21a', '#ff8a1c', '#e8383d', '#9a55d3'][k], k % 2 ? -1 : 1); },
+rand(x, W, H, gy, w, r) {
+fktRaender(W, H, gy, r, (a, b, s, k, seite) => {
+if (w.v) { if (k === 1) fktQualle(x, a, b - s * 1.4, s, ['#ff8ad8', '#8affef'][seite]); fktKoralle(x, a + s * .1, b, s * 1.1, ['#c95ad8', '#3fd0c8', '#ff7aa0'][k]); fktGlow(x, a, b - s * .3, s * .5, 'rgba(160,255,230,.18)'); }
+else { fktSeegras(x, a - s * .25, b, s, '#2f9a5a', k); fktKoralle(x, a + s * .1, b, s * 1.1, ['#ff7a8a', '#ff9a3a', '#b06bff'][(k + seite) % 3]); if (k === 2) fktEll(x, a - s * .2, b, s * .22, s * .12, 0, '#f4d0e0'); }
+});
+}
+},
+suess: {
+fern(x, W, H, gy, w) {
+if (w.v) { [[.32, .9], [.5, 1.1], [.68, .85]].forEach(([u, g]) => fktLebkuchenhaus(x, W * u, gy - H * .02, Math.min(W, H) * .16 * g, Math.min(W, H) * .11 * g)); return; }
+[[.25, '#ffb0cf'], [.5, '#c8a8ff'], [.75, '#a8e6ff']].forEach(([u, f], k) => { const a = W * u, b = gy - H * .02, s = Math.min(W, H) * (.22 + k % 2 * .06); fktEll(x, a, b, s * .9, s * .5, 0, f); x.fillStyle = '#ffffff'; x.beginPath(); x.ellipse(a, b - s * .25, s * .75, s * .25, 0, Math.PI, 0); for (let q = 0; q <= 6; q++) x.lineTo(a + s * .75 - q * s * .25, b - s * .25 + (q % 2 ? s * .12 : 0)); x.fill(); fktKreis(x, a, b - s * .52, s * .1, '#e8383d'); });
+},
+rand(x, W, H, gy, w, r) {
+fktRaender(W, H, gy, r, (a, b, s, k, seite) => {
+if (w.v) { if (k === 1) fktLebkuchenhaus(x, a, b, s * .9, s * .6); else fktZuckerstange(x, a, b, s * .9); return; }
+if (k === 1) fktZuckerstange(x, a, b, s * .9); else fktLolli(x, a, b, s, ['#ff6fae', '#7fd0ff', '#ffd23a'][(k + seite) % 3], '#ffffff');
+fktEll(x, a + s * .35, b - s * .08, s * .12, s * .1, 0, ['#38b24a', '#ffc21a', '#9a55d3'][k]);
+});
+}
+},
+hof: {
+fern(x, W, H, gy, w) {
+fktHuegel(x, W, gy - H * .1, H * .05, w.v ? '#c99a50' : '#b8de8a', .4);
+x.strokeStyle = w.v ? 'rgba(140,90,40,.35)' : 'rgba(80,140,60,.35)'; x.lineWidth = 1.5; for (let k = 0; k < 10; k++) { x.beginPath(); x.moveTo(W * (.2 + k * .07), gy - H * .1); x.lineTo(W * (.1 + k * .09), gy); x.stroke(); }
+if (w.v) { const r = fktZufall(3); for (let k = 0; k < 9; k++) fktKuerbis(x, W * (.25 + r() * .5), gy - H * .04 + r() * H * .04, Math.min(W, H) * .05); }
+},
+rand(x, W, H, gy, w, r) {
+fktRaender(W, H, gy, r, (a, b, s, k, seite) => {
+if (seite === 0 && k === 1) fktScheune(x, a, b, s, w.v ? '#a8402e' : '#c2413b');
+else if (seite === 1 && k === 1) fktMuehle(x, a, b, s);
+else if (w.v) { fktBaum(x, a, b, s, '#d9641e', false, false); fktKuerbis(x, a + s * .3, b + s * .05, s * .35); }
+else { fktBaum(x, a, b, s, '#3d9a4a', false, false); x.strokeStyle = '#3d8a3a'; x.lineWidth = 2; x.beginPath(); x.moveTo(a + s * .3, b); x.lineTo(a + s * .3, b - s * .5); x.stroke(); fktKreis(x, a + s * .3, b - s * .55, s * .1, '#ffd21a'); fktKreis(x, a + s * .3, b - s * .55, s * .04, '#7a4a1a'); }
+});
+x.strokeStyle = '#f4f1ea'; x.lineWidth = 2.5; [[0, W * .2], [W * .8, W]].forEach(([a0, a1]) => { x.beginPath(); x.moveTo(a0, gy + H * .04); x.lineTo(a1, gy + H * .04); x.stroke(); for (let a = a0 + 6; a < a1; a += 14) { x.beginPath(); x.moveTo(a, gy + H * .06); x.lineTo(a, gy + H * .01); x.stroke(); } });
+}
+},
+wueste: {
+fern(x, W, H, gy, w) {
+fktHuegel(x, W, gy - H * .12, H * .06, w.v ? '#7a6050' : '#f0c98a', .7); fktHuegel(x, W, gy - H * .07, H * .05, w.v ? '#8a6a55' : '#e9b866', 2.4);
+const a = W * .5, b = gy - H * .03; fktEll(x, a, b, W * .12, H * .03, 0, w.v ? '#3a5a9a' : '#3fb6e0'); fktEll(x, a - W * .03, b - H * .006, W * .05, H * .008, 0, 'rgba(255,255,255,.5)');
+fktPalme(x, a - W * .1, b, Math.min(W, H) * .16, w.v ? '#2f6a4a' : '#3d9a4a'); fktPalme(x, a + W * .09, b + H * .01, Math.min(W, H) * .13, w.v ? '#2f6a4a' : '#3d9a4a');
+},
+rand(x, W, H, gy, w, r) { fktRaender(W, H, gy, r, (a, b, s, k) => { if (k === 1) fktPalme(x, a, b, s * 1.1, w.v ? '#2f6a4a' : '#3d9a4a'); else fktKaktus(x, a, b, s * (k ? .9 : .7)); }); }
+},
+wolken: {
+fern(x, W, H, gy, w) {
+if (w.v) { const a = W * .5, b = gy - H * .12, s = Math.min(W, H) * .3; fktWolke(x, a, b + s * .15, s * .7, '#ffffff'); x.fillStyle = '#f3c6dc'; x.fillRect(a - s * .45, b - s * .45, s * .9, s * .45); [-.45, -.1, .25].forEach(u => { x.fillRect(a + u * s, b - s * .8, s * .2, s * .8); x.fillStyle = '#d0609a'; x.beginPath(); x.moveTo(a + u * s - s * .03, b - s * .8); x.lineTo(a + u * s + s * .1, b - s * 1.05); x.lineTo(a + u * s + s * .23, b - s * .8); x.fill(); x.fillStyle = '#f3c6dc'; }); x.fillStyle = '#ffe9a8'; x.fillRect(a - s * .06, b - s * .3, s * .12, s * .3); }
+else { fktInsel(x, W * .32, gy - H * .3, Math.min(W, H) * .2, '#5fbf5a'); fktInsel(x, W * .68, gy - H * .4, Math.min(W, H) * .16, '#5fbf5a'); }
+fktBallon(x, W * .2, H * .32, Math.min(W, H) * .16, '#e8383d', '#ffd21a'); fktBallon(x, W * .82, H * .22, Math.min(W, H) * .13, '#2f7de1', '#ffffff');
+for (let k = 0; k < 7; k++) fktWolke(x, W * (k / 6), gy - H * .02, Math.min(W, H) * .16, 'rgba(255,255,255,.95)');
+},
+rand(x, W, H, gy, w, r) { fktRaender(W, H, gy, r, (a, b, s, k) => { fktWolke(x, a, b - s * .2, s * .7, '#ffffff'); if (k === 1) fktBaum(x, a, b - s * .3, s * .8, w.v ? '#d07ab0' : '#5fbf5a', false, false); }); }
+},
+dschungel: {
+himmel(x, W, H, gy, w) { x.strokeStyle = w.v ? '#1f4a30' : '#2f7a3a'; x.lineWidth = 2.5; for (let k = 0; k < 8; k++) { const a = W * (k < 4 ? .02 + k * .05 : .8 + (k - 4) * .05); x.beginPath(); x.moveTo(a, 0); x.quadraticCurveTo(a + 12, H * .2, a - 4, H * (.25 + (k % 3) * .08)); x.stroke(); for (let q = 1; q < 5; q++) fktEll(x, a + 3, H * q * .06, 5, 2.5, .6, w.v ? '#2f6a3a' : '#4aaa4a'); } },
+fern(x, W, H, gy, w) {
+fktHuegel(x, W, gy - H * .16, H * .08, w.v ? '#123a2a' : '#4a9a5a', .2); fktHuegel(x, W, gy - H * .09, H * .06, w.v ? '#1a4a32' : '#3f8a4a', 1.7);
+fktWasserfall(x, W * .5, gy - H * .4, gy - H * .04, Math.min(W * .035, H * .05), w.v ? '#163a2a' : '#5f8a66', w.v ? 'rgba(120,180,220,.7)' : '#9fe0ff');
+},
+rand(x, W, H, gy, w, r) { fktRaender(W, H, gy, r, (a, b, s, k, seite) => { const f = w.v ? ['#1f5a3a', '#2a6a42', '#184a30'][k] : ['#2f8a3a', '#3fa64a', '#267a33'][k]; for (let q = -2; q <= 2; q++) fktBlatt(x, a, b, s * (1 - Math.abs(q) * .12), q * .42 + (seite ? .1 : -.1), f); if (k === 1 && !w.v) fktKreis(x, a, b - s * .9, s * .08, '#ff5a7a'); }); }
+},
+leuchtturm: {
+fern(x, W, H, gy, w) {
+x.fillStyle = w.v ? '#1f3a7a' : '#2fa8d8'; x.fillRect(0, gy - H * .14, W, H * .16);
+x.fillStyle = 'rgba(255,255,255,.45)'; for (let k = 0; k < 12; k++) x.fillRect((k * 97) % W, gy - H * .1 + (k % 3) * 8, 26, 2);
+fktBoot(x, W * .38, gy - H * .08, Math.min(W, H) * .12, w.v ? '#ffe9b0' : '#ffffff'); fktBoot(x, W * .6, gy - H * .1, Math.min(W, H) * .09, '#ffcf6a');
+if (!w.v) { fktMoewe(x, W * .3, H * .22, Math.min(W, H) * .12); fktMoewe(x, W * .42, H * .16, Math.min(W, H) * .09); fktMoewe(x, W * .62, H * .26, Math.min(W, H) * .1); }
+else for (let k = 0; k < 6; k++) fktGlow(x, W * (.25 + k * .1), gy - H * .07, Math.min(W, H) * .03, 'rgba(255,220,130,.8)');
+},
+rand(x, W, H, gy, w, r) {
+fktRaender(W, H, gy, r, (a, b, s, k, seite) => {
+if (seite === 1 && k === 1) { fktEll(x, a, b, s * .5, s * .15, 0, '#7a7a8a'); fktLeuchtturm(x, a, b - s * .05, s * 1.3, !!w.v); }
+else { x.strokeStyle = '#7a9a4a'; x.lineWidth = 1.6; for (let q = 0; q < 6; q++) { x.beginPath(); x.moveTo(a + (q - 3) * s * .06, b); x.quadraticCurveTo(a + (q - 3) * s * .09, b - s * .3, a + (q - 3) * s * .12, b - s * .45); x.stroke(); } if (w.v && k === 1) fktLaterne(x, a, b, s * .9); }
+});
+}
+},
+jahrmarkt: {
+fern(x, W, H, gy, w) { fktRiesenrad(x, W * .5, gy - H * .32, Math.min(W, H) * .24, !!w.v); fktWimpel(x, W, H * .03, H * .08); },
+rand(x, W, H, gy, w, r) { fktRaender(W, H, gy, r, (a, b, s, k, seite) => { if (k === 1) fktZelt(x, a, b, s * 1.2, seite ? '#2f7de1' : '#e8383d', !!w.v); else if (k === 0) fktBallon(x, a, b - s * .5, s * .5, ['#ff6fae', '#ffd21a'][seite], '#ffffff'); else fktBaum(x, a, b, s * .8, w.v ? '#1f4a3a' : '#3d9a4a', false, !!w.v); }); }
+},
+kristall: {
+ohneSonne: true,
+himmel(x, W, H, gy, w) { x.fillStyle = w.v ? '#1a0e06' : '#120a24'; x.beginPath(); x.moveTo(0, 0); x.lineTo(W, 0); for (let a = W; a >= 0; a -= W / 18) x.lineTo(a, H * (.04 + ((a * 7) % 5) * .018)); x.closePath(); x.fill(); for (let k = 0; k < 12; k++) { const a = W * (k + .5) / 12, l = H * (.06 + (k * 5 % 7) * .02); x.beginPath(); x.moveTo(a - W * .015, H * .04); x.lineTo(a, H * .04 + l); x.lineTo(a + W * .015, H * .04); x.fill(); }
+if (w.v) { x.fillStyle = '#6a4423'; [.25, .5, .75].forEach(u => { x.fillRect(W * u - W * .01, H * .1, W * .02, H * .7); }); x.fillRect(W * .2, H * .1, W * .6, H * .03); } },
+fern(x, W, H, gy, w) { const fb = w.v ? [['#ffcf3a', '#c98a00'], ['#ff5a5a', '#a81a1a'], ['#5adf7a', '#1a8a3a']] : [['#c79bff', '#6a3fc0'], ['#7fe0ff', '#2a8ac0'], ['#ff9ad8', '#b03a8a']]; [[.32, .7], [.5, 1], [.68, .8]].forEach(([u, g], k) => fktKristall(x, W * u, gy - H * .02, Math.min(W, H) * .3 * g, fb[k][0], fb[k][1], true)); },
+rand(x, W, H, gy, w, r) { const fb = w.v ? [['#ffcf3a', '#c98a00'], ['#ff5a5a', '#a81a1a'], ['#5adf7a', '#1a8a3a']] : [['#c79bff', '#6a3fc0'], ['#7fe0ff', '#2a8ac0'], ['#ff9ad8', '#b03a8a']]; fktRaender(W, H, gy, r, (a, b, s, k, seite) => fktKristall(x, a, b, s * (k === 1 ? 1.2 : .8), fb[(k + seite) % 3][0], fb[(k + seite) % 3][1], true)); }
+},
+dino: {
+fern(x, W, H, gy, w) {
+if (w.v) { x.fillStyle = '#2fa8d8'; x.fillRect(0, gy - H * .1, W, H * .12); }
+fktVulkan(x, W * .55, gy - H * (w.v ? .08 : .04), Math.min(W, H) * .4, !!w.v);
+if (!w.v) { fktDino(x, W * .3, gy - H * .02, Math.min(W, H) * .2, 'rgba(70,110,60,.75)'); fktDino(x, W * .76, gy - H * .03, Math.min(W, H) * .13, 'rgba(70,110,60,.6)'); }
+},
+rand(x, W, H, gy, w, r) { fktRaender(W, H, gy, r, (a, b, s, k) => { if (k === 1) fktPalme(x, a, b, s * 1.1, w.v ? '#2f8a4a' : '#4a9a3a'); else fktFarn(x, a, b, s * 1.1, w.v ? '#2f7a3a' : '#3f9a3a'); }); }
+},
+pilz: {
+fern(x, W, H, gy, w) { const r = fktZufall(9); for (let k = 0; k < 7; k++) fktPilz(x, W * (.22 + k * .095), gy - H * .02, Math.min(W, H) * (.07 + r() * .05), w.v ? ['#3fd0ff', '#b06bff', '#3fffb0'][k % 3] : ['#e8383d', '#ff8a1c', '#c0392b'][k % 3], w.v ? null : '#ffffff', !!w.v); },
+rand(x, W, H, gy, w, r) { fktRaender(W, H, gy, r, (a, b, s, k, seite) => { const f = w.v ? ['#3fd0ff', '#b06bff', '#3fffb0'][(k + seite) % 3] : ['#e8383d', '#2f7de1', '#e8383d'][k]; fktPilz(x, a, b, s * (k === 1 ? 1.3 : .9), f, w.v ? 'rgba(255,255,255,.7)' : '#ffffff', !!w.v); }); }
+},
+regenbogen: {
+himmel(x, W, H, gy, w) { fktRegenbogen(x, W * .5, gy, Math.min(W * .48, H * .75), .55); if (w.v) fktRegenbogen(x, W * .5, gy, Math.min(W * .48, H * .75) * .78, .3); fktWolke(x, W * .1, gy - H * .05, Math.min(W, H) * .14, '#ffffff'); fktWolke(x, W * .9, gy - H * .05, Math.min(W, H) * .14, '#ffffff'); },
+fern(x, W, H, gy, w) { [[.38, .26], [.63, .2]].forEach(([u, h]) => fktWasserfall(x, W * u, gy - H * h, gy - H * .03, Math.min(W * .025, H * .035), w.v ? '#9a8aa8' : '#8aa08a', '#bfe9ff')); },
+rand(x, W, H, gy, w, r) { fktRaender(W, H, gy, r, (a, b, s, k, seite) => { x.fillStyle = '#8a5a2b'; x.fillRect(a - s * .05, b - s * .6, s * .1, s * .6); fktKreis(x, a, b - s * .75, s * .32, ['#5fbf5a', '#ff9ad8', '#ffd21a'][(k + seite + (w.v ? 1 : 0)) % 3]); const fb = ['#ff6b8a', '#ffd21a', '#b06bff']; for (let q = 0; q < 3; q++) fktKreis(x, a + (q - 1) * s * .25, b + s * .05, s * .05, fb[q]); }); }
+},
+savanne: {
+ohneSonne: true,
+himmel(x, W, H, gy, w) { const a = W * .5, b = gy - H * .12, R = Math.min(W, H) * (w.v ? .26 : .18); fktGlow(x, a, b, R * 2, w.v ? 'rgba(255,140,80,.5)' : 'rgba(255,240,180,.6)'); fktKreis(x, a, b, R, w.v ? '#ff7a3a' : '#ffe27a'); },
+fern(x, W, H, gy, w) { x.fillStyle = w.v ? '#7a3a4a' : '#c99a6a'; [[.15, .1], [.75, .14]].forEach(([u, h]) => { x.beginPath(); x.moveTo(W * u, gy - H * .02); x.lineTo(W * u + W * .05, gy - H * h); x.lineTo(W * u + W * .17, gy - H * h); x.lineTo(W * u + W * .22, gy - H * .02); x.fill(); });
+fktAkazie(x, W * .36, gy - H * .02, Math.min(W, H) * .18, w.v ? '#3a2030' : '#6a8a3a', w.v ? '#3a2030' : '#6a4a2a'); fktAkazie(x, W * .66, gy - H * .02, Math.min(W, H) * .14, w.v ? '#3a2030' : '#6a8a3a', w.v ? '#3a2030' : '#6a4a2a');
+for (let k = 0; k < 4; k++) fktMoewe(x, W * (.42 + k * .05), H * (.2 + (k % 2) * .05), Math.min(W, H) * .07); },
+rand(x, W, H, gy, w, r) { fktRaender(W, H, gy, r, (a, b, s, k) => { if (k === 1) fktAkazie(x, a, b, s * 1.2, w.v ? '#4a2a30' : '#7a9a3a', w.v ? '#4a2a30' : '#6a4a2a'); x.strokeStyle = w.v ? '#a86a3a' : '#c9a04a'; x.lineWidth = 1.5; for (let q = 0; q < 7; q++) { x.beginPath(); x.moveTo(a + (q - 3) * s * .07, b); x.lineTo(a + (q - 3) * s * .1, b - s * (.25 + (q % 3) * .08)); x.stroke(); } }); }
+},
+mond: {
+ohneMond: true,
+himmel(x, W, H, gy, w) {
+if (w.v) { const a = W * .72, b = H * .2, R = Math.min(W, H) * .1; fktKreis(x, a, b, R, '#e0a060'); x.strokeStyle = 'rgba(255,220,170,.8)'; x.lineWidth = R * .12; x.beginPath(); x.ellipse(a, b, R * 1.9, R * .45, -.3, 0, fktPI2); x.stroke(); fktKreis(x, W * .2, H * .14, R * .45, '#7fb2ff'); fktKreis(x, W * .45, H * .08, R * .25, '#ff9ad8'); return; }
+const a = W * .76, b = H * .18, R = Math.min(W, H) * .09; fktGlow(x, a, b, R * 1.8, 'rgba(120,180,255,.35)'); fktKreis(x, a, b, R, '#3a7fd6'); x.fillStyle = '#4fbf5a'; [[-.3, -.2, .35, .25], [.25, .2, .3, .3], [-.1, .45, .2, .12]].forEach(([u, v, rx, ry]) => { x.beginPath(); x.ellipse(a + u * R, b + v * R, rx * R, ry * R, .4, 0, fktPI2); x.fill(); }); fktEll(x, a - R * .3, b - R * .5, R * .5, R * .12, 0, 'rgba(255,255,255,.6)');
+},
+fern(x, W, H, gy, w) { fktHuegel(x, W, gy - H * .08, H * .04, w.v ? '#5a5478' : '#6a6e7c', 1); const r = fktZufall(12); for (let k = 0; k < 8; k++) fktEll(x, W * (.2 + r() * .6), gy - H * (.02 + r() * .05), W * (.02 + r() * .025), H * .01, 0, 'rgba(40,40,60,.35)'); fktRaumschiff(x, W * .5, gy - H * .04, Math.min(W, H) * .28); },
+rand(x, W, H, gy, w, r) { fktRaender(W, H, gy, r, (a, b, s, k) => { if (k === 1) fktKuppel(x, a, b, s * 1.2, true); else { x.strokeStyle = '#a0a6b8'; x.lineWidth = 2; x.beginPath(); x.moveTo(a, b); x.lineTo(a, b - s * .7); x.stroke(); fktEll(x, a + s * .1, b - s * .72, s * .18, s * .08, -.5, '#d7dbe6'); fktGlow(x, a, b - s * .74, s * .15, 'rgba(255,80,80,.8)'); } }); }
+}
+};
 
 /*@@src funkel7560.js@@*/
 
@@ -175329,8 +175916,10 @@ function fktSpIcon(sp) { const k = 'sp:' + sp; let u = FKT_ICON.get(k); if (u) r
 
 
 
+
+
 const FKT_BOOSTER_INFO = {
-hammer: ['Hammer', 'Haut auf ein Feld: ein Stein, eine Kistenschicht, eine Kette oder Schnee.'],
+hammer: ['Hammer', 'Haut auf ein Feld: ein Stein, eine Kistenschicht, eine Kette, Schnee, eine Blase oder ein Treffer auf eine Schatzkiste.'],
 reihe: ['Schlitten', 'Saust durch eine ganze Reihe.'],
 spalte: ['Schneekanone', 'Schießt durch eine ganze Spalte.'],
 mischen: ['Zauberhut', 'Mischt alle Steine neu.'],
@@ -175353,7 +175942,12 @@ const FKT_TIPPS = {
 8: ['sp', 5, 'Fünf in einer Reihe ergeben eine Regenbogenkugel. Tausche sie mit einer Farbe, dann verschwinden alle Steine dieser Farbe.'],
 9: ['sp', 2, 'Tausche zwei Spezialsteine miteinander: Das gibt eine extra starke Kombi!'],
 11: ['kette', 0, 'Steine mit Kette kannst du nicht bewegen. Triff sie in einer Reihe oder mit einem Spezialstein.'],
-13: ['booster', 'hammer', 'Booster helfen: Tippe rechts auf den Hammer, dann auf ein Feld.']
+13: ['booster', 'hammer', 'Booster helfen: Tippe rechts auf den Hammer, dann auf ein Feld.'],
+101: ['blase', 0, 'Bunte Blasen platzen, wenn du direkt daneben eine Reihe in ihrer Farbe machst. Spezialsteine lassen jede Blase platzen.'],
+106: ['booster', 'kracher', 'Knifflige Level sind etwas schwerer. Wenn du eines zum ersten Mal schaffst, bekommst du einen Extra-Booster!'],
+111: ['sp', 1, 'Bau-Auftrag: Baue die gezeigten Spezialsteine, hier Raketen aus vier gleichen in einer Reihe.'],
+121: ['schatz', 0, 'Schatzkisten brauchen mehrere Treffer. Jede Reihe daneben und jeder Spezialstein zählt einmal. Die Zahl zeigt, wie oft noch.'],
+131: ['staub', 0, 'Zauberstaub: Jede Reihe, die Staub berührt, verteilt ihn auf alle ihre Felder. Bring den Staub auf jedes Feld!']
 };
 function fktStand() {
 if (!isObj(S.fkt)) S.fkt = {};
@@ -175389,7 +175983,8 @@ const ui = document.createElement('div'); ui.className = 'fkt-ui'; stage.appendC
 const hud = document.createElement('div'); hud.className = 'fkt-hud'; hud.hidden = true; stage.appendChild(hud);
 o = h28aCanvas(stage, oo => { W = oo.W; H = oo.H; dpr = oo.dpr; layout(); });
 x = o.x; W = o.W; H = o.H; dpr = o.dpr;
-const welt = () => FKT_WELTEN[L ? L.w : Math.min(9, Math.floor((fktAktuell() - 1) / 10))];
+const welt = () => FKT_WELTEN[L ? L.w : Math.min(FKT_WELTEN.length - 1, Math.floor((fktAktuell() - 1) / 10))];
+const schatzWack = new Map();
 
 
 function layout() {
@@ -175445,10 +176040,10 @@ return `<section class="fkt-welt${offen ? '' : ' zu'}" style="--wf:${wd.farbe};-
           <div class="fkt-weltkopf"><b>${w + 1}. ${esc(wd.n)}</b><span>⭐ ${sum}/30 · Schmuck ${fktDeko(w)}/5</span></div>
           <div class="fkt-weltbild" data-wb="${w}"></div>
           <div class="fkt-pfad"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="${FKT_PFAD.map(p => p.join(',')).join(' ')}"/></svg>
-          ${FKT_PFAD.map(([px, py], l) => { const nr = w * 10 + l + 1, fr = fktFrei(nr), st = fktSt(nr);
-return `<button class="fkt-lv${nr === akt ? ' akt' : ''}${fr ? '' : ' gesperrt'}${l === 9 ? ' boss' : ''}" style="left:${px}%;top:${py}%" data-nr="${nr}" ${fr ? '' : 'disabled'} aria-label="Level ${nr}${fr ? (st ? `, ${st} von 3 Sternen` : '') : ', gesperrt'}">
+          ${FKT_PFAD.map(([px, py], l) => { const nr = w * 10 + l + 1, fr = fktFrei(nr), st = fktSt(nr), hart = !!(FKT_PLAN[nr - 1] && FKT_PLAN[nr - 1].hart);
+return `<button class="fkt-lv${nr === akt ? ' akt' : ''}${fr ? '' : ' gesperrt'}${l === 9 ? ' boss' : ''}${hart ? ' hart' : ''}" style="left:${px}%;top:${py}%" data-nr="${nr}" ${fr ? '' : 'disabled'} aria-label="Level ${nr}${hart ? ', knifflig' : ''}${fr ? (st ? `, ${st} von 3 Sternen` : '') : ', gesperrt'}">
               <span>${fr ? nr : '🔒'}</span>${fr ? `<small>${'★'.repeat(st)}${'☆'.repeat(3 - st)}</small>` : ''}</button>`; }).join('')}</div></section>`; }).join('')}
-      <p class="fkt-hinweis">Ein Stern öffnet das nächste Level. Mit jedem Stern wird die Welt weiter geschmückt.</p></div>`;
+      <p class="fkt-hinweis">Ein Stern öffnet das nächste Level. Mit jedem Stern wird die Welt weiter geschmückt. Lila Level sind knifflig und bringen beim ersten Schaffen einen Extra-Booster.</p></div>`;
 const k = ui.querySelector('.fkt-karte');
 k.onclick = e => { const b = e.target.closest('[data-nr]'); if (b && !b.disabled) { Sound.tap(); startDialog(+b.dataset.nr); } };
 
@@ -175460,14 +176055,19 @@ else wb.forEach(zeichne);
 const a = ui.querySelector('.fkt-lv.akt'); if (a && akt > 2) try { a.scrollIntoView({ block: 'center' }); } catch (e) { }
 }
 function leeren() { parts.length = 0; flugs.length = 0; ringe.length = 0; blitze.length = 0; texte.length = 0; dying.length = 0; tokens.length = 0; vis.clear(); }
+const FKT_BAUNAME = { 1: ['Rakete', 'Raketen'], 3: ['Kracher', 'Kracher'], 4: ['Papierflieger', 'Papierflieger'], 5: ['Regenbogenkugel', 'Regenbogenkugeln'] };
+
+function zielBild(art, k) { return art === 'farbe' ? fktIcon('stein', k) : art === 'bau' ? fktSpIcon(k) : fktIcon(art, 0); }
 function zielHTML(g) {
-return g.map(z => { const n = z[0] === 'farbe' ? z[2] : z[0] === 'geschenk' ? z[1] : null, img = z[0] === 'farbe' ? fktIcon('stein', z[1]) : fktIcon(z[0], 0);
-const txt = z[0] === 'farbe' ? `${z[2]} ${FKT_FARBNAMEN[z[1]]}` : z[0] === 'kiste' ? 'alle Kisten' : z[0] === 'kette' ? 'alle Ketten' : z[0] === 'schnee' ? 'allen Schnee' : `${z[1]} Geschenke nach unten`;
+return g.map(z => { const img = zielBild(z[0], z[1]);
+const txt = z[0] === 'farbe' ? `${z[2]} ${FKT_FARBNAMEN[z[1]]}` : z[0] === 'kiste' ? 'alle Kisten' : z[0] === 'kette' ? 'alle Ketten' : z[0] === 'schnee' ? 'allen Schnee' : z[0] === 'blase' ? 'alle Blasen'
+: z[0] === 'schatz' ? 'alle Schatzkisten öffnen' : z[0] === 'staub' ? 'Zauberstaub auf jedes Feld' : z[0] === 'bau' ? `${z[2]} ${FKT_BAUNAME[z[1]][z[2] === 1 ? 0 : 1]} bauen` : `${z[1]} ${z[1] === 1 ? 'Geschenk' : 'Geschenke'} nach unten`;
 return `<span class="fkt-zielchip"><img src="${img}" alt="">${esc(txt)}</span>`; }).join('');
 }
 function startDialog(nr) {
 const Lv = fktLevel(nr), s = fktStand(); startB = [];
-ui.innerHTML = `<div class="fkt-dialog"><div class="fkt-karte2"><h2>Level ${nr}</h2><p class="fkt-welttxt">${esc(FKT_WELTEN[Lv.w].n)}${Lv.l === 9 ? ' · Abschluss-Level' : ''}</p>
+ui.innerHTML = `<div class="fkt-dialog"><div class="fkt-karte2${Lv.hart ? ' hart' : ''}"><h2>Level ${nr}</h2><p class="fkt-welttxt">${esc(FKT_WELTEN[Lv.w].n)}${Lv.l === 9 ? ' · Abschluss-Level' : ''}</p>
+      ${Lv.hart ? `<p class="fkt-hartzeile">💪 Kniffliges Level!${fktSt(nr) ? '' : ' Beim ersten Schaffen gibt es einen Extra-Booster.'}</p>` : ''}
       <div class="fkt-ziele-start">${zielHTML(Lv.g)}</div><p><b>${Lv.m} Züge</b></p>
       ${FKT_TIPPS[nr] ? `<div class="fkt-neu"><img src="${FKT_TIPPS[nr][0] === 'sp' ? fktSpIcon(FKT_TIPPS[nr][1]) : FKT_TIPPS[nr][0] === 'booster' ? fktIcon('booster', FKT_TIPPS[nr][1]) : FKT_TIPPS[nr][0] === 'stein' ? fktIcon('stein', 0) : fktIcon(FKT_TIPPS[nr][0], 0)}" alt=""><span>${esc(FKT_TIPPS[nr][2])}</span></div>` : ''}
       <p class="fkt-klein">Start-Booster mitnehmen:</p><div class="fkt-vorwahl">${FKT_VOR.map(b => `<button class="fkt-vb" data-vb="${b}" ${s.bst[b] ? '' : 'disabled'} aria-pressed="false" aria-label="${esc(FKT_BOOSTER_INFO[b][0])}"><img src="${fktIcon('booster', b)}" alt=""><i>${s.bst[b] || 0}</i></button>`).join('')}</div>
@@ -175491,7 +176091,8 @@ layout(); baueHud(); hudNeu();
 for (let i = 0; i < E.N; i++) { const st = E.t[i]; if (st) vis.set(st.id, { x: i % E.W, y: Math.floor(i / E.W) - E.H - 1 - Math.random() * 2, sc: 1, bahn: { pts: [[Math.floor(i / E.W) - E.H - 1 - Math.random(), i % E.W], [Math.floor(i / E.W), i % E.W]], t: -(i % E.W) * .03, d: 0, art: 'fall' } }); }
 busy = true; setTimeout(() => { busy = false; }, 900);
 pos.forEach(i => setTimeout(() => { if (E && phase === 'spiel') { ring(cx(i), cy(i), cs * .2, cs * 1.4, '#fff6c0', .5); funken(cx(i), cy(i), '#ffe36b', 14); } }, 950));
-ruf(L.l === 9 ? 'Abschluss-Level!' : `Level ${L.nr}`, 1.1);
+schatzWack.clear();
+ruf(L.l === 9 ? 'Abschluss-Level!' : L.hart ? 'Knifflig!' : `Level ${L.nr}`, 1.1);
 FUN.score = 0; funHud(`Level ${L.nr} · ${FKT_WELTEN[L.w].n}`);
 }
 function baueHud() {
@@ -175516,7 +176117,7 @@ function hudNeu() {
 if (!E) return;
 const z = document.getElementById('fktZ'); if (z) { z.textContent = E.zuege; z.parentNode.classList.toggle('knapp', E.zuege <= 5); }
 const zl = document.getElementById('fktZiele');
-if (zl) zl.innerHTML = fktZiele(E).map((g, k) => { const img = g.art === 'farbe' ? fktIcon('stein', g.c) : fktIcon(g.art, 0);
+if (zl) zl.innerHTML = fktZiele(E).map((g, k) => { const img = zielBild(g.art, g.art === 'farbe' ? g.c : g.sp);
 return `<span class="fkt-ziel${g.rest <= 0 ? ' ok' : ''}" data-z="${k}"><img src="${img}" alt="${esc(g.art === 'farbe' ? FKT_FARBNAMEN[g.c] : g.art)}"><b>${g.rest <= 0 ? '✓' : g.rest}</b></span>`; }).join('');
 const s = fktStand();
 hud.querySelectorAll('[data-b]').forEach(b => { const n = s.bst[b.dataset.b] || 0; b.querySelector('i').textContent = n || '+'; b.classList.toggle('leer', !n); b.classList.toggle('zielt', ziel === b.dataset.b); });
@@ -175622,6 +176223,13 @@ else if (h.art === 'wandel') { if (h.alt) sterbe(h.alt, h.i, verz, 'pop'); vis.s
 else if (h.art === 'kiste') { setTimeout(() => { splitter(a, b, '#c98a45', 10); akGleit(220, 120, .08, 'square', .05); }, verz * 1000); }
 else if (h.art === 'kette') { setTimeout(() => { splitter(a, b, '#ffd34d', 8); Sound.glocke(1568, 0, .15, .05); }, verz * 1000); }
 else if (h.art === 'schnee') { setTimeout(() => funken(a, b, '#ffffff', 8), verz * 1000); }
+else if (h.art === 'blase') { setTimeout(() => { const F = FKT_FARB[h.c] || FKT_FARB[0]; ring(a, b, cs * .2, cs * .9, '#ffffff', .3); funken(a, b, F.b, 10); funken(a, b, '#ffffff', 6); akGleit(900, 1500, .07, 'sine', .07); }, verz * 1000);
+const k = ziele.findIndex(z => z.art === 'blase'); if (k >= 0 && tokens.length < 40 && spr) { const [zx, zy] = zielPos(k); tokens.push({ img: spr.blase[h.c] || spr.blase[0], x0: a, y0: b, x1: zx, y1: zy, t: -verz - .1, d: .55, s: cs * .7 }); } }
+else if (h.art === 'schatz' || h.art === 'schatzauf') { const ma = a + cs / 2, mb = b + cs / 2;
+setTimeout(() => { schatzWack.set(h.i, t); splitter(ma, mb, '#c98a45', 8); funken(ma, mb, '#ffd23a', 5); akGleit(260, 150, .1, 'square', .06);
+if (h.art === 'schatzauf') { ring(ma, mb, cs * .4, cs * 2.6, '#fff1a0', .5); funken(ma, mb, '#ffd23a', 34); funken(ma, mb, '#ffffff', 12); shake = Math.max(shake, .2); akSnd.muenze();
+const k = ziele.findIndex(z => z.art === 'schatz'); if (k >= 0 && spr) { const [zx, zy] = zielPos(k); tokens.push({ img: spr.schatz[2], x0: ma, y0: mb, x1: zx, y1: zy, t: 0, d: .7, s: cs * 1.2 }); } } }, verz * 1000); }
+else if (h.art === 'staub') { setTimeout(() => { funken(a, b, '#ffd36b', 4); if (Math.random() < .5) funken(a, b, '#ff9ad8', 2); }, verz * 1000); }
 }
 function feuerBild(e, ziele) {
 const verz = new Map(), setz = (i, d) => { if (!verz.has(i) || verz.get(i) > d) verz.set(i, d); };
@@ -175671,8 +176279,9 @@ function gewonnen() {
 if (!E) return;
 const st = fktSterne(E), nr = L.nr, s = fktStand(), vor = fktSt(nr), neu = !vor;
 if (st > vor) s.st[nr] = st;
-let belohnung = null, weltTruhe = null;
+let belohnung = null, weltTruhe = null, hartBonus = null;
 if (neu) { s.truhe++; if (s.truhe >= 3) { s.truhe = 0; belohnung = fktZufallsBooster(2, true); fktGib(belohnung); } }
+if (neu && L.hart) { hartBonus = fktZufallsBooster(1, false); fktGib(hartBonus); }
 if (neu && L.l === 9 && !s.welt[L.w]) { s.welt[L.w] = 1; weltTruhe = fktZufallsBooster(4, false); weltTruhe.zuege = (weltTruhe.zuege || 0) + 1; fktGib(weltTruhe); }
 save(); kulKey = '';
 FUN.score = E.punkte; FUN.note = `Level ${nr}: ${'★'.repeat(st)}${'☆'.repeat(3 - st)}`; funSetScore(E.punkte);
@@ -175682,8 +176291,9 @@ ui.innerHTML = `<div class="fkt-dialog"><div class="fkt-karte2 sieg"><div class=
       <div class="fkt-sterne">${[0, 1, 2].map(k => `<span class="${k < st ? 'an' : ''}" style="animation-delay:${.15 + k * .25}s">★</span>`).join('')}</div>
       <p>Level ${nr} · ${plural(E.punkte, 'Punkt', 'Punkte')}</p>
       ${belohnung ? `<div class="fkt-truhe-auf"><div class="fkt-truhebild">🧰</div><p><b>Truhe geöffnet!</b></p>${fktGeschenkHTML(belohnung)}</div>` : neu ? `<p class="fkt-klein">${3 - s.truhe === 1 ? 'Noch 1 geschafftes Level' : `Noch ${3 - s.truhe} geschaffte Level`} bis zur nächsten Truhe 🧰</p>` : ''}
+      ${hartBonus ? `<div class="fkt-truhe-auf hart"><p><b>💪 Knifflig geschafft! Extra:</b></p>${fktGeschenkHTML(hartBonus)}</div>` : ''}
       ${weltTruhe ? `<div class="fkt-truhe-auf gross"><div class="fkt-truhebild">🏆</div><p><b>${esc(FKT_WELTEN[L.w].n)} geschafft! Große Truhe:</b></p>${fktGeschenkHTML(weltTruhe)}</div>` : ''}
-      ${neu && L.l === 9 && L.w < 9 ? `<p class="lr-neu">🔓 Neue Welt: ${esc(FKT_WELTEN[L.w + 1].n)}</p>` : ''}
+      ${neu && L.l === 9 && L.w < FKT_WELTEN.length - 1 ? `<p class="lr-neu">🔓 Neue Welt: ${esc(FKT_WELTEN[L.w + 1].n)}</p>` : ''}
       <div class="fkt-knoepfe">${weiter ? `<button class="btn" data-e="weiter">Nächstes Level ›</button>` : ''}${lvRundeRest() > 0 ? `<button class="btn ghost" data-e="nochmal">↺ Nochmal</button><button class="btn ghost" data-e="karte">🗺️ Karte</button>` : ''}<button class="btn ghost" data-e="fertig">Fertig</button></div>
       ${lvRundeRest() > 0 ? '' : '<p class="muted">Diese Spielrunde ist vorbei. Beim nächsten Spiel geht es hier weiter!</p>'}</div></div>`;
 endKnoepfe(nr);
@@ -175695,7 +176305,7 @@ const s = fktStand(), kann = (s.bst.zuege || 0) > 0 && extraGenutzt < 2 && fktZu
 phase = 'ende'; busy = true; Sound.bad();
 const rest = fktZiele(E).filter(z => z.rest > 0);
 ui.innerHTML = `<div class="fkt-dialog"><div class="fkt-karte2"><div class="fkt-maskott">${typeof mascot === 'function' ? mascot('oops') : ''}</div><h2>${E.zuege <= 0 ? 'Keine Züge mehr!' : 'Kein Zug mehr möglich!'}</h2>
-      <p>Das fehlt noch:</p><div class="fkt-ziele-start">${rest.map(z => `<span class="fkt-zielchip"><img src="${z.art === 'farbe' ? fktIcon('stein', z.c) : fktIcon(z.art, 0)}" alt="">noch ${z.rest}</span>`).join('')}</div>
+      <p>Das fehlt noch:</p><div class="fkt-ziele-start">${rest.map(z => `<span class="fkt-zielchip"><img src="${zielBild(z.art, z.art === 'farbe' ? z.c : z.sp)}" alt="">noch ${z.rest}</span>`).join('')}</div>
       ${kann ? `<button class="btn fkt-extra" data-e="extra"><img src="${fktIcon('booster', 'zuege')}" alt=""> 5 Extra-Züge (du hast ${s.bst.zuege})</button>` : ''}
       <div class="fkt-knoepfe">${lvRundeRest() > 0 ? `<button class="btn ${kann ? 'ghost' : ''}" data-e="nochmal">↺ Nochmal</button><button class="btn ghost" data-e="karte">🗺️ Karte</button>` : ''}<button class="btn ghost" data-e="fertig">Fertig</button></div>
       <p class="fkt-klein">Tipp: Spezialsteine und Booster helfen bei schweren Leveln.</p></div></div>`;
@@ -175742,15 +176352,20 @@ function zeichne() {
 x.setTransform(dpr, 0, 0, dpr, 0, 0);
 x.drawImage(kulisse(), 0, 0, W, H);
 
-const art = fktWetter(welt().motiv);
-wetter.forEach(p => { if (art === 'schnee') { x.fillStyle = 'rgba(255,255,255,.85)'; x.beginPath(); x.arc(p.x, p.y, p.r, 0, Math.PI * 2); x.fill(); }
+const wd = welt(), art = fktWetter(wd), KONF = ['#ff5a7a', '#ffd23a', '#4fb8ff', '#6fdc6f', '#b98aff'];
+wetter.forEach((p, k) => { if (art === 'schnee') { x.fillStyle = 'rgba(255,255,255,.85)'; x.beginPath(); x.arc(p.x, p.y, p.r, 0, Math.PI * 2); x.fill(); }
 else if (art === 'blueten') { x.fillStyle = 'rgba(255,170,200,.8)'; x.beginPath(); x.ellipse(p.x, p.y, p.r * 1.6, p.r, t + p.ph, 0, Math.PI * 2); x.fill(); }
-else if (art === 'blaetter') { x.fillStyle = 'rgba(220,110,40,.8)'; x.beginPath(); x.ellipse(p.x, p.y, p.r * 2, p.r, t * 2 + p.ph, 0, Math.PI * 2); x.fill(); }
+else if (art === 'blaetter') { x.fillStyle = wd.motiv === 'dschungel' ? 'rgba(80,170,80,.8)' : 'rgba(220,110,40,.8)'; x.beginPath(); x.ellipse(p.x, p.y, p.r * 2, p.r, t * 2 + p.ph, 0, Math.PI * 2); x.fill(); }
+else if (art === 'blasen') { const y = H - p.y; x.strokeStyle = 'rgba(255,255,255,.65)'; x.lineWidth = 1.2; x.beginPath(); x.arc(p.x, y, p.r * 1.7, 0, Math.PI * 2); x.stroke(); x.fillStyle = 'rgba(255,255,255,.5)'; x.beginPath(); x.arc(p.x - p.r * .6, y - p.r * .6, p.r * .45, 0, Math.PI * 2); x.fill(); }
+else if (art === 'konfetti') { x.save(); x.translate(p.x, p.y); x.rotate(t * 3 + p.ph); x.fillStyle = KONF[k % 5]; x.fillRect(-p.r * 1.2, -p.r * .5, p.r * 2.4, p.r); x.restore(); }
+else if (art === 'sand') { const sx = (p.x + t * p.v * 1.5) % W, sy = (p.y * .55 + H * .35) % H; x.fillStyle = 'rgba(255,236,190,.65)'; x.beginPath(); x.arc(sx, sy, p.r * .7, 0, Math.PI * 2); x.fill(); }
+else if (art === 'gluehwuermchen') { const a = .25 + .75 * Math.abs(Math.sin(t * 1.3 + p.ph * 3)), gx = p.x + Math.sin(t * .5 + p.ph) * 24, gy = (p.ph * 97) % (H * .75) + Math.cos(t * .4 + p.ph) * 18; x.globalAlpha = a; const gg = x.createRadialGradient(gx, gy, 0, gx, gy, p.r * 5); gg.addColorStop(0, 'rgba(230,255,140,.95)'); gg.addColorStop(1, 'rgba(230,255,140,0)'); x.fillStyle = gg; x.fillRect(gx - p.r * 5, gy - p.r * 5, p.r * 10, p.r * 10); x.globalAlpha = 1; }
 else { x.globalAlpha = .4 + .6 * Math.abs(Math.sin(t * 2 + p.ph)); x.fillStyle = '#fffbe0'; fktStern(x, p.x, (p.y * .5) % H, p.r * 1.3, p.r * .5, 4, 0); x.fill(); x.globalAlpha = 1; } });
 if (!E || phase === 'karte') return;
 const sx = shake > 0 ? (Math.random() - .5) * cs * .25 * shake * 3 : 0, sy = shake > 0 ? (Math.random() - .5) * cs * .25 * shake * 3 : 0;
 x.save(); x.translate(sx, sy);
 x.drawImage(brettBild(), 0, 0, W, H);
+if (E.staubAn) for (let i = 0; i < E.N; i++) if (E.staub[i]) x.drawImage(spr.staub, cx(i) - cs / 2, cy(i) - cs / 2, cs, cs);
 for (let i = 0; i < E.N; i++) if (E.schnee[i] > 0) x.drawImage(spr.schnee[E.schnee[i]], cx(i) - cs / 2, cy(i) - cs / 2, cs, cs);
 if (sel >= 0) { x.fillStyle = 'rgba(255,240,150,.55)'; fktRR(x, cx(sel) - cs / 2, cy(sel) - cs / 2, cs, cs, cs * .2); x.fill(); }
 
@@ -175771,7 +176386,12 @@ dying.forEach(d => { if (d.t < 0) { zeichneStein(d.stein, ox + (d.x + .5) * cs, 
 if (d.art === 'kombi' && d.zu) { const px = ox + (d.x + (d.zu[0] - d.x) * u + .5) * cs, py = oy + (d.y + (d.zu[1] - d.y) * u + .5) * cs; zeichneStein(d.stein, px, py, 1 + u * .4, 1 - u * .3); return; }
 zeichneStein(d.stein, ox + (d.x + .5) * cs, oy + (d.y + .5) * cs, d.art === 'zuend' ? 1 + u * .5 : u < .3 ? 1 + u * .6 : (1 - u) * 1.6, 1 - Math.max(0, u - .4) / .6); });
 
-for (let i = 0; i < E.N; i++) { if (E.kiste[i] > 0) x.drawImage(spr.kiste[E.kiste[i]], cx(i) - cs / 2, cy(i) - cs / 2, cs, cs); if (E.kette[i] && E.t[i]) { const v = vis.get(E.t[i].id); x.drawImage(spr.kette, ox + ((v ? v.x : i % E.W)) * cs, oy + ((v ? v.y : Math.floor(i / E.W))) * cs, cs, cs); } }
+for (let i = 0; i < E.N; i++) { if (E.kiste[i] > 0) x.drawImage(spr.kiste[E.kiste[i]], cx(i) - cs / 2, cy(i) - cs / 2, cs, cs); if (E.kette[i] && E.t[i]) { const v = vis.get(E.t[i].id); x.drawImage(spr.kette, ox + ((v ? v.x : i % E.W)) * cs, oy + ((v ? v.y : Math.floor(i / E.W))) * cs, cs, cs); }
+if (E.blase[i] >= 0) { const g = cs * (1 + Math.sin(t * 2.2 + i) * .035); x.drawImage(spr.blase[E.blase[i]], cx(i) - g / 2, cy(i) - g / 2 + Math.sin(t * 1.7 + i * .7) * cs * .02, g, g); }
+if (E.schatz[i] === i) { const hp = E.schatzHP[i], q = hp / Math.max(1, L.sx || 8), st = q > .6 ? 0 : q > .3 ? 1 : 2, w0 = schatzWack.get(i), du = w0 === undefined ? 1 : (t - w0) / .35, wa = du < 1 ? Math.sin(du * Math.PI * 4) * (1 - du) * .08 : 0;
+const mx = cx(i) + cs / 2, my = cy(i) + cs / 2; x.save(); x.translate(mx, my); x.rotate(wa); x.drawImage(spr.schatz[st], -cs, -cs, cs * 2, cs * 2); x.restore();
+const bx = mx + cs * .72, by = my - cs * .72, br = cs * .3; x.fillStyle = '#e8383d'; x.beginPath(); x.arc(bx, by, br, 0, Math.PI * 2); x.fill(); x.strokeStyle = '#ffffff'; x.lineWidth = Math.max(2, cs * .05); x.stroke();
+x.fillStyle = '#ffffff'; x.font = h28aFont(cs * .36); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(String(hp), bx, by + cs * .02); } }
 
 ringe.forEach(r => { if (r.t < 0) return; const u = r.t / r.d; x.strokeStyle = r.c; x.globalAlpha = 1 - u; x.lineWidth = cs * .18 * (1 - u) + 1; x.beginPath(); x.arc(r.x, r.y, r.r0 + (r.r1 - r.r0) * u, 0, Math.PI * 2); x.stroke(); x.globalAlpha = 1; });
 blitze.forEach(b => { if (b.t < 0) return; const u = b.t / b.d, n = 7; x.strokeStyle = `rgba(255,255,255,${1 - u})`; x.lineWidth = 3; x.shadowColor = '#fff7a0'; x.shadowBlur = 10; x.beginPath(); x.moveTo(b.x0, b.y0);
@@ -175794,7 +176414,7 @@ function fktBoosterSpr(art) { const k = art + cs; let s = BSPR.get(k); if (!s) {
 
 FUN.dbg = { get phase() { return phase; }, get E() { return E; }, get L() { return L; }, get busy() { return busy; }, get cs() { return cs; }, karte, starte, startDialog,
 zug: (a, b) => zug(a, b), zelle: i => { const r = o.c.getBoundingClientRect(); return [r.left + cx(i), r.top + cy(i)]; },
-ziel: () => { if (!E) return; E.got = E.got.map((v, k) => v + 999); E.kisteRest = 0; E.ketteRest = 0; E.schneeRest = 0; E.geschenkGot = 99; } };
+ziel: () => { if (!E) return; E.got = E.got.map((v, k) => v + 999); E.kisteRest = 0; E.ketteRest = 0; E.schneeRest = 0; E.geschenkGot = 99; E.blaseRest = 0; E.schatzRest = 0; E.staubRest = 0; E.gemacht = E.gemacht.map(v => v + 99); } };
 karte();
 h28aOnEnd(() => { if (kartenIO) try { kartenIO.disconnect(); } catch (e) { } clearTimeout(hilfeTimer); FKT_SPR.clear(); });
 h28aLoop(dt => { if (h28aOverlayOpen()) dt = 0; logik(Math.min(dt, .05)); zeichne(); });
@@ -175802,7 +176422,7 @@ h28aLoop(dt => { if (h28aOverlayOpen()) dt = 0; logik(Math.min(dt, .05)); zeichn
 
 (function () {
 const alt = Object.assign({}, FUN_GAMES); Object.keys(FUN_GAMES).forEach(k => { delete FUN_GAMES[k]; });
-Object.assign(FUN_GAMES, { funkeltausch: { c: 'hits', t: 'Funkel-Tausch', seit: 'Funkel-Tausch', d: 'Neu! Tausche Steine, drei gleiche verschwinden. 100 Level in 10 Welten mit Raketen, Krachern, Boostern und Truhen.', i: '💎' } }, alt);
+Object.assign(FUN_GAMES, { funkeltausch: { c: 'hits', t: 'Funkel-Tausch', seit: 'Funkel-Tausch', d: 'Neu! Tausche Steine, drei gleiche verschwinden. 400 Level in 40 Welten mit Raketen, Schatzkisten, Zauberstaub, Boostern und Truhen.', i: '💎' } }, alt);
 FUN_IMPL.funkeltausch = fktSpiel;
 if (typeof BLW_FUN_ID !== 'undefined') BLW_FUN_ID.funkeltausch = 'knobeln';
 })();
