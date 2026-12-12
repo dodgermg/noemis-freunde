@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Dtsqe1B/KfZ9GUPt6+R+/WsTetEhLHcP+4OvNuOUJXo=' 'sha256-QVbzU0PvECYbwprblBUHoRBzutWS1PuUolUnYoWmc1Y=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-k6jk/PFfHFz3HCsyhrtKlMAkzPIkrIWQLRbQnBOmfII=' 'sha256-BtTTg7+f2jPsK+5a9yPV3GGp+vqhMlrBomlcAPCmGIw=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -11087,8 +11087,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.54.0';
-var MAP = {"probe":0,"files":[[11077,"fehler_kern.js"],[11367,null],[11369,"data.js"],[12147,"data_more.js"],[12526,"data_su2.js"],[12756,"data_es.js"],[13129,"data_wissen.js"],[13331,"data_v21.js"],[14020,"data_v24.js"],[14513,"data_v25.js"],[15004,"data_v26.js"],[15103,"data_v29.js"],[15415,"data_v30.js"],[15776,"data_v31.js"],[16082,"data_kunst.js"],[16279,"data_v214.js"],[16382,"data_v216.js"],[16675,"schrift.js"],[16979,"eingabe.js"],[17190,"data_k34m.js"],[17711,"data_k34d.js"],[18065,"data_k34s.js"],[18523,"data_v224.js"],[19396,"data_v225w.js"],[19765,"data_v225k.js"],[20209,"data_herz.js"],[20563,"data_fb226.js"],[20706,"data_tf226.js"],[20913,"data_v227a.js"],[22018,"data_v227b.js"],[22972,"data_h28b.js"],[23012,"data_l28a.js"],[23878,"data_l28b.js"],[25058,"data_schaetz.js"],[25540,"data_party8.js"],[25590,"data_alce.js"],[26265,"data_alce2.js"],[26514,"data_alce3.js"],[26931,"data_alce4.js"],[27757,"registry.js"],[28271,"app.js"],[29627,"fun.js"],[30228,"fun2.js"],[30544,"atelier.js"],[30918,"kunst225.js"],[31108,"herz.js"],[31472,"reise.js"],[31774,"iglu.js"],[31940,"offline.js"],[32122,"party.js"],[32606,"meine.js"],[32962,"loeffel.js"],[33133,"trend.js"],[33675,"fun228a.js"],[34537,"fun228b.js"],[35214,"kueche.js"],[36253,"stimme.js"],[36308,"klassen.js"],[36461,"freunde_vorab.js"],[36482,"mut.js"],[36904,"schule.js"],[37393,"fussball226.js"],[37715,"schaetzen.js"],[38146,"party8.js"],[38765,"tiere.js"],[39224,"fussball232.js"],[39439,"party8b.js"],[39741,"weg.js"],[39962,"px.js"],[40418,"px_fein.js"],[40495,"px_data.js"],[40752,"pxwelt.js"],[40836,"px_abenteuer.js"],[41669,"px_abenteuer2.js"],[42424,"px_abenteuer3.js"],[42815,"px_abenteuer4.js"],[43025,"px_baukasten.js"],[43152,"px_abenteuer_fein.js"],[43381,"px_abenteuer_fein2.js"],[43733,"px_abenteuer5.js"],[44140,"px_abenteuer6.js"],[44417,"px_abenteuer7.js"],[44773,"px_level300.js"],[45324,"px_schwach300.js"],[45398,"px_zwei300.js"],[45512,"px_abenteuer8.js"],[45869,"px_abenteuer9.js"],[46223,"px_level660.js"],[46564,"px_abenteuer10.js"],[46713,"px_level730.js"],[46802,"px_abenteuer11.js"],[46956,"px_level740.js"],[47045,"px_geist740.js"],[47141,"px_abenteuer12.js"],[47287,"px_level760.js"],[47376,"px_abenteuer13.js"],[47512,"px_level770.js"],[47601,"px_abenteuer14.js"],[47725,"px_level7130.js"],[47814,"px_abenteuer15.js"],[47981,"px_level7180.js"],[48247,"px_abenteuer16.js"],[48478,"px_level7270.js"],[48652,"px_abenteuer17.js"],[48852,"px_level7440.js"],[48941,"px_abenteuer18.js"],[49107,"px_level7460.js"],[49196,"lumicheckt300.js"],[49389,"schreiben300.js"],[49603,"rechenkarte300.js"],[49723,"einmaleins730.js"],[49900,"lerncheck300.js"],[50123,"material300.js"],[50453,"lernweg300.js"],[50977,"px_ski.js"],[51619,"px_wurf.js"],[52148,"px_insel.js"],[53349,"px_kicker.js"],[54284,"px_eis.js"],[55270,"px_run.js"],[56586,"px_brk.js"],[57548,"px_pol.js"],[58899,"px_frog.js"],[60159,"px_angel.js"],[61474,"px_golf.js"],[62508,"px_tauch.js"],[63773,"px_hockey.js"],[64729,"px_lab.js"],[66064,"px_plopp.js"],[67270,"px_stadion.js"],[68781,"px_stadion2.js"],[68833,"px_training.js"],[69202,"cm.js"],[69692,"cmwelt.js"],[69748,"cm_baeck.js"],[70541,"cm_bahn.js"],[71305,"cm_detek.js"],[72022,"cm_markt.js"],[72735,"ff.js"],[72892,"ff_mathe.js"],[74882,"ff_deutsch.js"],[76474,"ff_sach_a.js"],[78734,"ff_sach_b.js"],[80964,"ff_sprachen.js"],[83376,"zm.js"],[84289,"tt.js"],[84502,"data_tagebuch.js"],[84545,"data_hoerspiel.js"],[84704,"leseecke.js"],[85031,"kt.js"],[85334,"comicbuch.js"],[85612,"alce.js"],[85775,"alce_aufg.js"],[85966,"formen.js"],[86417,"data_formen.js"],[86658,"data_formen2.js"],[86880,"spielzeit.js"],[87102,"data_faktmeinung.js"],[87221,"data_es248.js"],[87508,"data_en249.js"],[87747,"data_wissen249.js"],[88178,"data_kunst249.js"],[88461,"data_fussball250.js"],[88586,"data_werte252.js"],[88839,"data_lesen252.js"],[88900,"data_k34_252.js"],[88986,"art254.js"],[89104,"data_werte255.js"],[89242,"data_lesen255.js"],[89378,"forscher255.js"],[89526,"zufall250.js"],[89572,"stufe259.js"],[89582,"advent.js"],[89845,"wdh.js"],[89943,"eswarm288.js"],[89994,"abwechslung294.js"],[90069,"bilder293a.js"],[90159,"bilder293b.js"],[90289,"bilder293c.js"],[90387,"bilder293d.js"],[90509,"bilder293e.js"],[90673,"bilder293f.js"],[90754,"bilder292.js"],[91200,"denk.js"],[91237,"data_viaje265.js"],[91380,"klassenarbeit.js"],[91513,"quizduell.js"],[91636,"neu267.js"],[91901,"prog.js"],[92006,"lernstand.js"],[92073,"blatt.js"],[92175,"uebung295.js"],[92497,"schuh296.js"],[92705,"uebung297.js"],[93092,"minus298.js"],[93333,"schrift299.js"],[93461,"data_es271.js"],[93575,"plus269.js"],[93669,"schach.js"],[93901,"schachtaktik.js"],[94153,"schachreise740.js"],[94238,"fun270.js"],[94401,"data_neu274.js"],[94618,"plus272.js"],[94672,"spiele274.js"],[94795,"kasten.js"],[94899,"erklaer.js"],[95012,"apa.js"],[95093,"neu276.js"],[95234,"spiele276.js"],[95284,"neu277.js"],[95463,"spiele277.js"],[95718,"lernen278.js"],[95989,"spiele278.js"],[96332,"lernen279.js"],[96658,"lernen279b.js"],[97067,"spanisch280.js"],[97359,"spanisch283.js"],[97592,"mehr281.js"],[97738,"grafik280.js"],[98117,"tiefsee280.js"],[98395,"abenteuer280.js"],[98607,"abenteuer281.js"],[98719,"design281.js"],[98851,"party281.js"],[98982,"grafik281.js"],[99199,"traumtor292.js"],[99406,"kart293.js"],[99683,"lumi_live.js"],[99799,"sicher.js"],[99983,"stil.js"],[100037,"zurueck287.js"],[100080,"nfbilder300.js"],[100243,"formen300.js"],[100850,"musik300.js"],[101062,"lernweg300b.js"],[101185,"lernweg300c.js"],[101345,"espanol300.js"],[101451,"fabel310_bild.js"],[101702,"fabel310.js"],[102093,"eisbude310.js"],[102319,"turbo310.js"],[102524,"sumo310.js"],[102659,"beifahrer310.js"],[102734,"dreier310.js"],[102850,"ring310.js"],[102959,"loch330.js"],[103309,"reise340.js"],[103379,"fisch340.js"],[103935,"rutsche340.js"],[104346,"knobel340.js"],[104584,"frucht350.js"],[104948,"vulkan350.js"],[105191,"delfin350.js"],[105386,"musik350.js"],[105556,"arcade360.js"],[105672,"strasse360.js"],[105968,"blasen360.js"],[106176,"meer360.js"],[106345,"spirale360.js"],[106509,"sterne360.js"],[106716,"alt360a.js"],[106986,"alt360b.js"],[107179,"alt360c.js"],[107433,"alt360d.js"],[107596,"alt370a.js"],[107793,"alt370b.js"],[107997,"alt370c.js"],[108135,"gl390.js"],[108378,"lauf390.js"],[108887,"ab3_level.js"],[109232,"abenteuer400.js"],[109726,"figuren410.js"],[109821,"kart410.js"],[110174,"show410.js"],[110489,"ball410.js"],[110802,"fussball420.js"],[111227,"farbe420.js"],[111508,"flug430.js"],[111698,"sport430.js"],[112069,"insel440.js"],[112349,"buddel440.js"],[112708,"party450.js"],[113116,"tiere450.js"],[113528,"malbuch460a.js"],[113851,"malbuch460b.js"],[114110,"malbuch460c.js"],[114215,"malkunst590.js"],[114757,"malweihn7180.js"],[115168,"malweihn7230.js"],[115499,"malweich7240.js"],[116043,"malweich7250.js"],[116373,"malszene7260.js"],[117183,"airhockey470.js"],[117460,"zwei480.js"],[117494,"minigolf480.js"],[117771,"schneeball480.js"],[118069,"billard480.js"],[118294,"kissen490.js"],[118640,"gleiter490.js"],[119014,"koch490.js"],[119448,"pxzwei501.js"],[119471,"belohnung311.js"],[119632,"belohnung480.js"],[119715,"einst502.js"],[119756,"pixmal510_bilder.js"],[120068,"pixmal530_bilder.js"],[120190,"pixmal7180_bilder.js"],[120230,"pixmal510.js"],[120832,"druck311.js"],[121014,"zwei580.js"],[121201,"gym550.js"],[121525,"gym550_mathe5.js"],[121793,"gym550_deutsch5.js"],[121995,"gym550_englisch5.js"],[122106,"gym550_nawi5.js"],[122369,"gym550_gesell5.js"],[122603,"gym550_mehr5.js"],[122757,"gym600_mathe6.js"],[123003,"gym600_deutsch6.js"],[123165,"gym600_englisch6.js"],[123318,"gym600_nawi6.js"],[123606,"gym600_gesell6.js"],[123811,"gym630_mathe7.js"],[124092,"gym630_mathe8.js"],[124311,"gym630_deutsch.js"],[124583,"gym630_englisch.js"],[124803,"gym630_nawi7.js"],[125051,"gym630_nawi8.js"],[125291,"gym630_gesell.js"],[125667,"gym630_mehr.js"],[126035,"gym700_5.js"],[126570,"gym700_6a.js"],[126961,"gym700_6b.js"],[127321,"gym720_7a.js"],[127626,"gym720_7b.js"],[128015,"gym720_8a.js"],[128298,"gym720_8b.js"],[128813,"gym730_56.js"],[129030,"gym740_mehr.js"],[129199,"gym740_9.js"],[129585,"gym750_d5.js"],[129714,"gym750_e5.js"],[129920,"gym750_e67.js"],[130015,"gym750_nawi.js"],[130160,"gym750_gesell.js"],[130313,"gym750_mathe.js"],[130584,"gym790_9m.js"],[130896,"gym790_9de.js"],[131335,"gym790_9n.js"],[131748,"gym790_9g.js"],[132135,"gym790_tief.js"],[132429,"gym7100_9.js"],[132607,"gym7130_10m.js"],[133046,"gym7130_10g.js"],[133428,"gym7130_10s.js"],[133647,"k2_610.js"],[133726,"k2_sach610a.js"],[133975,"k2_sach610b.js"],[134470,"k2_deutsch610.js"],[134804,"k2_englisch610.js"],[134969,"k34_650.js"],[135246,"k34_sach650b.js"],[135555,"k34_sach650c.js"],[135984,"k34_deutsch650.js"],[136363,"k34_mehr650.js"],[137035,"lern670.js"],[137111,"werte680.js"],[137533,"kunst680.js"],[137939,"englisch680.js"],[138159,"englisch750.js"],[138357,"kunst690.js"],[138451,"hoeren690.js"],[138593,"werte700.js"],[138863,"kunst700.js"],[139195,"es710.js"],[139650,"mehr710.js"],[140007,"es720.js"],[140519,"mehr730.js"],[140786,"mehr730d.js"],[140890,"mathe740.js"],[141171,"es740.js"],[141255,"es750.js"],[141403,"deutsch740.js"],[141574,"deutsch750.js"],[141790,"spiele760.js"],[142020,"lernen770.js"],[142247,"m4_7100.js"],[142494,"k4_7100.js"],[142857,"musport_7110.js"],[143538,"fit_7130.js"],[143674,"es7130.js"],[143794,"kunst7140.js"],[143838,"lehrplan7140.js"],[144026,"merkblatt7140.js"],[144315,"ratebremse770.js"],[144371,"pixel611.js"],[144407,"px620.js"],[144594,"px_arena.js"],[144987,"px_billard.js"],[145248,"px_koch.js"],[145647,"px_kart.js"],[146007,"px640.js"],[146030,"px_kissen.js"],[146411,"px_autoball.js"],[146706,"px_buddel.js"],[146938,"px_inselab.js"],[147170,"px720.js"],[147289,"px_tennis.js"],[147682,"px_natur.js"],[148246,"px_zweiweg.js"],[148624,"px_takt.js"],[148969,"px_buch.js"],[149344,"px_dorf.js"],[149754,"px_turm770.js"],[150046,"px_schlange770.js"],[150249,"px_bloecke770.js"],[150471,"px_kraft7180.js"],[150922,"px_karriere7180.js"],[151237,"px_tierfreunde7180.js"],[151509,"px_geschichte7180.js"],[151776,"lg800_basis.js"],[151940,"lg800_garten.js"],[152165,"lg800_bahnhof.js"],[152389,"lg800_karte.js"],[152678,"gym800_koord.js"],[152828,"lg810_kombi.js"],[153063,"lg810_buecherei.js"],[153280,"uebung7190.js"],[153566,"uebung7200.js"],[153836,"uebung7210.js"],[153964,"uebung7220.js"],[154266,"uebung7280.js"],[154826,"uebung7281.js"],[155164,"klasse7320.js"],[155682,"klasse7321.js"],[156138,"klasse7322.js"],[156454,"klasse7330.js"],[156752,"klasse7331.js"],[157002,"klasse7332.js"],[157239,"aufg7340.js"],[157673,"neu7340a.js"],[157887,"neu7340b.js"],[157994,"neu7340c.js"],[158136,"lernweg7350.js"],[158232,"lernweg7351.js"],[158386,"lernweg7360.js"],[158545,"kurs7370.js"],[158949,"schreiben7380.js"],[159333,"verkehr7380.js"],[159564,"kl34_7380.js"],[160028,"dicht7390.js"],[160241,"gym7280.js"],[160614,"gym7340.js"],[160761,"gym7341.js"],[160938,"schlitten7280.js"],[161275,"px_comic7290.js"],[161412,"px_comicfig7300.js"],[161721,"px_comicfig7310.js"],[162511,"px_comicfig7320.js"],[163197,"px_kulisse7410.js"],[163410,"px_kulisse7430.js"],[163497,"data_vokabel7420.js"],[164098,"data_vokabel7430.js"],[164343,"vokabel7420.js"],[164581,"reisetag7440.js"],[164695,"bordbuch7440.js"],[164886,"auftrag7440.js"],[165014,"seil7470.js"],[165344,"farbe7470.js"],[165586,"px_party7480.js"],[166571,"frucht7480.js"],[166642,"px_rallye7490.js"],[167127,"px_leucht7490.js"],[167495,"px_turbo7500.js"],[167911,"px_jetpack7500.js"],[168275,"px_flipper7500.js"],[168537,"px_suw7510_kern.js"],[169422,"px_suw7510_gegner.js"],[169799,"px_suw7510_figuren.js"],[170143,"px_suw7510_bild.js"],[170646,"px_suw7510_musik.js"],[170764,"px_suw7510_karte.js"],[171158,"px_suw7520_extra.js"],[171307,"px_suw7510_level.js"],[171448,"px_leg7520_welt.js"],[171508,"px_leg7520_figuren.js"],[171867,"px_leg7520_gegner.js"],[172069,"px_leg7520_kern.js"],[172704,"px_leg7520_bild.js"],[173139,"formen7530.js"],[173320,"lern7530_mathe.js"],[173561,"lern7530_deutsch.js"],[173744,"lern7530_englisch.js"],[173826,"lern7530_sach.js"],[173970,"lern7530_gym5.js"],[174050,"lern7530.js"],[174347,"druck7360.js"],[174460,"freunde.js"],[174597,"start.js"],[174607,null],[174617,null]]};
+var VER = '7.55.0';
+var MAP = {"probe":0,"files":[[11077,"fehler_kern.js"],[11367,null],[11369,"data.js"],[12178,"data_more.js"],[12557,"data_su2.js"],[12787,"data_es.js"],[13160,"data_wissen.js"],[13362,"data_v21.js"],[14051,"data_v24.js"],[14548,"data_v25.js"],[15039,"data_v26.js"],[15138,"data_v29.js"],[15450,"data_v30.js"],[15811,"data_v31.js"],[16117,"data_kunst.js"],[16314,"data_v214.js"],[16417,"data_v216.js"],[16710,"schrift.js"],[17014,"eingabe.js"],[17225,"data_k34m.js"],[17748,"data_k34d.js"],[18102,"data_k34s.js"],[18560,"data_v224.js"],[19435,"data_v225w.js"],[19804,"data_v225k.js"],[20248,"data_herz.js"],[20602,"data_fb226.js"],[20745,"data_tf226.js"],[20952,"data_v227a.js"],[22060,"data_v227b.js"],[23014,"data_h28b.js"],[23054,"data_l28a.js"],[23920,"data_l28b.js"],[25100,"data_schaetz.js"],[25582,"data_party8.js"],[25632,"data_alce.js"],[26307,"data_alce2.js"],[26556,"data_alce3.js"],[26973,"data_alce4.js"],[27799,"registry.js"],[28313,"app.js"],[29670,"fun.js"],[30271,"fun2.js"],[30587,"atelier.js"],[30961,"kunst225.js"],[31151,"herz.js"],[31515,"reise.js"],[31817,"iglu.js"],[31983,"offline.js"],[32165,"party.js"],[32649,"meine.js"],[33005,"loeffel.js"],[33176,"trend.js"],[33718,"fun228a.js"],[34580,"fun228b.js"],[35257,"kueche.js"],[36296,"stimme.js"],[36351,"klassen.js"],[36504,"freunde_vorab.js"],[36525,"mut.js"],[36947,"schule.js"],[37436,"fussball226.js"],[37758,"schaetzen.js"],[38189,"party8.js"],[38808,"tiere.js"],[39267,"fussball232.js"],[39482,"party8b.js"],[39784,"weg.js"],[40005,"px.js"],[40461,"px_fein.js"],[40538,"px_data.js"],[40795,"pxwelt.js"],[40879,"px_abenteuer.js"],[41712,"px_abenteuer2.js"],[42467,"px_abenteuer3.js"],[42858,"px_abenteuer4.js"],[43068,"px_baukasten.js"],[43195,"px_abenteuer_fein.js"],[43424,"px_abenteuer_fein2.js"],[43776,"px_abenteuer5.js"],[44183,"px_abenteuer6.js"],[44460,"px_abenteuer7.js"],[44816,"px_level300.js"],[45367,"px_schwach300.js"],[45441,"px_zwei300.js"],[45555,"px_abenteuer8.js"],[45912,"px_abenteuer9.js"],[46266,"px_level660.js"],[46607,"px_abenteuer10.js"],[46756,"px_level730.js"],[46845,"px_abenteuer11.js"],[46999,"px_level740.js"],[47088,"px_geist740.js"],[47184,"px_abenteuer12.js"],[47330,"px_level760.js"],[47419,"px_abenteuer13.js"],[47555,"px_level770.js"],[47644,"px_abenteuer14.js"],[47768,"px_level7130.js"],[47857,"px_abenteuer15.js"],[48024,"px_level7180.js"],[48290,"px_abenteuer16.js"],[48521,"px_level7270.js"],[48695,"px_abenteuer17.js"],[48895,"px_level7440.js"],[48984,"px_abenteuer18.js"],[49150,"px_level7460.js"],[49239,"lumicheckt300.js"],[49432,"schreiben300.js"],[49646,"rechenkarte300.js"],[49766,"einmaleins730.js"],[49943,"lerncheck300.js"],[50166,"material300.js"],[50496,"lernweg300.js"],[51020,"px_ski.js"],[51662,"px_wurf.js"],[52191,"px_insel.js"],[53392,"px_kicker.js"],[54327,"px_eis.js"],[55313,"px_run.js"],[56629,"px_brk.js"],[57591,"px_pol.js"],[58942,"px_frog.js"],[60202,"px_angel.js"],[61517,"px_golf.js"],[62551,"px_tauch.js"],[63816,"px_hockey.js"],[64772,"px_lab.js"],[66107,"px_plopp.js"],[67313,"px_stadion.js"],[68824,"px_stadion2.js"],[68876,"px_training.js"],[69245,"cm.js"],[69735,"cmwelt.js"],[69791,"cm_baeck.js"],[70584,"cm_bahn.js"],[71348,"cm_detek.js"],[72065,"cm_markt.js"],[72778,"ff.js"],[72935,"ff_mathe.js"],[74925,"ff_deutsch.js"],[76517,"ff_sach_a.js"],[78777,"ff_sach_b.js"],[81007,"ff_sprachen.js"],[83419,"zm.js"],[84332,"tt.js"],[84545,"data_tagebuch.js"],[84588,"data_hoerspiel.js"],[84747,"leseecke.js"],[85074,"kt.js"],[85377,"comicbuch.js"],[85655,"alce.js"],[85818,"alce_aufg.js"],[86009,"formen.js"],[86460,"data_formen.js"],[86701,"data_formen2.js"],[86923,"spielzeit.js"],[87145,"data_faktmeinung.js"],[87264,"data_es248.js"],[87551,"data_en249.js"],[87790,"data_wissen249.js"],[88221,"data_kunst249.js"],[88504,"data_fussball250.js"],[88629,"data_werte252.js"],[88882,"data_lesen252.js"],[88943,"data_k34_252.js"],[89029,"art254.js"],[89147,"data_werte255.js"],[89285,"data_lesen255.js"],[89421,"forscher255.js"],[89569,"zufall250.js"],[89615,"stufe259.js"],[89625,"advent.js"],[89888,"wdh.js"],[89986,"eswarm288.js"],[90037,"abwechslung294.js"],[90112,"bilder293a.js"],[90202,"bilder293b.js"],[90332,"bilder293c.js"],[90430,"bilder293d.js"],[90552,"bilder293e.js"],[90716,"bilder293f.js"],[90797,"bilder292.js"],[91243,"denk.js"],[91280,"data_viaje265.js"],[91423,"klassenarbeit.js"],[91556,"quizduell.js"],[91679,"neu267.js"],[91944,"prog.js"],[92049,"lernstand.js"],[92116,"blatt.js"],[92218,"uebung295.js"],[92540,"schuh296.js"],[92748,"uebung297.js"],[93135,"minus298.js"],[93376,"schrift299.js"],[93504,"data_es271.js"],[93618,"plus269.js"],[93712,"schach.js"],[93944,"schachtaktik.js"],[94196,"schachreise740.js"],[94281,"fun270.js"],[94444,"data_neu274.js"],[94661,"plus272.js"],[94715,"spiele274.js"],[94838,"kasten.js"],[94942,"erklaer.js"],[95055,"apa.js"],[95136,"neu276.js"],[95277,"spiele276.js"],[95327,"neu277.js"],[95506,"spiele277.js"],[95761,"lernen278.js"],[96032,"spiele278.js"],[96375,"lernen279.js"],[96701,"lernen279b.js"],[97110,"spanisch280.js"],[97402,"spanisch283.js"],[97635,"mehr281.js"],[97781,"grafik280.js"],[98160,"tiefsee280.js"],[98438,"abenteuer280.js"],[98650,"abenteuer281.js"],[98762,"design281.js"],[98894,"party281.js"],[99025,"grafik281.js"],[99242,"traumtor292.js"],[99449,"kart293.js"],[99726,"lumi_live.js"],[99842,"sicher.js"],[100026,"stil.js"],[100080,"zurueck287.js"],[100123,"nfbilder300.js"],[100286,"formen300.js"],[100897,"musik300.js"],[101109,"lernweg300b.js"],[101232,"lernweg300c.js"],[101392,"espanol300.js"],[101498,"fabel310_bild.js"],[101749,"fabel310.js"],[102140,"eisbude310.js"],[102366,"turbo310.js"],[102571,"sumo310.js"],[102706,"beifahrer310.js"],[102781,"dreier310.js"],[102897,"ring310.js"],[103006,"loch330.js"],[103356,"reise340.js"],[103426,"fisch340.js"],[103982,"rutsche340.js"],[104393,"knobel340.js"],[104631,"frucht350.js"],[104995,"vulkan350.js"],[105238,"delfin350.js"],[105433,"musik350.js"],[105603,"arcade360.js"],[105719,"strasse360.js"],[106015,"blasen360.js"],[106223,"meer360.js"],[106392,"spirale360.js"],[106556,"sterne360.js"],[106763,"alt360a.js"],[107033,"alt360b.js"],[107226,"alt360c.js"],[107480,"alt360d.js"],[107643,"alt370a.js"],[107840,"alt370b.js"],[108044,"alt370c.js"],[108182,"gl390.js"],[108425,"lauf390.js"],[108934,"ab3_level.js"],[109279,"abenteuer400.js"],[109773,"figuren410.js"],[109868,"kart410.js"],[110221,"show410.js"],[110536,"ball410.js"],[110849,"fussball420.js"],[111274,"farbe420.js"],[111555,"flug430.js"],[111745,"sport430.js"],[112116,"insel440.js"],[112396,"buddel440.js"],[112755,"party450.js"],[113163,"tiere450.js"],[113575,"malbuch460a.js"],[113898,"malbuch460b.js"],[114157,"malbuch460c.js"],[114262,"malkunst590.js"],[114804,"malweihn7180.js"],[115215,"malweihn7230.js"],[115546,"malweich7240.js"],[116090,"malweich7250.js"],[116420,"malszene7260.js"],[117230,"airhockey470.js"],[117507,"zwei480.js"],[117541,"minigolf480.js"],[117818,"schneeball480.js"],[118116,"billard480.js"],[118341,"kissen490.js"],[118687,"gleiter490.js"],[119061,"koch490.js"],[119495,"pxzwei501.js"],[119518,"belohnung311.js"],[119679,"belohnung480.js"],[119762,"einst502.js"],[119803,"pixmal510_bilder.js"],[120115,"pixmal530_bilder.js"],[120237,"pixmal7180_bilder.js"],[120277,"pixmal510.js"],[120879,"druck311.js"],[121061,"zwei580.js"],[121248,"gym550.js"],[121572,"gym550_mathe5.js"],[121840,"gym550_deutsch5.js"],[122044,"gym550_englisch5.js"],[122155,"gym550_nawi5.js"],[122418,"gym550_gesell5.js"],[122652,"gym550_mehr5.js"],[122806,"gym600_mathe6.js"],[123052,"gym600_deutsch6.js"],[123214,"gym600_englisch6.js"],[123367,"gym600_nawi6.js"],[123655,"gym600_gesell6.js"],[123860,"gym630_mathe7.js"],[124141,"gym630_mathe8.js"],[124360,"gym630_deutsch.js"],[124632,"gym630_englisch.js"],[124852,"gym630_nawi7.js"],[125100,"gym630_nawi8.js"],[125340,"gym630_gesell.js"],[125716,"gym630_mehr.js"],[126084,"gym700_5.js"],[126619,"gym700_6a.js"],[127010,"gym700_6b.js"],[127370,"gym720_7a.js"],[127675,"gym720_7b.js"],[128064,"gym720_8a.js"],[128347,"gym720_8b.js"],[128862,"gym730_56.js"],[129079,"gym740_mehr.js"],[129248,"gym740_9.js"],[129634,"gym750_d5.js"],[129763,"gym750_e5.js"],[129969,"gym750_e67.js"],[130064,"gym750_nawi.js"],[130209,"gym750_gesell.js"],[130362,"gym750_mathe.js"],[130633,"gym790_9m.js"],[130945,"gym790_9de.js"],[131384,"gym790_9n.js"],[131797,"gym790_9g.js"],[132184,"gym790_tief.js"],[132478,"gym7100_9.js"],[132656,"gym7130_10m.js"],[133095,"gym7130_10g.js"],[133477,"gym7130_10s.js"],[133696,"k2_610.js"],[133775,"k2_sach610a.js"],[134024,"k2_sach610b.js"],[134519,"k2_deutsch610.js"],[134853,"k2_englisch610.js"],[135018,"k34_650.js"],[135295,"k34_sach650b.js"],[135604,"k34_sach650c.js"],[136033,"k34_deutsch650.js"],[136412,"k34_mehr650.js"],[137084,"lern670.js"],[137160,"werte680.js"],[137582,"kunst680.js"],[137988,"englisch680.js"],[138208,"englisch750.js"],[138406,"kunst690.js"],[138500,"hoeren690.js"],[138642,"werte700.js"],[138912,"kunst700.js"],[139244,"es710.js"],[139699,"mehr710.js"],[140056,"es720.js"],[140568,"mehr730.js"],[140835,"mehr730d.js"],[140939,"mathe740.js"],[141220,"es740.js"],[141304,"es750.js"],[141452,"deutsch740.js"],[141623,"deutsch750.js"],[141839,"spiele760.js"],[142069,"lernen770.js"],[142296,"m4_7100.js"],[142543,"k4_7100.js"],[142906,"musport_7110.js"],[143587,"fit_7130.js"],[143723,"es7130.js"],[143843,"kunst7140.js"],[143887,"lehrplan7140.js"],[144075,"merkblatt7140.js"],[144364,"ratebremse770.js"],[144420,"pixel611.js"],[144456,"px620.js"],[144643,"px_arena.js"],[145036,"px_billard.js"],[145297,"px_koch.js"],[145696,"px_kart.js"],[146056,"px640.js"],[146079,"px_kissen.js"],[146460,"px_autoball.js"],[146755,"px_buddel.js"],[146987,"px_inselab.js"],[147219,"px720.js"],[147338,"px_tennis.js"],[147731,"px_natur.js"],[148295,"px_zweiweg.js"],[148673,"px_takt.js"],[149018,"px_buch.js"],[149393,"px_dorf.js"],[149803,"px_turm770.js"],[150095,"px_schlange770.js"],[150298,"px_bloecke770.js"],[150520,"px_kraft7180.js"],[150971,"px_karriere7180.js"],[151286,"px_tierfreunde7180.js"],[151558,"px_geschichte7180.js"],[151825,"lg800_basis.js"],[151989,"lg800_garten.js"],[152214,"lg800_bahnhof.js"],[152438,"lg800_karte.js"],[152727,"gym800_koord.js"],[152877,"lg810_kombi.js"],[153112,"lg810_buecherei.js"],[153329,"uebung7190.js"],[153615,"uebung7200.js"],[153885,"uebung7210.js"],[154013,"uebung7220.js"],[154315,"uebung7280.js"],[154875,"uebung7281.js"],[155213,"klasse7320.js"],[155731,"klasse7321.js"],[156187,"klasse7322.js"],[156503,"klasse7330.js"],[156801,"klasse7331.js"],[157051,"klasse7332.js"],[157288,"aufg7340.js"],[157722,"neu7340a.js"],[157936,"neu7340b.js"],[158043,"neu7340c.js"],[158185,"lernweg7350.js"],[158281,"lernweg7351.js"],[158435,"lernweg7360.js"],[158594,"kurs7370.js"],[158998,"schreiben7380.js"],[159382,"verkehr7380.js"],[159613,"kl34_7380.js"],[160077,"dicht7390.js"],[160290,"gym7280.js"],[160663,"gym7340.js"],[160810,"gym7341.js"],[160987,"schlitten7280.js"],[161324,"px_comic7290.js"],[161461,"px_comicfig7300.js"],[161770,"px_comicfig7310.js"],[162560,"px_comicfig7320.js"],[163246,"px_kulisse7410.js"],[163459,"px_kulisse7430.js"],[163546,"data_vokabel7420.js"],[164147,"data_vokabel7430.js"],[164392,"vokabel7420.js"],[164630,"reisetag7440.js"],[164744,"bordbuch7440.js"],[164935,"auftrag7440.js"],[165063,"seil7470.js"],[165393,"farbe7470.js"],[165635,"px_party7480.js"],[166620,"frucht7480.js"],[166691,"px_rallye7490.js"],[167176,"px_leucht7490.js"],[167544,"px_turbo7500.js"],[167960,"px_jetpack7500.js"],[168324,"px_flipper7500.js"],[168586,"px_suw7510_kern.js"],[169471,"px_suw7510_gegner.js"],[169848,"px_suw7510_figuren.js"],[170192,"px_suw7510_bild.js"],[170695,"px_suw7510_musik.js"],[170813,"px_suw7510_karte.js"],[171207,"px_suw7520_extra.js"],[171356,"px_suw7510_level.js"],[171497,"px_leg7520_welt.js"],[171557,"px_leg7520_figuren.js"],[171916,"px_leg7520_gegner.js"],[172118,"px_leg7520_kern.js"],[172753,"px_leg7520_bild.js"],[173188,"formen7530.js"],[173369,"lern7530_mathe.js"],[173610,"lern7530_deutsch.js"],[173797,"lern7530_englisch.js"],[173879,"lern7530_sach.js"],[174023,"lern7530_gym5.js"],[174103,"lern7530.js"],[174400,"druck7360.js"],[174513,"freunde.js"],[174650,"start.js"],[174660,null],[174670,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -11420,13 +11420,39 @@ return f.slice(0, 2).concat(wrong.filter(x => !kogAehnlich(de, x))).slice(0, Mat
 const fmtN = n => typeof n === 'number' && Math.abs(n) >= 10000 ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.') : String(n);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-const explFix = s => String(s == null ? '' : s)
+const explFix = s => einzahlFix(String(s == null ? '' : s))
 .replace(/([.?!])([“»’']?), ([„«¿¡]?)([a-zäöüáéíóúñA-ZÄÖÜÁÉÍÓÚÑ])/g, (m, p, q, o, c, i, all) => {
 const vor = all.slice(Math.max(0, i - 5), i + 1);
 if (/(^|[\s(])(z\. ?B|usw|bzw|etc|Nr|ca|St|Str|u\. ?a)\.$/.test(vor) || /\d\.$/.test(vor) || /\.\.\.$/.test(vor)) return m;
 if (q && !o && c === c.toLowerCase()) return m;
 return p + q + ' ' + o + (o ? c : c.toUpperCase()); })
 .replace(/([.?!][“»])\. /g, '$1 ').replace(/([.?!][“»])\.$/, '$1');
+
+
+function einzahlFix(s) {
+if (!/(^|[^\d.,])1(?!\d|[,.]\d)/.test(s)) return s;
+return s.replace(/\b([Ee]s) bleiben 1 ((?:€|ct|Cent|Euro) )?übrig/g, '$1 bleibt 1 $2übrig')
+.replace(/(^|[^\d.,])1 bleiben übrig/g, '$11 bleibt übrig')
+.replace(/\bfehlen noch 1(?!\d|[,.]\d)/g, 'fehlt noch 1')
+.replace(/\bsind es 1(?=[.,:;!?)]|$| (?:Minuten?|Stunden?|Sekunden?|Tage?|Wochen?|Monate?|Jahre?|Striche?|Schritte?|h|min)(?:[.,:;!?)]|$))/g, 'ist es 1')
+.replace(/\b([Dd]as) sind 1 Stück\b/g, '$1 ist 1 Stück')
+.replace(/\bsind 1 von (\d)/g, 'ist 1 von $1')
+.replace(/(^|[^\d.,])1 (Minute|Stunde|Sekunde|Woche)n\b/g, '$11 $2')
+.replace(/(^|[^\d.,])1 (Tag|Jahr|Monat|Strich|Punkt|Schritt)e\b/g, '$11 $2')
+.replace(/(^|[^\d.,])1 (Minute|Stunde|Tag|Woche) sind (?=\d)/g, '$11 $2 hat ');
+}
+
+function qFix(q) {
+if (!q) return q;
+if (q.explain) q.explain = explFix(q.explain);
+if (typeof q.prompt === 'string') q.prompt = einzahlFix(q.prompt);
+if (q.kind === 'number' && typeof q.solution === 'string') q.solution = einzahlFix(q.solution);
+return q;
+}
+
+const esSind = (n, sg, pl) => n === 1 ? `ist es 1${sg ? ' ' + sg : ''}` : `sind es ${n}${pl ? ' ' + pl : ''}`;
+const anzN = (n, sg, pl) => `${n} ${n === 1 ? sg : pl}`;
+const fehlenNoch = n => (n === 1 ? 'fehlt noch ' : 'fehlen noch ') + n;
 
 const cleanName = (s, max = 24) => String(s == null ? '' : s).replace(/[<>&"'`\\]/g, '').replace(/\s+/g, ' ').trim().slice(0, max);
 
@@ -11451,9 +11477,14 @@ return { kind: 'choice', prompt: o.prompt, visual: o.visual || '', options: opts
 say: o.say, sayLang: o.sayLang, after: o.after, afterLang: o.afterLang, explain: o.explain || '',
 solution: o.solution || (typeof o.answer === 'object' ? o.answer.label : String(o.answer)), key: o.key || o.prompt + '|' + (typeof o.answer === 'object' ? o.answer.label : o.answer), listen: o.listen };
 }
+
+const EINZAHL = { Minuten: 'Minute', Stunden: 'Stunde', Sekunden: 'Sekunde', Tage: 'Tag', Wochen: 'Woche', Monate: 'Monat', Jahre: 'Jahr', Busse: 'Bus', Bonbons: 'Bonbon', Tische: 'Tisch', Karten: 'Karte',
+Schachteln: 'Schachtel', Bücher: 'Buch', Gläser: 'Glas', Würfel: 'Würfel', Kästchen: 'Kästchen', Kästchenlängen: 'Kästchenlänge', Treffer: 'Treffer', Pässe: 'Pass', Menüs: 'Menü', Kombinationen: 'Kombination',
+Reihenfolgen: 'Reihenfolge', Kinder: 'Kind', Boote: 'Boot', Autos: 'Auto', Ballons: 'Ballon', Äpfel: 'Apfel', Stücke: 'Stück', Euro: 'Euro', Plätze: 'Platz', Seiten: 'Seite', Kisten: 'Kiste', Tüten: 'Tüte' };
+const einheitZu = (n, u) => n === 1 && u && EINZAHL[u] ? EINZAHL[u] : u;
 function mkNumber(o) {
 return { kind: 'number', prompt: o.prompt, visual: o.visual || '', answer: o.answer, explain: o.explain || '',
-solution: fmtN(o.answer) + (o.unit ? ' ' + o.unit : ''), unit: o.unit || '', key: o.key || o.prompt + '|' + o.visual, say: o.say, sayLang: o.sayLang };
+solution: fmtN(o.answer) + (o.unit ? ' ' + einheitZu(o.answer, o.unit) : ''), unit: o.unit || '', key: o.key || o.prompt + '|' + o.visual, say: o.say, sayLang: o.sayLang };
 }
 function mixTiles(arr, same) {
 let m = R.shuffle(arr);
@@ -11470,7 +11501,7 @@ function mkOrder(o) {
 const items = o.items.map(String);
 const idx = items.map((_, i) => i);
 return { kind: 'order', prompt: o.prompt, visual: o.visual || '', items, tiles: mixTiles(idx, m => m.every((v, i) => v === i)), explain: o.explain || '',
-solution: items.join(o.inline ? ' ' : ' → '), key: o.key || 'order|' + items.join('|'), inline: !!o.inline, big: !!o.big, say: o.say, sayLang: o.sayLang, lang: o.lang };
+solution: o.inline ? items.join(' ').replace(/ ([.,!?;:])(?= |$)/g, '$1') : items.join(' → '), key: o.key || 'order|' + items.join('|'), inline: !!o.inline, big: !!o.big, say: o.say, sayLang: o.sayLang, lang: o.lang };
 }
 
 function mkTF(o) {
@@ -11627,8 +11658,8 @@ const T = [];
 if (lv <= 2) {
 T.push(() => { const a = R.int(3, lim - 5), b = R.int(2, lim - a); return [`${n} hat ${a} Murmeln. ${n} bekommt noch ${b} Murmeln dazu. Wie viele Murmeln sind es jetzt?`, '🔮', a + b, `${a} + ${b} = ${a + b}`]; });
 T.push(() => { const a = R.int(3, lim - 5), b = R.int(2, lim - a); return [`Im Bus sitzen ${a} Kinder. An der Haltestelle steigen ${b} Kinder ein. Wie viele Kinder sitzen jetzt im Bus?`, '🚌', a + b, `${a} + ${b} = ${a + b}`]; });
-T.push(() => { const a = R.int(5, lim), b = R.int(1, a - 1); return [`Am Baum hängen ${a} Äpfel. ${b} Äpfel fallen herunter. Wie viele Äpfel hängen noch am Baum?`, '🍎', a - b, `${a} − ${b} = ${a - b}`]; });
-T.push(() => { const a = R.int(5, lim), b = R.int(1, a - 1); return [`Im Hafen liegen ${a} Boote. ${b} Boote fahren hinaus aufs Meer. Wie viele Boote bleiben im Hafen?`, '⛵', a - b, `${a} − ${b} = ${a - b}`]; });
+T.push(() => { const a = R.int(5, lim), b = R.int(2, a - 1); return [`Am Baum hängen ${a} Äpfel. ${b} Äpfel fallen herunter. Wie viele Äpfel hängen noch am Baum?`, '🍎', a - b, `${a} − ${b} = ${a - b}`]; });
+T.push(() => { const a = R.int(5, lim), b = R.int(2, a - 1); return [`Im Hafen liegen ${a} Boote. ${b} Boote fahren hinaus aufs Meer. Wie viele Boote bleiben im Hafen?`, '⛵', a - b, `${a} − ${b} = ${a - b}`]; });
 T.push(() => { const a = R.int(2, Math.floor(lim / 2)), b = R.int(2, lim - a); return [`Am Strand sammelt ${n} ${a} Muscheln und ${m} sammelt ${b} Muscheln. Wie viele Muscheln haben beide zusammen?`, '🐚', a + b, `${a} + ${b} = ${a + b}`]; });
 T.push(() => { const a = R.int(6, lim), b = R.int(1, a - 1); return [`${n} hat ${a} € gespart. ${n} kauft ein Buch für ${b} €. Wie viel Geld bleibt übrig?`, '💶', a - b, `${a} € − ${b} € = ${a - b} €`]; });
 } else if (lv === 3) {
@@ -12308,7 +12339,7 @@ if (ctx.lv === 1 || R.chance(.3)) { const [q, e, a, w] = ctx.draw(k2 ? GS_K2 : G
 if (R.chance(.15)) { const [t, a] = R.pick([['eine halbe Stunde', 30], ['eine Viertelstunde', 15], ['eine Dreiviertelstunde', 45]]);
 return mkNumber({ prompt: `Wie viele Minuten sind ${t}?`, visual: `<div class="q-word big">${t}</div>`, answer: a, unit: 'Min', explain: `${t[0].toUpperCase() + t.slice(1)} hat ${a} Minuten.`, key: 'um' + t }); }
 const [u1, u1p, u2, f, mx] = R.pick(k2 ? UM_K2 : UMRECHNEN), k = R.int(1, mx);
-return mkNumber({ prompt: `Rechne um: Wie viele ${u2} sind ${k} ${k === 1 ? u1 : u1p}?`, visual: mathLine([`${k} ${k === 1 ? u1 : u1p}`, '=', '?', u2]), answer: k * f, unit: u2, explain: `1 ${u1} = ${f} ${u2}, also ${k} ${k === 1 ? u1 : u1p} = ${k * f} ${u2}.`, key: 'um' + u1 + k });
+return mkNumber({ prompt: `Rechne um: Wie viele ${u2} sind ${k} ${k === 1 ? u1 : u1p}?`, visual: mathLine([`${k} ${k === 1 ? u1 : u1p}`, '=', '?', u2]), answer: k * f, unit: u2, explain: k === 1 ? `1 ${u1} = ${f} ${u2}.` : `1 ${u1} = ${f} ${u2}, also ${k} ${u1p} = ${k * f} ${u2}.`, key: 'um' + u1 + k });
 }
 function genOrdnen(ctx) {
 const lv = ctx.lv, n = lv === 1 ? 4 : 5;
@@ -13397,7 +13428,7 @@ return mkChoice({ prompt: q, visual: grid, answer: o(ans), wrong: R.sample(items
 }
 
 const DATEN_SETS = [
-{ t: 'Lieblingseis der Klasse 2b', c: [['🍓', 'Erdbeere'], ['🍫', 'Schoko'], ['🍋', 'Zitrone'], ['🍦', 'Vanille']], cnt: n => `Wie viele Kinder mögen ${n}-Eis am liebsten?`, mx: 'Welche Sorte mögen die meisten Kinder?', mn: 'Welche Sorte mögen die wenigsten Kinder?', diff: (a, b) => `Wie viele Kinder mehr mögen ${a} als ${b}?`, sum: 'Wie viele Kinder wurden insgesamt gefragt?' },
+{ t: 'Lieblingseis der Klasse 2b', c: [['🍓', 'Erdbeere'], ['🍫', 'Schoko'], ['🍋', 'Zitrone'], ['🍦', 'Vanille']], cnt: n => `Wie viele Kinder mögen ${{ Erdbeere: 'Erdbeereis', Schoko: 'Schokoeis', Zitrone: 'Zitroneneis', Vanille: 'Vanilleeis' }[n] || n + 'eis'} am liebsten?`, mx: 'Welche Sorte mögen die meisten Kinder?', mn: 'Welche Sorte mögen die wenigsten Kinder?', diff: (a, b) => `Wie viele Kinder mehr mögen ${a} als ${b}?`, sum: 'Wie viele Kinder wurden insgesamt gefragt?' },
 { t: 'Haustiere der Kinder', c: [['🐶', 'Hund'], ['🐱', 'Katze'], ['🐰', 'Kaninchen'], ['🐟', 'Fisch']], cnt: n => `Wie viele Kinder haben als Haustier: ${n}?`, mx: 'Welches Haustier gibt es am häufigsten?', mn: 'Welches Haustier gibt es am seltensten?', diff: (a, b) => `Wie viele mehr haben ${a} als ${b}?`, sum: 'Wie viele Haustiere sind es zusammen?' },
 { t: 'Das Wetter im November', c: [['☀️', 'Sonne'], ['🌧️', 'Regen'], ['☁️', 'Wolken'], ['🌫️', 'Nebel']], cnt: n => `An wie vielen Tagen gab es ${n}?`, mx: 'Welches Wetter gab es am häufigsten?', mn: 'Welches Wetter gab es am seltensten?', diff: (a, b) => `Wie viele Tage mehr mit ${a} als mit ${b}?`, sum: 'Wie viele Tage wurden insgesamt gezählt?' },
 { t: 'So kommen die Kinder zur Schule', c: [['🚶', 'zu Fuß'], ['🚲', 'Fahrrad'], ['🚌', 'Bus'], ['🚗', 'Auto']], cnt: n => `Wie viele Kinder kommen so zur Schule: ${n}?`, mx: 'Wie kommen die meisten Kinder zur Schule?', mn: 'Wie kommen die wenigsten Kinder zur Schule?', diff: (a, b) => `Wie viele Kinder mehr kommen mit „${a}“ als mit „${b}“?`, sum: 'Wie viele Kinder wurden gefragt?' },
@@ -13432,8 +13463,8 @@ const ix = vals.indexOf(Math.max(...vals)), im = vals.indexOf(Math.min(...vals))
 const t = R.int(0, ctx.lv >= 2 ? 4 : 2), o = i => ({ html: `<span class="em">${set.c[i][0]}</span>${esc(set.c[i][1])}`, label: set.c[i][1] });
 const others = k => [...Array(n).keys()].filter(i => i !== k).map(o);
 if (t === 0 || t === 3) { const i = R.int(0, n - 1); return mkNumber({ prompt: set.cnt(set.c[i][1]), visual: vis, answer: vals[i], explain: `${chart ? 'Die Säule' : 'Die Strichliste'} zeigt ${vals[i]}.${chart ? '' : ' Ein Bündel mit Querstrich sind 5.'}`, key: 'dt' + set.t + vals.join() + i }); }
-if (t === 1) return mkChoice({ prompt: set.mx, visual: vis, answer: o(ix), wrong: others(ix), layout: 'grid2', explain: `${set.c[ix][1]} hat mit ${vals[ix]} am meisten.`, key: 'dmx' + set.t + vals.join() });
-if (t === 2) return mkChoice({ prompt: set.mn, visual: vis, answer: o(im), wrong: others(im), layout: 'grid2', explain: `${set.c[im][1]} hat mit ${vals[im]} am wenigsten.`, key: 'dmn' + set.t + vals.join() });
+if (t === 1) return mkChoice({ prompt: set.mx, visual: vis, answer: o(ix), wrong: others(ix), layout: 'grid2', explain: `${set.c[ix][1].charAt(0).toUpperCase() + set.c[ix][1].slice(1)} hat mit ${vals[ix]} am meisten.`, key: 'dmx' + set.t + vals.join() });
+if (t === 2) return mkChoice({ prompt: set.mn, visual: vis, answer: o(im), wrong: others(im), layout: 'grid2', explain: `${set.c[im][1].charAt(0).toUpperCase() + set.c[im][1].slice(1)} hat mit ${vals[im]} am wenigsten.`, key: 'dmn' + set.t + vals.join() });
 const [a, b] = [ix, im];
 if (R.chance(.5)) return mkNumber({ prompt: set.diff(set.c[a][1], set.c[b][1]), visual: vis, answer: vals[a] - vals[b], explain: `${vals[a]} − ${vals[b]} = ${vals[a] - vals[b]}`, key: 'ddf' + set.t + vals.join() });
 return mkNumber({ prompt: set.sum, visual: vis, answer: vals.reduce((x, y) => x + y, 0), explain: `${vals.join(' + ')} = ${vals.reduce((x, y) => x + y, 0)}`, key: 'dsm' + set.t + vals.join() });
@@ -14065,18 +14096,22 @@ return mkChoice({ prompt: `${art} ${n} kostet ${euro(price)}. Du bezahlst mit ${
 answer: euro(back), wrong: R.sample([...wrong], 3).map(euro), layout: 'grid2', explain: `${euro(pay)} − ${euro(price)} = ${euro(back)}. Tipp: Rechne erst bis zum nächsten vollen Euro.`, key: 'ek3' + price + pay });
 }
 
-const DAUER_ANLASS = [['🏊', 'Der Schwimmkurs'], ['🎬', 'Der Film'], ['⚽', 'Das Fußballtraining'], ['🎂', 'Der Kindergeburtstag'], ['🚌', 'Die Busfahrt'], ['📚', 'Die Hausaufgabenzeit'], ['🎹', 'Die Klavierstunde'], ['🎨', 'Der Malkurs']];
+
+
+const DAUER_ANLASS = [['🏊', 'Der Schwimmkurs', 14, 17, [1, 1], [60], [30, 45]], ['🎬', 'Der Film', 14, 18, [1, 2], [90, 120], null], ['⚽', 'Das Fußballtraining', 14, 17, [1, 2], [60, 90], [40, 55]],
+['🎂', 'Der Kindergeburtstag', 14, 16, [2, 3], [120], null], ['🚌', 'Die Busfahrt', 8, 16, [1, 2], [30, 60, 90], [10, 55]], ['📚', 'Die Hausaufgabenzeit', 13, 16, [1, 1], [30, 60], [20, 55]],
+['🎹', 'Die Klavierstunde', 14, 17, null, [30, 60], [30, 45]], ['🎨', 'Der Malkurs', 14, 17, [1, 2], [60, 90, 120], [30, 55]]];
 const hhmm = (h, m) => `${h}:${String(m).padStart(2, '0')} Uhr`;
 function genDauer(ctx) {
-const lv = ctx.lv, [e, a] = R.pick(DAUER_ANLASS);
-if (lv === 1) { const s = R.int(7, 15), d = R.int(1, 4); return mkNumber({ prompt: `${a} geht von ${s} Uhr bis ${s + d} Uhr. Wie viele Stunden sind das?`, visual: bigEmoji(e), answer: d, unit: 'Std.', explain: `Von ${s} bis ${s + d} Uhr sind es ${d} Stunden.`, key: 'du1' + s + d }); }
+const lv = Math.min(3, ctx.lv), [e, a, s0, s1, H, M2, M3] = R.pick(DAUER_ANLASS.filter(x => x[3 + lv]));
+if (lv === 1) { const s = R.int(s0, s1), d = R.int(H[0], H[1]); return mkNumber({ prompt: `${a} geht von ${s} Uhr bis ${s + d} Uhr. Wie viele Stunden sind das?`, visual: bigEmoji(e), answer: d, unit: 'Std.', explain: `Von ${s} bis ${s + d} Uhr ${d === 1 ? 'ist es 1 Stunde' : `sind es ${d} Stunden`}.`, key: 'du1' + s + d }); }
 if (lv === 2) {
-const s = R.int(8, 17), sm = R.pick([0, 30]), d = R.pick([30, 60, 90, 120]), endM = s * 60 + sm + d, right = hhmm(Math.floor(endM / 60), endM % 60);
+const s = R.int(s0, s1), sm = R.pick([0, 30]), d = R.pick(M2), endM = s * 60 + sm + d, right = hhmm(Math.floor(endM / 60), endM % 60);
 const alt = [endM - 30, endM + 30, endM + 60, endM - 60, endM + 15, endM + 90].filter(x => x > s * 60 + sm).map(x => hhmm(Math.floor(x / 60), x % 60));
 return mkChoice({ prompt: `${a} beginnt um ${hhmm(s, sm)} und dauert ${d >= 60 ? (d === 60 ? 'eine Stunde' : d === 90 ? 'eineinhalb Stunden' : 'zwei Stunden') : '30 Minuten'}. Wann ist Schluss?`, visual: bigEmoji(e),
 answer: right, wrong: R.sample([...new Set(alt)].filter(x => x !== right), 3), layout: 'grid2', explain: `${hhmm(s, sm)} + ${d} Minuten = ${right}`, key: 'du2' + s + sm + d });
 }
-const s = R.int(8, 16), sm = R.int(0, 9) * 5, d = R.int(2, 11) * 5, endM = s * 60 + sm + d;
+const s = R.int(s0, s1), sm = R.int(0, 9) * 5, d = R.int(M3[0] / 5, M3[1] / 5) * 5, endM = s * 60 + sm + d;
 return mkNumber({ prompt: `${a} geht von ${hhmm(s, sm)} bis ${hhmm(Math.floor(endM / 60), endM % 60)}. Wie viele Minuten sind das?`, visual: bigEmoji(e), answer: d, unit: 'Min.', explain: `Von ${hhmm(s, sm)} bis ${hhmm(Math.floor(endM / 60), endM % 60)} sind es ${d} Minuten.`, key: 'du3' + s + sm + d });
 }
 
@@ -15216,7 +15251,7 @@ const RG_MAL = [
 ['🕷️', (a) => [`Eine Spinne hat 8 Beine. Wie viele Beine haben ${Math.min(a, 5)} Spinnen?`, Math.min(a, 5) * 8, `${Math.min(a, 5)} · 8 = ${Math.min(a, 5) * 8}`]],
 ['📅', (a) => [`Eine Woche hat 7 Tage. Wie viele Tage haben ${Math.min(a, 4)} Wochen?`, Math.min(a, 4) * 7, `${Math.min(a, 4)} · 7 = ${Math.min(a, 4) * 7}`]]];
 function genRechengeschichte(ctx) {
-const lv = ctx.lv, [n, p] = ctx.name && R.chance(.35) ? [ctx.name, 'sie'] : R.pick(RG_NAMEN);
+const lv = ctx.lv, [n, p] = ctx.name && R.chance(.35) ? [ctx.name, ctx.name] : R.pick(RG_NAMEN);
 if (lv >= 3 && R.chance(.7)) {
 const [e, f] = R.pick(RG_MAL), a = R.int(2, 6), b = R.int(2, 6), [t, ans, way] = f(a, b);
 return mkNumber({ prompt: t, visual: bigEmoji(e), answer: ans, explain: `Rechnung: ${way}.`, key: 'rg3' + t });
@@ -15225,7 +15260,7 @@ const max = lv === 1 ? 20 : 100, plus = R.chance(.5);
 const [e, f, unit] = R.pick(plus ? RG_PLUS : RG_MINUS);
 let a, b;
 if (plus) { a = R.int(lv === 1 ? 2 : 12, max - (lv === 1 ? 3 : 10)); b = R.int(2, max - a); }
-else { a = R.int(lv === 1 ? 6 : 25, max); b = R.int(2, a - 1); }
+else { a = R.int(lv === 1 ? 6 : 25, max); b = R.int(2, a - 2); }
 const t = f(n, p, a, b), ans = plus ? a + b : a - b;
 return mkNumber({ prompt: t, visual: bigEmoji(e), answer: ans, unit: unit === 'Euro' ? '€' : '', explain: `Rechnung: ${a} ${plus ? '+' : '−'} ${b} = ${ans} ${unit}.`, key: 'rg' + lv + t });
 }
@@ -15573,8 +15608,8 @@ return mkChoice({ prompt: `In welchem Feld ist ${n}?`, visual: grid, answer: nam
 
 
 const PERFEKT_W = [['laufen', 'gelaufen', 'sein', 'schnell', 'lief'], ['gehen', 'gegangen', 'sein', 'in den Park', 'ging'], ['fahren', 'gefahren', 'sein', 'mit dem Rad', 'fuhr'], ['springen', 'gesprungen', 'sein', 'über den Bach', 'sprang'],
-['kommen', 'gekommen', 'sein', 'zu spät', 'kam'], ['fliegen', 'geflogen', 'sein', 'nach Spanien', 'flog'], ['rennen', 'gerannt', 'sein', 'zur Schule', 'rannte'], ['fallen', 'gefallen', 'sein', 'vom Stuhl', 'fiel'],
-['klettern', 'geklettert', 'sein', 'auf den Baum', 'kletterte'], ['wachsen', 'gewachsen', 'sein', 'zwei Zentimeter', 'wuchs'], ['bleiben', 'geblieben', 'sein', 'zu Hause', 'blieb'], ['aufstehen', 'aufgestanden', 'sein', 'früh', 'stand auf'],
+['kommen', 'gekommen', 'sein', 'zu spät', 'kam'], ['fliegen', 'geflogen', 'sein', 'nach Spanien', 'flog'], ['rennen', 'gerannt', 'sein', 'zum Bus', 'rannte'], ['fallen', 'gefallen', 'sein', 'vom Stuhl', 'fiel'],
+['klettern', 'geklettert', 'sein', 'auf den Baum', 'kletterte'], ['einschlafen', 'eingeschlafen', 'sein', 'schnell', 'schlief ein'], ['bleiben', 'geblieben', 'sein', 'zu Hause', 'blieb'], ['aufstehen', 'aufgestanden', 'sein', 'früh', 'stand auf'],
 ['spielen', 'gespielt', 'haben', 'Fußball', 'spielte'], ['malen', 'gemalt', 'haben', 'ein Bild', 'malte'], ['lesen', 'gelesen', 'haben', 'ein Buch', 'las'], ['essen', 'gegessen', 'haben', 'Spaghetti', 'aß'],
 ['trinken', 'getrunken', 'haben', 'Kakao', 'trank'], ['schlafen', 'geschlafen', 'haben', 'lange', 'schlief'], ['singen', 'gesungen', 'haben', 'ein Lied', 'sang'], ['schreiben', 'geschrieben', 'haben', 'einen Brief', 'schrieb'],
 ['backen', 'gebacken', 'haben', 'einen Kuchen', 'backte'], ['bauen', 'gebaut', 'haben', 'eine Sandburg', 'baute'], ['kaufen', 'gekauft', 'haben', 'ein Eis', 'kaufte'], ['sehen', 'gesehen', 'haben', 'einen Seehund', 'sah'],
@@ -15590,7 +15625,7 @@ explain: `${subj} ${right} ${compl} ${part}. Das ist das Perfekt, so erzählt ma
 
 const stem = inf.replace(/en$|n$/, ''), fake = part.endsWith('t') && !['gerannt', 'aufgestanden'].includes(part) ? 'ge' + stem + 'en' : 'ge' + stem + 't', satz = (h, p) => `${subj} ${h} ${compl} ${p}.`;
 return mkChoice({ prompt: `Welcher Satz im Perfekt ist richtig? (${inf})`, visual: '', answer: satz(right, part), wrong: [satz(other, part), satz(right, fake), satz(other, fake)], layout: 'col',
-explain: `${subj} ${right} ${compl} ${part}. ${aux === 'sein' ? 'Bei Bewegungen von einem Ort zum anderen nimmt man meist „sein“.' : 'Die meisten Verben bilden das Perfekt mit „haben“.'} Das Partizip heißt „${part}“.`, key: 'pf1' + inf + subj, say: `${subj} ${right} ${compl} ${part}` });
+explain: `${subj} ${right} ${compl} ${part}. ${aux === 'sein' ? (inf === 'bleiben' ? '„bleiben“ bildet das Perfekt immer mit „sein“.' : ['aufstehen', 'einschlafen'].includes(inf) ? 'Bei Veränderungen nimmt man meist „sein“.' : 'Bei Bewegungen von einem Ort zum anderen nimmt man meist „sein“.') : 'Die meisten Verben bilden das Perfekt mit „haben“.'} Das Partizip heißt „${part}“.`, key: 'pf1' + inf + subj, say: `${subj} ${right} ${compl} ${part}` });
 }
 const PRON_W = [['Der Hund bellt laut.', 'Er', 'hat Hunger.'], ['Die Katze schläft.', 'Sie', 'ist müde.'], ['Das Pferd galoppiert.', 'Es', 'ist schnell.'], ['Die Kinder lachen.', 'Sie', 'haben Spaß.'],
 ['Der Opa liest die Zeitung.', 'Er', 'trägt eine Brille.'], ['Die Lehrerin erklärt die Aufgabe.', 'Sie', 'ist sehr nett.'], ['Das Baby weint.', 'Es', 'möchte Milch.'], ['Papa und ich backen.', 'Wir', 'machen Plätzchen.'],
@@ -15621,7 +15656,7 @@ explain: fall === 3 ? `${s1} ${p} ${s2} Frage: Wem? Dann steht das Fürwort im 3
 function genPronomen(ctx) {
 const [s1, p, s2] = ctx.draw(PRON_W), opts = ['Er', 'Sie', 'Es', 'Wir'];
 return mkChoice({ prompt: 'Welches Fürwort passt in die Lücke?', visual: `<div class="q-sentence">${esc(s1)} <span class="q-gap wide">?</span> ${esc(s2)}</div>`, answer: p, wrong: opts.filter(x => x !== p), fixed: true, order: opts, layout: 'row4',
-explain: `${s1} ${p} ${s2}, Fürwörter (Pronomen) stehen für ein Nomen, damit man es nicht immer wiederholen muss.`, key: 'pr' + s1, say: `${s1} ${p} ${s2}` });
+explain: `${s1} ${p} ${s2} Fürwörter (Pronomen) stehen für ein Nomen, damit man es nicht immer wiederholen muss.`, key: 'pr' + s1, say: `${s1} ${p} ${s2}` });
 }
 const NACHS_W = [['heizen', 'Heiz', 'ung'], ['wohnen', 'Wohn', 'ung'], ['zeichnen', 'Zeichn', 'ung'], ['hoffen', 'Hoffn', 'ung'], ['landen', 'Land', 'ung'], ['warnen', 'Warn', 'ung'], ['rechnen', 'Rechn', 'ung'],
 ['frei', 'Frei', 'heit'], ['krank', 'Krank', 'heit'], ['gesund', 'Gesund', 'heit'], ['schön', 'Schön', 'heit'], ['dunkel', 'Dunkel', 'heit'], ['frech', 'Frech', 'heit'], ['klug', 'Klug', 'heit'],
@@ -15921,7 +15956,7 @@ explain: `Bus ${k + 1} ist um ${fpT(T(k, 4))} Uhr in Duhnen, also rechtzeitig. $
 }
 const h = R.int(1, 3), b = R.int(1, 2), now = T(b, h) - R.int(2, step - 2);
 return mkNumber({ prompt: `Es ist ${fpT(now)} Uhr. Du stehst an der Haltestelle „${FP_HALT[h]}“. Wie viele Minuten musst du auf den nächsten Bus warten?`, visual: vis, answer: T(b, h) - now, unit: 'Minuten',
-explain: `Der nächste Bus kommt um ${fpT(T(b, h))} Uhr. Von ${fpT(now)} bis ${fpT(T(b, h))} sind es ${T(b, h) - now} Minuten.`, key: 'fpw' + first + h + now });
+explain: `Der nächste Bus kommt um ${fpT(T(b, h))} Uhr. Von ${fpT(now)} bis ${fpT(T(b, h))} ${esSind(T(b, h) - now, 'Minute', 'Minuten')}.`, key: 'fpw' + first + h + now });
 }
 
 
@@ -17266,7 +17301,7 @@ function genLaengen(ctx) {
 const [name, kind] = R.pick(LG_DINGE), lv = ctx.lv;
 if (lv === 2 && R.chance(.35)) {
 const m = R.int(1, 4), c = R.int(5, 95);
-if (R.chance(.5)) return mkNumber({ prompt: `Wie viele Zentimeter sind ${m} m ${c} cm?`, visual: mathLine([`${m} m ${c} cm`, '=', '?', 'cm']), answer: m * 100 + c, unit: 'cm', explain: `1 m = 100 cm. ${m} m = ${m * 100} cm, dazu ${c} cm: ${m * 100 + c} cm.`, key: 'lgu' + m + c });
+if (R.chance(.5)) return mkNumber({ prompt: `Wie viele Zentimeter sind ${m} m ${c} cm?`, visual: mathLine([`${m} m ${c} cm`, '=', '?', 'cm']), answer: m * 100 + c, unit: 'cm', explain: `1 m = 100 cm. ${m > 1 ? `${m} m = ${m * 100} cm, dazu` : 'Dazu'} ${c} cm: ${m * 100 + c} cm.`, key: 'lgu' + m + c });
 return mkNumber({ prompt: `Wie viele Zentimeter fehlen bis zu einem Meter?`, visual: mathLine([`${c} cm`, '+', '?', '=', '1 m']), answer: 100 - c, unit: 'cm', explain: `1 m = 100 cm. 100 − ${c} = ${100 - c}.`, key: 'lgf' + c });
 }
 const x0 = lv === 1 ? 0 : R.int(1, 4), len = R.int(lv === 1 ? 3 : 3, 15 - x0 - (lv === 1 ? 0 : 1));
@@ -17352,8 +17387,8 @@ return mkNumber({ prompt: `Starke Reihe: die ${r}er-Reihe.`, visual: mathLine([`
 function genUmrechnen(ctx) {
 const lv = ctx.lv, t = R.int(0, 3);
 if (lv === 1) {
-if (t === 0) { const a = R.int(1, 9), b = R.int(5, 950); return mkNumber({ prompt: 'Rechne in Gramm um.', visual: mathLine([`${a} kg ${b} g`, '=', '?', 'g']), answer: a * 1000 + b, unit: 'g', explain: `1 kg = 1000 g. ${a > 1 ? `${a} kg = ${a * 1000} g, ` : ''}dazu ${b} g: ${a * 1000 + b} g.`, key: 'um1a' + a + b }); }
-if (t === 1) { const a = R.int(1, 9), b = R.int(10, 990); return mkNumber({ prompt: 'Rechne in Meter um.', visual: mathLine([`${a} km ${b} m`, '=', '?', 'm']), answer: a * 1000 + b, unit: 'm', explain: `1 km = 1000 m. ${a > 1 ? `${a} km = ${a * 1000} m, ` : ''}dazu ${b} m: ${a * 1000 + b} m.`, key: 'um1b' + a + b }); }
+if (t === 0) { const a = R.int(1, 9), b = R.int(5, 950); return mkNumber({ prompt: 'Rechne in Gramm um.', visual: mathLine([`${a} kg ${b} g`, '=', '?', 'g']), answer: a * 1000 + b, unit: 'g', explain: `1 kg = 1000 g. ${a > 1 ? `${a} kg = ${a * 1000} g, dazu` : 'Dazu'} ${b} g: ${a * 1000 + b} g.`, key: 'um1a' + a + b }); }
+if (t === 1) { const a = R.int(1, 9), b = R.int(10, 990); return mkNumber({ prompt: 'Rechne in Meter um.', visual: mathLine([`${a} km ${b} m`, '=', '?', 'm']), answer: a * 1000 + b, unit: 'm', explain: `1 km = 1000 m. ${a > 1 ? `${a} km = ${a * 1000} m, dazu` : 'Dazu'} ${b} m: ${a * 1000 + b} m.`, key: 'um1b' + a + b }); }
 if (t === 2) { const a = R.int(2, 29), b = R.int(1, 9); return mkNumber({ prompt: 'Rechne in Millimeter um.', visual: mathLine([`${a} cm ${b} mm`, '=', '?', 'mm']), answer: a * 10 + b, unit: 'mm', explain: `1 cm = 10 mm. ${a} cm = ${a * 10} mm, dazu ${b} mm.`, key: 'um1c' + a + b }); }
 const g = R.int(2, 9) * 1000 + R.int(1, 19) * 50;
 return mkNumber({ prompt: `${dotN(g)} g sind ${Math.floor(g / 1000)} kg und wie viele Gramm?`, visual: mathLine([`${g} g`, '=', `${Math.floor(g / 1000)} kg`, '?', 'g']), answer: g % 1000, unit: 'g', explain: `${Math.floor(g / 1000)} kg = ${Math.floor(g / 1000) * 1000} g. ${g} − ${Math.floor(g / 1000) * 1000} = ${g % 1000} g.`, key: 'um1d' + g });
@@ -17363,10 +17398,10 @@ if (t === 0) { const e = R.int(1, 5), c = R.int(1, 19) * 5; const s = `${e},${St
 if (t === 1) { const e = R.int(1, 9), c = R.int(1, 99); const s = `${e},${String(c).padStart(2, '0')} €`; return mkNumber({ prompt: 'Wie viele Cent sind das?', visual: mathLine([s, '=', '?', 'ct']), answer: e * 100 + c, unit: 'ct', explain: `${e} € = ${e * 100} ct, dazu ${c} ct: ${e * 100 + c} ct.`, key: 'um2b' + s }); }
 if (t === 2) { const k = R.int(1, 9), h = R.pick([1, 2, 5, 25, 75, 125, 250, 500, 750]); const s = `${k},${String(h).padStart(3, '0').replace(/0+$/, '')} kg`; return mkNumber({ prompt: 'Wie viele Gramm sind das?', visual: mathLine([s, '=', '?', 'g']), answer: k * 1000 + h, unit: 'g', explain: `Hinter dem Komma stehen bei kg drei Stellen für die Gramm: ${s} = ${k} kg ${h} g = ${k * 1000 + h} g.`, key: 'um2c' + s }); }
 const k = R.int(1, 4), m = R.pick([100, 250, 500, 750]), pad = String(m).padStart(3, '0').replace(/0+$/, ''), opts = [`${k},${pad} km`, `${k},${String(m / 10).padStart(3, '0')} km`, `${k * 1000 + m} km`, `${k},${pad} m`];
-return mkChoice({ prompt: `Was ist gleich viel wie ${k} km ${m} m?`, visual: bigEmoji('🚲', 'sm'), answer: opts[0], wrong: opts.slice(1), layout: 'grid2', explain: `1 km = 1000 m. Hinter dem Komma stehen drei Stellen für die Meter: ${k} km ${m} m = ${opts[0]}.`, key: 'um2d' + k + m });
+return mkChoice({ prompt: `Was ist gleich viel wie ${k} km ${m} m?`, visual: bigEmoji('🚲', 'sm'), answer: opts[0], wrong: opts.slice(1), layout: 'grid2', explain: `1 km = 1000 m. Hinter dem Komma stehen drei Stellen für die Meter: ${k} km ${m} m = ${k},${String(m).padStart(3, '0')} km${pad.length < 3 ? ` = ${opts[0]}, die Nullen am Ende darf man weglassen` : ''}.`, key: 'um2d' + k + m });
 }
 if (t === 0) { const a = R.int(2, 9), b = R.pick([0, 0, 200, 500, 750]); return mkNumber({ prompt: 'Tonnen: Wie viele Kilogramm sind das?', visual: mathLine([`${a} t${b ? ` ${b} kg` : ''}`, '=', '?', 'kg']), answer: a * 1000 + b, unit: 'kg', explain: `1 t = 1000 kg. ${a} t = ${a * 1000} kg${b ? `, dazu ${b} kg` : ''}.`, key: 'um3a' + a + b }); }
-if (t === 1) { const a = R.int(1, 9), b = R.pick([100, 250, 330, 500, 750]); return mkNumber({ prompt: 'Liter und Milliliter: Wie viele ml sind das?', visual: mathLine([`${a} l ${b} ml`, '=', '?', 'ml']), answer: a * 1000 + b, unit: 'ml', explain: `1 l = 1000 ml. ${a > 1 ? `${a} l = ${a * 1000} ml, ` : ''}dazu ${b} ml: ${a * 1000 + b} ml.`, key: 'um3b' + a + b }); }
+if (t === 1) { const a = R.int(1, 9), b = R.pick([100, 250, 330, 500, 750]); return mkNumber({ prompt: 'Liter und Milliliter: Wie viele ml sind das?', visual: mathLine([`${a} l ${b} ml`, '=', '?', 'ml']), answer: a * 1000 + b, unit: 'ml', explain: `1 l = 1000 ml. ${a > 1 ? `${a} l = ${a * 1000} ml, dazu` : 'Dazu'} ${b} ml: ${a * 1000 + b} ml.`, key: 'um3b' + a + b }); }
 if (t === 2) { const [f, n] = R.pick([['½', 500], ['¼', 250], ['¾', 750], ['⅒', 100]]), u = R.pick(['l', 'kg']); return mkNumber({ prompt: `Wie viele ${u === 'l' ? 'Milliliter' : 'Gramm'} sind ${f} ${u}?`, visual: mathLine([`${f} ${u}`, '=', '?', u === 'l' ? 'ml' : 'g']), answer: n, unit: u === 'l' ? 'ml' : 'g', explain: `1 ${u} = 1000 ${u === 'l' ? 'ml' : 'g'}. ${f} davon sind ${n}.`, key: 'um3c' + f + u }); }
 const [q, a, w, x] = R.pick([['Was wiegt etwa 1 Tonne?', 'ein kleines Auto', ['ein Fahrrad', 'ein Schulranzen', 'ein Elefant'], 'Ein kleines Auto wiegt etwa 1000 kg = 1 t. Ein Elefant wiegt mehrere Tonnen.'],
 ['Was passt in etwa 1 Liter?', 'eine Milchtüte', ['ein Esslöffel', 'eine Badewanne', 'ein Eimer'], 'Eine Milchtüte hat meistens 1 l. In einen Eimer passen etwa 10 l.'],
@@ -17376,18 +17411,19 @@ const [q, a, w, x] = R.pick([['Was wiegt etwa 1 Tonne?', 'ein kleines Auto', ['e
 return mkChoice({ prompt: q, visual: bigEmoji('⚖️', 'sm'), answer: a, wrong: w, layout: 'grid2', explain: x, key: 'um3d' + q });
 }
 
-const ZS_TUN = ['Das Fußballtraining', 'Der Film', 'Die Busfahrt nach Hamburg', 'Der Kindergeburtstag', 'Das Schwimmtraining', 'Die Fährfahrt nach Helgoland', 'Der Ausflug ins Watt', 'Die Theaterprobe'];
+
+const ZS_TUN = [['Das Fußballtraining', 60, 90], ['Der Film', 80, 120], ['Die Busfahrt nach Hamburg', 65, 120], ['Der Kindergeburtstag', 100, 120], ['Das Schwimmtraining', 45, 90], ['Die Fährfahrt zur Insel', 35, 90], ['Der Ausflug ins Watt', 90, 120], ['Die Theaterprobe', 45, 120]];
 const hm = m => `${Math.floor(m / 60) % 24}:${String(m % 60).padStart(2, '0')} Uhr`;
 function genZeitspanne(ctx) {
 const lv = ctx.lv, t = R.int(0, 2);
 if (lv === 1) {
-const s = R.int(8, 18) * 60 + R.pick([0, 10, 15, 20, 30, 40, 45, 50]), d = R.pick([35, 40, 45, 50, 55, 65, 70, 75, 80, 85, 90, 100, 105, 110, 120]), e = s + d, w = R.pick(ZS_TUN);
+const [w, d0, d1] = R.pick(ZS_TUN), s = R.int(8, 18) * 60 + R.pick([0, 10, 15, 20, 30, 40, 45, 50]), d = R.pick([35, 40, 45, 50, 55, 65, 70, 75, 80, 85, 90, 100, 105, 110, 120].filter(x => x >= d0 && x <= d1)), e = s + d;
 if (t === 0) return mkNumber({ prompt: `${w} beginnt um ${hm(s)} und endet um ${hm(e)}. Wie viele Minuten dauert das?`, visual: bigEmoji('⏱️', 'sm'), answer: d, unit: 'min', explain: `Von ${hm(s)} bis ${hm(e)}: ${d >= 60 ? `${Math.floor(d / 60)} h ${d % 60} min = ` : ''}${d} Minuten. Tipp: Rechne erst bis zur vollen Stunde.`, key: 'zs1a' + s + d });
 const wr = [e + 10, e - 10, e + 60, s + d % 60].filter(x => x !== e).slice(0, 3);
 return mkChoice({ prompt: `${w} beginnt um ${hm(s)} und dauert ${d >= 60 ? `${Math.floor(d / 60)} h ${d % 60 ? d % 60 + ' min' : ''}`.trim() : d + ' Minuten'}. Wann ist Schluss?`, visual: clockSVG(Math.floor(s / 60) % 12, s % 60), answer: hm(e), wrong: wr.map(hm), layout: 'grid2', explain: `${hm(s)} + ${d} min = ${hm(e)}.`, key: 'zs1b' + s + d });
 }
-if (t === 0) { const a = R.int(1, 4), b = R.int(5, 55); return mkNumber({ prompt: 'Wie viele Sekunden sind das?', visual: mathLine([`${a} min ${b} s`, '=', '?', 's']), answer: a * 60 + b, unit: 's', explain: `1 min = 60 s. ${a > 1 ? `${a} min = ${a * 60} s, ` : ''}dazu ${b} s: ${a * 60 + b} s.`, key: 'zs2a' + a + b }); }
-if (t === 1) { const a = R.int(1, 5), b = R.pick([5, 10, 15, 20, 30, 40, 45, 50]); return mkNumber({ prompt: 'Wie viele Minuten sind das?', visual: mathLine([`${a} h ${b} min`, '=', '?', 'min']), answer: a * 60 + b, unit: 'min', explain: `1 h = 60 min. ${a > 1 ? `${a} h = ${a * 60} min, ` : ''}dazu ${b} min: ${a * 60 + b} min.`, key: 'zs2b' + a + b }); }
+if (t === 0) { const a = R.int(1, 4), b = R.int(5, 55); return mkNumber({ prompt: 'Wie viele Sekunden sind das?', visual: mathLine([`${a} min ${b} s`, '=', '?', 's']), answer: a * 60 + b, unit: 's', explain: `1 min = 60 s. ${a > 1 ? `${a} min = ${a * 60} s, dazu` : 'Dazu'} ${b} s: ${a * 60 + b} s.`, key: 'zs2a' + a + b }); }
+if (t === 1) { const a = R.int(1, 5), b = R.pick([5, 10, 15, 20, 30, 40, 45, 50]); return mkNumber({ prompt: 'Wie viele Minuten sind das?', visual: mathLine([`${a} h ${b} min`, '=', '?', 'min']), answer: a * 60 + b, unit: 'min', explain: `1 h = 60 min. ${a > 1 ? `${a} h = ${a * 60} min, dazu` : 'Dazu'} ${b} min: ${a * 60 + b} min.`, key: 'zs2b' + a + b }); }
 const s = 22 * 60 + R.pick([30, 40, 45, 50]), d = R.pick([50, 65, 75, 90, 95]), e = s + d;
 return mkNumber({ prompt: `Der Nachtzug fährt um ${hm(s)} ab und kommt um ${hm(e)} an. Wie viele Minuten fährt er?`, visual: bigEmoji('🚆', 'sm'), answer: d, unit: 'min', explain: e > 24 * 60 ? `Bis Mitternacht (0:00 Uhr) sind es ${24 * 60 - s} Minuten, danach noch ${e - 24 * 60}: zusammen ${d} Minuten.` : e === 24 * 60 ? `Von ${hm(s)} bis Mitternacht sind es ${d} Minuten.` : `Bis 23:00 Uhr sind es ${23 * 60 - s} Minuten, danach noch ${e - 23 * 60}: zusammen ${d} Minuten.`, key: 'zs2c' + s + d });
 }
@@ -17411,8 +17447,8 @@ return mkChoice({ prompt: `Ein Heft kostet ${euro(p)}. Wie viel kosten ${n} Heft
 }
 
 const DG_SETS = [
-{ t: 'Lieblingssport der Klasse 3a', c: [['⚽', 'Fußball'], ['🏊', 'Schwimmen'], ['🤸', 'Turnen'], ['🚴', 'Rad']], u: 'Kinder' },
-{ t: 'So kommen die Kinder zur Schule', c: [['🚶', 'zu Fuß'], ['🚌', 'Bus'], ['🚲', 'Fahrrad'], ['🚗', 'Auto']], u: 'Kinder' },
+{ t: 'Lieblingssport der Klasse 3a', tf: n => n <= 28 ? 'Lieblingssport der Klasse 3a' : n <= 500 ? 'Lieblingssport an unserer Schule' : 'Lieblingssport in unserer Stadt', c: [['⚽', 'Fußball'], ['🏊', 'Schwimmen'], ['🤸', 'Turnen'], ['🚴', 'Rad']], u: 'Kinder' },
+{ t: 'So kommen die Kinder zur Schule', tf: n => n <= 500 ? 'So kommen die Kinder zur Schule' : 'So kommen die Kinder in unserer Stadt zur Schule', c: [['🚶', 'zu Fuß'], ['🚌', 'Bus'], ['🚲', 'Fahrrad'], ['🚗', 'Auto']], u: 'Kinder' },
 { t: 'Verkaufte Eiskugeln am Strand', c: [['🍓', 'Erdbeere'], ['🍫', 'Schoko'], ['🍋', 'Zitrone'], ['🍦', 'Vanille']], u: 'Kugeln' },
 { t: 'Gelesene Bücher im Lese-Wettbewerb', c: [['3a', 'Klasse 3a'], ['3b', 'Klasse 3b'], ['4a', 'Klasse 4a'], ['4b', 'Klasse 4b']], u: 'Bücher' },
 { t: 'Gezählte Vögel am Deich', c: [['🪶', 'Möwen'], ['🦆', 'Enten'], ['🐦', 'Spatzen'], ['🦢', 'Gänse']], u: 'Vögel' },
@@ -17430,7 +17466,8 @@ return `<div class="data-card"><b>${esc(set.t)}</b><svg class="barchart" viewBox
 function genDiagramm(ctx) {
 const lv = ctx.lv, set = ctx.draw(DG_SETS), n = set.c.length, step = lv === 1 ? R.pick([2, 5, 10]) : R.pick([20, 50, 100]);
 const vals = retry(() => Array.from({ length: n }, () => R.int(1, 8) * step + (step % 2 === 0 && R.chance(.3) ? step / 2 : 0)), v => new Set(v).size === n && Math.max(...v) <= 8 * step);
-const vis = dgSVG(set, vals, step), t = R.int(0, 3), ix = vals.indexOf(Math.max(...vals)), im = vals.indexOf(Math.min(...vals));
+const vis = dgSVG(set.tf ? Object.assign({}, set, { t: set.tf(vals.reduce((a, b) => a + b, 0)) }) : set, vals, step), t = R.int(0, 3),
+ix = vals.indexOf(Math.max(...vals)), im = vals.indexOf(Math.min(...vals));
 const o = i => ({ html: `<span class="em">${set.c[i][0]}</span>${esc(set.c[i][1])}`, label: set.c[i][1] });
 if (t === 0) { const i = R.int(0, n - 1); return mkNumber({ prompt: `Wie viele ${set.u} sind es bei „${set.c[i][1]}“?`, visual: vis, answer: vals[i], explain: `Lies an der Skala ab: Ein Kästchen sind ${step}. Die Säule geht bis ${vals[i]}.`, key: 'dg0' + set.t + vals.join() + i }); }
 if (t === 1) return mkChoice({ prompt: 'Wo ist die Säule am höchsten?', visual: vis, answer: o(ix), wrong: [...Array(n).keys()].filter(i => i !== ix).map(o), layout: n === 4 ? 'grid2' : 'row3', explain: `${set.c[ix][1]} hat mit ${vals[ix]} am meisten.`, key: 'dg1' + set.t + vals.join() });
@@ -17548,7 +17585,7 @@ return mkChoice({ prompt: q, visual: bigEmoji('🎲'), answer: a, wrong: w, layo
 const fs = R.sample(WK_FARBEN, 3), ns = retry(() => [R.int(1, 7), R.int(1, 7), R.int(1, 7)], v => new Set(v).size === 3), mx = ns.indexOf(Math.max(...ns)), mn = ns.indexOf(Math.min(...ns)), most = R.chance(.6);
 const k = most ? mx : mn;
 return mkChoice({ prompt: most ? 'Du ziehst mit geschlossenen Augen eine Kugel. Welche Farbe ziehst du am wahrscheinlichsten?' : 'Welche Farbe ziehst du am unwahrscheinlichsten?', visual: wkBeutel(fs.map((f, i) => [f[0], ns[i]])),
-answer: { html: `${fs[k][0]} ${fs[k][1]}`, label: fs[k][1] }, wrong: fs.filter((_, i) => i !== k).map(f => ({ html: `${f[0]} ${f[1]}`, label: f[1] })), layout: 'row3', explain: `Es gibt ${ns[k]} ${fs[k][2]} Kugeln, ${most ? 'mehr als von jeder anderen Farbe' : 'weniger als von jeder anderen Farbe'}.`, key: 'wk1' + ns.join() + most });
+answer: { html: `${fs[k][0]} ${fs[k][1]}`, label: fs[k][1] }, wrong: fs.filter((_, i) => i !== k).map(f => ({ html: `${f[0]} ${f[1]}`, label: f[1] })), layout: 'row3', explain: `Es gibt ${ns[k] === 1 ? `nur 1 ${fs[k][2]} Kugel` : `${ns[k]} ${fs[k][2]} Kugeln`}, ${most ? 'mehr als von jeder anderen Farbe' : 'weniger als von jeder anderen Farbe'}.`, key: 'wk1' + ns.join() + most });
 }
 const [f1, f2] = R.sample(WK_FARBEN, 2), same = R.chance(.25);
 const pick = () => { const r = R.int(1, 5), b = R.int(1, 6); return [r, b]; };
@@ -17572,7 +17609,7 @@ const g = R.int(3, 8) * 100, e = R.int(3, 9) * 10, k = R.int(2, 4); return mkNum
 }
 if (t === 0) { const w = R.int(8, 14), p = R.int(48, 86); return mkNumber({ prompt: `Ein ICE hat ${w} Wagen mit je ${p} Sitzplätzen. Wie viele Sitzplätze sind das?`, visual: bigEmoji('🚄', 'sm'), answer: w * p, explain: `${w} · ${p} = ${w * p}. Tipp: ${w} · ${p} = ${w} · ${Math.floor(p / 10) * 10} + ${w} · ${p % 10}.`, key: 'sg2a' + w + p }); }
 if (t === 1) { const s = R.int(41, 57) * 1000, b = R.int(28, 40) * 1000 + R.int(1, 9) * 100; return mkNumber({ prompt: `Das Fußballstadion hat ${dotN(s)} Plätze. ${dotN(b)} Karten sind verkauft. Wie viele Plätze sind noch frei?`, visual: bigEmoji('🏟️', 'sm'), answer: s - b, explain: `${dotN(s)} − ${dotN(b)} = ${dotN(s - b)}.`, key: 'sg2b' + s + b }); }
-if (t === 2) { const km = R.int(3, 9) * 12, h = R.pick([2, 3, 4]); return mkNumber({ prompt: `Ein Schiff fährt ${km} km in ${h} Stunden, immer gleich schnell. Wie viele Kilometer schafft sie in einer Stunde?`, visual: bigEmoji('⛴️', 'sm'), answer: Math.round(km / h), explain: `${km} km : ${h} = ${Math.round(km / h)} km pro Stunde.`, key: 'sg2c' + km + h }); }
+if (t === 2) { const km = R.int(3, 9) * 12, h = R.pick([2, 3, 4]); return mkNumber({ prompt: `Ein Schiff fährt ${km} km in ${h} Stunden, immer gleich schnell. Wie viele Kilometer schafft es in einer Stunde?`, visual: bigEmoji('⛴️', 'sm'), answer: Math.round(km / h), explain: `${km} km : ${h} = ${Math.round(km / h)} km pro Stunde.`, key: 'sg2c' + km + h }); }
 if (t === 3) { const p = R.int(12, 39), n2 = R.int(14, 28), z = p * n2; return mkNumber({ prompt: `Eine Klassenfahrt kostet ${p} € pro Kind. ${n2} Kinder fahren mit. Wie viel kostet die Fahrt für alle zusammen?`, visual: bigEmoji('🏕️', 'sm'), answer: z, unit: '€', explain: `${n2} · ${p} € = ${z} €.`, key: 'sg2d' + p + n2 }); }
 if (t === 4) { const tot = R.int(4, 9) * 1000 + R.int(1, 9) * 100, k = R.pick([2, 4, 5]); if (tot % k) return genSachGross(ctx); return mkNumber({ prompt: `Ein Bauer erntet ${dotN(tot)} kg Kartoffeln und füllt sie in ${k} gleich schwere Anhänger. Wie viel kg kommen in einen Anhänger?`, visual: bigEmoji('🥔', 'sm'), answer: tot / k, unit: 'kg', explain: `${dotN(tot)} : ${k} = ${dotN(tot / k)}.`, key: 'sg2e' + tot + k }); }
 const mon = R.int(4, 12), rate = R.pick([5, 8, 10, 12, 15, 20]); return mkNumber({ prompt: `${n} spart jeden Monat ${rate} € für ein neues Fahrrad. Das Fahrrad kostet ${rate * mon} €. Nach wie vielen Monaten hat ${n} genug Geld?`, visual: bigEmoji('🐷', 'sm'), answer: mon, unit: 'Monate', explain: `${rate * mon} € : ${rate} € = ${mon}.`, key: 'sg2f' + rate + mon });
@@ -17679,7 +17716,7 @@ const RZ = [[1000, 'M'], [900, 'CM'], [500, 'D'], [400, 'CD'], [100, 'C'], [90, 
 const roem = n => RZ.reduce((s, [v, r]) => { while (n >= v) { s += r; n -= v; } return s; }, '');
 function genRoemisch(ctx) {
 const lv = ctx.lv, n = lv === 1 ? R.int(4, 89) : R.chance(.4) ? R.int(1900, 2030) : R.int(40, 999);
-if (R.chance(.55)) return mkNumber({ prompt: lv === 2 && n >= 1900 ? 'Diese Jahreszahl steht über einer alten Tür. Welches Jahr ist das?' : 'Welche Zahl ist das?', visual: `<div class="q-num k4-rom">${roem(n)}</div>`, answer: n,
+if (R.chance(.55)) return mkNumber({ prompt: lv === 2 && n >= 1900 ? (n < 1960 ? 'Diese Jahreszahl steht über einer alten Tür. Welches Jahr ist das?' : 'Diese Jahreszahl steht auf einem Schild. Welches Jahr ist das?') : 'Welche Zahl ist das?', visual: `<div class="q-num k4-rom">${roem(n)}</div>`, answer: n,
 explain: `${roem(n).split('').join(' ')}: ${RZ.filter(([v, r]) => roem(n).includes(r) && r.length === 1).map(([v, r]) => `${r} = ${v}`).join(', ')}. Steht ein kleineres Zeichen vor einem größeren, wird es abgezogen (IV = 4). → ${n}.`, key: 'rz1' + n });
 const wr = [...new Set([n + 1, n - 1, n + 5, n + 10, n - 10].filter(x => x > 0 && x !== n).map(roem))].concat(n % 10 === 4 ? [roem(n - 4) + 'IIII'] : n % 10 === 9 ? [roem(n - 9) + 'VIIII'] : []).filter(x => x !== roem(n));
 return mkChoice({ prompt: `Wie schreibt man ${n} mit römischen Zahlen?`, visual: `<div class="q-num">${n}</div>`, answer: roem(n), wrong: R.sample(wr, 3), layout: 'grid2', explain: `${n} = ${roem(n)}. I = 1, V = 5, X = 10, L = 50, C = 100, D = 500, M = 1000.`, key: 'rz2' + n });
@@ -18537,7 +18574,7 @@ return mkChoice({ prompt: q, visual: `<div class="q-text ld long" lang="es"><b>$
 
 const B24_KIDS = [['⟦N⟧', 'sie'], ['Ida', 'sie'], ['Lina', 'sie'], ['Emma', 'sie'], ['Mia', 'sie'], ['Sofia', 'sie'], ['Hanna', 'sie'],
 ['Ben', 'er'], ['Mats', 'er'], ['Paul', 'er'], ['Jonas', 'er'], ['Tim', 'er'], ['Ole', 'er']];
-const g24Kid = ctx => ctx && ctx.name && R.chance(.3) ? [ctx.name, 'sie'] : R.pick(B24_KIDS);
+const g24Kid = ctx => ctx && ctx.name && R.chance(.3) ? [ctx.name, ctx.name] : R.pick(B24_KIDS);
 const g24Seq = arr => `<div class="q-seq">${arr.map(x => x === '?' ? '<span class="q-gap">?</span>' : `<span>${x}</span>`).join('')}</div>`;
 const g24Box = (html, cls) => `<div class="q-text${cls ? ' ' + cls : ''}">${html}</div>`;
 const g24GapW = '<span class="q-gap wide">?</span>';
@@ -18706,7 +18743,7 @@ const B24_GS = {
 (k, a, b) => `Ein Buch hat ${a} Seiten. ${k[0]} hat schon ${b} Seiten gelesen. Wie viele Seiten fehlen noch?`,
 (k, a, b) => `Auf der Wiese grasen ${a} Schafe. ${b} Schafe laufen in den Stall. Wie viele Schafe sind noch auf der Wiese?`],
 '·': [
-(k, a, b) => `In einer Packung sind ${b} Eier. Papa kauft ${a} Packungen. Wie viele Eier sind das?`,
+(k, a, b) => `In einer Tüte sind ${b} Brötchen. Papa kauft ${a} Tüten. Wie viele Brötchen sind das?`,
 (k, a, b) => `Im Kino gibt es ${a} Reihen mit je ${b} Plätzen. Wie viele Plätze sind das?`,
 (k, a, b) => `${k[0]} stellt ${a} Teller auf den Tisch. Auf jeden Teller legt ${k[1]} ${b} Kekse. Wie viele Kekse sind das?`,
 (k, a, b) => `${a} Kinder bekommen je ${b} Squishies. Wie viele Squishies sind das zusammen?`,
@@ -18737,8 +18774,8 @@ const B24_THEMEN = [
 const B24_ZWEI = [
 k => { const a = R.int(2, 5), b = R.int(3, 6), c = R.int(1, 9); return [`${k[0]} kauft ${a} Hefte zu je ${b} € und einen Stift für ${c} €. Wie viel muss ${k[1]} bezahlen?`, `${a} · ${b} + ${c}`, a * b + c, [[`${a} + ${b} + ${c}`, a + b + c], [`${a} · (${b} + ${c})`, a * (b + c)], [`${a} · ${b} − ${c}`, a * b - c]]]; },
 k => { const a = R.int(3, 5), b = R.int(2, 4), t = a * b + R.int(1, 10); return [`${k[0]} hat ${t} €. ${g24Cap(k[1])} kauft ${a} Kugeln Eis zu je ${b} €. Wie viel Geld bleibt übrig?`, `${t} − ${a} · ${b}`, t - a * b, [[`${t} − ${a} − ${b}`, t - a - b], [`(${t} − ${a}) · ${b}`, (t - a) * b], [`${t} + ${a} · ${b}`, t + a * b]]]; },
-k => { const a = R.int(3, 8), b = R.int(3, 6), c = R.int(1, b - 1); return [`In einem Bus gibt es ${a} Reihen mit je ${b} Plätzen. ${c} Plätze sind frei. Wie viele Plätze sind besetzt?`, `${a} · ${b} − ${c}`, a * b - c, [[`${a} · ${b} + ${c}`, a * b + c], [`${a} + ${b} − ${c}`, a + b - c], [`${a} · (${b} − ${c})`, a * (b - c)]]]; },
-k => { const d = R.int(2, 5), q = R.int(2, 6), c = R.int(1, 4), t = d * q; return [`${t} Kinder werden in ${d} gleich große Gruppen aufgeteilt. Danach kommen in jede Gruppe noch ${c} Kinder dazu. Wie viele Kinder sind jetzt in jeder Gruppe?`, `${t} : ${d} + ${c}`, q + c, [[`${t} : (${d} + ${c})`, t / (d + c)], [`${t} − ${d} + ${c}`, t - d + c], [`${t} · ${d} + ${c}`, t * d + c]]]; },
+k => { const a = R.int(3, 8), b = R.int(3, 6), c = R.int(1, b - 1); return [`In einem Bus gibt es ${a} Reihen mit je ${b} Plätzen. ${c === 1 ? '1 Platz ist' : c + ' Plätze sind'} frei. Wie viele Plätze sind besetzt?`, `${a} · ${b} − ${c}`, a * b - c, [[`${a} · ${b} + ${c}`, a * b + c], [`${a} + ${b} − ${c}`, a + b - c], [`${a} · (${b} − ${c})`, a * (b - c)]]]; },
+k => { const d = R.int(2, 5), q = R.int(2, 6), c = R.int(1, 4), t = d * q; return [`${t} Kinder werden in ${d} gleich große Gruppen aufgeteilt. Danach ${c === 1 ? 'kommt' : 'kommen'} in jede Gruppe noch ${plural(c, 'Kind', 'Kinder')} dazu. Wie viele Kinder sind jetzt in jeder Gruppe?`, `${t} : ${d} + ${c}`, q + c, [[`${t} : (${d} + ${c})`, t / (d + c)], [`${t} − ${d} + ${c}`, t - d + c], [`${t} · ${d} + ${c}`, t * d + c]]]; },
 k => { const a = R.int(2, 6), b = R.int(3, 8), c = R.int(2, 9); return [`Auf ${a} Tellern liegen je ${b} Kekse. Auf einem extra Teller liegen noch ${c} Kekse. Wie viele Kekse sind es zusammen?`, `${a} · ${b} + ${c}`, a * b + c, [[`${a} + ${b} + ${c}`, a + b + c], [`${a} · (${b} + ${c})`, a * (b + c)], [`${a} · ${b} − ${c}`, a * b - c]]]; },
 k => { const a = R.int(2, 4), b = R.int(3, 9), c = R.int(2, 9); return [`${k[0]} hat ${c} Squishies. Dann bekommt ${k[1]} ${a} Tüten mit je ${b} Squishies geschenkt. Wie viele Squishies hat ${k[1]} jetzt?`, `${c} + ${a} · ${b}`, c + a * b, [[`${c} + ${a} + ${b}`, c + a + b], [`(${c} + ${a}) · ${b}`, (c + a) * b], [`${c} · ${a} + ${b}`, c * a + b]]]; }];
 function g24AufgabePasst(ctx) {
@@ -18909,10 +18946,10 @@ function g24Teekessel(ctx) {
 const it = ctx.draw(B24_TEE), [w, c1, c2, e] = it, others = B24_TEE.filter(x => x !== it && x[0] !== B24_TEE_NOT[w]);
 if (R.chance(.6)) {
 return mkChoice({ prompt: 'Teekesselchen! Welches Wort hat diese beiden Bedeutungen?', visual: bigEmoji('🫖', 'sm') + g24Box(`1. ${esc(c1)}<br>2. ${esc(c2)}`), answer: w, wrong: R.nah(others, 3, w, x => x[0]).map(x => x[0]), layout: 'grid2',
-explain: `${g24Cap(w)} hat zwei Bedeutungen: 1. ${c1}. 2. ${c2}.`, key: 'tk1' + w, say: `Teekesselchen. Erstens: ${c1}. Zweitens: ${c2}.` });
+explain: `${g24Cap(w)} hat zwei Bedeutungen: 1. ${g24Cap(c1)}. 2. ${g24Cap(c2)}.`, key: 'tk1' + w, say: `Teekesselchen. Erstens: ${c1}. Zweitens: ${c2}.` });
 }
 return mkChoice({ prompt: `„${w}“ ist ein Teekesselchen. Was bedeutet das Wort noch?`, visual: bigEmoji(e) + g24Box(`1. ${esc(c1)}<br>2. ${g24GapW}`), answer: c2, wrong: R.nah(others, 3, c2, x => x[2]).map(x => x[2]), layout: 'col',
-explain: `${g24Cap(w)} hat zwei Bedeutungen: 1. ${c1}. 2. ${c2}. Ein Wort, zwei Bedeutungen!`, key: 'tk2' + w, say: `${w} ist ein Teekesselchen. Erstens: ${c1}. Was bedeutet das Wort noch?` });
+explain: `${g24Cap(w)} hat zwei Bedeutungen: 1. ${g24Cap(c1)}. 2. ${g24Cap(c2)}. Ein Wort, zwei Bedeutungen!`, key: 'tk2' + w, say: `${w} ist ein Teekesselchen. Erstens: ${c1}. Was bedeutet das Wort noch?` });
 }
 
 
@@ -19003,12 +19040,14 @@ const B24_MERK = [
 ['', 'Qu', 'alle', '🪼', ['Qu', 'Kw'], 'qu'], ['', 'Qu', 'ark', '🥣', ['Qu', 'Kw'], 'qu'], ['', 'Qu', 'elle', '💧', ['Qu', 'Kw'], 'qu'], ['', 'qu', 'aken', '🐸', ['qu', 'kw'], 'qu'],
 ['', 'Qu', 'adrat', '🟥', ['Qu', 'Kw'], 'qu'], ['be', 'qu', 'em', '🛋️', ['qu', 'kw'], 'qu'], ['', 'Qu', 'atsch', '🤪', ['Qu', 'Kw'], 'qu'],
 ['M', 'ai', '', '🌷', ['ai', 'ei'], 'ai'], ['H', 'ai', '', '🦈', ['ai', 'ei'], 'ai'], ['K', 'ai', 'ser', '👑', ['ai', 'ei'], 'ai'], ['M', 'ai', 's', '🌽', ['ai', 'ei'], 'ai']];
+
+const b24Andere = (w, L, n) => { const r = L.filter(x => x.toLowerCase() !== w.toLowerCase()).slice(0, n); return r.length > 1 ? r.slice(0, -1).join(', ') + ' und ' + r[r.length - 1] : r.join(''); };
 const B24_MERK_WHY = {
-chs: w => `„${w}“ schreibt man mit chs, obwohl man „ks“ hört, ein Merkwort! Genauso: Fuchs, Dachs, Lachs, wachsen.`,
-x: w => `„${w}“ schreibt man mit x, ein Merkwort! Genauso: Hexe, Taxi, Axt, boxen.`,
-ks: w => `„${w}“ schreibt man wirklich mit ks. Genauso: Keks und links.`,
-qu: w => `Du hörst „kw“, aber du schreibst immer qu: ${w}, Qualle, Quark, quaken.`,
-ai: w => `„${w}“ ist ein Merkwort mit ai. Nur wenige Wörter schreibt man so: Mai, Hai, Kaiser und Mais.`
+chs: w => `„${w}“ schreibt man mit chs, obwohl man „ks“ hört, ein Merkwort! Genauso: ${b24Andere(w, ['Fuchs', 'Dachs', 'Lachs', 'wachsen', 'sechs'], 4)}.`,
+x: w => `„${w}“ schreibt man mit x, ein Merkwort! Genauso: ${b24Andere(w, ['Hexe', 'Taxi', 'Axt', 'boxen', 'Text'], 4)}.`,
+ks: w => `„${w}“ schreibt man wirklich mit ks. Genauso: ${b24Andere(w, ['Keks', 'links'], 1)}.`,
+qu: w => `Du hörst „kw“, aber du schreibst immer qu: ${w}, ${b24Andere(w, ['Qualle', 'Quark', 'quaken', 'Quelle'], 3)}.`,
+ai: w => `„${w}“ ist ein Merkwort mit ai. Nur wenige Wörter schreibt man so: ${b24Andere(w, ['Mai', 'Hai', 'Kaiser', 'Mais', 'Saite'], 4)}.`
 };
 function g24Merkwoerter(ctx) {
 const [p, a, s, e, opts, grp] = ctx.draw(B24_MERK), w = p + a + s;
@@ -20926,7 +20965,7 @@ const TF_FAMILIE = [
 
 const G27A_KIDS = [['⟦N⟧', 'sie'], ['Ida', 'sie'], ['Lina', 'sie'], ['Emma', 'sie'], ['Mia', 'sie'], ['Sofia', 'sie'], ['Hanna', 'sie'], ['Lea', 'sie'],
 ['Ben', 'er'], ['Mats', 'er'], ['Paul', 'er'], ['Jonas', 'er'], ['Tim', 'er'], ['Ole', 'er'], ['Finn', 'er']];
-const g27aKid = ctx => ctx && ctx.name && R.chance(.3) ? [ctx.name, 'sie'] : R.pick(G27A_KIDS);
+const g27aKid = ctx => ctx && ctx.name && R.chance(.3) ? [ctx.name, ctx.name] : R.pick(G27A_KIDS);
 const g27aCap = s => s.charAt(0).toUpperCase() + s.slice(1);
 const g27aBox = (html, st) => `<div class="q-text"${st ? ` style="${st}"` : ''}>${html}</div>`;
 const G27A_GAP = '<span class="q-gap">?</span>';
@@ -21195,7 +21234,7 @@ answer: e - t0, explain: `Vom ${t0}. bis zum ${e}.: ${e} − ${t0} = ${e - t0}. 
 if (t === 3) {
 const w = R.int(0, 6), ds = datesOf(w), n = R.pick([2, 3, 0]), ans = n ? ds[n - 1] : ds[ds.length - 1], nth = n === 2 ? 'zweite' : n === 3 ? 'dritte' : 'letzte';
 return mkNumber({ prompt: `Auf welches Datum fällt der ${nth} ${G27A_WT[w]} im ${M}?`, visual: g27aCalSVG(y, m), answer: ans,
-explain: `Die ${G27A_WTPL[w]} im ${M}: ${ds.map(d => d + '.').join(', ')}. Der ${nth} ist der ${ans}.`, key: 'ka2n' + y + m + w + n });
+explain: `Die ${G27A_WTPL[w]} im ${M}: ${ds.map(d => d + '.').join(', ')} Der ${nth} ist der ${ans}.`, key: 'ka2n' + y + m + w + n });
 }
 if (t === 4) {
 const t0 = R.int(1, len), wk = R.pick([1, 1, 2]), dd = 7 * wk, fwd = t0 + dd <= len && (t0 - dd < 1 || R.chance(.6)), ans = fwd ? t0 + dd : t0 - dd;
@@ -21204,7 +21243,7 @@ const ph = wk === 1 ? 'einer Woche' : 'zwei Wochen';
 return mkNumber({ prompt: `Heute ist der ${t0}. ${M} (grüner Kreis). Welches Datum ${fwd ? `ist in ${ph}` : `war vor ${ph}`}?`, visual: g27aCalSVG(y, m, { [t0]: { ring: '#1FAE6C' } }), answer: ans,
 explain: `${wk === 1 ? 'Eine Woche hat 7 Tage' : 'Zwei Wochen sind 14 Tage'}: ${t0} ${fwd ? '+' : '−'} ${dd} = ${ans}. Im Kalender steht der Tag genau ${fwd ? 'unter' : 'über'} dem ${t0}.`, key: 'ka2k' + y + m + t0 + dd + fwd });
 }
-return mkNumber({ prompt: `Wie viele Tage hat der ${M} ${y}?`, visual: g27aCalSVG(y, m), answer: len, explain: `Der letzte Tag im Kalender ist der ${len}. also hat der ${M} ${len} Tage.`, key: 'ka2l' + y + m });
+return mkNumber({ prompt: `Wie viele Tage hat der ${M} ${y}?`, visual: g27aCalSVG(y, m), answer: len, explain: `Der letzte Tag im Kalender ist der ${len}., also hat der ${M} ${len} Tage.`, key: 'ka2l' + y + m });
 }
 const g27aPad = n => String(n).padStart(2, '0');
 function g27aKal3(ctx) {
@@ -21546,13 +21585,14 @@ return `<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="11" cy="12.
 }
 const g27aSym = (sym, half) => sym === 'peng' ? g27aPengSym(0, 0, 1) : `<text x="11" y="19" text-anchor="middle" style="font-size:19px">${sym}</text>`;
 const G27A_BILD = [
-{ t: 'Pinguine im Zoo', sym: 'peng', what: 'Pinguine', r: ['Kaiserpinguine', 'Königspinguine', 'Eselspinguine', 'Felsenpinguine'], q: r => `Wie viele ${r} leben im Zoo?`, sumQ: 'Wie viele Pinguine leben insgesamt im Zoo?' },
-{ t: 'Lieblingsobst der Klasse 3a', sym: '🙂', what: 'Kinder', r: ['Äpfel', 'Bananen', 'Erdbeeren', 'Trauben'], q: r => `Wie viele Kinder mögen ${r} am liebsten?`, sumQ: 'Wie viele Kinder wurden insgesamt gefragt?' },
-{ t: 'Tore in der Fußball-AG', sym: '⚽', what: 'Tore', r: 'KIDS', q: r => `Wie viele Tore hat ${r} geschossen?`, sumQ: 'Wie viele Tore wurden insgesamt geschossen?' },
-{ t: 'Gelesene Bücher im Lesemonat', sym: '📚', what: 'Bücher', r: 'KIDS', q: r => `Wie viele Bücher hat ${r} gelesen?`, sumQ: 'Wie viele Bücher wurden insgesamt gelesen?' },
+{ t: 'Pinguine im Zoo', k: [2, 2, 5], sym: 'peng', what: 'Pinguine', r: ['Kaiserpinguine', 'Königspinguine', 'Eselspinguine', 'Felsenpinguine'], q: r => `Wie viele ${r} leben im Zoo?`, sumQ: 'Wie viele Pinguine leben insgesamt im Zoo?' },
+{ t: 'Lieblingsobst der Klasse 3a', tf: n => n <= 28 ? 'Lieblingsobst der Klasse 3a' : 'Lieblingsobst an unserer Schule', sym: '🙂', what: 'Kinder', r: ['Äpfel', 'Bananen', 'Erdbeeren', 'Trauben'], q: r => `Wie viele Kinder mögen ${r} am liebsten?`, sumQ: 'Wie viele Kinder wurden insgesamt gefragt?' },
+{ t: 'Tore in der Fußball-AG', k: [2], sym: '⚽', what: 'Tore', r: 'KIDS', q: r => `Wie viele Tore hat ${r} geschossen?`, sumQ: 'Wie viele Tore wurden insgesamt geschossen?' },
+{ t: 'Gelesene Bücher im Lesemonat', k: [2], sym: '📚', what: 'Bücher', r: 'KIDS', q: r => `Wie viele Bücher hat ${r} gelesen?`, sumQ: 'Wie viele Bücher wurden insgesamt gelesen?' },
 { t: 'Verkaufte Eiskugeln', sym: '🍦', what: 'Eiskugeln', r: ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag'], q: r => `Wie viele Eiskugeln wurden am ${r} verkauft?`, sumQ: 'Wie viele Eiskugeln wurden insgesamt verkauft?' }];
 function g27aDaten3(ctx) {
-const B = R.pick(G27A_BILD), K = R.pick([2, 2, 2, 5, 10]), rows = B.r === 'KIDS' ? R.sample(G27A_KIDS, 4).map(k => k[0]) : B.r;
+const B = R.pick(G27A_BILD), K = R.pick(B.k || [2, 2, 2, 5, 10]),
+rows = B.r === 'KIDS' ? R.sample(G27A_KIDS, 4).map(k => k[0]) : B.r;
 const half = K !== 5, vals = g27aFind(() => rows.map(() => half ? R.int(1, K === 2 ? 16 : 15) * K / 2 : R.int(1, 8) * K), v => new Set(v).size === 4 && v.some(x => half ? x % K !== 0 : true));
 const LW = Math.max(...rows.map(r => r.length)) * 8.6 + 16, SW = 23, W = Math.round(LW + 8 * SW + 6), H = rows.length * 34 + 48;
 let s = `<rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="12" style="fill:var(--surface-2);stroke:var(--line);stroke-width:2"/>`;
@@ -21565,8 +21605,10 @@ if (i < rows.length - 1) s += `<line x1="8" x2="${W - 8}" y1="${y + 29}" y2="${y
 });
 const ky = 10 + rows.length * 34;
 s += `<svg x="10" y="${ky}" width="22" height="25" viewBox="0 0 22 25">${g27aSym(B.sym)}</svg><text x="38" y="${ky + 18}" style="fill:var(--ink);font:800 14px var(--f-body)">= ${K} ${B.what}</text>`;
-const vis = `<div class="data-card"><b>${esc(B.t)}</b>${g27aSvg(`0 0 ${W} ${H}`, Math.min(440, Math.round(W * 1.2)), s, B.t)}</div>`, sig = B.t + K + rows.join() + vals.join();
-const how = v => { const f = Math.floor(v / K), h = v % K !== 0; return `${f === 0 ? '' : `${f} ${f === 1 ? 'ganzes Symbol' : 'ganze Symbole'}${f > 1 ? `: ${f} · ${K} = ${f * K}` : ` = ${K}`}`}${h ? `${f ? ', dazu ' : ''}ein halbes Symbol = ${K / 2}` : ''}. Zusammen: ${v}.`; };
+const titel = B.tf ? B.tf(vals.reduce((a, b) => a + b, 0)) : B.t, vis = `<div class="data-card"><b>${esc(titel)}</b>${g27aSvg(`0 0 ${W} ${H}`, Math.min(440, Math.round(W * 1.2)), s, titel)}</div>`, sig = B.t + K + rows.join() + vals.join();
+const how = v => { const f = Math.floor(v / K), h = v % K !== 0;
+if (!h) return f === 1 ? `1 ganzes Symbol = ${K}.` : `${f} ganze Symbole: ${f} · ${K} = ${v}.`;
+return `${f === 0 ? 'Ein' : `${f} ${f === 1 ? 'ganzes Symbol' : 'ganze Symbole'}${f > 1 ? `: ${f} · ${K} = ${f * K}` : ` = ${K}`}, dazu ein`} halbes Symbol = ${K / 2}. Zusammen: ${v}.`; };
 const t = R.int(0, 3), i = R.int(0, 3), j = (i + R.int(1, 3)) % 4, keyTxt = `Ein Symbol steht für ${K} ${B.what}${half ? `, ein halbes für ${K / 2}` : ''}.`;
 if (t === 1) {
 const [a, b] = vals[i] > vals[j] ? [i, j] : [j, i];
@@ -21713,7 +21755,7 @@ explain: `In ${words[0]}, ${words[1]} und ${words[2]} steckt „${stem}“. Dies
 }
 const [s, a, w, fam] = ctx.draw(G27A_WF2), full = s.replace('___', a), long = [a, ...w].some(x => x.length > 10);
 return mkChoice({ prompt: `Welches Wort aus der Wortfamilie „${fam}“ passt in den Satz?`, visual: `<div class="q-sentence">${g27aGapIn(s)}</div>`,
-answer: a, wrong: w, layout: long ? 'col' : 'row3', explain: `${full}, „${a}“ gehört wie ${w[0]} und ${w[1]} zur Wortfamilie „${fam}“, aber nur „${a}“ passt in den Satz.`, after: full, key: 'ws2' + s, say: s.replace('___', '…') });
+answer: a, wrong: w, layout: long ? 'col' : 'row3', explain: `${full} „${a}“ gehört wie ${w[0]} und ${w[1]} zur Wortfamilie „${fam}“, aber nur „${a}“ passt in den Satz.`, after: full, key: 'ws2' + s, say: s.replace('___', '…') });
 }
 
 
@@ -21855,7 +21897,7 @@ explain: `Bei einer Ja-Nein-Frage steht das Verb „${V}“ ganz vorne und am En
 if (t === 1) return mkChoice({ prompt: 'Zaubere aus der Frage einen Aussagesatz. Welcher Satz ist richtig?', visual: g27aSent(F), answer: A, wrong: [cut(A) + '?', cut(F) + '.', `${S} ${Rr} ${V}.`], layout: 'col',
 explain: `Im Aussagesatz steht das Verb „${V}“ an zweiter Stelle und am Ende steht ein Punkt: ${A}`, key: 'sz1a' + A, say: F });
 return mkChoice({ prompt: 'Welcher Satz ist eine Frage?', visual: bigEmoji('❓', 'sm'), answer: F, wrong: [A, cut(A) + '!', cut(F) + '.'], layout: 'col',
-explain: `${F}, das Verb „${V}“ steht vorne und am Ende steht ein Fragezeichen.`, key: 'sz1w' + A });
+explain: `„${F}“ Das Verb „${V}“ steht vorne und am Ende steht ein Fragezeichen.`, key: 'sz1w' + A });
 }
 const [A, F, Z] = ctx.draw(G27A_SZ2), S = { A, F, Z }, tgt = R.pick(['F', 'Z', 'A']), src = R.pick(['F', 'Z', 'A'].filter(x => x !== tgt));
 const DAT = { A: 'dem Aussagesatz', F: 'der Frage', Z: 'der Aufforderung' }, AKK = { A: 'einen Aussagesatz', F: 'eine Frage', Z: 'eine Aufforderung' };
@@ -22045,7 +22087,7 @@ return { answer: { html: right.html, label: right.label }, wrong: o.filter(x => 
 }
 function g27bKids(ctx, n) {
 const ks = R.sample(G27B_KIDS, n);
-if (ctx && ctx.name && R.chance(.3) && !ks.some(k => k[0] === ctx.name)) ks[R.int(0, n - 1)] = [ctx.name, 'w'];
+if (ctx && ctx.name && R.chance(.3) && !ks.some(k => k[0] === ctx.name)) ks[R.int(0, n - 1)] = [ctx.name, 'k'];
 return ks;
 }
 const G27B_COLS = { rot: '#E53935', blau: '#1E88E5', gelb: '#FBC02D', grün: '#43A047' };
@@ -22225,7 +22267,7 @@ return steps.join(' ');
 function g27bLogik(ctx) {
 const lv = ctx.lv, M = g27bLkMake(lv) || g27bLkMake(Math.max(1, lv - 1)) || g27bLkMake(1), ck = R.sample(Object.keys(G27B_LK), M.nc), cats = ck.map(k => G27B_LK[k]);
 const P = { kids: g27bKids(ctx, 3), cats, items: cats.map(C => R.sample(C.items, 3)), clues: M.clues, truth: M.truth };
-const names = g27bList(P.kids.map(k => `${k[1] === 'w' ? '👧' : '👦'} ${k[0]}`)), its = c => g27bList(P.items[c].map(it => `${it.e} ${it.short}`));
+const names = g27bList(P.kids.map(k => `${k[1] === 'w' ? '👧' : k[1] === 'm' ? '👦' : '🧒'} ${k[0]}`)), its = c => g27bList(P.items[c].map(it => `${it.e} ${it.short}`));
 let intro = `Die Kinder: ${names}. Jedes Kind ${cats[0].sg}: ${its(0)}.`;
 if (M.nc === 2) intro += ` Außerdem ${cats[1].sg.replace(/^(\S+)/, '$1 jedes Kind')}: ${its(1)}.`;
 const hint = M.clues.map((cl, j) => `${j + 1}. ${g27bLkText(cl, P)}`);
@@ -28272,9 +28314,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.54.0';
+const APP_VERSION = '7.55.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.55.0", d: "12.12.2026", t: ["Deutsch und Mathe von Klasse 2 bis 5 durchgesehen: Rund 44.000 Aufgaben aus allen Deutsch- und Mathespielen und 11.700 Aufgaben vom Gymnasium Klasse 5 wurden erzeugt, gelesen und automatisch nachgerechnet. Gefundene Fehler sind korrigiert.", "Einzahl nach 1: „1 Minute“, „es bleibt 1 € übrig“ und „Es fehlt noch 1“, auch in den Hinweisen beim Antworten.", "Zeitformen-Profi mit ganzen Sätzen, Hund, Katze und Baby nur noch mit passenden Tätigkeiten. Auch beim Satz-Umstellen backt keine Katze mehr im Park.", "Zeitspannen passen zur Tätigkeit: kein Fußballtraining von 13 bis 17 Uhr und keine Uhrzeiten mitten in der Nacht.", "Diagramme mit passendem Maßstab: Bei großen Zahlen heißt es „an unserer Schule“ statt „Klasse 3a“.", "Doppelte und holprige Erklärungen geglättet, zum Beispiel „1 m = 100 cm. 1 m = 100 cm“ und „bei den Hunderter“.", "Weitere Korrekturen: Pinguin trennt man Pin-gu-in, „Erdbeereis“ statt „Erdbeere-Eis“, beim Markieren keine Satzzeichen mehr in der Lösung.", "In Rechengeschichten steht der eigene Name statt „sie“, das passt für Mädchen und Jungen.", "Gymnasium Klasse 5: keine doppelten Antworten mehr bei Potenzen und Spiegelpunkten, ganze Sätze bei den Zeitformen."] },
 { v: "7.54.0", d: "12.12.2026", t: ["Inhaltliche Prüfung von Klasse 2 bis 4: Rund 93.000 Aufgaben wurden automatisch geprüft, alle Richtig-oder-falsch-Aussagen und Tausende Wissensfragen einzeln gelesen. Gefundene Fehler sind korrigiert.", "Sachfehler behoben, zum Beispiel: Ein Schiff aus Stahl schwimmt, weil es genug Wasser verdrängt.", "Keine doppelt richtigen Antworten mehr: Wo eine falsche Antwort eigentlich auch stimmte, ist sie ersetzt.", "Sprache verbessert: „vom Saarland“, klarere Fragen zu Hauptstädten und Bäumen, richtige Fürwörter.", "Blitzlesen zeigt als Lösung nur noch echte Wörter. Englisch: „Are they sandals?“. Spanisch: überall Verdadero und Falso."] },
 { v: "7.53.0", d: "11.12.2026", t: ["Neu auf der Startseite: die Lern-Expedition mit fünf Inseln, eine für jedes Fach. Jede Insel hat sechs Stationen und am Ende einen Wächter mit 3 Leben. Für jede Station gibt es eine Sammelkarte.", "Das Niveau passt sich von selbst an: Start passend zur Klasse, schnelleres Aufsteigen bei sicheren Runden, Vorsprung bis zu zwei Klassen, zu leichte Spiele fallen im Mix weg.", "Vier neue Aufgaben zum Anfassen: Zahlenstrahl, Waage, Spiegelbild und Färbe-Feld.", "22 neue Übungen in Mathe, Deutsch, Englisch, Sachunterricht und Wissen in vier Stufen von Klasse 2 bis Klasse 5, dazu drei neue Profi-Themen für Klasse 5.", "Lösungsweg bei Fehlern: Rechenwege Schritt für Schritt und Rechtschreibregeln.", "Neue Herausforderungen: Meisterprüfung in jedem Thema, Knobel des Tages mit Serie und neun neue Pokale."] },
 { v: "7.52.0", d: "11.12.2026", t: ["Das große neue Spiel „Lumis Legende“: ein Abenteuer von oben gesehen. Lumi erkundet die Feder-Insel mit zwölf Gegenden, findet Schwert, Bumerang, Bomben, Flossen und Feuerstab, löst Rätsel in vier Tempeln und im Nebelturm und holt vier Regenbogen-Perlen zurück. Weisheits-Türen und Eulen-Statuen stellen Fragen.", "Lumis Super-Welt 2.0: jedes Level mit eigenem Höhepunkt (Schaukeln, Seilbahnen, Riesenrad, Förderbänder, Wind, Laternen, steigende Lava), die neue Welt 7 mit den Zuckerwatte-Inseln und dem Endgegner Robo-Murks und eine Spezial-Zone mit acht schweren Leveln.", "Mehr Effekte in der Super-Welt: Auftritte der Endgegner mit Namensschild, Feuerwerk am Ziel, Wetter, Abend- und Nachtlicht und neue Musik."] },
@@ -28958,7 +29001,7 @@ let c = null; try { c = GAMES[gid].gen(ctx); } catch (e) { reportProblem(e, gid)
 if (c && c.prompt) { q = c; if (!G.used.has(gid + q.key)) break; }
 }
 if (q && typeof awWahl === 'function') q = awWahl(gid, ctx.lv, ctx, q);
-if (q && q.explain) q.explain = explFix(q.explain);
+if (q) qFix(q);
 if (!q) q = genPlus(ctxFor('plus', 1));
 G.used.add(gid + q.key); return q;
 }
@@ -29089,7 +29132,7 @@ const last = G.i + 1 >= G.n;
 const sheet = document.createElement('div');
 sheet.className = 'sheet ' + (ok ? 'ok' : 'bad'); sheet.setAttribute('role', 'status');
 sheet.innerHTML = `<div class="wrap">${mascot(ok ? 'happy' : 'oops')}<div class="txt"><strong>${ok && second ? (q.secondTxt || F.second) : hzPraise(F, ok)}</strong>${bonus ? `<span class="bonus">${F.streak(G.streak)} +${bonus}</span>` : ''}
-    <p>${ok || q.noSol ? '' : `${F.right}: <b>${esc(q.solution)}</b>. `}${esc(explFix(q.explain))}</p>${q.explainHTML || ''}${lxw}${typeof fpFlagHTML === 'function' ? fpFlagHTML() : ''}</div>
+    <p>${ok || q.noSol ? '' : `${F.right}: <b>${esc(q.solution)}</b>${/[.!?…“]$/.test(String(q.solution)) ? ' ' : '. '}`}${esc(explFix(q.explain))}</p>${q.explainHTML || ''}${lxw}${typeof fpFlagHTML === 'function' ? fpFlagHTML() : ''}</div>
     <button class="btn" data-act="next" id="nextBtn">${last ? F.res : F.next} ›</button></div>`;
 document.body.appendChild(sheet);
 sheet.addEventListener('click', e => { if (!e.target.closest('button')) goNext(); });
@@ -74780,10 +74823,10 @@ return N({ prompt: 'Rechne in zwei Schritten.', visual: T(txt), answer: r, expla
 const n = I(3, 8), k = I(1, n - 1), t = I(0, 2);
 if (t < 2) { const legs = 2 * n + 2 * k, askK = t === 0;
 return N({ prompt: askK ? 'Wie viele Kaninchen sind es?' : 'Wie viele Hühner sind es?', visual: T(`Auf dem Hof sind Hühner 🐔 und Kaninchen 🐰. Es sind ${n} Tiere mit zusammen ${legs} Beinen.`), answer: askK ? k : n - k,
-explain: `Gib erst allen ${n} Tieren 2 Beine: ${2 * n} Beine. Es sind aber ${legs} Beine, also ${2 * k} mehr. Jedes Kaninchen hat 2 Beine mehr: ${k} Kaninchen und ${n - k} Hühner. Probe: ${n - k} · 2 + ${k} · 4 = ${legs}.`, key: 'tb' + n + '.' + k + askK }); }
+explain: `Gib erst allen ${n} Tieren 2 Beine: ${2 * n} Beine. Es sind aber ${legs} Beine, also ${2 * k} mehr. Jedes Kaninchen hat 2 Beine mehr: ${k} Kaninchen und ${anzN(n - k, 'Huhn', 'Hühner')}. Probe: ${n - k} · 2 + ${k} · 4 = ${legs}.`, key: 'tb' + n + '.' + k + askK }); }
 const w = 2 * n + k;
 return N({ prompt: 'Wie viele Dreiräder sind es?', visual: T(`Vor dem Kindergarten stehen Fahrräder 🚲 und Dreiräder. Es sind ${n} Fahrzeuge mit zusammen ${w} Rädern.`), answer: k,
-explain: `Hätten alle ${n} Fahrzeuge 2 Räder, wären es ${2 * n} Räder. Es sind ${w}, also ${k} mehr. Jedes Dreirad hat 1 Rad mehr: ${k} Dreiräder. Probe: ${n - k} · 2 + ${k} · 3 = ${w}.`, key: 'tr' + n + '.' + k });
+explain: `Hätten alle ${n} Fahrzeuge 2 Räder, wären es ${2 * n} Räder. Es sind ${w}, also ${k} mehr. Jedes Dreirad hat 1 Rad mehr: ${anzN(k, 'Dreirad', 'Dreiräder')}. Probe: ${n - k} · 2 + ${k} · 3 = ${w}.`, key: 'tr' + n + '.' + k });
 } },
 { t: 'Rückwärts denken', tip: 'Fang am Ende an und rechne zurück: Aus plus wird minus, aus minus wird plus.', gen: () => {
 const n = nm(), t = I(0, 3); let txt, r, ex;
@@ -74833,10 +74876,10 @@ return N({ prompt: 'Knobel-Aufgabe', visual: T(txt), answer: r, unit: u, explain
 } },
 { t: 'Rest sinnvoll deuten', tip: 'Teile mit Rest. Dann überlege: Brauche ich für den Rest noch etwas extra oder fällt er weg?', gen: () => {
 const n = nm(), t = I(0, 4), d = I(3, 8), q = I(2, 9), rr = I(1, d - 1), x = d * q + rr; let txt, r, why;
-if (t === 0) { txt = `${x} Kinder fahren zum Fußballturnier. In jedes Auto passen ${d} Kinder. Wie viele Autos braucht man?`; r = q + 1; why = `Für die übrigen ${rr} Kinder braucht man noch ein Auto: ${q + 1}.`; }
-else if (t === 1) { txt = `${n} hat ${x} €. Ein Buch kostet ${d} €. Wie viele Bücher kann ${n} kaufen?`; r = q; why = `Für ein weiteres Buch reichen die ${rr} € nicht: ${q} Bücher.`; }
-else if (t === 2) { txt = `${x} Eier werden in Kartons zu je ${d} Eiern gepackt. Wie viele Eier bleiben übrig?`; r = rr; why = `Es bleiben ${rr} Eier übrig.`; }
-else if (t === 3) { txt = `Für ${x} Gäste werden Tische aufgestellt. An einen Tisch passen ${d} Gäste. Wie viele Tische braucht man?`; r = q + 1; why = `Die übrigen ${rr} Gäste brauchen noch einen Tisch: ${q + 1}.`; }
+if (t === 0) { txt = `${x} Kinder fahren zum Fußballturnier. In jedes Auto passen ${d} Kinder. Wie viele Autos braucht man?`; r = q + 1; why = `${rr === 1 ? 'Für das übrige Kind' : `Für die übrigen ${rr} Kinder`} braucht man noch ein Auto: ${q + 1}.`; }
+else if (t === 1) { txt = `${n} hat ${x} €. Ein Buch kostet ${d} €. Wie viele Bücher kann ${n} kaufen?`; r = q; why = `Für ein weiteres Buch ${rr === 1 ? 'reicht der 1 €' : `reichen die ${rr} €`} nicht: ${q} Bücher.`; }
+else if (t === 2) { txt = `${x} Eier werden in Kartons zu je ${d} Eiern gepackt. Wie viele Eier bleiben übrig?`; r = rr; why = rr === 1 ? 'Es bleibt 1 Ei übrig.' : `Es bleiben ${rr} Eier übrig.`; }
+else if (t === 3) { txt = `Für ${x} Gäste werden Tische aufgestellt. An einen Tisch passen ${d} Gäste. Wie viele Tische braucht man?`; r = q + 1; why = `${rr === 1 ? 'Der übrige Gast braucht' : `Die übrigen ${rr} Gäste brauchen`} noch einen Tisch: ${q + 1}.`; }
 else { txt = `Aus ${x} cm Band schneidet ${n} Stücke, die ${d} cm lang sind. Wie viele ganze Stücke bekommt ${n}?`; r = q; why = `Das Reststück mit ${rr} cm ist zu kurz: ${q} Stücke.`; }
 return N({ prompt: 'Rechne und überlege genau.', visual: T(txt), answer: r, explain: `${x} : ${d} = ${q} Rest ${rr}. ${why}`, key: 'rs' + txt });
 } }
@@ -84142,7 +84185,7 @@ const sum = num(zmK(n - 2, 0)) + num(zmK(n - 2, 1));
 if (sum === p.T) { Sound.good(); ZM.bricks += keys.length; W.st[p.top] = 'g'; return zmWallDone(); }
 Sound.bad();
 const diff = p.T - sum, inner = n === 3 ? 'Der mittlere Grundstein zählt doppelt' : 'Die zwei mittleren Grundsteine zählen dreifach';
-zmSay(`Deine Mauer ist richtig gerechnet! 👍 Aber oben kommt ${zmF(sum)} heraus, nicht ${zmF(p.T)}. ${diff > 0 ? `Es fehlen noch ${zmF(diff)}` : `Das sind ${zmF(-diff)} zu viel`}. Ändere einen Grundstein und rechne neu. (${inner}!)`, 'happy');
+zmSay(`Deine Mauer ist richtig gerechnet! 👍 Aber oben kommt ${zmF(sum)} heraus, nicht ${zmF(p.T)}. ${diff > 0 ? `Es ${diff === 1 ? 'fehlt' : 'fehlen'} noch ${zmF(diff)}` : `Das sind ${zmF(-diff)} zu viel`}. Ändere einen Grundstein und rechne neu. (${inner}!)`, 'happy');
 const tp = zmEl(p.top); if (tp) { tp.classList.remove('zm-shake'); void tp.offsetWidth; tp.classList.add('zm-shake'); }
 }
 function zmGoalHelp() {
@@ -85995,7 +86038,7 @@ key: o.key || 'sort|' + o.items.map(it => it.h).sort().join('|'), after: o.after
 }
 function mkMark(o) {
 return { kind: 'mark', prompt: o.prompt, visual: o.visual || '', tokens: o.tokens.map(t => ({ h: t.h, ok: t.ok === null ? null : !!t.ok, sp: t.sp !== false })), grid: !!o.grid, count: o.count !== false,
-lang: o.lang || '', explain: o.explain || '', solution: o.solution || o.tokens.filter(t => t.ok).map(t => fxPlain(t.h)).join(', '), key: o.key || 'mark|' + o.tokens.map(t => t.h).join(''), after: o.after, afterLang: o.afterLang, sayLang: o.sayLang };
+lang: o.lang || '', explain: o.explain || '', solution: o.solution || o.tokens.filter(t => t.ok).map(t => { const s = fxPlain(t.h).trim(); return s.length > 1 ? s.replace(/[.,!?;:]+$/, '') : s; }).join(', '), key: o.key || 'mark|' + o.tokens.map(t => t.h).join(''), after: o.after, afterLang: o.afterLang, sayLang: o.sayLang };
 }
 function mkMemo(o) {
 const cards = R.shuffle(o.pairs.flatMap((p, k) => [{ p: k, s: 0, h: p[0] }, { p: k, s: 1, h: p[1] }]));
@@ -86127,7 +86170,7 @@ if (T.tries === 1 && S.settings.retry !== false && !G.ttProbe) {
 allIdx.filter(i => !wrong.includes(i)).forEach(i => T.lock.add(i));
 T.bad = new Set(wrong); T.busy = true;
 const n = wrong.length;
-T.msg = q.kind === 'mark' ? (n && miss.length ? `Fast! ${n === 1 ? 'Eine Markierung ist' : n + ' Markierungen sind'} falsch, und es fehlen noch ${miss.length}.` : n ? `Fast! ${n === 1 ? 'Eine Markierung ist' : n + ' Markierungen sind'} falsch.` : `Fast! Es fehlen noch ${miss.length}.`)
+T.msg = q.kind === 'mark' ? (n && miss.length ? `Fast! ${n === 1 ? 'Eine Markierung ist' : n + ' Markierungen sind'} falsch, und es ${fehlenNoch(miss.length)}.` : n ? `Fast! ${n === 1 ? 'Eine Markierung ist' : n + ' Markierungen sind'} falsch.` : `Fast! Es fehlen noch ${miss.length}.`)
 : `Fast! ${n === 1 ? 'Eins stimmt' : n + ' stimmen'} noch nicht. Die roten kommen zurück.`;
 fxRender();
 setTimeout(() => { if (!G || G.fx !== T) return;
@@ -86310,7 +86353,7 @@ const q = T.q; let ok, hint = '';
 if (q.kind === 'uhr') { const hOk = T.h % 12 === q.h % 12, mOk = T.m === q.m; ok = hOk && mOk;
 hint = !mOk && !hOk ? 'Beide Zeiger stimmen noch nicht.' : !mOk ? 'Der große Zeiger (Minuten) stimmt noch nicht.' : 'Der kleine Zeiger (Stunde) stimmt noch nicht.'; }
 else { const s = T.table.reduce((a, b) => a + b, 0), min = fxGreedy(q.target, q.coins).length; ok = s === q.target && (!q.wenig || T.table.length <= min);
-hint = s < q.target ? `Das sind ${fxEuro(s)}. Es fehlen noch ${fxEuro(q.target - s)}.` : s > q.target ? `Das sind ${fxEuro(s)}, das ist zu viel.` : 'Der Betrag stimmt, aber es geht mit weniger Münzen.'; }
+hint = s < q.target ? `Das sind ${fxEuro(s)}. ${einzahlFix(`Es fehlen noch ${fxEuro(q.target - s)}.`)}` : s > q.target ? `Das sind ${fxEuro(s)}, das ist zu viel.` : 'Der Betrag stimmt, aber es geht mit weniger Münzen.'; }
 if (ok) { fxRender(); answer(true, T.tries > 0); return; }
 T.tries++; Sound.bad();
 if (T.tries === 1 && S.settings.retry !== false && !G.ttProbe) { T.msg = 'Fast! ' + hint; fxRender(); return; }
@@ -96519,7 +96562,7 @@ const txt = `${E.an},\n${satz}${weg === 'wo' ? '' : ` Wir feiern ${E.wo}.`} Ich 
 const L = { was: 'Was gefeiert wird', wann: 'Wann die Feier ist', wo: 'Wo die Feier ist', von: 'Wer einlädt' };
 return mkChoice({ prompt: 'In einer Einladung muss stehen: was, wann, wo und wer einlädt. Was fehlt hier?', visual: `<div class="q-text l9-brief">${esc(txt).replace(/\n/g, '<br>')}</div>`,
 answer: L[weg], wrong: Object.keys(L).filter(k => k !== weg).map(k => L[k]), layout: 'grid2', key: 'sw-e' + E.zu + weg,
-explain: `Es fehlt: ${L[weg].toLowerCase()}. Ohne diese Angabe weiß niemand Bescheid.` });
+explain: `Es fehlt: ${L[weg].charAt(0).toLowerCase() + L[weg].slice(1)}. Ohne diese Angabe weiß niemand Bescheid.` });
 }
 if (typ === 'steck') {
 const [art, ja, nein] = R.pick(L9_STECK), n = R.pick(nein);
@@ -100426,7 +100469,7 @@ const q = T.q;
 if (q.regel) { const f = nfGitterRegel(q, T.on); nfPruef(T, !f, 'Fast! ' + f, () => { }, () => { T.on = new Set(q.ziel); }); return; }
 const ziel = new Set(q.ziel), wrong = [...T.on].filter(c => !ziel.has(c)), miss = q.ziel.filter(c => !T.on.has(c));
 T.bad = new Set(wrong);
-nfPruef(T, !wrong.length && !miss.length, wrong.length && miss.length ? `Fast! ${wrong.length} Kästchen ${wrong.length === 1 ? 'ist' : 'sind'} zu viel, und es fehlen noch ${miss.length}.` : wrong.length ? `Fast! ${wrong.length} Kästchen ${wrong.length === 1 ? 'ist' : 'sind'} falsch.` : `Fast! Es fehlen noch ${miss.length} Kästchen.`,
+nfPruef(T, !wrong.length && !miss.length, wrong.length && miss.length ? `Fast! ${wrong.length} Kästchen ${wrong.length === 1 ? 'ist' : 'sind'} zu viel, und es ${fehlenNoch(miss.length)}.` : wrong.length ? `Fast! ${wrong.length} Kästchen ${wrong.length === 1 ? 'ist' : 'sind'} falsch.` : `Fast! Es fehlen noch ${miss.length} Kästchen.`,
 () => wrong.forEach(c => T.on.delete(c)), () => { wrong.forEach(c => T.on.delete(c)); });
 }
 
@@ -100694,12 +100737,16 @@ function nfSachWeiter(T) { T.step++; T.st = 0; T.bad.clear(); try { Sound.good()
 
 
 const NF_SUBJ = ['Lumi', 'Pip', 'Mia', 'Ben', 'die Katze', 'der Hund', 'Oma', 'mein Bruder', 'meine Schwester'];
-const NF_TUN = [['spielt', 'im Garten'], ['liest', 'ein Buch'], ['malt', 'ein Bild'], ['schwimmt', 'im See'], ['backt', 'einen Kuchen'], ['singt', 'ein Lied'], ['schläft', 'im Bett'], ['baut', 'eine Sandburg'], ['isst', 'einen Apfel'], ['fährt', 'mit dem Fahrrad']];
+
+const NF_TUN = [['spielt', 'im Garten', null, true], ['liest', 'ein Buch', ['im Park', 'auf dem Sofa', 'im Wohnzimmer', 'am Strand'], false], ['malt', 'ein Bild', ['im Garten', 'in der Küche', 'im Wohnzimmer', 'am Strand'], false],
+['schwimmt', 'im See', null, ['der Hund']], ['backt', 'einen Kuchen', ['in der Küche'], false], ['singt', 'ein Lied', ['im Garten', 'im Park', 'im Wohnzimmer', 'in der Küche'], false], ['schläft', 'im Bett', null, true],
+['baut', 'eine Sandburg', ['am Strand'], false], ['isst', 'einen Apfel', ['im Garten', 'im Park', 'in der Küche', 'auf dem Sofa'], false], ['fährt', 'mit dem Fahrrad', ['im Park'], false]];
+const NF_TIERE = ['die Katze', 'der Hund'];
 const NF_ZEIT = ['heute', 'am Morgen', 'nach der Schule', 'am Abend', 'im Sommer', 'am Sonntag'];
 const NF_ORT = ['im Garten', 'im Park', 'am Strand', 'in der Küche', 'auf dem Sofa', 'im Wohnzimmer'];
 const nfGross = s => s[0].toUpperCase() + s.slice(1);
 function nfUmstellenQ(lv) {
-const s = R.pick(NF_SUBJ), [v, o] = R.pick(NF_TUN), z = R.pick(NF_ZEIT), istOrt = /^(im|am|in|auf) /.test(o), ort = istOrt ? o : R.pick(NF_ORT.filter(x => x !== o));
+const [v, o, orte, tier] = R.pick(NF_TUN), s = R.pick(NF_SUBJ.filter(x => !NF_TIERE.includes(x) || tier === true || (Array.isArray(tier) && tier.includes(x)))), z = R.pick(NF_ZEIT), istOrt = /^(im|am|in|auf) /.test(o), ort = istOrt ? o : R.pick(orte || NF_ORT);
 if (lv <= 1) {
 const satz = `${nfGross(s)} ${v} ${o}.`, items = istOrt ? [nfGross(o), v, s, '.'] : [nfGross(z), v, s, o, '.'];
 return mkOrder({ prompt: istOrt ? `Stelle den Satz um. Beginne mit „${nfGross(o)}“.` : `Stelle den Satz um. Beginne mit „${nfGross(z)}“.`, visual: `<div class="q-word nf-satzbsp">${esc(istOrt ? satz : `${nfGross(s)} ${v} ${z} ${o}.`)}</div>`, items, inline: true, explain: `${items.join(' ').replace(' .', '.')} Das Verb „${v}“ bleibt an zweiter Stelle.`, key: 'nfu1' + items.join('|') });
@@ -101221,7 +101268,7 @@ const gR = kpGid('restdiv', 'geteilt'), d = R.int(3, 9), q = R.int(2, 9), r = R.
 if (s === 1) return kpN(gR, `${n} : ${d}: Wie oft passt die ${d} ganz hinein?`, kpGl(n, ':', d, '=', '? Rest …'), q, `${q} · ${d} = ${d * q}, es bleiben ${r} übrig. ${n} : ${d} = ${q} Rest ${r}.`);
 if (s === 2) return kpN(gR, `${n} : ${d} = ${q} Rest ?`, kpGl(n, ':', d, '=', `${q} R ?`), r, `${q} · ${d} = ${d * q}. Bis ${n} fehlen noch ${r}. Der Rest ist immer kleiner als ${d}.`);
 const k = R.int(3, 6), m = k * R.int(3, 7) + R.int(1, k - 1), bo = Math.ceil(m / k);
-return kpN(gR, `${m} Kinder machen einen Ausflug. In jedes Boot passen ${k} Kinder. Wie viele Boote brauchen sie mindestens?`, '<div class="q-emoji">⛵</div>', bo, `${m} : ${k} = ${Math.floor(m / k)} Rest ${m % k}. Für die übrigen ${m % k} Kinder braucht man noch ein Boot: ${bo}.`);
+return kpN(gR, `${m} Kinder machen einen Ausflug. In jedes Boot passen ${k} Kinder. Wie viele Boote brauchen sie mindestens?`, '<div class="q-emoji">⛵</div>', bo, `${m} : ${k} = ${Math.floor(m / k)} Rest ${m % k}. ${m % k === 1 ? 'Für das übrige Kind' : `Für die übrigen ${m % k} Kinder`} braucht man noch ein Boot: ${bo}.`);
 },
 groesse3(s) {
 const gU = kpGid('umrechnen', 'plus');
@@ -121615,7 +121662,7 @@ gen: [
 () => { const a = R.int(10, 90), b = R.int(2, 9), c = R.int(2, 12); return R.chance(.5) ? ['e', `Berechne: ${a} + ${b} · ${c}`, String(a + b * c), 'Punkt vor Strich.'] : ['e', `Berechne: (${a} + ${b}) · ${c}`, String((a + b) * c), 'Klammern zuerst.']; },
 () => { const b = R.int(2, 9), c = R.int(2, 9), a = b * c + R.int(5, 80); return ['e', `Berechne: ${a} − ${b} · ${c}`, String(a - b * c), 'Punkt vor Strich.']; },
 () => { const c = R.int(2, 9), q = R.int(3, 12), a = c * q, d = R.int(2, 9), e = R.int(2, 9); return ['e', `Berechne: ${a} : ${c} + ${d} · ${e}`, String(q + d * e)]; },
-() => { const [w, f] = R.pick([['Summe', (x, y) => x + y], ['Differenz', (x, y) => x - y], ['Produkt', (x, y) => x * y]]); let x = R.int(20, 99), y = R.int(11, 60); if (w === 'Produkt') { x = R.int(12, 40); y = R.int(3, 12); } if (w === 'Differenz' && y > x) [x, y] = [y, x]; return ['e', `Berechne die ${w} von ${x} und ${y}.`, String(f(x, y))]; },
+() => { const [w, f] = R.pick([['Summe', (x, y) => x + y], ['Differenz', (x, y) => x - y], ['Produkt', (x, y) => x * y]]); let x = R.int(20, 99), y = R.int(11, 60); if (w === 'Produkt') { x = R.int(12, 40); y = R.int(3, 12); } if (w === 'Differenz' && y > x) [x, y] = [y, x]; return ['e', `Berechne ${w === 'Produkt' ? 'das' : 'die'} ${w} von ${x} und ${y}.`, String(f(x, y))]; },
 () => { const y = R.int(3, 12), q = R.int(4, 30); return ['e', `Berechne den Quotienten von ${y * q} und ${y}.`, String(q)]; },
 () => { const a = R.int(3, 9), b = R.pick([98, 99, 101, 102, 199, 201, 49, 51]); return ['e', `Rechne geschickt: ${a} · ${b}`, String(a * b), `Distributivgesetz: ${a} · ${b} = ${a} · ${Math.round(b / 50) * 50} ${b > Math.round(b / 50) * 50 ? '+' : '−'} ${a} · ${Math.abs(b - Math.round(b / 50) * 50)}.`]; },
 () => { const x = R.int(4, 12), y = R.int(3, 9), z = R.int(2, 6); return ['e', `Multipliziere die Summe von ${x} und ${y} mit ${z}.`, String((x + y) * z), `(${x} + ${y}) · ${z}`]; }
@@ -121655,7 +121702,7 @@ a: [['w', 'Wie heißt bei 7⁴ die 4?', 'Exponent', ['Basis', 'Faktor', 'Produkt
 gen: [
 () => { const [b, e] = R.pick([[2, R.int(2, 10)], [3, R.int(2, 5)], [4, R.int(2, 4)], [5, R.int(2, 4)], [6, 3], [10, R.int(2, 7)]]); return ['e', `Berechne: ${b}${GM_HOCH(e)}`, String(b ** e), `${b}${GM_HOCH(e)} = ${Array(e).fill(b).join(' · ')}`]; },
 () => { const n = R.int(11, 20); return ['e', `Berechne: ${n}²`, String(n * n)]; },
-() => { const b = R.int(2, 9), e = R.int(3, 6); return ['w', `Schreibe als Potenz: ${Array(e).fill(b).join(' · ')}`, `${b}${GM_HOCH(e)}`, [`${e}${GM_HOCH(b)}`, String(b * e), `${b} · ${e}`]]; },
+() => { const b = R.int(2, 9), e = R.int(3, 6); return ['w', `Schreibe als Potenz: ${Array(e).fill(b).join(' · ')}`, `${b}${GM_HOCH(e)}`, [b === e ? `${b}${GM_HOCH(e + 1)}` : `${e}${GM_HOCH(b)}`, String(b * e), `${b} · ${e}`]]; },
 () => { const a = R.int(2, 20), b = R.int(2, 9); return ['e', `Berechne: ${a} + ${b}²`, String(a + b * b), 'Potenz zuerst.']; },
 () => { const b = R.int(2, 5), c = R.int(2, 3); return ['e', `Berechne: ${b} · 2${GM_HOCH(c + 1)}`, String(b * 2 ** (c + 1))]; },
 () => { const e = R.int(3, 9); return ['e', `Schreibe 1${'0'.repeat(e)} als Zehnerpotenz. Wie heißt der Exponent?`, String(e), `1${'0'.repeat(e)} hat ${e} Nullen, also 10${GM_HOCH(e)}.`]; }
@@ -121764,7 +121811,7 @@ gen: [
 const art = R.int(0, 2), mx = Math.max(...h), mn = Math.min(...h);
 if (art === 0) return ['e', 'Wie viele Kinder wurden insgesamt befragt?', String(h.reduce((a, b) => a + b, 0)), '', { bild: tab }];
 if (art === 1) { const i = R.int(0, 3), j = (i + R.int(1, 3)) % 4; if (h[i] === h[j]) return null; return ['e', `Wie viele Kinder mehr nannten ${h[i] >= h[j] ? sp[i] : sp[j]} als ${h[i] >= h[j] ? sp[j] : sp[i]}?`, String(Math.abs(h[i] - h[j])), '', { bild: tab }]; }
-if (h.filter(x => x === mx).length > 1) return null; return ['w', 'Welcher Sport wurde am häufigsten genannt?', sp[h.indexOf(mx)], sp.filter((_, i) => h[i] !== mx), `Spannweite übrigens: ${mx} − ${mn} = ${mx - mn}.`, { bild: tab }]; },
+if (h.filter(x => x === mx).length > 1) return null; return ['w', 'Welcher Sport wurde am häufigsten genannt?', sp[h.indexOf(mx)], sp.filter((_, i) => h[i] !== mx), `${sp[h.indexOf(mx)]} wurde ${mx}-mal genannt, das ist der höchste Wert in der Tabelle.`, { bild: tab }]; },
 () => { const k = R.sample(['Hund', 'Katze', 'Pferd', 'Hamster', 'Fisch', 'Vogel'], 4), v = k.map(() => R.int(1, 9) * 2), i = R.int(0, 3), W = 330, H = 200, b = 40, s = 8;
 let g = ''; for (let y = 0; y <= 18; y += 2) { const py = H - 30 - y * s; g += `<line class="gl" x1="${b}" y1="${py}" x2="${W - 10}" y2="${py}"/><text x="${b - 6}" y="${py + 4}" text-anchor="end">${y}</text>`; }
 k.forEach((t, j) => { const x = b + 14 + j * 70, h = v[j] * s; g += `<rect class="pt" x="${x}" y="${H - 30 - h}" width="40" height="${h}" rx="3"/><text x="${x + 20}" y="${H - 12}" text-anchor="middle">${t}</text>`; });
@@ -121787,7 +121834,7 @@ a: [['w', 'Wie viele Symmetrieachsen hat ein Quadrat?', '4', ['2', '1', '8'], 'Z
 ['rf', 'Jedes Rechteck ist auch punktsymmetrisch.', true, 'Dreht man ein Rechteck um seinen Mittelpunkt um 180°, liegt es wieder genau auf sich selbst.'],
 ['rf', 'Ein Spiegelpunkt liegt immer auf der Symmetrieachse.', false, 'Nur Punkte, die schon auf der Achse liegen, bleiben dort. Alle anderen liegen auf der anderen Seite, gleich weit entfernt.']],
 gen: [
-() => { const ax = R.int(3, 5), x = R.int(0, ax - 1), y = R.int(1, 7), sx = 2 * ax - x; return ['w', `Der Punkt P(${x}|${y}) wird an der senkrechten Geraden durch x = ${ax} gespiegelt. Wo liegt der Spiegelpunkt P'?`, `(${sx}|${y})`, [`(${sx + 1}|${y})`, `(${ax}|${y})`, `(${y}|${sx})`, `(${sx}|${y + 1})`], `P liegt ${ax - x} Kästchen links von der Achse, P' also ${ax - x} rechts davon.`, { bild: gymKoordSVG([[x, y, 'P']], 9) }]; }
+() => { const ax = R.int(3, 5), x = R.int(0, ax - 1), y = R.int(1, 7), sx = 2 * ax - x; return ['w', `Der Punkt P(${x}|${y}) wird an der senkrechten Geraden durch x = ${ax} gespiegelt. Wo liegt der Spiegelpunkt P'?`, `(${sx}|${y})`, [`(${sx + 1}|${y})`, `(${ax}|${y})`, `(${y}|${sx})`, `(${sx}|${y + 1})`].filter(w => w !== `(${sx}|${y})`), `P liegt ${ax - x} Kästchen links von der Achse, P' also ${ax - x} rechts davon.`, { bild: gymKoordSVG([[x, y, 'P']], 9) }]; }
 ] });
 
 /*@@src gym550_deutsch5.js@@*/
@@ -121806,6 +121853,8 @@ const GD_VERBEN = [['gehen', 'geht', 'ging', 'gegangen', 'ist'], ['laufen', 'lä
 ['backen', 'backt', 'backte', 'gebacken', 'hat'], ['fallen', 'fällt', 'fiel', 'gefallen', 'ist'], ['halten', 'hält', 'hielt', 'gehalten', 'hat'], ['treffen', 'trifft', 'traf', 'getroffen', 'hat']];
 const GD_STARK = GD_VERBEN.filter(v => !/^ge.*t$/.test(v[3]) || ['gebracht', 'gedacht', 'gewusst'].includes(v[3]));
 const GD_ZEITEN = ['Präsens', 'Präteritum', 'Perfekt', 'Plusquamperfekt', 'Futur I'];
+
+const GD_MIT_OBJEKT = ['bringen', 'nehmen', 'geben', 'werfen', 'halten', 'treffen', 'finden', 'sehen', 'steigen', 'wissen', 'vergessen', 'liegen', 'sitzen'];
 function gdForm(v, z, wer) {
 const [inf, pr, pt, p2, hv] = v;
 if (z === 0) return `${wer} ${pr}`;
@@ -121894,8 +121943,8 @@ a: [['rf', 'Das Perfekt von „schwimmen“ bildet man mit „sein“: Ich bin g
 gen: [
 () => { const v = R.pick(GD_STARK); return ['e', `Setze ins Präteritum: er ${v[1]} → er …`, v[2]]; },
 () => { const v = R.pick(GD_VERBEN); return ['e', `Wie heißt das Partizip II von „${v[0]}“?`, v[3]]; },
-() => { const v = R.pick(GD_VERBEN), z = R.int(0, 4), wer = R.pick(['er', 'sie']); return ['w', `In welcher Zeitform steht: „${gdForm(v, z, wer[0].toUpperCase() + wer.slice(1))}.“`, GD_ZEITEN[z], GD_ZEITEN.filter((_, i) => i !== z)]; },
-() => { const v = R.pick(GD_VERBEN), z = R.int(1, 4), ok = gdForm(v, z, 'sie'); const f = [gdForm(v, (z % 4) + 1, 'sie'), `sie ${v[4] === 'ist' ? 'hat' : 'ist'} ${v[3]}`, `sie ${v[2]}te`.replace(/tete$/, 'te')].filter(x => x !== ok); return ['w', `Bilde das ${GD_ZEITEN[z]} von „sie ${v[1]}“.`, ok, f]; },
+() => { const v = R.pick(GD_VERBEN.filter(x => !GD_MIT_OBJEKT.includes(x[0]))), z = R.int(0, 4), wer = R.pick(['er', 'sie']); return ['w', `In welcher Zeitform steht: „${gdForm(v, z, wer[0].toUpperCase() + wer.slice(1))}.“`, GD_ZEITEN[z], GD_ZEITEN.filter((_, i) => i !== z)]; },
+() => { const v = R.pick(GD_VERBEN), z = R.int(1, 4), ok = gdForm(v, z, 'sie'); const f = [gdForm(v, (z % 4) + 1, 'sie'), `sie ${v[4] === 'ist' ? 'hat' : 'ist'} ${v[3]}`, `sie ${v[2]}te`.replace(/tete$/, 'te')].filter((x, i, a) => x !== ok && a.indexOf(x) === i); return ['w', `Bilde das ${GD_ZEITEN[z]} von „sie ${v[1]}“.`, ok, f]; },
 () => { const v = R.pick(GD_VERBEN); return ['w', `Welches Hilfsverb gehört ins Perfekt von „${v[0]}“? Sie … ${v[3]}.`, v[4], [v[4] === 'ist' ? 'hat' : 'ist', 'wird']]; }
 ] });
 
@@ -126061,7 +126110,7 @@ gymMehr('d5-wortarten', [
 gymMehr('d5-kasus', [
 ['w', 'In welchem Fall steht „dem Lehrer“ in „Ich gebe dem Lehrer das Heft“?', 'Dativ', ['Nominativ', 'Genitiv', 'Akkusativ'], 'Frage: Wem gebe ich das Heft? Dem Lehrer.'],
 ['w', 'In welchem Fall steht „des Hundes“?', 'Genitiv', ['Dativ', 'Akkusativ', 'Nominativ'], 'Frage: Wessen? Des Hundes.'],
-['w', 'Welches Genus hat „Butter“?', 'Femininum', ['Maskulinum', 'Neutrum', 'Plural'], 'Es heißt die Butter.'],
+['w', 'Welches Genus hat „Butter“?', 'Femininum', ['Maskulinum', 'Neutrum'], 'Es heißt die Butter.'],
 ['w', 'Wie heißt der Plural von „das Thema“?', 'die Themen', ['die Themas', 'die Themer', 'die Theme'], 'Viele Fremdwörter auf -a bilden den Plural mit -en.'],
 ['e', 'Setze in den Akkusativ: „der Ball“ → Ich sehe …', 'den Ball', 'Wen oder was sehe ich? Den Ball.'],
 ['k', 'Sortiere nach dem Genus.', [['Maskulinum', ['Löffel', 'Tisch', 'Regen']], ['Femininum', ['Gabel', 'Brücke', 'Freude']], ['Neutrum', ['Messer', 'Kind', 'Wetter']]], 'Der, die, das zeigt das Genus.'],
@@ -134532,7 +134581,7 @@ k2Neu(SPELL_DE, [
 k2Neu(SILBENTRENNUNG, [
 ['Ta-sche', 'Tas-che', 'Tasc-he', '👜', 'T-asche'], ['Bir-ne', 'Bi-rne', 'Birn-e', '🍐', 'B-irne'], ['Ho-se', 'Hos-e', 'H-ose', '👖', 'Ho-s-e'],
 ['Kat-ze', 'Ka-tze', 'Katz-e', '🐈', 'K-atze'], ['Lö-we', 'Löw-e', 'L-öwe', '🦁', 'Lö-w-e'], ['Ra-ke-te', 'Rak-e-te', 'Ra-ket-e', '🚀', 'R-akete'],
-['Pin-guin', 'Ping-uin', 'Pi-nguin', '🐧', 'Pingu-in'], ['Gi-raf-fe', 'Gir-af-fe', 'Gi-ra-ffe', '🦒', 'Gira-ffe'], ['Ku-chen', 'Kuc-hen', 'Kuch-en', '🍰', 'K-uchen'],
+['Pin-gu-in', 'Ping-uin', 'Pi-ngu-in', '🐧', 'P-in-guin'], ['Gi-raf-fe', 'Gir-af-fe', 'Gi-ra-ffe', '🦒', 'Gira-ffe'], ['Ku-chen', 'Kuc-hen', 'Kuch-en', '🍰', 'K-uchen'],
 ['Bä-cker', 'Bäck-er', 'Bäc-ker', '🥖', 'B-äcker'], ['Do-se', 'Dos-e', 'D-ose', '🥫', 'Do-s-e'], ['Mu-schel', 'Musch-el', 'Mus-chel', '🐚', 'M-uschel'],
 ['Brü-cke', 'Brück-e', 'Brüc-ke', '🌉', 'B-rücke'], ['Pup-pe', 'Pu-ppe', 'Pupp-e', '🪆', 'P-uppe'], ['Kis-sen', 'Ki-ssen', 'Kiss-en', '🛏️', 'K-issen'],
 ['Tel-ler', 'Te-ller', 'Tell-er', '🍽️', 'T-eller'], ['Ham-mer', 'Ha-mmer', 'Hamm-er', '🔨', 'H-ammer'], ['To-ma-te', 'Tom-a-te', 'To-mat-e', '🍅', 'T-omate'],
@@ -140917,10 +140966,10 @@ return w;
 
 const M7_TUN = [['Das Fußballtraining', '⚽'], ['Der Schwimmkurs', '🏊'], ['Der Film', '🎬'], ['Die Bastelstunde', '✂️'], ['Das Puppentheater', '🎭'], ['Der Ausflug', '🚌'], ['Die Musikstunde', '🎵'], ['Das Turnier', '🏆']];
 function m7UhrSpanne() {
-const [t] = R.pick(M7_TUN), h = R.int(1, 10), m = R.pick([0, 15, 30, 45]), d = R.pick([15, 30, 45, 60, 60, 90]), [h2, m2] = m7Plus(h, m, d);
+const [t] = R.pick(M7_TUN), h = R.pick([1, 2, 3, 4, 8, 9]), m = R.pick([0, 15, 30, 45]), d = R.pick([30, 45, 60, 60, 90]), [h2, m2] = m7Plus(h, m, d), tz = h <= 4 ? ' am Nachmittag' : ' am Vormittag';
 return mkNumber({ prompt: `${t} beginnt und endet zu diesen Zeiten. Wie viele Minuten dauert es?`, unit: 'min',
 visual: `<div class="m7-uhren"><figure>${clockSVG(h, m)}<figcaption>Beginn</figcaption></figure><span class="m7-pf" aria-hidden="true">➜</span><figure>${clockSVG(h2, m2)}<figcaption>Ende</figcaption></figure></div>`,
-answer: d, explain: `Von ${m7Dig(h, m)} bis ${m7Dig(h2, m2)} sind es ${d} Minuten${d >= 60 ? ` (${m7Min(d)})` : ''}.`, key: `m7us${h}:${m}+${d}` });
+answer: d, explain: `Von ${m7Dig(h, m)} bis ${m7Dig(h2, m2)}${tz} sind es ${d} Minuten${d >= 60 ? ` (${m7Min(d)})` : ''}.`, key: `m7us${h}:${m}+${d}` });
 }
 function m7UhrSpaeter() {
 const h = R.int(1, 12), m = R.pick([0, 15, 30, 45]), d = R.pick([15, 30, 45, 60]), frueher = R.chance(.3), dd = frueher ? -d : d, [h2, m2] = m7Plus(h, m, dd);
@@ -141052,7 +141101,7 @@ const [a, b] = R.sample(M7_NAMEN, 2);
 if (R.chance(.5)) {
 const x = R.int(16, 28) * 5, y = x - R.int(2, 9) * 5;
 return mkNumber({ prompt: `Beim Weitsprung springt ${a} ${m7L(x)} weit, ${b} springt ${m7L(y)} weit. Wie viele Zentimeter weiter springt ${a}?`, visual: bigEmoji('🏃', 'sm'), unit: 'cm', answer: x - y,
-explain: `${m7L(x)} sind ${x} cm. ${x} − ${y} = ${x - y}. ${a} springt ${x - y} cm weiter.`, key: `m7lsa${x}|${y}` });
+explain: `${[x, y].filter(v => v >= 100).map(v => `${m7L(v)} sind ${v} cm. `).join('')}${x} − ${y} = ${x - y}. ${a} springt ${x - y} cm weiter.`, key: `m7lsa${x}|${y}` });
 }
 const g = R.pick([100, 100, 200]), ab = R.int(3, 17) * 5;
 return mkNumber({ prompt: `Ein Brett ist ${m7L(g)} lang. ${a} sägt ${ab} cm ab. Wie lang ist das Reststück in Zentimetern?`, visual: bigEmoji('🪚', 'sm'), unit: 'cm', answer: g - ab,
@@ -141616,7 +141665,7 @@ kgExtra('bindewort', 0, [
 ['w', 'Lena ist klein, ___ sie ist sehr schnell.', '🏃', 'aber', ['weil', 'oder', 'wenn'], 'aber zeigt einen Gegensatz.'],
 ['z', 'Was drückt das Bindewort aus?', [['weil', 'einen Grund'], ['aber', 'einen Gegensatz'], ['oder', 'eine Wahl'], ['wenn', 'eine Bedingung']], ''],
 ['l', 'Verbinde die Sätze.', 'Ich freue mich, ⟪dass⟫ du kommst, ⟪weil⟫ wir dann zusammen spielen können.', ['aber', 'oder'], ''],
-['rf', 'Nach „weil“ steht das Verb am Ende des Satzes.', true, '…, weil ich müde bin.', '🔚'],
+['rf', 'Im Satzteil mit „weil“ steht das Verb am Ende.', true, '…, weil ich müde bin. Das Verb „bin“ steht am Ende.', '🔚'],
 ['o', 'Bilde einen Satz mit „weil“.', ['Tom lacht,', 'weil', 'der Clown', 'hinfällt.'], 'Tom lacht, weil der Clown hinfällt.']
 ]);
 kgExtra('begleitsatz', 0, [
@@ -142192,9 +142241,9 @@ const G77_EU = [['Frankreich', 'Paris'], ['Italien', 'Rom'], ['Spanien', 'Madrid
 const G77_HOCH = ['⁰', '¹', '²', '³', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹'];
 const g77Teiler = n => { let k = 0; for (let i = 1; i <= n; i++) if (n % i === 0) k++; return k; };
 const G77_GEN = {
-'m5-zahlen': [() => { const r = z77Raetsel(10000, 99999, 'k4', 5); return r ? ['e', 'Zahlen-Detektiv: Welche Zahl bin ich? ' + r.hinweise.join(' '), String(r.z), 'Nur diese Zahl passt zu allen Hinweisen.'] : null; }],
+'m5-zahlen': [() => { const r = z77Raetsel(10000, 99999, 'k4', 5); return r ? ['e', 'Zahlen-Detektiv: Welche Zahl bin ich? ' + r.hinweise.join(' ').replace(/\b(\d{1,3})\.(\d{3})\b/g, '$1 $2'), String(r.z), 'Nur diese Zahl passt zu allen Hinweisen.'] : null; }],
 'm5-runden': [() => { const n = R.int(10000, 999999), [s, w] = R.pick([[10, 'Zehner'], [100, 'Hunderter'], [1000, 'Tausender'], [10000, 'Zehntausender']]), r = Math.round(n / s) * s;
-return ['e', `Runde ${fmtN(n)} auf ${w}.`, String(r), `Schau auf die Ziffer rechts neben den ${w}n: ab 5 wird aufgerundet.`]; }],
+return ['e', `Runde ${gymN(n)} auf ${w}.`, String(r), `Schau auf die Ziffer rechts neben den ${w}n: ab 5 wird aufgerundet.`]; }],
 'm5-potenzen': [() => { const b = R.int(2, 10), e = b <= 3 ? R.int(2, 6) : b <= 5 ? R.int(2, 4) : R.int(2, 3), v = Math.pow(b, e);
 return ['e', `Berechne: ${b}${String(e).split('').map(d => G77_HOCH[d]).join('')}`, String(v), `${b}${G77_HOCH[e]} = ${Array(e).fill(b).join(' · ')} = ${fmtN(v)}`]; },
 () => { const b = R.int(4, 20); return ['e', `Welche Zahl mal sich selbst ergibt ${b * b}?`, String(b), `${b} · ${b} = ${b * b}`]; }],
@@ -142208,7 +142257,7 @@ return ['e', `Nenne die kleinste Zahl, die größer als ${x} ist und durch ${k} 
 () => { const e = R.int(1, 30), c = R.int(1, 99); return ['e', `${e} € ${c} ct sind wie viele Cent?`, String(e * 100 + c), `1 € = 100 ct`, { einheit: 'ct' }]; }],
 'm5-rechnen': [() => { const [a, b] = R.pick([[25, 4], [5, 20], [2, 50], [125, 8], [4, 25], [50, 2]]), c = R.int(3, 39); return ['e', `Rechne geschickt: ${a} · ${c} · ${b}`, String(a * b * c), `Erst ${a} · ${b} = ${a * b}, dann mal ${c}.`]; },
 () => { const a = R.int(40, 99), b = R.int(5, 20), c = R.int(3, 15); return ['e', `Berechne: ${a} − (${b} + ${c})`, String(a - b - c), 'Die Klammer zuerst.']; }],
-'d5-zeitformen': [() => { const [inf, pr] = R.pick(G77_PRAET); return ['e', `Setze ins Präteritum: „er ${inf}“ wird zu „er …“`, pr, `${inf}: er ${pr}`]; },
+'d5-zeitformen': [() => { const [inf, pr] = R.pick(G77_PRAET); return ['e', `Setze ins Präteritum: ${inf} → er …`, pr, `${inf}: er ${pr}`]; },
 () => { const [inf, , pz] = R.pick(G77_PRAET); return ['e', `Perfekt: „Sie ${G77_SEIN.has(inf) ? 'ist' : 'hat'} … (${inf})“. Schreibe das Partizip.`, pz, `${inf}: ${G77_SEIN.has(inf) ? 'ist' : 'hat'} ${pz}`]; }],
 'd5-adjektive': [() => { const [p, k, s] = R.pick(G77_STEIGER); return R.chance(.5) ? ['e', `Steigere: ${p}, …, ${s}. Was fehlt in der Mitte?`, k, `${p}, ${k}, ${s}`] : ['e', `Steigere: ${p}, ${k}, … Schreibe den Superlativ mit „am“.`, s, `${p}, ${k}, ${s}`]; }],
 'e5-past': [() => { const [v, p] = R.pick(G77_PAST); return ['e', `Simple past: ${v} → …`, p, `${v} → ${p}`]; }],
@@ -142267,7 +142316,7 @@ return mkNumber({ prompt: `Wie viele ${nach} sind ${n} ${von}?`, visual: bigEmoj
 }
 if (t === 1) {
 const m = R.int(1, lv > 1 ? 9 : 4), s = R.int(1, 5) * 10;
-return mkNumber({ prompt: `Wie viele Sekunden sind ${m} Minuten und ${s} Sekunden?`, visual: bigEmoji('⏲️'), answer: m * 60 + s, unit: 'Sekunden', explain: `${m} Minuten sind ${m * 60} Sekunden. ${m * 60} + ${s} = ${m * 60 + s}.` });
+return mkNumber({ prompt: `Wie viele Sekunden sind ${anzN(m, 'Minute', 'Minuten')} und ${s} Sekunden?`, visual: bigEmoji('⏲️'), answer: m * 60 + s, unit: 'Sekunden', explain: `${m === 1 ? '1 Minute hat' : `${m} Minuten sind`} ${m * 60} Sekunden. ${m * 60} + ${s} = ${m * 60 + s}.` });
 }
 if (t === 2) {
 const a = R.int(7, 17) * 60 + R.pick([0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55]), d = lv > 1 ? R.int(65, 200) : R.pick([15, 20, 25, 30, 35, 40, 45, 50]);
@@ -142279,7 +142328,7 @@ if (t === 3) {
 const a = R.int(8, 15) * 60 + R.pick([0, 10, 15, 20, 30, 40, 45, 50]), d = lv > 1 ? R.pick([75, 85, 95, 105, 125, 135, 150]) : R.pick([20, 25, 35, 40, 45, 50]), ok = m4nZeit(a + d);
 const kand = [m4nZeit(a + d + 10), m4nZeit(a + d - 10), m4nZeit(a + d + 60), m4nZeit(a + d - 60), m4nZeit(a + (d % 60) + 100)];
 return mkChoice({ prompt: `Ein Film beginnt um ${m4nZeit(a)} und dauert ${d} Minuten. Wann ist er zu Ende?`, visual: bigEmoji('🎬'), answer: ok, wrong: m4nOpt(ok, R.shuffle(kand)),
-explain: `${d} Minuten sind ${Math.floor(d / 60) ? Math.floor(d / 60) + ' Stunde und ' : ''}${d % 60} Minuten. ${m4nZeit(a)} plus ${d} Minuten ist ${ok}.`, key: 'm4zf' + a + d });
+explain: `${d >= 60 ? `${d} Minuten sind ${Math.floor(d / 60)} Stunde${d >= 120 ? 'n' : ''}${d % 60 ? ` und ${d % 60} Minuten` : ''}. ` : ''}${m4nZeit(a)} plus ${d} Minuten ist ${ok}.`, key: 'm4zf' + a + d });
 }
 if (t === 4) {
 const [mo, n] = R.pick(M4N_MONATE.filter(x => x[0] !== 'Februar'));
@@ -142348,7 +142397,7 @@ explain: `${k.charAt(0).toUpperCase() + k.slice(1)}: ${e} Ecken, ${ka} Kanten, $
 if (t === 2) {
 const l = R.int(1, lv > 1 ? 9 : 5), ml = R.pick([0, 250, 500, 750]);
 return mkNumber({ prompt: `Wie viele Milliliter sind ${l} Liter${ml ? ` und ${ml} Milliliter` : ''}?`, visual: bigEmoji('🧃'), answer: l * 1000 + ml, unit: 'ml',
-explain: `1 Liter sind 1000 Milliliter. ${l} Liter sind ${m4nZ(l * 1000)} ml${ml ? `, dazu ${ml} ml: ${m4nZ(l * 1000 + ml)} ml` : ''}.` });
+explain: `1 Liter sind 1000 Milliliter.${l > 1 ? ` ${l} Liter sind ${m4nZ(l * 1000)} ml` : ''}${ml ? `${l > 1 ? ',' : ''} ${l > 1 ? 'dazu' : 'Dazu'} ${ml} ml: ${m4nZ(l * 1000 + ml)} ml` : ''}${l > 1 || ml ? '.' : ''}` });
 }
 if (t === 3) {
 const [g, n] = R.pick([[100, 10], [200, 5], [250, 4], [500, 2]]), l = R.int(1, lv > 1 ? 6 : 3);
@@ -142449,28 +142498,28 @@ function genM4Rest(ctx) {
 const lv = ctx && ctx.lv || 1, t = R.int(0, 4);
 const teil = (min, max, g) => { let n; do { n = R.int(min, max); } while (n % g === 0); return n; };
 if (t === 0) {
-const p = R.pick([20, 25, 30, 40, 50]), n = teil(lv > 1 ? 70 : 31, lv > 1 ? 240 : 120, p), k = Math.ceil(n / p);
+const p = R.pick([20, 25, 30, 40, 50]), n = teil(Math.max(p + 1, lv > 1 ? 70 : 31), lv > 1 ? 240 : 120, p), k = Math.ceil(n / p);
 return mkNumber({ prompt: `${n} Kinder fahren ins Museum. In einen Bus passen ${p} Kinder. Wie viele Busse braucht man?`, visual: bigEmoji('🚌'), answer: k, unit: 'Busse',
-explain: `${n} : ${p} = ${Math.floor(n / p)} Rest ${n % p}. Für die übrigen ${n % p} Kinder braucht man noch einen Bus: ${k} Busse.` });
+explain: `${n} : ${p} = ${Math.floor(n / p)} Rest ${n % p}. ${n % p === 1 ? 'Für das übrige Kind' : `Für die übrigen ${n % p} Kinder`} braucht man noch einen Bus: ${k} Busse.` });
 }
 if (t === 1) {
 const s = R.pick([6, 10, 12]), n = teil(lv > 1 ? 50 : 20, lv > 1 ? 150 : 70, s), k = Math.floor(n / s);
 return mkNumber({ prompt: `${n} Eier werden in Schachteln zu je ${s} Stück gepackt. Wie viele Schachteln werden ganz voll?`, visual: bigEmoji('🥚'), answer: k, unit: 'Schachteln',
-explain: `${n} : ${s} = ${k} Rest ${n % s}. Die ${n % s} übrigen Eier füllen keine Schachtel mehr.` });
+explain: `${n} : ${s} = ${k} Rest ${n % s}. ${n % s === 1 ? 'Das übrige Ei füllt' : `Die ${n % s} übrigen Eier füllen`} keine Schachtel mehr.` });
 }
 if (t === 2) {
 const preis = R.int(3, 9), geld = teil(lv > 1 ? 40 : 15, lv > 1 ? 100 : 50, preis), k = Math.floor(geld / preis);
 return mkNumber({ prompt: `Eine Eintrittskarte kostet ${preis} €. Du hast ${geld} €. Wie viele Karten kannst du kaufen?`, visual: bigEmoji('🎟️'), answer: k, unit: 'Karten',
-explain: `${geld} : ${preis} = ${k} Rest ${geld % preis}. Für eine weitere Karte reichen die ${geld % preis} € nicht.` });
+explain: `${geld} : ${preis} = ${k} Rest ${geld % preis}. Für eine weitere Karte ${geld % preis === 1 ? 'reicht der 1 €' : `reichen die ${geld % preis} €`} nicht.` });
 }
 if (t === 3) {
 const g = R.int(3, 8), n = teil(lv > 1 ? 40 : 15, lv > 1 ? 99 : 50, g);
 return mkNumber({ prompt: `${n} Bonbons werden gerecht an ${g} Kinder verteilt. Wie viele Bonbons bleiben übrig?`, visual: bigEmoji('🍬'), answer: n % g, unit: 'Bonbons',
-explain: `${n} : ${g} = ${Math.floor(n / g)} Rest ${n % g}. Jedes Kind bekommt ${Math.floor(n / g)}, ${n % g} bleiben übrig.` });
+explain: `${n} : ${g} = ${Math.floor(n / g)} Rest ${n % g}. Jedes Kind bekommt ${Math.floor(n / g)}, ${n % g === 1 ? '1 bleibt' : `${n % g} bleiben`} übrig.` });
 }
 const p = R.pick([4, 6, 8]), n = teil(lv > 1 ? 50 : 20, lv > 1 ? 130 : 60, p), k = Math.ceil(n / p);
 return mkNumber({ prompt: `${n} Gäste kommen zum Fest. An einen Tisch passen ${p} Personen. Wie viele Tische braucht man mindestens?`, visual: bigEmoji('🪑'), answer: k, unit: 'Tische',
-explain: `${n} : ${p} = ${Math.floor(n / p)} Rest ${n % p}. Die übrigen ${n % p} Gäste brauchen auch einen Platz: ${k} Tische.` });
+explain: `${n} : ${p} = ${Math.floor(n / p)} Rest ${n % p}. ${n % p === 1 ? 'Der übrige Gast braucht' : `Die übrigen ${n % p} Gäste brauchen`} auch einen Platz: ${k} Tische.` });
 }
 
 
@@ -143918,7 +143967,7 @@ const LP14_TEXT4 = [
 ['w', 'Woran erkennst du eine Beschreibung?', '🔎', 'Sie sagt genau, wie etwas aussieht, im Präsens.', ['Sie erzählt eine Geschichte mit Höhepunkt.', 'Sie hat Reime am Ende jeder Zeile.', 'Sie beginnt oft mit „Es war einmal“.'], 'Zum Beispiel eine Tier- oder Personenbeschreibung.'],
 ['w', 'Was steht in der Lehre einer Fabel?', '🦊', 'was man aus der Geschichte lernen kann', ['wer die Fabel geschrieben hat', 'wo die Tiere in der Fabel wohnen', 'wie viele Seiten die Fabel hat'], 'Zum Beispiel: Hochmut kommt vor dem Fall.'],
 ['w', 'Welcher Satz gehört in einen Bericht?', '🚒', 'Am Montag um 8 Uhr brannte in der Schulküche ein Topf.', ['Plötzlich, ganz schrecklich, flackerten wilde Flammen!', 'Um 8 Uhr hatte ich furchtbare Angst und zitterte.', 'Das war der aufregendste Tag meines Lebens!'], 'Berichte sind sachlich und nennen Zeit und Ort.'],
-['z', 'Welche Zeitform passt?', [['Bericht', 'Präteritum'], ['Beschreibung', 'Präsens'], ['Anleitung', 'Befehlsform'], ['Erzählung', 'Präteritum mit wörtlicher Rede']], ''],
+['z', 'Welche Form passt zur Textsorte?', [['Bericht', 'Präteritum'], ['Beschreibung', 'Präsens'], ['Anleitung', 'Befehlsform'], ['Erzählung', 'Präteritum mit wörtlicher Rede']], ''],
 ['s', 'Sachlich oder erzählend?', ['sachlich', 'erzählend'], [['Bericht', 0], ['Anleitung', 0], ['Beschreibung', 0], ['Märchen', 1], ['Fabel', 1], ['Sage', 1]], ''],
 ['o', 'Bring den Bericht in die richtige Reihenfolge.', ['Am Dienstag fuhr die Klasse 4b in den Zoo.', 'Um 9 Uhr kamen alle am Eingang an.', 'Zuerst besuchten sie die Elefanten.', 'Um 13 Uhr fuhren sie zurück zur Schule.'], 'Berichte erzählen in der Reihenfolge, wie es passiert ist.'],
 ['rf', 'In einem Bericht verwendet man viele Spannungswörter wie „plötzlich“.', false, 'Spannungswörter gehören in eine Erzählung, nicht in einen sachlichen Bericht.', '📰'],
@@ -143984,9 +144033,9 @@ const LP14_WASSER4 = [
 
 function lp14Umrechnen(ctx) {
 const lv = (ctx && ctx.lv) || 1, k4 = lv >= 2, t = R.int(0, k4 ? 6 : 3), deu = n => String(n).replace('.', ',');
-if (t === 0) { const h = R.int(1, k4 ? 9 : 4), mi = R.pick([5, 10, 15, 20, 30, 45]); return mkNumber({ prompt: `${h} h ${mi} min sind wie viele Minuten?`, visual: bigEmoji('⏱️', 'sm'), answer: h * 60 + mi, unit: 'min', explain: `1 h = 60 min. ${h} h = ${h * 60} min, dazu ${mi} min: ${h * 60 + mi} min.`, key: 'u0' + h + mi }); }
+if (t === 0) { const h = R.int(1, k4 ? 9 : 4), mi = R.pick([5, 10, 15, 20, 30, 45]); return mkNumber({ prompt: `${h} h ${mi} min sind wie viele Minuten?`, visual: bigEmoji('⏱️', 'sm'), answer: h * 60 + mi, unit: 'min', explain: `1 h = 60 min. ${h > 1 ? `${h} h = ${h * 60} min, dazu` : 'Dazu'} ${mi} min: ${h * 60 + mi} min.`, key: 'u0' + h + mi }); }
 if (t === 1) { const mi = R.int(1, k4 ? 9 : 5), s = R.pick([10, 15, 20, 30, 45]); return mkNumber({ prompt: `${mi} min ${s} s sind wie viele Sekunden?`, visual: bigEmoji('⏱️', 'sm'), answer: mi * 60 + s, unit: 's', explain: `1 min = 60 s. ${mi} min = ${mi * 60} s, dazu ${s} s: ${mi * 60 + s} s.`, key: 'u1' + mi + s }); }
-if (t === 2) { const l = R.int(1, 9), ml = R.int(1, 9) * (k4 ? 50 : 100); return mkNumber({ prompt: `${l} l ${ml} ml sind wie viele Milliliter?`, visual: bigEmoji('🥛', 'sm'), answer: l * 1000 + ml, unit: 'ml', explain: `1 l = 1000 ml. ${l} l = ${l * 1000} ml, dazu ${ml} ml: ${l * 1000 + ml} ml.`, key: 'u2' + l + ml }); }
+if (t === 2) { const l = R.int(1, 9), ml = R.int(1, 9) * (k4 ? 50 : 100); return mkNumber({ prompt: `${l} l ${ml} ml sind wie viele Milliliter?`, visual: bigEmoji('🥛', 'sm'), answer: l * 1000 + ml, unit: 'ml', explain: `1 l = 1000 ml. ${l > 1 ? `${l} l = ${l * 1000} ml, dazu` : 'Dazu'} ${ml} ml: ${l * 1000 + ml} ml.`, key: 'u2' + l + ml }); }
 if (t === 3) { const T = R.int(1, 9), kg = R.int(1, 9) * 100; return mkNumber({ prompt: `${T} t ${kg} kg sind wie viele Kilogramm?`, visual: bigEmoji('🚛', 'sm'), answer: T * 1000 + kg, unit: 'kg', explain: `1 t = 1000 kg. ${T} t = ${T * 1000} kg, dazu ${kg} kg: ${T * 1000 + kg} kg.`, key: 'u3' + T + kg }); }
 if (t === 4) { const d = R.int(2, 7); return mkNumber({ prompt: `${d} Tage sind wie viele Stunden?`, visual: bigEmoji('📅', 'sm'), answer: d * 24, unit: 'h', explain: `1 Tag = 24 h. ${d} · 24 = ${d * 24} h.`, key: 'u4' + d }); }
 if (t === 5) {
@@ -152987,7 +153036,7 @@ T.fehl++; T.frueh++; lgSfx('bad');
 const erste = a.teile[0].opts.findIndex((_, i) => [...a.alle].some(k => k.split('-')[0] === String(i) && !T.gef.some(g => g.k === k)));
 const nm = a.teile[0].opts[Math.max(0, erste)].n;
 const tipp = a.egal ? `Tipp: Nimm ${nm} und probiere jede andere Sorte dazu.` : `Tipp: Wähle bei „${a.teile[0].lab}“ zuerst „${nm}“ und probiere alles andere dazu.`;
-U.say.textContent = T.frueh >= 2 ? `Es fehlen noch ${fehlt}. ${tipp}` : `Es fehlen noch welche. ${tipp}`;
+U.say.textContent = T.frueh >= 2 ? `Es ${fehlenNoch(fehlt)}. ${tipp}` : `Es fehlen noch welche. ${tipp}`;
 }
 function fertig() {
 const a = T.a; T.phase = 'fertig'; T.geordnet = true; T.ordT = T.time; lgSfx('win'); lgFunken(T.fx, 150, 40, '#ffd84a', 16);
@@ -153608,7 +153657,7 @@ const U7_TUN = [['🎬', 'Der Film'], ['⚽', 'Das Fußballtraining'], ['🏊', 
 function u7EndZeit() {
 const [e, was] = R.pick(U7_TUN), st = R.int(8, 18) * 60 + R.int(0, 11) * 5, d = R.int(4, 12) * 5, end = st + d, rest = 60 - st % 60;
 const cand = [...new Set([end + 10, end - 10, end + 60, end - 5, end + 5].filter(t => t > st).map(u7Min))].filter(l => l !== u7Min(end));
-const erkl = d < rest ? `${u7Min(st)} und ${d} Minuten dazu: ${u7Min(end)}.` : `Bis ${u7Min(st + rest)} sind es ${rest} Minuten. Dann noch ${d - rest} Minuten: ${u7Min(end)}.`;
+const erkl = d <= rest ? `${u7Min(st)} und ${d} Minuten dazu: ${u7Min(end)}.` : `Bis ${u7Min(st + rest)} sind es ${rest} Minuten. Dann noch ${d - rest} Minuten: ${u7Min(end)}.`;
 return mkChoice({ prompt: `${was} beginnt um ${u7Min(st)} und dauert ${d} Minuten. Wann ist ${was.split(' ')[0] === 'Der' ? 'er' : was.split(' ')[0] === 'Die' ? 'sie' : 'es'} zu Ende?`, visual: bigEmoji(e, 'sm'),
 answer: u7Min(end), wrong: R.sample(cand, 3), layout: 'grid2', explain: erkl, key: 'u7ez' + st + d });
 }
@@ -153642,10 +153691,10 @@ return mkOrder({ prompt: 'Ordne die Uhrzeiten vom Morgen bis zum Abend.', items:
 }
 function u7HMin() {
 const d = R.int(13, 47) * 5 + R.pick([0, 60]);
-if (R.chance(.5)) return mkNumber({ prompt: `Wie viele Minuten sind ${u7Dauer(d)}?`, visual: bigEmoji('⏱️', 'sm'), answer: d, unit: 'min', explain: `1 h = 60 min. ${Math.floor(d / 60)} · 60 = ${Math.floor(d / 60) * 60}, dazu ${d % 60}: ${d} Minuten.`, key: 'u7hm0' + d });
+if (R.chance(.5)) return mkNumber({ prompt: `Wie viele Minuten sind ${u7Dauer(d)}?`, visual: bigEmoji('⏱️', 'sm'), answer: d, unit: 'min', explain: `1 h = 60 min. ${Math.floor(d / 60)} · 60 = ${Math.floor(d / 60) * 60}${d % 60 ? `, dazu ${d % 60}: ${d}` : ''} Minuten.`, key: 'u7hm0' + d });
 const cand = [...new Set([d + 10, d - 10, d + 60, d - 60, d + 40].filter(x => x > 0 && x !== d).map(u7Dauer))];
 return mkChoice({ prompt: `Wie viele Stunden und Minuten sind ${d} Minuten?`, visual: bigEmoji('⏱️', 'sm'), answer: u7Dauer(d), wrong: R.sample(cand, 3), layout: 'grid2',
-explain: `${Math.floor(d / 60)} Stunden sind ${Math.floor(d / 60) * 60} Minuten. Es bleiben ${d % 60} Minuten: ${u7Dauer(d)}.`, key: 'u7hm1' + d });
+explain: `${Math.floor(d / 60)} Stunden sind ${Math.floor(d / 60) * 60} Minuten. ${d % 60 ? `Es bleiben ${d % 60} Minuten` : 'Es bleibt nichts übrig'}: ${u7Dauer(d)}.`, key: 'u7hm1' + d });
 }
 function u7Fahrt() {
 const st = R.int(6, 15) * 60 + R.int(0, 59), d = R.int(65, 250), end = st + d, rest = (60 - st % 60) % 60;
@@ -153686,7 +153735,7 @@ return mkGeld({ prompt: wenig ? `Lege ${fxEuro(t)} mit möglichst wenigen Münze
 }
 function u7CentEuro() {
 const c = R.int(1, 9) * 100 + R.int(1, 9) * 10 + (R.chance(.4) ? R.int(1, 9) : 0);
-if (R.chance(.5)) return mkNumber({ prompt: `Wie viele Cent sind ${euro(c)}?`, visual: bigEmoji('🪙', 'sm'), answer: c, unit: 'ct', explain: `1 € = 100 ct. ${Math.floor(c / 100)} € = ${Math.floor(c / 100) * 100} ct, dazu ${c % 100} ct: ${c} ct.`, key: 'u7ce0' + c });
+if (R.chance(.5)) return mkNumber({ prompt: `Wie viele Cent sind ${euro(c)}?`, visual: bigEmoji('🪙', 'sm'), answer: c, unit: 'ct', explain: `1 € = 100 ct. ${c >= 200 ? `${Math.floor(c / 100)} € = ${Math.floor(c / 100) * 100} ct, dazu` : 'Dazu'} ${c % 100} ct: ${c} ct.`, key: 'u7ce0' + c });
 const z = c % 100, f = [`${Math.floor(c / 10)},${String(c % 10).padStart(2, '0')} €`, `${Math.floor(c / 100)},0${String(z)[0]} €`, `0,${String(Math.floor(c / 10)).slice(-2)} €`, `${Math.floor(c / 100) + 1},${String(z).padStart(2, '0')} €`];
 return mkChoice({ prompt: `Wie schreibt man ${c} ct in Euro?`, visual: bigEmoji('💶', 'sm'), answer: euro(c), wrong: R.sample([...new Set(f)].filter(x => x !== euro(c)), 3), layout: 'grid2',
 explain: `100 ct sind 1 €. ${c} ct = ${Math.floor(c / 100)} € und ${z} ct, also ${euro(c)}. Hinter dem Komma stehen immer zwei Stellen für die Cent.`, key: 'u7ce1' + c });
@@ -154002,7 +154051,7 @@ explain: `Rückwärts: ${a * x} : ${a} = ${x}, dann ${x} + ${y - x} = ${y}.`, ke
 }
 function u7Alter() {
 const t = R.int(6, 12), d = R.int(1, 6), A = u7Name(); let B = u7Name(); while (B === A) B = u7Name();
-return mkNumber({ prompt: `${A} ist ${d} Jahre älter als ${B}. Zusammen sind beide ${2 * t + d} Jahre alt. Wie alt ist ${B}?`, visual: bigEmoji('🎂', 'sm'), answer: t,
+return mkNumber({ prompt: `${A} ist ${anzN(d, 'Jahr', 'Jahre')} älter als ${B}. Zusammen sind beide ${2 * t + d} Jahre alt. Wie alt ist ${B}?`, visual: bigEmoji('🎂', 'sm'), answer: t,
 explain: `Ohne den Unterschied: ${2 * t + d} − ${d} = ${2 * t}. Das teilen sich beide gleich: ${2 * t} : 2 = ${t}. ${B} ist ${t}, ${A} ist ${t + d}.`, key: 'u7al' + t + d });
 }
 function u7Kette1000() {
@@ -154027,7 +154076,7 @@ explain: `Alle Zeiten zusammen: ${L.join(' + ')} = ${3 * m}. Durch die Anzahl de
 function u7Busse() {
 const p = R.pick([30, 40, 50]), k = R.int(3, 6) * p + R.int(1, p - 1), n = Math.ceil(k / p);
 return mkNumber({ prompt: `${k} Kinder fahren ins Schullandheim. In einen Bus passen ${p} Kinder. Wie viele Busse werden gebraucht?`, visual: bigEmoji('🚌', 'sm'), answer: n,
-explain: `${k} : ${p} = ${n - 1} Rest ${k - (n - 1) * p}. Die restlichen ${k - (n - 1) * p} Kinder brauchen auch einen Bus: ${n} Busse.`, key: 'u7bu' + k + p });
+explain: `${k} : ${p} = ${n - 1} Rest ${k - (n - 1) * p}. ${k - (n - 1) * p === 1 ? 'Das letzte Kind braucht' : `Die restlichen ${k - (n - 1) * p} Kinder brauchen`} auch einen Bus: ${n} Busse.`, key: 'u7bu' + k + p });
 }
 function u7SummeDiff() {
 const g = R.int(20, 60), k = R.int(5, g - 4), s = g + k, d = g - k;
@@ -154069,7 +154118,7 @@ kgExtra('perfekt', [3, 4], [
 ['rf', 'Im Satz „Ich habe gestern Pizza gegessen.“ steht das Verb im Präteritum.', false, 'Habe gegessen ist Perfekt. Im Präteritum hieße es: Ich aß gestern Pizza.', '🍕']
 ]);
 kgExtra('pronomen', [3, 4], [
-['w', 'Welches Pronomen ersetzt „die Lehrerin“?', '👩‍🏫', 'sie', ['er', 'es', 'ihr'], 'Die Lehrerin ist weiblich und Einzahl, darum sie.'],
+['w', 'Welches Pronomen ersetzt „die Lehrerin“?', '👩‍🏫', 'sie', ['er', 'es', 'wir'], 'Die Lehrerin ist weiblich und Einzahl, darum sie.'],
 ['w', 'Tim und Ole spielen Fußball. … sind sehr schnell. Welches Wort passt?', '⚽', 'Sie', ['Er', 'Wir', 'Es'], 'Tim und Ole sind zwei Personen, also sie in der Mehrzahl. Am Satzanfang schreibt man es groß.'],
 ['l', 'Setze das passende Pronomen ein.', 'Lea ruft ihren Hund. ⟪Er⟫ kommt sofort zu ⟪ihr⟫.', ['Sie', 'ihm'], 'Der Hund wird zu er. Zu Lea heißt zu ihr.'],
 ['z', 'Was gehört zusammen?', [['der Baum', 'er'], ['die Blume', 'sie'], ['das Haus', 'es'], ['die Kinder', 'sie (Mehrzahl)']], 'Pronomen richten sich nach dem Nomen: der wird er, die wird sie, das wird es.'],
@@ -154389,7 +154438,7 @@ return mkNumber({ prompt: 'Wie geht die Zahlenfolge weiter?', visual: u7Pfeile(F
 }
 function u8Geld(lv) {
 const t = R.int(0, lv >= 2 ? 3 : 1);
-if (t === 0) { const e = R.int(1, 5), c = R.pick([10, 20, 50, 5, 25, 60]); return mkNumber({ prompt: `Wie viel Cent sind ${e} € und ${c} ct?`, answer: e * 100 + c, unit: 'ct', explain: `1 € = 100 ct. ${e} € = ${e * 100} ct, dazu ${c} ct: ${e * 100 + c} ct.`, key: 'u8gc' + e + c }); }
+if (t === 0) { const e = R.int(1, 5), c = R.pick([10, 20, 50, 5, 25, 60]); return mkNumber({ prompt: `Wie viel Cent sind ${e} € und ${c} ct?`, answer: e * 100 + c, unit: 'ct', explain: `1 € = 100 ct. ${e > 1 ? `${e} € = ${e * 100} ct, dazu` : 'Dazu'} ${c} ct: ${e * 100 + c} ct.`, key: 'u8gc' + e + c }); }
 if (t === 1) { const a = R.pick([1, 2, 5]) * 100 + R.pick([0, 20, 50]), b = a + R.pick([-30, -10, 10, 40, 100]); return mkChoice({ prompt: 'Was ist mehr Geld?', answer: u8Euro(Math.max(a, b)), wrong: [u8Euro(Math.min(a, b))], explain: `${u8Euro(Math.max(a, b))} ist mehr als ${u8Euro(Math.min(a, b))}.`, key: 'u8gv' + a + b }); }
 if (t === 2) { const p = R.pick([15, 20, 25, 30, 35, 40, 45, 55, 60, 65, 70, 75, 80, 85, 90]), b = p < 50 ? 50 : 100; return mkNumber({ prompt: `Ein Eis kostet ${p} ct. Du bezahlst mit ${b === 50 ? '50 ct' : '1 €'}. Wie viel Cent bekommst du zurück?`, answer: b - p, unit: 'ct', visual: bigEmoji('🍦', 'sm'), explain: `${b} − ${p} = ${b - p}.`, key: 'u8wg' + p }); }
 const x = R.int(2, 6), y = R.int(1, 4), z = R.int(1, 3); return mkNumber({ prompt: `Ein Heft kostet ${x} €, ein Stift ${y} € und ein Radiergummi ${z} €. Wie viel kostet alles zusammen?`, answer: x + y + z, unit: '€', explain: `${x} + ${y} + ${z} = ${x + y + z}.`, key: 'u8gs' + x + y + z });
@@ -154399,8 +154448,8 @@ const t = R.int(0, lv >= 3 ? 4 : 2);
 if (t === 0) { const h = R.int(1, 10), d = R.int(1, 3); return mkChoice({ prompt: `Es ist ${h} Uhr. Wie spät ist es in ${d} ${d === 1 ? 'Stunde' : 'Stunden'}?`, answer: `${h + d} Uhr`, wrong: [`${h + d + 1} Uhr`, `${h - 1} Uhr`, `${h + d - 1} Uhr`], explain: `${h} + ${d} = ${h + d}.`, key: 'u8zs' + h + d }); }
 if (t === 1) return R.pick([() => mkNumber({ prompt: 'Wie viele Minuten hat eine Stunde?', answer: 60, explain: '1 Stunde = 60 Minuten.', key: 'u8z60' }), () => mkNumber({ prompt: 'Wie viele Minuten sind eine halbe Stunde?', answer: 30, explain: 'Die Hälfte von 60 ist 30.', key: 'u8z30' }), () => mkNumber({ prompt: 'Wie viele Minuten sind eine Viertelstunde?', answer: 15, explain: '60 : 4 = 15.', key: 'u8z15' }), () => mkNumber({ prompt: 'Wie viele Tage hat eine Woche?', answer: 7, explain: 'Montag bis Sonntag: 7 Tage.', key: 'u8z7' }), () => mkNumber({ prompt: 'Wie viele Monate hat ein Jahr?', answer: 12, explain: 'Januar bis Dezember: 12 Monate.', key: 'u8z12' }), () => mkNumber({ prompt: 'Wie viele Stunden hat ein Tag?', answer: 24, explain: 'Ein Tag hat 24 Stunden.', key: 'u8z24' })])();
 if (t === 2) { const w = R.int(1, 3); return mkNumber({ prompt: `Wie viele Tage sind ${w} ${w === 1 ? 'Woche' : 'Wochen'}?`, answer: 7 * w, explain: `${w} · 7 = ${7 * w}.`, key: 'u8zw' + w }); }
-if (t === 3) { const h = R.int(8, 16), m = R.pick([0, 15, 30, 45]), d = R.pick([15, 30, 45, 20]), e = h * 60 + m + d; return mkChoice({ prompt: `Der Film beginnt um ${u8Uhr(h, m)} und dauert ${d} Minuten. Wann ist er zu Ende?`, answer: u8Uhr(Math.floor(e / 60), e % 60), wrong: [u8Uhr(Math.floor((e + 15) / 60), (e + 15) % 60), u8Uhr(Math.floor((e - 10) / 60), (e - 10) % 60), u8Uhr(h + 1, m)], explain: `${u8Uhr(h, m)} und ${d} Minuten weiter: ${u8Uhr(Math.floor(e / 60), e % 60)}.`, key: 'u8zf' + h + m + d }); }
-const a = R.int(7, 10), b = a + R.int(1, 3), m = R.pick([0, 30]); return mkNumber({ prompt: `Die Schule beginnt um ${u8Uhr(a, m)} und endet um ${u8Uhr(b, m)}. Wie viele Stunden ist Schule?`, answer: b - a, unit: 'Stunden', explain: `Von ${a} bis ${b} sind es ${b - a} Stunden.`, key: 'u8zd' + a + b });
+if (t === 3) { const h = R.int(8, 16), m = R.pick([0, 15, 30, 45]), d = R.pick([15, 30, 45, 20]), e = h * 60 + m + d; return mkChoice({ prompt: `Die Kindersendung beginnt um ${u8Uhr(h, m)} und dauert ${d} Minuten. Wann ist sie zu Ende?`, answer: u8Uhr(Math.floor(e / 60), e % 60), wrong: [u8Uhr(Math.floor((e + 15) / 60), (e + 15) % 60), u8Uhr(Math.floor((e - 10) / 60), (e - 10) % 60), u8Uhr(h + 1, m)], explain: `${u8Uhr(h, m)} und ${d} Minuten weiter: ${u8Uhr(Math.floor(e / 60), e % 60)}.`, key: 'u8zf' + h + m + d }); }
+const a = R.int(7, 8), b = a + R.int(4, 6), m = R.pick([0, 30]); return mkNumber({ prompt: `Die Schule beginnt um ${u8Uhr(a, m)} und endet um ${u8Uhr(b, m)}. Wie viele Stunden ist Schule?`, answer: b - a, unit: 'Stunden', explain: `Von ${a} bis ${b} sind es ${b - a} Stunden.`, key: 'u8zd' + a + b });
 }
 function u8Laenge(lv) {
 const t = R.int(0, lv >= 3 ? 3 : 1);
@@ -154412,7 +154461,7 @@ const s = R.int(3, 9), n = R.int(2, 5); return mkNumber({ prompt: `Lea legt ${n}
 function u8Sach2() {
 return R.pick([
 () => { const a = R.int(14, 30), b = R.int(5, Math.min(15, a - 4)), c = R.int(3, 9); return mkNumber({ prompt: `Im Bus sitzen ${a} Kinder. An der Haltestelle steigen ${b} aus und ${c} ein. Wie viele Kinder sitzen jetzt im Bus?`, visual: bigEmoji('🚌', 'sm'), answer: a - b + c, explain: `${a} − ${b} = ${a - b}, dann + ${c} = ${a - b + c}.`, key: 'u8sb' + a + b + c }); },
-() => { const k = R.pick([2, 4, 6]), r = R.int(1, 3); return mkNumber({ prompt: `Ben kauft ${k} Brötchen. Ein Brötchen kostet 50 ct. Dazu kauft er Butter für ${r} €. Wie viele Euro bezahlt er?`, visual: bigEmoji('🥖', 'sm'), answer: k / 2 + r, unit: '€', explain: `2 Brötchen kosten 1 €. ${k} Brötchen kosten ${k / 2} €. Dazu ${r} €: ${k / 2 + r} €.`, key: 'u8br' + k + r }); },
+() => { const k = R.pick([2, 4, 6]), r = R.int(1, 3); return mkNumber({ prompt: `Ben kauft ${k} Brötchen. Ein Brötchen kostet 50 ct. Dazu kauft er Butter für ${r} €. Wie viele Euro bezahlt er?`, visual: bigEmoji('🥖', 'sm'), answer: k / 2 + r, unit: '€', explain: `2 Brötchen kosten 1 €.${k > 2 ? ` ${k} Brötchen kosten ${k / 2} €.` : ''} Dazu ${r} €: ${k / 2 + r} €.`, key: 'u8br' + k + r }); },
 () => { const t = R.int(3, 6), j = R.pick([4, 5, 6]), w = R.int(2, 6); return mkNumber({ prompt: `${t} Tische haben je ${j} Stühle. ${w} Stühle sind noch frei. Wie viele Kinder sitzen?`, visual: bigEmoji('🪑', 'sm'), answer: t * j - w, explain: `${t} · ${j} = ${t * j} Stühle, davon ${w} frei: ${t * j - w}.`, key: 'u8st' + t + j + w }); },
 () => { const a = R.int(20, 45), d = R.int(10, 25); return mkNumber({ prompt: `Mia hat ${a} Murmeln. Tom hat ${d} Murmeln mehr als Mia. Wie viele Murmeln haben beide zusammen?`, visual: bigEmoji('🔵', 'sm'), answer: a + a + d, explain: `Tom: ${a} + ${d} = ${a + d}. Zusammen: ${a} + ${a + d} = ${2 * a + d}.`, key: 'u8mm' + a + d }); },
 () => { const n = R.int(3, 8), k = R.pick([2, 4, 5]); return mkNumber({ prompt: `Für ein Fest backen ${n} Kinder je ${k} Muffins. Dann werden 6 gegessen. Wie viele Muffins sind übrig?`, visual: bigEmoji('🧁', 'sm'), answer: n * k - 6, explain: `${n} · ${k} = ${n * k}, dann − 6 = ${n * k - 6}.`, key: 'u8mu' + n + k }); }
@@ -154426,7 +154475,7 @@ function u8Kette() { const a = R.int(10, 30), b = R.int(5, 20), c = R.pick([2, 3
 if (s < 0 || (a + b) * c > 100) return u8Kette();
 return mkNumber({ prompt: 'Rechne die Kette Schritt für Schritt.', visual: u7Pfeile([String(a), `+ ${b}`, `· ${c}`, `− ${d}`, '?']), answer: s, explain: `${a} + ${b} = ${a + b}, · ${c} = ${(a + b) * c}, − ${d} = ${s}.`, key: 'u8ke' + a + b + c + d }); }
 function u8Kombi() { const a = R.int(2, 4), b = R.int(2, 4), [x, y] = R.pick([['T-Shirts', 'Hosen'], ['Eissorten', 'Becher'], ['Mützen', 'Schals'], ['Brote', 'Beläge']]);
-return mkNumber({ prompt: `Du hast ${a} ${x} und ${b} ${y}. Wie viele verschiedene Paare kannst du bilden?`, visual: bigEmoji('🧩', 'sm'), answer: a * b, explain: `Zu jedem der ${a} ${x} passen ${b} ${y}: ${a} · ${b} = ${a * b}.`, key: 'u8kb' + a + b + x }); }
+return mkNumber({ prompt: `Du hast ${a} ${x} und ${b} ${y}. Wie viele verschiedene Paare kannst du bilden?`, visual: bigEmoji('🧩', 'sm'), answer: a * b, explain: `Die ${a} ${x} kannst du mit je ${b} ${y} kombinieren: ${a} · ${b} = ${a * b}.`, key: 'u8kb' + a + b + x }); }
 function u8Vergleich() { const a = R.int(20, 60), b = R.int(10, 30), c = R.int(20, 60), d = R.int(10, 30); return u7VglFrage(`${a} + ${b}`, `${c} + ${d}`, a + b, c + d, 'u8vg' + a + b + c + d, `${a} + ${b} = ${a + b} und ${c} + ${d} = ${c + d}.`); }
 function u8Tausend(lv) {
 const t = R.int(0, 4);
@@ -154839,7 +154888,7 @@ function u9Stelle(lv) {
 const gross = lv >= 3, n = gross ? R.int(10000, 999999) : R.int(101, 999), s = String(n), i = R.int(0, s.length - 1);
 if (s[i] === '0') return u9Stelle(lv);
 const wert = Number(s[i]) * Math.pow(10, s.length - 1 - i), namen = ['Einer', 'Zehner', 'Hunderter', 'Tausender', 'Zehntausender', 'Hunderttausender'];
-return mkNumber({ prompt: `Welchen Wert hat die Ziffer ${s[i]} in der Zahl ${u9Fmt(n)}?`, answer: wert, explain: `Die ${s[i]} steht bei den ${namen[s.length - 1 - i]}. Sie ist ${u9Fmt(wert)} wert.`, key: 'u9st' + n + i });
+return mkNumber({ prompt: `Welchen Wert hat die Ziffer ${s[i]} in der Zahl ${u9Fmt(n)}?`, answer: wert, explain: `Die ${s[i]} steht bei den ${namen[s.length - 1 - i]}n. Sie ist ${u9Fmt(wert)} wert.`, key: 'u9st' + n + i });
 }
 function u9Runden(lv) {
 const [st, name, n] = lv >= 3 ? R.pick([[1000, 'Tausender', R.int(10001, 98999)], [10000, 'Zehntausender', R.int(100001, 989999)], [100, 'Hunderter', R.int(1001, 9989)]]) : R.pick([[10, 'Zehner', R.int(101, 989)], [100, 'Hunderter', R.int(101, 989)]]);
@@ -156475,7 +156524,7 @@ const K4_SACHEN = [['ein Buch', '📕'], ['ein Puzzle', '🧩'], ['ein Kuschelti
 function k4GeldUmrechnen() {
 const c = R.int(105, 4995); if (c % 100 === 0 || c % 100 < 5) return k4GeldUmrechnen();
 const e = Math.floor(c / 100), r = c % 100;
-if (R.chance(.5)) return mkNumber({ prompt: `Wie viel Cent sind ${u8Euro(c)}?`, answer: c, unit: 'ct', explain: `1 € = 100 ct. ${e} € sind ${e * 100} ct, dazu ${r} ct: ${fmtN(c)} ct.`, key: 'k4gu' + c });
+if (R.chance(.5)) return mkNumber({ prompt: `Wie viel Cent sind ${u8Euro(c)}?`, answer: c, unit: 'ct', explain: `1 € = 100 ct. ${e > 1 ? `${e} € sind ${e * 100} ct, dazu` : 'Dazu'} ${r} ct: ${fmtN(c)} ct.`, key: 'k4gu' + c });
 const tausch = e * 100 + (r % 10) * 10 + Math.floor(r / 10);
 return k4Wahl(`Wie viel Euro sind ${fmtN(c)} ct?`, u8Euro(c), [u8Euro(c * 10), u8Euro(Math.floor(c / 10)), u8Euro(tausch), u8Euro(c + 100)], `100 ct = 1 €. ${fmtN(c)} ct sind ${e} € und ${r} ct, also ${u8Euro(c)}.`, 'k4gu2' + c);
 }
@@ -156660,7 +156709,7 @@ return k4Wahl(`Du willst spätestens um ${k4Zeit(ziel)} an der Haltestelle ${P.H
 `Der Bus um ${k4Zeit(ok[0])} kommt um ${k4Zeit(ok[4])} an der Haltestelle ${P.H[4]} an. Das ist früh genug.${P.fahrten.indexOf(ok) < 2 ? ` Der nächste käme erst um ${k4Zeit(P.fahrten[P.fahrten.indexOf(ok) + 1][4])}.` : ''}`, 'k4fp1' + ok.join('-') + ziel, P.html); }
 if (t === 2) { const halt = R.int(1, 3), da = P.fahrten[0][halt] + R.int(1, P.takt - 1), naechst = P.fahrten.find(x => x[halt] >= da);
 if (!naechst) return k4Fahrplan(lv);
-return mkNumber({ prompt: `Du kommst um ${k4Zeit(da)} an der Haltestelle ${P.H[halt]} an. Wie viele Minuten musst du auf den nächsten Bus warten?`, visual: P.html, answer: naechst[halt] - da, unit: 'min', explain: `Der nächste Bus fährt dort um ${k4Zeit(naechst[halt])}. Von ${k4Zeit(da)} bis ${k4Zeit(naechst[halt])} sind es ${naechst[halt] - da} Minuten.`, key: 'k4fp2' + naechst.join('-') + da }); }
+return mkNumber({ prompt: `Du kommst um ${k4Zeit(da)} an der Haltestelle ${P.H[halt]} an. Wie viele Minuten musst du auf den nächsten Bus warten?`, visual: P.html, answer: naechst[halt] - da, unit: 'min', explain: `Der nächste Bus fährt dort um ${k4Zeit(naechst[halt])}. Von ${k4Zeit(da)} bis ${k4Zeit(naechst[halt])} ${esSind(naechst[halt] - da, 'Minute', 'Minuten')}.`, key: 'k4fp2' + naechst.join('-') + da }); }
 const zug = R.int(15, 50), warte = R.int(3, 12), ab = f[3] + warte;
 return k4Wahl(`Du fährst mit dem Bus um ${k4Zeit(f[0])} von der Haltestelle ${P.H[0]} bis zur Haltestelle ${P.H[3]}. Dort steigst du in eine andere Buslinie um. Sie fährt ${warte} Minuten nach deiner Ankunft ab und ist ${zug} Minuten unterwegs. Wann kommst du an?`, k4Zeit(ab + zug), [k4Zeit(ab + zug + 10), k4Zeit(ab + zug - warte), k4Zeit(f[3] + zug), k4Zeit(ab + zug + 60)],
 `Ankunft an der Haltestelle ${P.H[3]}: ${k4Zeit(f[3])}. Der andere Bus fährt um ${k4Zeit(ab)}. Plus ${zug} Minuten: ${k4Zeit(ab + zug)}.`, 'k4fp3' + f.join('-') + warte + zug, P.html);
@@ -157463,7 +157512,7 @@ if (nochmal) {
 alle.filter(i => !wrong.includes(i)).forEach(i => T.lock.add(i)); T.bad = new Set(wrong); T.busy = true;
 const n = wrong.length;
 const tipp = (q.satz || q.genau) && (q.kind === 'luecke' || q.kind === 'tabelle') && wrong.length === 1 && T.f[wrong[0]].t !== 'x' ? nxSatzTipp(T.val[wrong[0]], T.f[wrong[0]].a, q.lang) : '';
-T.msg = tipp ? tipp : q.kind === 'multi' ? (n && miss.length ? `Fast! ${n === 1 ? 'Ein Häkchen ist' : n + ' Häkchen sind'} falsch, und es fehlen noch ${miss.length}.` : n ? `Fast! ${n === 1 ? 'Ein Häkchen ist' : n + ' Häkchen sind'} falsch.` : `Fast! Es fehlen noch ${miss.length}.`)
+T.msg = tipp ? tipp : q.kind === 'multi' ? (n && miss.length ? `Fast! ${n === 1 ? 'Ein Häkchen ist' : n + ' Häkchen sind'} falsch, und es ${fehlenNoch(miss.length)}.` : n ? `Fast! ${n === 1 ? 'Ein Häkchen ist' : n + ' Häkchen sind'} falsch.` : `Fast! Es fehlen noch ${miss.length}.`)
 : `Fast! ${n === 1 ? 'Eins stimmt' : n + ' stimmen'} noch nicht. Versuch es nochmal.`;
 nxRender();
 setTimeout(() => { if (!G || G.nx !== T) return;
@@ -158877,7 +158926,7 @@ const KS_DE_RECHT = [
 ['F', 'i', 'ie', 'sch', '🐟', 'ie'], ['Z', 'ie', 'i', 'ge', '🐐', 'ie'], ['K', 'i', 'ie', 'nd', '🧒', 'ie'], ['St', 'ie', 'i', 'fel', '👢', 'ie'], ['L', 'ie', 'i', 'd', '🎵', 'ie'],
 ['Stra', 'ß', 'ss', 'e', '🛣️', 'sz'], ['Wa', 'ss', 'ß', 'er', '💧', 'sz'], ['Fu', 'ß', 'ss', '', '🦶', 'sz'], ['Schlo', 'ss', 'ß', '', '🏰', 'sz'], ['Me', 'ss', 'ß', 'er', '🔪', 'sz'],
 ['Spa', 'ß', 'ss', '', '😄', 'sz'], ['Grü', 'ß', 'ss', 'e', '👋', 'sz'], ['Schü', 'ss', 'ß', 'el', '🥣', 'sz']];
-const KS_DE_REGEL = { dk: 'Nach einem kurzen Selbstlaut hört man oft einen doppelten Mitlaut: Ball, Sonne. Nach einem langen nicht: Hase, Hut.', ck: 'Nach einem kurzen Selbstlaut steht ck: Socke. Nach einem langen k: Haken.',
+const KS_DE_REGEL = { dk: 'Nach einem kurzen Selbstlaut hört man oft einen doppelten Mitlaut: Ball, Sonne. Nach einem langen nicht: Hase, Hut.', ck: 'Nach einem kurzen Selbstlaut steht ck: Socke. Nach einem langen Selbstlaut oder nach l, n, r steht nur k: Haken, Wolke.',
 tz: 'Nach einem kurzen Selbstlaut steht tz: Katze. Nach l, n, r oder einem langen Selbstlaut z: Pilz, Herz.', ie: 'Ein langes i schreibt man meistens ie: Biene. Ein kurzes i nur i: Fisch.',
 sz: 'Nach einem langen Selbstlaut steht ß: Straße. Nach einem kurzen ss: Wasser.' };
 function ksDeRechtWahl(arten, n) {
@@ -159585,7 +159634,7 @@ function k8MassTab(kl) {
 const [s, u, f] = R.pick(K8_MASS[kl]), z = nfVerschieden(3, () => R.int(2, kl >= 4 ? 15 : 9)), um = R.int(0, 2);
 const rows = z.map((p, i) => i === um ? [[String(p)], `${k8T(p * f)} ${u}`] : [`${p} cm`, [String(p * f)]]);
 return mkTabelle({ prompt: `Maßstab 1 : ${k8T(s)}. Füll die Tabelle aus.`, head: ['auf der Karte in cm', `in Wirklichkeit in ${u}`], rows,
-explain: `1 : ${k8T(s)} heißt: 1 cm auf der Karte sind ${k8T(s)} cm in Wirklichkeit, also ${f} ${u}. Rückwärts teilst du durch ${f}.`, key: 'k8mt' + s + z.join('|') + um });
+explain: `1 : ${k8T(s)} heißt: 1 cm auf der Karte sind ${k8T(s)} cm in Wirklichkeit, also ${f} ${u}.${f > 1 ? ` Rückwärts teilst du durch ${f}.` : ' Die Zahl bleibt gleich, nur die Einheit ändert sich.'}`, key: 'k8mt' + s + z.join('|') + um });
 }
 function k8MassPlan(kl) {
 const [s, u, f] = R.pick(K8_MASS[kl].slice(0, kl >= 4 ? 3 : 2)), W = 9, H = 5, P = 22;
@@ -159630,8 +159679,8 @@ explain: (() => { const [a, d] = Z[0].split('|').map(Number); return `Von ${k8Uh
 }
 function k8ZeitEnde(kl) {
 const a = R.int(8 * 12, 17 * 12) * 5 + (kl >= 4 ? R.int(0, 4) : 0), d = kl >= 4 ? R.int(40, 150) : R.int(4, 15) * 5, e = a + d, h = Math.floor(d / 60), m = d % 60;
-const was = R.pick(['Der Film', 'Das Fußballspiel', 'Die Zugfahrt', 'Der Ausflug', 'Das Konzert']);
-return nfLt(`${was} beginnt um ${k8Uhr(a)} und dauert ${h ? h + ' h ' : ''}${m ? m + ' min' : ''}. Es endet um {${Math.floor(e / 60)}}:{${k8Pad(e % 60, 2)}} Uhr.`.replace(' h .', ' h.'),
+const [was, es] = R.pick([['Der Film', 'Er'], ['Das Fußballspiel', 'Es'], ['Die Zugfahrt', 'Sie'], ['Der Ausflug', 'Er'], ['Das Konzert', 'Es']]);
+return nfLt(`${was} beginnt um ${k8Uhr(a)} und dauert ${h ? h + ' h ' : ''}${m ? m + ' min' : ''}. ${es} endet um {${Math.floor(e / 60)}}:{${k8Pad(e % 60, 2)}} Uhr.`.replace(' h .', ' h.'),
 `${k8Uhr(a)} plus ${h ? h + ' h ' : ''}${m} min = ${k8Uhr(e)}.`, 'k8ze' + a + d, 'Wann ist es zu Ende? Schreib die Uhrzeit.');
 }
 
@@ -159661,7 +159710,7 @@ return nfLt(`Die ersten fünf Vielfachen von ${n}: ${[1, 2, 3, 4, 5].map(i => i 
 const K8_KLEID = [['T-Shirts', 'Hosen'], ['Mützen', 'Schals'], ['Eissorten', 'Waffeln'], ['Brotsorten', 'Beläge']];
 function k8Kombi(kl) {
 const t = R.int(0, kl >= 4 ? 3 : 1);
-if (t === 0) { const [x, y] = R.pick(K8_KLEID), a = R.int(2, 5), b = R.int(2, 4); return nfLt(`Lea hat ${a} ${x} und ${b} ${y}. Sie nimmt immer eins von jedem. Das sind {${a * b}} Möglichkeiten.`, `Zu jedem der ${a} ${x} passen ${b} ${y}: ${a} · ${b} = ${a * b}.`, 'k8kb' + x + a + b, 'Kombinieren: Wie viele Möglichkeiten gibt es?'); }
+if (t === 0) { const [x, y] = R.pick(K8_KLEID), a = R.int(2, 5), b = R.int(2, 4); return nfLt(`Lea hat ${a} ${x} und ${b} ${y}. Sie nimmt immer eins von jedem. Das sind {${a * b}} Möglichkeiten.`, `Die ${a} ${x} kann man mit je ${b} ${y} kombinieren: ${a} · ${b} = ${a * b}.`, 'k8kb' + x + a + b, 'Kombinieren: Wie viele Möglichkeiten gibt es?'); }
 if (t === 1) { const z = R.pick([[1, 2, 3], [2, 5, 7], [1, 4, 8]]); return nfLt(`Aus den Ziffern ${z.join(', ')} sollen dreistellige Zahlen werden. Jede Ziffer kommt genau einmal vor. Es gibt {6} Zahlen. Die größte ist {${z.slice().sort((p, q) => q - p).join('')}}.`, `Für die erste Stelle gibt es 3 Ziffern, dann 2, dann 1: 3 · 2 · 1 = 6.`, 'k8kz' + z.join(''), 'Kombinieren: Wie viele Möglichkeiten gibt es?'); }
 if (t === 2) { const n = R.int(3, 6); return nfLt(`${n} Kinder geben sich zur Begrüßung je einmal die Hand. Das sind {${n * (n - 1) / 2}} Handschläge.`, `Das erste Kind gibt ${n - 1} Kindern die Hand, das nächste noch ${n - 2} und so weiter: ${Array.from({ length: n - 1 }, (_, i) => n - 1 - i).join(' + ')} = ${n * (n - 1) / 2}.`, 'k8kh' + n, 'Kombinieren: Wie viele Möglichkeiten gibt es?'); }
 const a = R.int(2, 3), b = R.int(2, 3), c = R.int(2, 3); return nfLt(`In der Pizzeria gibt es ${a} Teigsorten, ${b} Soßen und ${c} Käsesorten. Für eine Pizza nimmt man von allem eins. Das sind {${a * b * c}} verschiedene Pizzen.`, `${a} · ${b} · ${c} = ${a * b * c}.`, 'k8kp' + a + b + c, 'Kombinieren: Wie viele Möglichkeiten gibt es?');
@@ -159758,15 +159807,15 @@ const K8_REDE = [['Kommst du mit', '?', 'fragt'], ['Wo ist mein Ball', '?', 'fra
 ['Das ist toll', '!', 'ruft'], ['Ich habe Hunger', '.', 'sagt'], ['Morgen scheint die Sonne', '.', 'sagt'], ['Heute backen wir Kekse', '.', 'erzählt'], ['Ich lese gern', '.', 'sagt'], ['Der Bus kommt gleich', '.', 'sagt']];
 const K8_MITTE = [['Heute', 'gehen wir in den Zoo', '.', 'sagt'], ['Wenn es regnet', 'bleiben wir drinnen', '.', 'sagt'], ['Komm', 'wir spielen Fangen', '!', 'ruft'], ['Morgen', 'backen wir einen Kuchen', '.', 'erzählt']];
 const K8_AUF = '{„}', K8_ZU = '{“}', k8Gr = s => s[0].toUpperCase() + s.slice(1);
-function k8RedeSatz(form) {
-const w = R.pick(K8_WER);
+function k8RedeSatz(form, schon) {
+schon = schon || new Set(); const w = R.pick(K8_WER.filter(x => !schon.has(x))); schon.add(w);
 if (form === 'mitte') { const [a, b, e, v] = R.pick(K8_MITTE); return { t: `${K8_AUF}${a}${K8_ZU}{,} ${v} ${w}{,} ${K8_AUF}${b}{${e}}${K8_ZU}`, voll: `„${a}“, ${v} ${w}, „${b}${e}“` }; }
-const [r, e, v] = R.pick(K8_REDE);
+const [r, e, v] = R.pick(K8_REDE.filter(x => !schon.has(x[0]))); schon.add(r);
 if (form === 'vorn') return { t: `${k8Gr(w)} ${v}{:} ${K8_AUF}${r}{${e}}${K8_ZU}`, voll: `${k8Gr(w)} ${v}: „${r}${e}“` };
 return { t: `${K8_AUF}${r}${e === '.' ? '' : `{${e}}`}${K8_ZU}{,} ${v} ${w}{.}`, voll: `„${r}${e === '.' ? '' : e}“, ${v} ${w}.` };
 }
 function k8RedeLt(kl) {
-const F = kl >= 4 ? R.shuffle(['vorn', 'hinten', 'mitte']).slice(0, 2) : R.shuffle(['vorn', 'hinten']), S = F.map(k8RedeSatz);
+const schon = new Set(), F = kl >= 4 ? R.shuffle(['vorn', 'hinten', 'mitte']).slice(0, 2) : R.shuffle(['vorn', 'hinten']), S = F.map(f => k8RedeSatz(f, schon));
 const q = mkLuecke({ prompt: 'Wörtliche Rede: Setz die fehlenden Satzzeichen ein.', visual: ksRegel('Was jemand sagt, steht zwischen „ und “. Begleitsatz vorn: Doppelpunkt. Begleitsatz hinten: Komma nach dem “.'), text: S.map(s => s.t).join(' ¶ '),
 explain: 'So ist es richtig: ' + S.map(s => s.voll).join('  '), key: 'k8rl' + S.map(s => s.voll).join('|') });
 q.extra = ':„“,.?!'; q.genau = true; return ksZeilen(q);
@@ -159805,7 +159854,7 @@ const K8_PERF = [['Lea {hat} ein Bild {gemalt}.', 'malen'], ['Tim {ist} schnell 
 function k8Perfekt() {
 const Z = ksPick(K8_PERF, 3);
 const q = mkLuecke({ prompt: 'Perfekt: Schreib die Form von haben oder sein und das Verb in die Lücken.', text: Z.map(([t, i]) => `${t} (${i})`).join(' ¶ '),
-explain: 'Bei Bewegungen von einem Ort zum anderen nimmst du meistens sein (ist gelaufen), sonst haben (hat gemalt). ' + Z.map(([t]) => t.replace(/[{}]/g, '')).join(' '), key: 'k8pf' + Z.map(z => z[1]).sort().join('|') });
+explain: 'Bei Bewegungen von einem Ort zum anderen nimmst du meistens sein (ist gelaufen), auch bei sein und bleiben (ist gewesen, ist geblieben), sonst haben (hat gemalt). ' + Z.map(([t]) => t.replace(/[{}]/g, '')).join(' '), key: 'k8pf' + Z.map(z => z[1]).sort().join('|') });
 q.genau = true; return ksZeilen(q);
 }
 const K8_PRON = [['Lea malt ein Bild.', 'Sie', 'malt sehr gern.'], ['Tim spielt Fußball.', 'Er', 'schießt ein Tor.'], ['Der Hund bellt laut.', 'Er', 'hat Hunger.'], ['Die Katze liegt auf dem Sofa.', 'Sie', 'schnurrt.'],
@@ -160261,7 +160310,7 @@ M('d5-kasus', [
 M('d5-rechtschreibung', [
 ['l', 'das oder dass?', 'Ich hoffe, {dass|das} {das|dass} Wetter morgen schön wird.', '„dass“ leitet den Nebensatz ein. „das Wetter“ ist ein Artikel.'],
 ['m', 'Markiere die Wörter, die großgeschrieben werden müssen.', '*beim* *schwimmen* habe ich etwas *tolles* erlebt.', 'Beim (Satzanfang), Schwimmen (nach „beim“), Tolles (nach „etwas“).'],
-['k', 's, ss oder ß? Ergänze in Gedanken.', [['ß', ['Fu…', 'grü…en', 'drau…en']], ['ss', ['Flu…', 'mü…en', 'Ki…en']], ['s', ['Gra…', 'Ho…e', 'Mau…']]], 'Nach langem Vokal oder Doppellaut: ß. Nach kurzem Vokal: ss. Stimmhaftes s: s.'],
+['k', 's, ss oder ß? Ergänze in Gedanken.', [['ß', ['Fu…', 'grü…en', 'drau…en']], ['ss', ['Flu…', 'mü…en', 'Ki…en']], ['s', ['Gra…', 'Ho…e', 'Mau…']]], 'Nach langem Vokal oder Doppellaut: ß. Nach kurzem Vokal: ss. Gras, Hose und Maus haben ein einfaches s: Verlängere, dann hörst du es weich: Gräser, Hosen, Mäuse.'],
 ['e', 'Setze richtig ein: „Es gibt nichts (neu) unter der Sonne.“', ['Neues'], 'Nach „nichts“ wird das Adjektiv zum Nomen und großgeschrieben.', { gross: true }]]);
 M('d5-satzglieder', [
 ['m', 'Markiere das Prädikat. Achtung, es hat zwei Teile!', 'Morgen *fängt* die Theater-AG um acht Uhr *an*.', 'Trennbare Verben bilden eine Klammer: fängt … an.'],
@@ -160594,7 +160643,7 @@ M('m5-rechnen', [['o', 'Rechne in der richtigen Reihenfolge: 3 + 4 · (5 − 2)�
 M('m5-runden', [['z', 'Runde 47 384 auf …', [['Zehner', '47 380'], ['Hunderter', '47 400'], ['Tausender', '47 000'], ['Zehntausender', '50 000']], 'Die Ziffer rechts daneben entscheidet.']]);
 M('m5-schriftlich', [['o', 'Schriftliche Division 852 : 4 Schritt für Schritt', ['8 : 4 = 2', '5 : 4 = 1, Rest 1', '12 : 4 = 3', 'Ergebnis: 213'], 'Den Rest nimmt man mit zur nächsten Ziffer.']]);
 M('m5-symmetrie', [['k', 'Achsensymmetrisch?', [['ja', ['Quadrat', 'Kreis', 'gleichschenkliges Dreieck']], ['nein', ['allgemeines Parallelogramm', 'unregelmäßiges Dreieck', 'der Buchstabe F']]], 'Ein allgemeines Parallelogramm ist nur punktsymmetrisch.'], ['e', 'Wie viele Symmetrieachsen hat ein Quadrat?', '4', 'Zwei Mittellinien und zwei Diagonalen.']]);
-M('m5-teilbarkeit', [['k', 'Durch 9 teilbar?', [['ja', ['729', '8 001', '18 018']], ['nein', ['728', '1 234', '5 555']]], 'Quersumme durch 9 teilbar: Zahl durch 9 teilbar.'], ['e', 'Wie heißt der größte gemeinsame Teiler von 24 und 36?', '12', 'Teiler von 24 und 36: 1, 2, 3, 4, 6, 12.'], ['e', 'Wie heißt das kleinste gemeinsame Vielfache von 4 und 6?', '12', 'Vielfache von 4: 4, 8, 12. Von 6: 6, 12.']]);
+M('m5-teilbarkeit', [['k', 'Durch 9 teilbar?', [['ja', ['729', '8 001', '18 018']], ['nein', ['728', '1 234', '5 555']]], 'Quersumme durch 9 teilbar: Zahl durch 9 teilbar.'], ['e', 'Wie heißt der größte gemeinsame Teiler von 24 und 36?', '12', 'Teiler von 24 und 36: 1, 2, 3, 4, 6, 12.'], ['e', 'Wie heißt das kleinste gemeinsame Vielfache von 6 und 8?', '24', 'Vielfache von 6: 6, 12, 18, 24. Von 8: 8, 16, 24.']]);
 M('m5-zahlen', [['z', 'Zahlwort und Zahl', [['eine Million', '1 000 000'], ['eine Milliarde', '1 000 000 000'], ['hunderttausend', '100 000']], 'Eine Milliarde hat neun Nullen.'], ['e', 'Schreibe als Zahl: drei Millionen zwanzigtausendfünf', '3020005', '3 020 005.']]);
 M('m6-brueche', [['o', 'Ordne von klein nach groß.', ['1/4', '1/3', '1/2', '2/3', '3/4'], 'Auf gleichen Nenner bringen hilft.'], ['k', 'Größer oder kleiner als 1/2?', [['größer', ['3/5', '5/8', '7/12']], ['kleiner', ['2/5', '3/8', '5/12']]], 'Vergleiche den Zähler mit der Hälfte des Nenners.']]);
 M('m6-bruchplus', [['l', 'Ergänze.', '1/3 + 1/4 = {7/12|2/7|1/12}', 'Hauptnenner 12: 4/12 + 3/12 = 7/12.']],
@@ -173302,10 +173351,10 @@ hint = s < q.ziel ? 'Rechts ist es noch zu leicht.' : s > q.ziel ? 'Rechts ist e
 } else if (q.kind === 'spiegel') {
 const z = new Set(q.ziel); T.bad = new Set([...T.an].filter(k => !z.has(k))); const fehlt = q.ziel.filter(k => !T.an.has(k)).length;
 ok = !T.bad.size && !fehlt;
-hint = T.bad.size && fehlt ? `${T.bad.size} ${T.bad.size === 1 ? 'Kästchen ist' : 'Kästchen sind'} falsch, und es fehlen noch ${fehlt}.` : T.bad.size ? `${T.bad.size} ${T.bad.size === 1 ? 'Kästchen ist' : 'Kästchen sind'} falsch.` : `Es fehlen noch ${fehlt} Kästchen.`;
+hint = T.bad.size && fehlt ? `${T.bad.size} ${T.bad.size === 1 ? 'Kästchen ist' : 'Kästchen sind'} falsch, und es ${fehlenNoch(fehlt)}.` : T.bad.size ? `${T.bad.size} ${T.bad.size === 1 ? 'Kästchen ist' : 'Kästchen sind'} falsch.` : `Es ${fehlenNoch(fehlt)} Kästchen.`;
 } else {
-if (q.modus === 'anzahl') { ok = T.an.size === q.anzahl; hint = T.an.size < q.anzahl ? `Das sind ${T.an.size}. Es fehlen noch ${q.anzahl - T.an.size}.` : `Das sind ${T.an.size}, das sind ${T.an.size - q.anzahl} zu viel.`; }
-else { const z = new Set(q.ziel); T.bad = new Set([...T.an].filter(k => !z.has(k))); const fehlt = q.ziel.filter(k => !T.an.has(k)).length; ok = !T.bad.size && !fehlt; hint = q.modus === 'eins' ? 'Das ist noch nicht das richtige Feld. Zähl die Schritte noch einmal.' : T.bad.size ? 'Die roten Kästchen stimmen nicht.' : `Es fehlen noch ${fehlt} Kästchen.`; }
+if (q.modus === 'anzahl') { ok = T.an.size === q.anzahl; hint = T.an.size < q.anzahl ? `${T.an.size === 1 ? 'Das ist 1' : 'Das sind ' + T.an.size}. Es ${fehlenNoch(q.anzahl - T.an.size)}.` : `Das sind ${T.an.size}, ${T.an.size - q.anzahl === 1 ? 'das ist 1' : 'das sind ' + (T.an.size - q.anzahl)} zu viel.`; }
+else { const z = new Set(q.ziel); T.bad = new Set([...T.an].filter(k => !z.has(k))); const fehlt = q.ziel.filter(k => !T.an.has(k)).length; ok = !T.bad.size && !fehlt; hint = q.modus === 'eins' ? 'Das ist noch nicht das richtige Feld. Zähl die Schritte noch einmal.' : T.bad.size ? 'Die roten Kästchen stimmen nicht.' : `Es ${fehlenNoch(fehlt)} Kästchen.`; }
 }
 if (ok) { T.lock.add(1); T.bad.clear(); fxRender(); answer(true, T.tries > 0); return; }
 T.tries++; Sound.bad();
@@ -173406,7 +173455,7 @@ const a = R.int(56, 95), b = R.int(12, a - 20); return mkFeld({ prompt: `Färbe 
 }
 const [w, h] = R.pick([[4, 3], [6, 2], [5, 4], [6, 4], [8, 3]]), N = w * h;
 const teiler = [2, 3, 4, 5, 6, 8, 10, 12].filter(d => N % d === 0 && d > 1), d = R.pick(teiler), z = R.int(1, d - 1);
-if (lv === 3) return mkFeld({ prompt: `Färbe ${z}/${d} der Kästchen.`, w, h, anzahl: N / d * z, klein: true, explain: `${N} : ${d} = ${N / d}, und ${z} mal davon sind ${N / d * z}.` });
+if (lv === 3) return mkFeld({ prompt: `Färbe ${z}/${d} der Kästchen.`, w, h, anzahl: N / d * z, klein: true, explain: z === 1 ? `${N} : ${d} = ${N / d}.` : `${N} : ${d} = ${N / d}, und ${z}-mal so viel sind ${N / d * z}.` });
 const p = R.pick([10, 20, 25, 50, 75].filter(x => N * x % 100 === 0)) || 50; return mkFeld({ prompt: `Färbe ${p} % der Kästchen.`, w, h, anzahl: N * p / 100, klein: true, explain: `${p} % von ${N} sind ${N * p / 100}.` });
 }
 lxReg('lxfeld', { g: 'm-zahlen', t: 'Färben und Teilen', d: 'Hunderterfeld, Hälften, Viertel und Brüche färben', i: '🟩', gen: lxGenFeld, max: 4, start: [1, 1, 2, 3], klv: [2, 3, 4, 5] });
@@ -173662,26 +173711,30 @@ lxReg('lxwortart', { g: 'd-grammatik', t: 'Wortarten-Sortierer', d: 'Nomen, Verb
 
 
 
-const LX_VERBEN = [['laufen', 'läuft', 'lief', 'ist', 'gelaufen'], ['spielen', 'spielt', 'spielte', 'hat', 'gespielt'], ['gehen', 'geht', 'ging', 'ist', 'gegangen'], ['lesen', 'liest', 'las', 'hat', 'gelesen'],
-['schreiben', 'schreibt', 'schrieb', 'hat', 'geschrieben'], ['singen', 'singt', 'sang', 'hat', 'gesungen'], ['fahren', 'fährt', 'fuhr', 'ist', 'gefahren'], ['essen', 'isst', 'aß', 'hat', 'gegessen'],
-['trinken', 'trinkt', 'trank', 'hat', 'getrunken'], ['schwimmen', 'schwimmt', 'schwamm', 'ist', 'geschwommen'], ['finden', 'findet', 'fand', 'hat', 'gefunden'], ['malen', 'malt', 'malte', 'hat', 'gemalt'],
-['springen', 'springt', 'sprang', 'ist', 'gesprungen'], ['fliegen', 'fliegt', 'flog', 'ist', 'geflogen'], ['sehen', 'sieht', 'sah', 'hat', 'gesehen'], ['rufen', 'ruft', 'rief', 'hat', 'gerufen'],
-['bringen', 'bringt', 'brachte', 'hat', 'gebracht'], ['denken', 'denkt', 'dachte', 'hat', 'gedacht'], ['kommen', 'kommt', 'kam', 'ist', 'gekommen'], ['schlafen', 'schläft', 'schlief', 'hat', 'geschlafen'],
-['backen', 'backt', 'backte', 'hat', 'gebacken'], ['tragen', 'trägt', 'trug', 'hat', 'getragen'], ['werfen', 'wirft', 'warf', 'hat', 'geworfen'], ['helfen', 'hilft', 'half', 'hat', 'geholfen']];
-const LX_SUBJ = ['Lena', 'Der Hund', 'Mein Opa', 'Die Katze', 'Tim', 'Unsere Lehrerin', 'Das Baby', 'Der Pirat'];
+
+
+const LX_VERBEN = [['laufen', 'läuft', 'lief', 'ist', 'gelaufen', 'schnell', 'mhk'], ['spielen', 'spielt', 'spielte', 'hat', 'gespielt', 'mit dem Ball', 'mhkb'], ['gehen', 'geht', 'ging', 'ist', 'gegangen', 'in den Park', 'm'],
+['lesen', 'liest', 'las', 'hat', 'gelesen', 'ein Buch', 'm'], ['schreiben', 'schreibt', 'schrieb', 'hat', 'geschrieben', 'eine Karte', 'm'], ['singen', 'singt', 'sang', 'hat', 'gesungen', 'ein Lied', 'm'],
+['fahren', 'fährt', 'fuhr', 'ist', 'gefahren', 'mit dem Rad', 'm'], ['essen', 'isst', 'aß', 'hat', 'gegessen', 'einen Apfel', 'm'], ['trinken', 'trinkt', 'trank', 'hat', 'getrunken', 'Wasser', 'mhkb'],
+['schwimmen', 'schwimmt', 'schwamm', 'ist', 'geschwommen', 'im See', 'mh'], ['finden', 'findet', 'fand', 'hat', 'gefunden', 'einen Stein', 'mh'], ['malen', 'malt', 'malte', 'hat', 'gemalt', 'ein Bild', 'm'],
+['springen', 'springt', 'sprang', 'ist', 'gesprungen', 'über den Bach', 'mhk'], ['fliegen', 'fliegt', 'flog', 'ist', 'geflogen', 'nach Spanien', 'm'], ['sehen', 'sieht', 'sah', 'hat', 'gesehen', 'einen Vogel', 'mhkb'],
+['rufen', 'ruft', 'rief', 'hat', 'gerufen', 'laut', 'm'], ['bringen', 'bringt', 'brachte', 'hat', 'gebracht', 'einen Kuchen', 'm'], ['denken', 'denkt', 'dachte', 'hat', 'gedacht', 'an Oma', 'm'],
+['kommen', 'kommt', 'kam', 'ist', 'gekommen', 'nach Hause', 'mhk'], ['schlafen', 'schläft', 'schlief', 'hat', 'geschlafen', 'lange', 'mhkb'], ['backen', 'backt', 'backte', 'hat', 'gebacken', 'Brot', 'm'],
+['tragen', 'trägt', 'trug', 'hat', 'getragen', 'eine Tasche', 'm'], ['werfen', 'wirft', 'warf', 'hat', 'geworfen', 'den Ball', 'm'], ['helfen', 'hilft', 'half', 'hat', 'geholfen', 'Oma', 'm']];
+const LX_SUBJ = { m: ['Lena', 'Mein Opa', 'Tim', 'Unsere Lehrerin', 'Der Pirat'], h: ['Der Hund'], k: ['Die Katze'], b: ['Das Baby'] };
 function lxGenZeit(ctx) {
-const lv = ctx.lv, v = R.pick(LX_VERBEN), s = R.pick(LX_SUBJ);
-const prae = `${s} ${v[1]}.`, praet = `${s} ${v[2]}.`, perf = `${s} ${v[3]} ${v[4]}.`, plusq = `${s} ${v[3] === 'ist' ? 'war' : 'hatte'} ${v[4]}.`, fut = `${s} wird ${v[0]}.`;
+const lv = ctx.lv, v = R.pick(LX_VERBEN), s = R.pick(v[6].split('').flatMap(g => LX_SUBJ[g])), o = v[5], aux2 = v[3] === 'ist' ? 'war' : 'hatte';
+const prae = `${s} ${v[1]} ${o}.`, praet = `${s} ${v[2]} ${o}.`, perf = `${s} ${v[3]} ${o} ${v[4]}.`, plusq = `${s} ${aux2} ${o} ${v[4]}.`, fut = `${s} wird ${o} ${v[0]}.`;
 if (lv === 1) {
-if (R.chance(.5)) return mkChoice({ prompt: `Heute: „${prae}“ Wie heißt es gestern?`, answer: praet, wrong: [`${s} ${v[0]}.`, `${s} ${v[1]}e.`, fut].filter(x => x !== praet), explain: `Gestern: ${praet} (Präteritum)`, key: 'lxz1' + v[0] + s });
+if (R.chance(.5)) return mkChoice({ prompt: `Heute: „${prae}“ Wie heißt es gestern?`, answer: praet, wrong: [`${s} ${v[0]} ${o}.`, `${s} ${v[1]}e ${o}.`, fut].filter(x => x !== praet), explain: `Gestern: ${praet} (Präteritum)`, key: 'lxz1' + v[0] + s });
 return mkChoice({ prompt: `Welcher Satz steht in der Vergangenheit?`, answer: praet, wrong: [prae, fut], explain: `${v[2]} ist die Vergangenheit von ${v[0]}.`, key: 'lxz1b' + v[0] + s });
 }
 if (lv === 2) {
-if (R.chance(.5)) return mkChoice({ prompt: `Setze ins Perfekt: „${prae}“`, answer: perf, wrong: [`${s} ${v[3] === 'ist' ? 'hat' : 'ist'} ${v[4]}.`, praet, `${s} ${v[3]} ${v[0]}.`], explain: `Perfekt mit ${v[3]}: ${perf}`, key: 'lxz2' + v[0] + s });
+if (R.chance(.5)) return mkChoice({ prompt: `Setze ins Perfekt: „${prae}“`, answer: perf, wrong: [`${s} ${v[3] === 'ist' ? 'hat' : 'ist'} ${o} ${v[4]}.`, praet, `${s} ${v[3]} ${o} ${v[0]}.`], explain: `Perfekt mit ${v[3]}: ${perf}`, key: 'lxz2' + v[0] + s });
 const z = R.pick([['Präsens', prae], ['Präteritum', praet], ['Perfekt', perf]]); return mkChoice({ prompt: `In welcher Zeitform steht der Satz? „${z[1]}“`, answer: z[0], wrong: ['Präsens', 'Präteritum', 'Perfekt', 'Futur'].filter(x => x !== z[0]), fixed: true, order: ['Präsens', 'Präteritum', 'Perfekt', 'Futur'], explain: `„${z[1]}“ steht im ${z[0]}.`, key: 'lxz2b' + z[1] });
 }
 const z = R.pick([['Präsens', prae], ['Präteritum', praet], ['Perfekt', perf], ['Plusquamperfekt', plusq], ['Futur', fut]]);
-if (lv === 3 && R.chance(.5)) return mkChoice({ prompt: `Setze ins Plusquamperfekt: „${praet}“`, answer: plusq, wrong: [perf, `${s} ${v[3] === 'ist' ? 'hatte' : 'war'} ${v[4]}.`, fut], explain: `Plusquamperfekt: ${v[3] === 'ist' ? 'war' : 'hatte'} + ${v[4]}.`, key: 'lxz3' + v[0] + s });
+if (lv === 3 && R.chance(.5)) return mkChoice({ prompt: `Setze ins Plusquamperfekt: „${praet}“`, answer: plusq, wrong: [perf, `${s} ${v[3] === 'ist' ? 'hatte' : 'war'} ${o} ${v[4]}.`, fut], explain: `Plusquamperfekt: ${aux2} + ${v[4]}.`, key: 'lxz3' + v[0] + s });
 return mkChoice({ prompt: `Welche Zeitform? „${z[1]}“`, answer: z[0], wrong: ['Präsens', 'Präteritum', 'Perfekt', 'Plusquamperfekt', 'Futur'].filter(x => x !== z[0]).slice(0, 3), explain: `„${z[1]}“ steht im ${z[0]}.`, key: 'lxz3b' + z[1] });
 }
 lxReg('lxzeit', { g: 'd-grammatik', t: 'Zeitformen-Profi', d: 'Gegenwart, Vergangenheit, Perfekt und mehr', i: '⏳', gen: lxGenZeit, max: 4, start: [1, 1, 2, 3], klv: [2, 3, 4, 5] });
@@ -173737,7 +173790,7 @@ const LX_TEXTE = {
 LX_TEXTE[4] = LX_TEXTE[3];
 function lxGenLesen(ctx) {
 const lv = Math.min(4, ctx.lv), [titel, text, fragen] = R.pick(LX_TEXTE[lv]), [f, ok, falsch] = R.pick(fragen);
-return mkChoice({ prompt: f, visual: `<div class="q-text" style="text-align:left;max-width:680px;margin:0 auto;font-size:17px;line-height:1.5;background:#fffdf3;border-radius:14px;padding:12px 16px"><b>${esc(titel)}</b><br>${esc(text)}</div>`, answer: ok, wrong: falsch, layout: 'grid2', explain: `Lies die Stelle im Text noch einmal: ${ok}`, key: 'lxle|' + titel + '|' + f });
+return mkChoice({ prompt: f, visual: `<div class="q-text" style="text-align:left;max-width:680px;margin:0 auto;font-size:17px;line-height:1.5;background:#fffdf3;border-radius:14px;padding:12px 16px"><b>${esc(titel)}</b><br>${esc(text)}</div>`, answer: ok, wrong: falsch, layout: 'grid2', explain: `Lies im Text noch einmal genau nach. Richtig ist: ${ok}`, key: 'lxle|' + titel + '|' + f });
 }
 lxReg('lxlesen', { g: 'd-lesen', t: 'Lese-Detektiv', d: 'Längere Texte lesen und Fragen beantworten', i: '🕵️', gen: lxGenLesen, max: 4, start: [1, 1, 2, 3], klv: [2, 3, 4, 5] });
 
@@ -173994,7 +174047,7 @@ gen: [
 () => { const x = R.int(6, 40), m = R.int(2, 5), p = R.int(3, 25), e = x * m + p; return ['e', `Ich denke mir eine Zahl, nehme sie mal ${m} und addiere ${p}. Ich erhalte ${e}. Wie heißt meine Zahl?`, String(x), `Rückwärts: ${e} − ${p} = ${e - p}, ${e - p} : ${m} = ${x}.`]; },
 () => { const a = R.int(12, 60), b = R.int(3, 9), c = R.int(2, 9), d = R.int(5, 40); const e = (a + b * c) - d; return ['e', `Berechne: ${a} + ${b} · ${c} − ${d}`, String(e), `Punkt vor Strich: ${b} · ${c} = ${b * c}, dann ${a} + ${b * c} − ${d} = ${e}.`]; },
 () => { const a = R.int(3, 12), b = R.int(2, 9), c = R.int(2, 6); return ['e', `Berechne: (${a} + ${b}) · ${c}`, String((a + b) * c), `Klammer zuerst: ${a + b} · ${c} = ${(a + b) * c}.`]; },
-() => { const n = R.int(3, 8), p = R.int(4, 15), geld = R.pick([50, 100]); if (n * p >= geld) return null; return ['e', `Mia kauft ${n} Hefte zu je ${p} € und zahlt mit ${geld} €. Wie viel Euro bekommt sie zurück?`, String(geld - n * p), `${n} · ${p} € = ${n * p} €. ${geld} € − ${n * p} € = ${geld - n * p} €.`]; },
+() => { const n = R.int(3, 8), p = R.int(4, 15), geld = R.pick([50, 100]), ware = p <= 5 ? 'Hefte' : p <= 9 ? 'Malblöcke' : 'Bücher'; if (n * p >= geld) return null; return ['e', `Mia kauft ${n} ${ware} zu je ${p} € und zahlt mit ${geld} €. Wie viel Euro bekommt sie zurück?`, String(geld - n * p), `${n} · ${p} € = ${n * p} €. ${geld} € − ${n * p} € = ${geld - n * p} €.`]; },
 () => { const m = R.int(10, 40); const s = 3 * m + 3; return ['e', `Die Summe von drei aufeinanderfolgenden Zahlen ist ${gymN(s)}. Wie heißt die kleinste?`, String(m), `Die mittlere Zahl ist ${s} : 3 = ${m + 1}. Die kleinste ist ${m}.`]; },
 () => { const b = R.int(3, 12), k = R.int(2, 4), u = 2 * (b + k * b); return ['e', `Ein Rechteck ist ${k}-mal so lang wie breit. Der Umfang ist ${u} cm. Wie breit ist es in cm?`, String(b), `Umfang = 2 · (b + ${k}b) = ${2 * (k + 1)}b = ${u}, also b = ${b}.`]; },
 () => { const st = R.int(7, 10), mi = R.pick([5, 15, 25, 35, 45, 55]), dauer = R.int(70, 200), ende = st * 60 + mi + dauer, eh = Math.floor(ende / 60), em = ende % 60;
