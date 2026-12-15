@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Iu7qr6VNPLeiGwy2YfVgx2R/N7teRonOJmNVNnBqEPg=' 'sha256-62uHrIEfCRpuKICENEqbxgPSFyFKCWy6R9QRyFXaQ1Y=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Q2Bngs1uNRLbgxwaJ2+kx5VmeeyD7+9kk8lUQ9udl1s=' 'sha256-YxY5ZIj+65pxQ0WNTBPkU6t88HDnqJ3WGTmvbazaswo=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -7144,6 +7144,17 @@ font-size: clamp(16px, 2.3vw, 20px); text-shadow: 0 1px 0 rgba(0, 0, 0, .35); bo
 .ub-blatt.amb-blatt { display: block; padding: 0; }
 .ub-blatt.amb-blatt svg { display: block; width: 184mm; height: 270mm; }
 @media (max-width: 600px) { .amb-druck { padding: 8px 10px; gap: 8px; } .amb-druck #ambZahl { font-size: 14px; line-height: 1.2; } .amb-kb { min-height: 42px; padding: 0 13px; font-size: 15px; } }
+.mst-kopf { text-align: center; margin-bottom: 6px; }
+.mst-schritt { display: inline-block; padding: 3px 12px; border-radius: 999px; background: rgba(240, 160, 48, .2); color: var(--ink); font-weight: 800; font-size: 14px; }
+.mst-gruppen { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; align-items: flex-start; margin: 8px auto; max-width: 640px; }
+.mst-g { display: grid; grid-template-columns: repeat(var(--c), auto); gap: 2px 3px; padding: 6px 8px; border: 3px solid #f0a030; border-radius: 16px; background: rgba(240, 160, 48, .12); font-size: var(--f, 26px); line-height: 1.15; }
+.mst-g i { display: block; width: calc(var(--f, 26px) * .6); height: calc(var(--f, 26px) * .6); margin: 2px; border-radius: 50%; background: #e0457b; }
+.mst-muenzen { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 560px; margin: 8px auto; }
+.mst-muenze { width: 54px; height: 54px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #ffe7a0, #d9a520); border: 3px solid #a87a12; color: #4a3200; font-weight: 900; font-size: 13px; display: flex; align-items: center; justify-content: center; }
+.mst-haende { font-size: 40px; letter-spacing: 4px; text-align: center; max-width: 560px; margin: 4px auto; line-height: 1.25; }
+.mst-word { text-align: center; font-family: var(--f-display); font-weight: 800; font-size: clamp(26px, 4.4vw, 40px); margin: 6px 0; }
+.nx-st-z .mst-gruppen { margin: 2px auto; gap: 6px; }
+.nx-st-z .mst-g { --f: 15px !important; padding: 3px 5px; border-width: 2px; }
 .mt-page { display: grid; gap: 16px; }
 .mt-tricks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
 .mt-tab { position: relative; display: flex; align-items: center; gap: 8px; text-align: left; font: inherit; color: inherit; min-height: 60px; padding: 10px 12px; border-radius: 16px; border: 3px solid var(--line); background: var(--surface); cursor: pointer; }
@@ -11198,8 +11209,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.60.0';
-var MAP = {"probe":0,"files":[[11188,"fehler_kern.js"],[11478,null],[11480,"data.js"],[12289,"data_more.js"],[12668,"data_su2.js"],[12898,"data_es.js"],[13271,"data_wissen.js"],[13473,"data_v21.js"],[14162,"data_v24.js"],[14659,"data_v25.js"],[15150,"data_v26.js"],[15249,"data_v29.js"],[15561,"data_v30.js"],[15922,"data_v31.js"],[16228,"data_kunst.js"],[16425,"data_v214.js"],[16528,"data_v216.js"],[16821,"schrift.js"],[17125,"eingabe.js"],[17336,"data_k34m.js"],[17859,"data_k34d.js"],[18213,"data_k34s.js"],[18671,"data_v224.js"],[19546,"data_v225w.js"],[19915,"data_v225k.js"],[20359,"data_herz.js"],[20713,"data_fb226.js"],[20856,"data_tf226.js"],[21063,"data_v227a.js"],[22171,"data_v227b.js"],[23125,"data_h28b.js"],[23165,"data_l28a.js"],[24031,"data_l28b.js"],[25211,"data_schaetz.js"],[25693,"data_party8.js"],[25743,"data_alce.js"],[26418,"data_alce2.js"],[26667,"data_alce3.js"],[27084,"data_alce4.js"],[27910,"registry.js"],[28424,"app.js"],[29787,"fun.js"],[30388,"fun2.js"],[30704,"atelier.js"],[31078,"kunst225.js"],[31268,"herz.js"],[31632,"reise.js"],[31934,"iglu.js"],[32100,"offline.js"],[32282,"party.js"],[32766,"meine.js"],[33122,"loeffel.js"],[33293,"trend.js"],[33835,"fun228a.js"],[34697,"fun228b.js"],[35374,"kueche.js"],[36413,"stimme.js"],[36468,"klassen.js"],[36621,"freunde_vorab.js"],[36642,"mut.js"],[37064,"schule.js"],[37553,"fussball226.js"],[37875,"schaetzen.js"],[38306,"party8.js"],[38925,"tiere.js"],[39384,"fussball232.js"],[39599,"party8b.js"],[39901,"weg.js"],[40122,"px.js"],[40578,"px_fein.js"],[40655,"px_data.js"],[40912,"pxwelt.js"],[40996,"px_abenteuer.js"],[41829,"px_abenteuer2.js"],[42584,"px_abenteuer3.js"],[42975,"px_abenteuer4.js"],[43185,"px_baukasten.js"],[43312,"px_abenteuer_fein.js"],[43541,"px_abenteuer_fein2.js"],[43893,"px_abenteuer5.js"],[44300,"px_abenteuer6.js"],[44577,"px_abenteuer7.js"],[44933,"px_level300.js"],[45484,"px_schwach300.js"],[45558,"px_zwei300.js"],[45672,"px_abenteuer8.js"],[46029,"px_abenteuer9.js"],[46383,"px_level660.js"],[46724,"px_abenteuer10.js"],[46873,"px_level730.js"],[46962,"px_abenteuer11.js"],[47116,"px_level740.js"],[47205,"px_geist740.js"],[47301,"px_abenteuer12.js"],[47447,"px_level760.js"],[47536,"px_abenteuer13.js"],[47672,"px_level770.js"],[47761,"px_abenteuer14.js"],[47885,"px_level7130.js"],[47974,"px_abenteuer15.js"],[48141,"px_level7180.js"],[48407,"px_abenteuer16.js"],[48638,"px_level7270.js"],[48812,"px_abenteuer17.js"],[49012,"px_level7440.js"],[49101,"px_abenteuer18.js"],[49267,"px_level7460.js"],[49356,"lumicheckt300.js"],[49549,"schreiben300.js"],[49763,"rechenkarte300.js"],[49883,"einmaleins730.js"],[50060,"lerncheck300.js"],[50283,"material300.js"],[50613,"lernweg300.js"],[51137,"px_ski.js"],[51779,"px_wurf.js"],[52308,"px_insel.js"],[53509,"px_kicker.js"],[54444,"px_eis.js"],[55430,"px_run.js"],[56746,"px_brk.js"],[57708,"px_pol.js"],[59059,"px_frog.js"],[60319,"px_angel.js"],[61634,"px_golf.js"],[62668,"px_tauch.js"],[63933,"px_hockey.js"],[64889,"px_lab.js"],[66224,"px_plopp.js"],[67430,"px_stadion.js"],[68941,"px_stadion2.js"],[68993,"px_training.js"],[69362,"cm.js"],[69852,"cmwelt.js"],[69908,"cm_baeck.js"],[70701,"cm_bahn.js"],[71465,"cm_detek.js"],[72182,"cm_markt.js"],[72895,"ff.js"],[73052,"ff_mathe.js"],[75042,"ff_deutsch.js"],[76634,"ff_sach_a.js"],[78894,"ff_sach_b.js"],[81124,"ff_sprachen.js"],[83536,"zm.js"],[84449,"tt.js"],[84662,"data_tagebuch.js"],[84705,"data_hoerspiel.js"],[84864,"leseecke.js"],[85191,"kt.js"],[85494,"comicbuch.js"],[85772,"alce.js"],[85935,"alce_aufg.js"],[86126,"formen.js"],[86577,"data_formen.js"],[86818,"data_formen2.js"],[87040,"spielzeit.js"],[87262,"data_faktmeinung.js"],[87381,"data_es248.js"],[87668,"data_en249.js"],[87907,"data_wissen249.js"],[88338,"data_kunst249.js"],[88621,"data_fussball250.js"],[88746,"data_werte252.js"],[88999,"data_lesen252.js"],[89060,"data_k34_252.js"],[89146,"art254.js"],[89264,"data_werte255.js"],[89402,"data_lesen255.js"],[89538,"forscher255.js"],[89686,"zufall250.js"],[89732,"stufe259.js"],[89742,"advent.js"],[90005,"wdh.js"],[90103,"eswarm288.js"],[90154,"abwechslung294.js"],[90229,"bilder293a.js"],[90319,"bilder293b.js"],[90449,"bilder293c.js"],[90547,"bilder293d.js"],[90669,"bilder293e.js"],[90833,"bilder293f.js"],[90914,"bilder292.js"],[91360,"denk.js"],[91397,"data_viaje265.js"],[91540,"klassenarbeit.js"],[91673,"quizduell.js"],[91796,"neu267.js"],[92061,"prog.js"],[92166,"lernstand.js"],[92233,"blatt.js"],[92335,"uebung295.js"],[92657,"schuh296.js"],[92865,"uebung297.js"],[93252,"minus298.js"],[93493,"schrift299.js"],[93621,"data_es271.js"],[93735,"plus269.js"],[93829,"schach.js"],[94061,"schachtaktik.js"],[94313,"schachreise740.js"],[94398,"fun270.js"],[94561,"data_neu274.js"],[94778,"plus272.js"],[94832,"spiele274.js"],[94955,"kasten.js"],[95059,"erklaer.js"],[95172,"apa.js"],[95253,"neu276.js"],[95394,"spiele276.js"],[95444,"neu277.js"],[95623,"spiele277.js"],[95878,"lernen278.js"],[96149,"spiele278.js"],[96492,"lernen279.js"],[96818,"lernen279b.js"],[97227,"spanisch280.js"],[97519,"spanisch283.js"],[97752,"mehr281.js"],[97898,"grafik280.js"],[98277,"tiefsee280.js"],[98555,"abenteuer280.js"],[98767,"abenteuer281.js"],[98879,"design281.js"],[99011,"party281.js"],[99142,"grafik281.js"],[99359,"traumtor292.js"],[99566,"kart293.js"],[99843,"lumi_live.js"],[99959,"sicher.js"],[100143,"stil.js"],[100197,"zurueck287.js"],[100240,"nfbilder300.js"],[100403,"formen300.js"],[101014,"musik300.js"],[101226,"lernweg300b.js"],[101349,"lernweg300c.js"],[101509,"espanol300.js"],[101615,"fabel310_bild.js"],[101866,"fabel310.js"],[102257,"eisbude310.js"],[102483,"turbo310.js"],[102688,"sumo310.js"],[102823,"beifahrer310.js"],[102898,"dreier310.js"],[103014,"ring310.js"],[103123,"loch330.js"],[103473,"reise340.js"],[103543,"fisch340.js"],[104099,"rutsche340.js"],[104510,"knobel340.js"],[104748,"frucht350.js"],[105112,"vulkan350.js"],[105355,"delfin350.js"],[105550,"musik350.js"],[105720,"arcade360.js"],[105836,"strasse360.js"],[106132,"blasen360.js"],[106340,"meer360.js"],[106509,"spirale360.js"],[106673,"sterne360.js"],[106880,"alt360a.js"],[107150,"alt360b.js"],[107343,"alt360c.js"],[107597,"alt360d.js"],[107760,"alt370a.js"],[107957,"alt370b.js"],[108161,"alt370c.js"],[108299,"gl390.js"],[108542,"lauf390.js"],[109051,"ab3_level.js"],[109396,"abenteuer400.js"],[109890,"figuren410.js"],[109985,"kart410.js"],[110338,"show410.js"],[110653,"ball410.js"],[110966,"fussball420.js"],[111391,"farbe420.js"],[111672,"flug430.js"],[111862,"sport430.js"],[112233,"insel440.js"],[112513,"buddel440.js"],[112872,"party450.js"],[113280,"tiere450.js"],[113692,"malbuch460a.js"],[114015,"malbuch460b.js"],[114274,"malbuch460c.js"],[114379,"malkunst590.js"],[114921,"malweihn7180.js"],[115332,"malweihn7230.js"],[115663,"malweich7240.js"],[116207,"malweich7250.js"],[116537,"malszene7260.js"],[117347,"malprofi7590.js"],[118124,"airhockey470.js"],[118401,"zwei480.js"],[118435,"minigolf480.js"],[118712,"schneeball480.js"],[119010,"billard480.js"],[119235,"kissen490.js"],[119581,"gleiter490.js"],[119955,"koch490.js"],[120389,"pxzwei501.js"],[120412,"belohnung311.js"],[120573,"belohnung480.js"],[120656,"einst502.js"],[120697,"pixmal510_bilder.js"],[121009,"pixmal530_bilder.js"],[121131,"pixmal7180_bilder.js"],[121171,"pixmal510.js"],[121773,"druck311.js"],[121955,"zwei580.js"],[122142,"gym550.js"],[122466,"gym550_mathe5.js"],[122734,"gym550_deutsch5.js"],[122938,"gym550_englisch5.js"],[123049,"gym550_nawi5.js"],[123312,"gym550_gesell5.js"],[123546,"gym550_mehr5.js"],[123700,"gym600_mathe6.js"],[123946,"gym600_deutsch6.js"],[124108,"gym600_englisch6.js"],[124261,"gym600_nawi6.js"],[124549,"gym600_gesell6.js"],[124754,"gym630_mathe7.js"],[125035,"gym630_mathe8.js"],[125254,"gym630_deutsch.js"],[125526,"gym630_englisch.js"],[125746,"gym630_nawi7.js"],[125994,"gym630_nawi8.js"],[126234,"gym630_gesell.js"],[126610,"gym630_mehr.js"],[126978,"gym700_5.js"],[127513,"gym700_6a.js"],[127904,"gym700_6b.js"],[128264,"gym720_7a.js"],[128569,"gym720_7b.js"],[128958,"gym720_8a.js"],[129241,"gym720_8b.js"],[129756,"gym730_56.js"],[129973,"gym740_mehr.js"],[130142,"gym740_9.js"],[130528,"gym750_d5.js"],[130657,"gym750_e5.js"],[130863,"gym750_e67.js"],[130958,"gym750_nawi.js"],[131103,"gym750_gesell.js"],[131256,"gym750_mathe.js"],[131527,"gym790_9m.js"],[131839,"gym790_9de.js"],[132278,"gym790_9n.js"],[132691,"gym790_9g.js"],[133078,"gym790_tief.js"],[133372,"gym7100_9.js"],[133550,"gym7130_10m.js"],[133989,"gym7130_10g.js"],[134371,"gym7130_10s.js"],[134590,"k2_610.js"],[134669,"k2_sach610a.js"],[134918,"k2_sach610b.js"],[135413,"k2_deutsch610.js"],[135747,"k2_englisch610.js"],[135912,"k34_650.js"],[136189,"k34_sach650b.js"],[136498,"k34_sach650c.js"],[136927,"k34_deutsch650.js"],[137306,"k34_mehr650.js"],[137978,"lern670.js"],[138054,"werte680.js"],[138476,"kunst680.js"],[138882,"englisch680.js"],[139102,"englisch750.js"],[139300,"kunst690.js"],[139394,"hoeren690.js"],[139536,"werte700.js"],[139806,"kunst700.js"],[140138,"es710.js"],[140593,"mehr710.js"],[140950,"es720.js"],[141462,"mehr730.js"],[141729,"mehr730d.js"],[141833,"mathe740.js"],[142114,"es740.js"],[142198,"es750.js"],[142346,"deutsch740.js"],[142517,"deutsch750.js"],[142733,"spiele760.js"],[142963,"lernen770.js"],[143190,"m4_7100.js"],[143437,"k4_7100.js"],[143800,"musport_7110.js"],[144481,"fit_7130.js"],[144617,"es7130.js"],[144737,"kunst7140.js"],[144781,"lehrplan7140.js"],[144969,"merkblatt7140.js"],[145258,"ratebremse770.js"],[145314,"pixel611.js"],[145350,"px620.js"],[145537,"px_arena.js"],[145930,"px_billard.js"],[146191,"px_koch.js"],[146590,"px_kart.js"],[146950,"px640.js"],[146973,"px_kissen.js"],[147354,"px_autoball.js"],[147649,"px_buddel.js"],[147881,"px_inselab.js"],[148113,"px720.js"],[148232,"px_tennis.js"],[148625,"px_natur.js"],[149189,"px_zweiweg.js"],[149567,"px_takt.js"],[149912,"px_buch.js"],[150287,"px_dorf.js"],[150697,"px_turm770.js"],[150989,"px_schlange770.js"],[151192,"px_bloecke770.js"],[151414,"px_kraft7180.js"],[151865,"px_karriere7180.js"],[152180,"px_tierfreunde7180.js"],[152452,"px_geschichte7180.js"],[152719,"lg800_basis.js"],[152883,"lg800_garten.js"],[153108,"lg800_bahnhof.js"],[153332,"lg800_karte.js"],[153621,"gym800_koord.js"],[153771,"lg810_kombi.js"],[154006,"lg810_buecherei.js"],[154223,"uebung7190.js"],[154509,"uebung7200.js"],[154779,"uebung7210.js"],[154907,"uebung7220.js"],[155209,"uebung7280.js"],[155769,"uebung7281.js"],[156107,"klasse7320.js"],[156625,"klasse7321.js"],[157081,"klasse7322.js"],[157397,"klasse7330.js"],[157695,"klasse7331.js"],[157945,"klasse7332.js"],[158182,"aufg7340.js"],[158616,"neu7340a.js"],[158830,"neu7340b.js"],[158937,"neu7340c.js"],[159079,"lernweg7350.js"],[159175,"lernweg7351.js"],[159329,"lernweg7360.js"],[159488,"kurs7370.js"],[159892,"schreiben7380.js"],[160276,"verkehr7380.js"],[160507,"kl34_7380.js"],[160971,"dicht7390.js"],[161184,"gym7280.js"],[161557,"gym7340.js"],[161704,"gym7341.js"],[161881,"schlitten7280.js"],[162218,"px_comic7290.js"],[162355,"px_comicfig7300.js"],[162664,"px_comicfig7310.js"],[163454,"px_comicfig7320.js"],[164140,"px_kulisse7410.js"],[164353,"px_kulisse7430.js"],[164440,"data_vokabel7420.js"],[165041,"data_vokabel7430.js"],[165286,"vokabel7420.js"],[165524,"reisetag7440.js"],[165638,"bordbuch7440.js"],[165829,"auftrag7440.js"],[165957,"seil7470.js"],[166287,"farbe7470.js"],[166529,"px_party7480.js"],[167514,"frucht7480.js"],[167585,"px_rallye7490.js"],[168070,"px_leucht7490.js"],[168438,"px_turbo7500.js"],[168854,"px_jetpack7500.js"],[169218,"px_flipper7500.js"],[169480,"px_suw7510_kern.js"],[170365,"px_suw7510_gegner.js"],[170742,"px_suw7510_figuren.js"],[171086,"px_suw7510_bild.js"],[171589,"px_suw7510_musik.js"],[171707,"px_suw7510_karte.js"],[172101,"px_suw7520_extra.js"],[172250,"px_suw7510_level.js"],[172391,"px_leg7520_welt.js"],[172451,"px_leg7520_figuren.js"],[172810,"px_leg7520_gegner.js"],[173012,"px_leg7520_kern.js"],[173647,"px_leg7520_bild.js"],[174082,"formen7530.js"],[174263,"lern7530_mathe.js"],[174504,"lern7530_deutsch.js"],[174691,"lern7530_englisch.js"],[174773,"lern7530_sach.js"],[174917,"lern7530_gym5.js"],[174997,"lern7530.js"],[175294,"kv7600_mathe.js"],[175694,"kv7600_deutsch.js"],[175925,"kv7600_englisch.js"],[176035,"kv7600_sach.js"],[176151,"funkel7560_kern.js"],[176571,"funkel7560_level.js"],[176913,"funkel7560_bild.js"],[177326,"funkel7570_motive.js"],[177589,"funkel7560.js"],[178110,"druck7360.js"],[178223,"freunde.js"],[178360,"start.js"],[178370,null],[178380,null]]};
+var VER = '7.61.0';
+var MAP = {"probe":0,"files":[[11199,"fehler_kern.js"],[11489,null],[11491,"data.js"],[12300,"data_more.js"],[12679,"data_su2.js"],[12909,"data_es.js"],[13282,"data_wissen.js"],[13484,"data_v21.js"],[14173,"data_v24.js"],[14670,"data_v25.js"],[15161,"data_v26.js"],[15260,"data_v29.js"],[15572,"data_v30.js"],[15933,"data_v31.js"],[16239,"data_kunst.js"],[16436,"data_v214.js"],[16539,"data_v216.js"],[16832,"schrift.js"],[17136,"eingabe.js"],[17347,"data_k34m.js"],[17870,"data_k34d.js"],[18224,"data_k34s.js"],[18682,"data_v224.js"],[19557,"data_v225w.js"],[19926,"data_v225k.js"],[20370,"data_herz.js"],[20724,"data_fb226.js"],[20867,"data_tf226.js"],[21074,"data_v227a.js"],[22182,"data_v227b.js"],[23136,"data_h28b.js"],[23176,"data_l28a.js"],[24042,"data_l28b.js"],[25222,"data_schaetz.js"],[25704,"data_party8.js"],[25754,"data_alce.js"],[26429,"data_alce2.js"],[26678,"data_alce3.js"],[27095,"data_alce4.js"],[27921,"registry.js"],[28435,"app.js"],[29799,"fun.js"],[30400,"fun2.js"],[30716,"atelier.js"],[31090,"kunst225.js"],[31280,"herz.js"],[31644,"reise.js"],[31946,"iglu.js"],[32112,"offline.js"],[32294,"party.js"],[32778,"meine.js"],[33134,"loeffel.js"],[33305,"trend.js"],[33847,"fun228a.js"],[34709,"fun228b.js"],[35386,"kueche.js"],[36425,"stimme.js"],[36480,"klassen.js"],[36633,"freunde_vorab.js"],[36654,"mut.js"],[37076,"schule.js"],[37565,"fussball226.js"],[37887,"schaetzen.js"],[38318,"party8.js"],[38937,"tiere.js"],[39396,"fussball232.js"],[39611,"party8b.js"],[39913,"weg.js"],[40134,"px.js"],[40590,"px_fein.js"],[40667,"px_data.js"],[40924,"pxwelt.js"],[41008,"px_abenteuer.js"],[41841,"px_abenteuer2.js"],[42596,"px_abenteuer3.js"],[42987,"px_abenteuer4.js"],[43197,"px_baukasten.js"],[43324,"px_abenteuer_fein.js"],[43553,"px_abenteuer_fein2.js"],[43905,"px_abenteuer5.js"],[44312,"px_abenteuer6.js"],[44589,"px_abenteuer7.js"],[44945,"px_level300.js"],[45496,"px_schwach300.js"],[45570,"px_zwei300.js"],[45684,"px_abenteuer8.js"],[46041,"px_abenteuer9.js"],[46395,"px_level660.js"],[46736,"px_abenteuer10.js"],[46885,"px_level730.js"],[46974,"px_abenteuer11.js"],[47128,"px_level740.js"],[47217,"px_geist740.js"],[47313,"px_abenteuer12.js"],[47459,"px_level760.js"],[47548,"px_abenteuer13.js"],[47684,"px_level770.js"],[47773,"px_abenteuer14.js"],[47897,"px_level7130.js"],[47986,"px_abenteuer15.js"],[48153,"px_level7180.js"],[48419,"px_abenteuer16.js"],[48650,"px_level7270.js"],[48824,"px_abenteuer17.js"],[49024,"px_level7440.js"],[49113,"px_abenteuer18.js"],[49279,"px_level7460.js"],[49368,"lumicheckt300.js"],[49561,"schreiben300.js"],[49775,"rechenkarte300.js"],[49895,"einmaleins730.js"],[50072,"lerncheck300.js"],[50295,"material300.js"],[50625,"lernweg300.js"],[51149,"px_ski.js"],[51791,"px_wurf.js"],[52320,"px_insel.js"],[53521,"px_kicker.js"],[54456,"px_eis.js"],[55442,"px_run.js"],[56758,"px_brk.js"],[57720,"px_pol.js"],[59071,"px_frog.js"],[60331,"px_angel.js"],[61646,"px_golf.js"],[62680,"px_tauch.js"],[63945,"px_hockey.js"],[64901,"px_lab.js"],[66236,"px_plopp.js"],[67442,"px_stadion.js"],[68953,"px_stadion2.js"],[69005,"px_training.js"],[69374,"cm.js"],[69864,"cmwelt.js"],[69920,"cm_baeck.js"],[70713,"cm_bahn.js"],[71477,"cm_detek.js"],[72194,"cm_markt.js"],[72907,"ff.js"],[73064,"ff_mathe.js"],[75054,"ff_deutsch.js"],[76646,"ff_sach_a.js"],[78906,"ff_sach_b.js"],[81136,"ff_sprachen.js"],[83548,"zm.js"],[84461,"tt.js"],[84674,"data_tagebuch.js"],[84717,"data_hoerspiel.js"],[84876,"leseecke.js"],[85203,"kt.js"],[85506,"comicbuch.js"],[85784,"alce.js"],[85947,"alce_aufg.js"],[86138,"formen.js"],[86589,"data_formen.js"],[86830,"data_formen2.js"],[87052,"spielzeit.js"],[87274,"data_faktmeinung.js"],[87393,"data_es248.js"],[87680,"data_en249.js"],[87919,"data_wissen249.js"],[88350,"data_kunst249.js"],[88633,"data_fussball250.js"],[88758,"data_werte252.js"],[89011,"data_lesen252.js"],[89072,"data_k34_252.js"],[89158,"art254.js"],[89276,"data_werte255.js"],[89414,"data_lesen255.js"],[89550,"forscher255.js"],[89698,"zufall250.js"],[89744,"stufe259.js"],[89754,"advent.js"],[90017,"wdh.js"],[90115,"eswarm288.js"],[90166,"abwechslung294.js"],[90241,"bilder293a.js"],[90331,"bilder293b.js"],[90461,"bilder293c.js"],[90559,"bilder293d.js"],[90681,"bilder293e.js"],[90845,"bilder293f.js"],[90926,"bilder292.js"],[91372,"denk.js"],[91409,"data_viaje265.js"],[91552,"klassenarbeit.js"],[91685,"quizduell.js"],[91808,"neu267.js"],[92073,"prog.js"],[92178,"lernstand.js"],[92245,"blatt.js"],[92347,"uebung295.js"],[92669,"schuh296.js"],[92877,"uebung297.js"],[93264,"minus298.js"],[93505,"schrift299.js"],[93633,"data_es271.js"],[93747,"plus269.js"],[93841,"schach.js"],[94073,"schachtaktik.js"],[94325,"schachreise740.js"],[94410,"fun270.js"],[94573,"data_neu274.js"],[94790,"plus272.js"],[94844,"spiele274.js"],[94967,"kasten.js"],[95071,"erklaer.js"],[95184,"apa.js"],[95265,"neu276.js"],[95406,"spiele276.js"],[95456,"neu277.js"],[95635,"spiele277.js"],[95890,"lernen278.js"],[96161,"spiele278.js"],[96504,"lernen279.js"],[96830,"lernen279b.js"],[97239,"spanisch280.js"],[97531,"spanisch283.js"],[97764,"mehr281.js"],[97910,"grafik280.js"],[98289,"tiefsee280.js"],[98567,"abenteuer280.js"],[98779,"abenteuer281.js"],[98891,"design281.js"],[99023,"party281.js"],[99154,"grafik281.js"],[99371,"traumtor292.js"],[99578,"kart293.js"],[99855,"lumi_live.js"],[99971,"sicher.js"],[100155,"stil.js"],[100209,"zurueck287.js"],[100252,"nfbilder300.js"],[100415,"formen300.js"],[101026,"musik300.js"],[101238,"lernweg300b.js"],[101361,"lernweg300c.js"],[101521,"espanol300.js"],[101627,"fabel310_bild.js"],[101878,"fabel310.js"],[102269,"eisbude310.js"],[102495,"turbo310.js"],[102700,"sumo310.js"],[102835,"beifahrer310.js"],[102910,"dreier310.js"],[103026,"ring310.js"],[103135,"loch330.js"],[103485,"reise340.js"],[103555,"fisch340.js"],[104111,"rutsche340.js"],[104522,"knobel340.js"],[104760,"frucht350.js"],[105124,"vulkan350.js"],[105367,"delfin350.js"],[105562,"musik350.js"],[105732,"arcade360.js"],[105848,"strasse360.js"],[106144,"blasen360.js"],[106352,"meer360.js"],[106521,"spirale360.js"],[106685,"sterne360.js"],[106892,"alt360a.js"],[107162,"alt360b.js"],[107355,"alt360c.js"],[107609,"alt360d.js"],[107772,"alt370a.js"],[107969,"alt370b.js"],[108173,"alt370c.js"],[108311,"gl390.js"],[108554,"lauf390.js"],[109063,"ab3_level.js"],[109408,"abenteuer400.js"],[109902,"figuren410.js"],[109997,"kart410.js"],[110350,"show410.js"],[110665,"ball410.js"],[110978,"fussball420.js"],[111403,"farbe420.js"],[111684,"flug430.js"],[111874,"sport430.js"],[112245,"insel440.js"],[112525,"buddel440.js"],[112884,"party450.js"],[113292,"tiere450.js"],[113704,"malbuch460a.js"],[114027,"malbuch460b.js"],[114286,"malbuch460c.js"],[114391,"malkunst590.js"],[114933,"malweihn7180.js"],[115344,"malweihn7230.js"],[115675,"malweich7240.js"],[116219,"malweich7250.js"],[116549,"malszene7260.js"],[117359,"malprofi7590.js"],[118136,"airhockey470.js"],[118413,"zwei480.js"],[118447,"minigolf480.js"],[118724,"schneeball480.js"],[119022,"billard480.js"],[119247,"kissen490.js"],[119593,"gleiter490.js"],[119967,"koch490.js"],[120401,"pxzwei501.js"],[120424,"belohnung311.js"],[120585,"belohnung480.js"],[120668,"einst502.js"],[120709,"pixmal510_bilder.js"],[121021,"pixmal530_bilder.js"],[121143,"pixmal7180_bilder.js"],[121183,"pixmal510.js"],[121785,"druck311.js"],[121967,"zwei580.js"],[122154,"gym550.js"],[122478,"gym550_mathe5.js"],[122746,"gym550_deutsch5.js"],[122950,"gym550_englisch5.js"],[123061,"gym550_nawi5.js"],[123324,"gym550_gesell5.js"],[123558,"gym550_mehr5.js"],[123712,"gym600_mathe6.js"],[123958,"gym600_deutsch6.js"],[124120,"gym600_englisch6.js"],[124273,"gym600_nawi6.js"],[124561,"gym600_gesell6.js"],[124766,"gym630_mathe7.js"],[125047,"gym630_mathe8.js"],[125266,"gym630_deutsch.js"],[125538,"gym630_englisch.js"],[125758,"gym630_nawi7.js"],[126006,"gym630_nawi8.js"],[126246,"gym630_gesell.js"],[126622,"gym630_mehr.js"],[126990,"gym700_5.js"],[127525,"gym700_6a.js"],[127916,"gym700_6b.js"],[128276,"gym720_7a.js"],[128581,"gym720_7b.js"],[128970,"gym720_8a.js"],[129253,"gym720_8b.js"],[129768,"gym730_56.js"],[129985,"gym740_mehr.js"],[130154,"gym740_9.js"],[130540,"gym750_d5.js"],[130669,"gym750_e5.js"],[130875,"gym750_e67.js"],[130970,"gym750_nawi.js"],[131115,"gym750_gesell.js"],[131268,"gym750_mathe.js"],[131539,"gym790_9m.js"],[131851,"gym790_9de.js"],[132290,"gym790_9n.js"],[132703,"gym790_9g.js"],[133090,"gym790_tief.js"],[133384,"gym7100_9.js"],[133562,"gym7130_10m.js"],[134001,"gym7130_10g.js"],[134383,"gym7130_10s.js"],[134602,"k2_610.js"],[134681,"k2_sach610a.js"],[134930,"k2_sach610b.js"],[135425,"k2_deutsch610.js"],[135759,"k2_englisch610.js"],[135924,"k34_650.js"],[136201,"k34_sach650b.js"],[136510,"k34_sach650c.js"],[136939,"k34_deutsch650.js"],[137318,"k34_mehr650.js"],[137990,"lern670.js"],[138066,"werte680.js"],[138488,"kunst680.js"],[138894,"englisch680.js"],[139114,"englisch750.js"],[139312,"kunst690.js"],[139406,"hoeren690.js"],[139548,"werte700.js"],[139818,"kunst700.js"],[140150,"es710.js"],[140605,"mehr710.js"],[140962,"es720.js"],[141474,"mehr730.js"],[141741,"mehr730d.js"],[141845,"mathe740.js"],[142126,"es740.js"],[142210,"es750.js"],[142358,"deutsch740.js"],[142529,"deutsch750.js"],[142745,"spiele760.js"],[142975,"lernen770.js"],[143202,"m4_7100.js"],[143449,"k4_7100.js"],[143812,"musport_7110.js"],[144493,"fit_7130.js"],[144629,"es7130.js"],[144749,"kunst7140.js"],[144793,"lehrplan7140.js"],[144981,"merkblatt7140.js"],[145270,"ratebremse770.js"],[145326,"pixel611.js"],[145362,"px620.js"],[145549,"px_arena.js"],[145942,"px_billard.js"],[146203,"px_koch.js"],[146602,"px_kart.js"],[146962,"px640.js"],[146985,"px_kissen.js"],[147366,"px_autoball.js"],[147661,"px_buddel.js"],[147893,"px_inselab.js"],[148125,"px720.js"],[148244,"px_tennis.js"],[148637,"px_natur.js"],[149201,"px_zweiweg.js"],[149579,"px_takt.js"],[149924,"px_buch.js"],[150299,"px_dorf.js"],[150709,"px_turm770.js"],[151001,"px_schlange770.js"],[151204,"px_bloecke770.js"],[151426,"px_kraft7180.js"],[151877,"px_karriere7180.js"],[152192,"px_tierfreunde7180.js"],[152464,"px_geschichte7180.js"],[152731,"lg800_basis.js"],[152895,"lg800_garten.js"],[153120,"lg800_bahnhof.js"],[153344,"lg800_karte.js"],[153633,"gym800_koord.js"],[153783,"lg810_kombi.js"],[154018,"lg810_buecherei.js"],[154235,"uebung7190.js"],[154521,"uebung7200.js"],[154791,"uebung7210.js"],[154919,"uebung7220.js"],[155221,"uebung7280.js"],[155781,"uebung7281.js"],[156119,"klasse7320.js"],[156637,"klasse7321.js"],[157093,"klasse7322.js"],[157409,"klasse7330.js"],[157707,"klasse7331.js"],[157957,"klasse7332.js"],[158194,"aufg7340.js"],[158628,"neu7340a.js"],[158842,"neu7340b.js"],[158949,"neu7340c.js"],[159091,"lernweg7350.js"],[159187,"lernweg7351.js"],[159341,"lernweg7360.js"],[159500,"kurs7370.js"],[159904,"schreiben7380.js"],[160288,"verkehr7380.js"],[160519,"kl34_7380.js"],[160983,"dicht7390.js"],[161196,"gym7280.js"],[161569,"gym7340.js"],[161716,"gym7341.js"],[161893,"schlitten7280.js"],[162230,"px_comic7290.js"],[162367,"px_comicfig7300.js"],[162676,"px_comicfig7310.js"],[163466,"px_comicfig7320.js"],[164152,"px_kulisse7410.js"],[164365,"px_kulisse7430.js"],[164452,"data_vokabel7420.js"],[165053,"data_vokabel7430.js"],[165298,"vokabel7420.js"],[165536,"reisetag7440.js"],[165650,"bordbuch7440.js"],[165841,"auftrag7440.js"],[165969,"seil7470.js"],[166299,"farbe7470.js"],[166541,"px_party7480.js"],[167526,"frucht7480.js"],[167597,"px_rallye7490.js"],[168082,"px_leucht7490.js"],[168450,"px_turbo7500.js"],[168866,"px_jetpack7500.js"],[169230,"px_flipper7500.js"],[169492,"px_suw7510_kern.js"],[170377,"px_suw7510_gegner.js"],[170754,"px_suw7510_figuren.js"],[171098,"px_suw7510_bild.js"],[171601,"px_suw7510_musik.js"],[171719,"px_suw7510_karte.js"],[172113,"px_suw7520_extra.js"],[172262,"px_suw7510_level.js"],[172403,"px_leg7520_welt.js"],[172463,"px_leg7520_figuren.js"],[172822,"px_leg7520_gegner.js"],[173024,"px_leg7520_kern.js"],[173659,"px_leg7520_bild.js"],[174094,"formen7530.js"],[174275,"lern7530_mathe.js"],[174516,"lern7530_deutsch.js"],[174703,"lern7530_englisch.js"],[174785,"lern7530_sach.js"],[174929,"lern7530_gym5.js"],[175009,"lern7530.js"],[175306,"kv7600_mathe.js"],[175706,"kv7600_deutsch.js"],[175937,"kv7600_englisch.js"],[176047,"kv7600_sach.js"],[176163,"malstart7610.js"],[176331,"funkel7560_kern.js"],[176751,"funkel7560_level.js"],[177093,"funkel7560_bild.js"],[177506,"funkel7570_motive.js"],[177769,"funkel7560.js"],[178290,"druck7360.js"],[178403,"freunde.js"],[178540,"start.js"],[178550,null],[178560,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -27941,7 +27952,7 @@ minus: { g: 'm-rechnen', t: 'Minus-Meister', d: 'Minusaufgaben', i: '−', txt: 
 schriftlich: { g: 'm-rechnen', t: 'Schriftlich rechnen', d: 'Plus und minus untereinander', i: '🧾', gen: genSchriftlich, max: 4, start: [1, 1, 1, 2], kc: 'v' },
 restdiv: { g: 'm-rechnen', t: 'Teilen mit Rest', d: '23 : 5 = 4 Rest 3', i: 'R', txt: 1, gen: genRestDiv, max: 2, start: [1, 1, 1, 2], kc: 'v' },
 zehnermal: { g: 'm-rechnen', t: 'Einmaleins der Zehner', d: '3 · 40 und halbschriftlich', i: '·10', txt: 2, gen: genZehnerMal, max: 3, start: [1, 1, 1, 2], kc: 'v' },
-mal: { g: 'm-rechnen', t: 'Einmaleins', d: 'Malnehmen mit Reihen', i: '1·1', txt: 2, gen: genMal, max: 5, start: [1, 2, 3, 4] },
+mal: { g: 'm-rechnen', t: 'Einmaleins', d: 'Malnehmen mit Reihen', i: '1·1', txt: 2, gen: genMal, max: 5, start: [1, 1, 3, 4] },
 geteilt: { g: 'm-rechnen', t: 'Geteilt-Detektiv', d: 'Gerecht aufteilen', i: ':', txt: 1, gen: genGeteilt, max: 4, start: [1, 1, 3, 3] },
 verdoppeln: { g: 'm-rechnen', t: 'Verdoppeln & Halbieren', d: 'Das Doppelte und die Hälfte', i: '×2', txt: 2, gen: genVerdoppeln, max: 3, start: [1, 2, 2, 3] },
 raetsel: { g: 'm-rechnen', t: 'Rechen-Rätsel', d: 'Welche Zahl fehlt?', i: '□', txt: 1, gen: genRaetsel, max: 4, start: [1, 2, 3, 4] },
@@ -28425,9 +28436,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.60.0';
+const APP_VERSION = '7.61.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.61.0", d: "15.12.2026", t: ["Neu für Klasse 2: Einmaleins-Start. Malnehmen in 6 kleinen Schritten: gleich große Gruppen, Plus wird Mal, Punktefelder, die 2er-Reihe, die 10er- und 5er-Reihe, Tauschaufgaben. Mit 3 Sternen geht es zum nächsten Schritt.", "Das Spiel Einmaleins beginnt in Klasse 2 jetzt nur mit der 2er-, 5er- und 10er-Reihe und zeigt ein Bild mit gleich großen Gruppen als Hilfe. Wer dort schon weiter war, fängt einmal wieder bei dieser Stufe an."] },
 { v: "7.60.0", d: "14.12.2026", t: ["Lehrplan-Check für Klasse 2 bis 5: Alle Übungen in Mathe, Deutsch, Englisch und Sachunterricht wurden mit dem Kerncurriculum Niedersachsen verglichen. Für die Lücken gibt es 12 neue Übungen mit je vier Stufen für Klasse 2, 3, 4 und 5.", "Mathe: Formen legen und zerlegen, Würfel und Quader (Bauplan, Ansichten, Volumen), Gleich oder nicht? (Gleichheitszeichen und Platzhalter) und Tabellen mit Regel (Menge und Preis, Weg und Zeit, Dreisatz).", "Deutsch: Kurz oder lang? (Selbstlaute abhören), Wörter-Schlangen (Wortgrenzen und Satzgrenzen), Bücher und Medien (Inhaltsverzeichnis, Register, Lexikon, Suchwörter) und Gut miteinander sprechen.", "Englisch: Sprachmittler (Schilder, Speisekarten und Gespräche zwischen Deutsch und Englisch) und Sounds and Spelling (sh, ch, th, stumme Buchstaben, Schreibregeln).", "Sachunterricht: Warm und kalt (Thermometer lesen, Wärme leiten und dämmen) und Bestimmen und schützen (Bestimmungsschlüssel für Tiere und Bäume, Artenvielfalt).", "Die neuen Übungen wechseln die Aufgabenart wie auf einem Arbeitsblatt: Tabellen ausfüllen, sortieren, zuordnen, Wörter antippen, Stimmt-Listen, Pläne und Bilder lesen."] },
 { v: "7.59.0", d: "12.12.2026", t: ["Neu im Malbuch: Weihnachts-Meisterwerke. 14 große Weihnachtsbilder wie aus einem gedruckten Malbuch, zum Beispiel Rodeln am Schneehügel, Plätzchen backen, der Weihnachtsmann über dem Dorf, Eislaufen auf dem See und die Wichtelwerkstatt.", "Neu im Malbuch: Weltraum-Abenteuer. 10 Bilder mit Kindern im Raumanzug, dem Roboter Bolti und kleinen Sternenwesen: Raketenstart, Mond, Raumstation, Mars-Rover, Reise mit dem Weltraumwal und unser Sonnensystem.", "Jedes neue Bild gibt es in vier Stufen von Einfach bis Viele Details, zum Ausmalen am iPad oder zum Drucken."] },
 { v: "7.58.0", d: "12.12.2026", t: ["Funkel-Tausch: Die Spezialsteine sehen jetzt aus wie im bekannten Vorbild. Die Doppelrakete zeigt, in welche Richtung sie räumt, dazu gibt es TNT, den Propeller und die leuchtende Lichtkugel, die alle Steine einer Farbe verschwinden lässt.", "Die Booster heißen jetzt Hammer, Pfeil, Kanone und Narrenkappe und haben neue, deutliche Bilder. Der Pfeil fliegt durch die Reihe, die Kanone schießt eine Kugel durch die Spalte.", "Unter jedem Booster steht sein Name: auf der Karte, beim Levelstart und im Spiel."] },
@@ -176147,6 +176159,174 @@ const KV_BESTIMMEN = {
 ['w', 'Ein Tier hat feuchte Haut, legt Eier ins Wasser und seine Jungen atmen mit Kiemen. Was ist es?', 'eine Amphibie', ['ein Reptil', 'ein Säugetier', 'ein Vogel'], 'Amphibien wie Frösche und Molche beginnen ihr Leben im Wasser mit Kiemen.', '🐸']]
 };
 lxReg('lxbestimmen', { g: 'su-natur', t: 'Bestimmen und schützen', d: 'Tiere und Bäume mit dem Schlüssel bestimmen, Artenvielfalt', i: '🔎', gen: u8Gen(KV_BESTIMMEN), max: 4, start: [1, 1, 2, 3], klv: [2, 3, 4, 5] });
+
+/*@@src malstart7610.js@@*/
+
+
+
+
+
+
+
+
+
+
+const MST_SCHRITTE = ['Gleich große Gruppen', 'Plus wird Mal', 'Punktefelder', 'Die 2er-Reihe', 'Die 10er- und 5er-Reihe', 'Tauschaufgaben und Mix'];
+const MST_DINGE = [
+['Teller', 'Kekse', 'Keksen', '🍪'], ['Nester', 'Küken', 'Küken', '🐤'], ['Vasen', 'Blumen', 'Blumen', '🌷'], ['Gläser', 'Fische', 'Fischen', '🐟'],
+['Körbe', 'Äpfel', 'Äpfeln', '🍎'], ['Tüten', 'Bonbons', 'Bonbons', '🍬'], ['Schalen', 'Erdbeeren', 'Erdbeeren', '🍓'], ['Kisten', 'Bälle', 'Bällen', '⚽']];
+const MST_PAARE = [['Schuhe', '👟'], ['Socken', '🧦'], ['Handschuhe', '🧤'], ['Stiefel', '🥾']];
+const mstSumme = (k, n) => Array(k).fill(n).join(' + ');
+const mstWort = h => `<div class="mst-word">${h}</div>`;
+function mstGruppen(liste, emo, klein) {
+const n = Math.max(...liste), sp = n <= 5 ? n : Math.ceil(n / 2), sum = liste.reduce((a, b) => a + b, 0);
+const f = klein ? 15 : sum > 40 ? 16 : sum > 24 || liste.length > 6 ? 20 : 26;
+return `<div class="mst-gruppen" aria-hidden="true">${liste.map(k => `<div class="mst-g" style="--c:${sp};--f:${f}px">${emo ? Array(k).fill(`<span>${emo}</span>`).join('') : '<i></i>'.repeat(k)}</div>`).join('')}</div>`;
+}
+const mstKopf = lv => `<div class="mst-kopf"><span class="mst-schritt">Schritt ${lv} von 6: ${MST_SCHRITTE[lv - 1]}</span></div>`;
+function mstMit(q, lv) { q.visual = mstKopf(lv) + (q.visual || ''); return q; }
+
+
+function mstS1() {
+const D = R.pick(MST_DINGE), k = R.int(2, 4), n = R.int(2, 5), t = R.int(0, 4);
+if (t <= 1) return mkNumber({ prompt: `Wie viele ${D[1]} sind es zusammen?`, visual: mstGruppen(Array(k).fill(n), D[3]), answer: k * n,
+explain: `${k} ${D[0]} mit je ${n} ${D[2]}: ${mstSumme(k, n)} = ${k * n}.`, key: `mst1|${D[1]}|${k}|${n}` });
+if (t === 2) {
+const gleich = R.chance(.5), L = Array(k).fill(n), i = R.int(0, k - 1);
+if (!gleich) L[i] = n === 2 ? 3 : n + R.pick([-1, 1]);
+return mkChoice({ prompt: 'Sind alle Gruppen gleich groß?', visual: mstGruppen(L, D[3]), answer: gleich ? 'ja' : 'nein', wrong: [gleich ? 'nein' : 'ja'], fixed: true, order: ['ja', 'nein'], layout: 'row2',
+explain: gleich ? `Ja, in jeder Gruppe sind ${n}. Nur bei gleich großen Gruppen kann man mal rechnen.` : `Nein, eine Gruppe hat ${L[i]} statt ${n}. Mal rechnen geht nur, wenn alle Gruppen gleich groß sind.`, key: `mst1g|${L.join(',')}` });
+}
+if (t === 3) return mkNumber({ prompt: `Wie viele ${D[0]} sind es?`, visual: mstGruppen(Array(k).fill(n), D[3]), answer: k,
+explain: `Es sind ${k} ${D[0]}. Jede Gruppe ist ein Kästchen.`, key: `mst1a|${D[0]}|${k}|${n}` });
+return mkNumber({ prompt: `Wie viele ${D[1]} sind in jeder Gruppe?`, visual: mstGruppen(Array(k).fill(n), D[3]), answer: n,
+explain: `In jeder Gruppe sind ${n} ${D[1]}. Alle Gruppen sind gleich groß.`, key: `mst1b|${D[0]}|${k}|${n}` });
+}
+
+
+function mstS2() {
+const D = R.pick(MST_DINGE), k = R.int(2, 5), n = R.int(2, 5), sum = mstSumme(k, n), ok = `${k} · ${n}`, t = R.int(0, 3);
+const falschMal = () => R.sample([...new Set([`${k} + ${n}`, `${n} · ${n}`, `${k + 1} · ${n}`, `${k} · ${n + 1}`, `${k - 1} · ${n}`])].filter(x => x !== ok && x !== sum && x !== `${n} · ${k}` && !/^0 /.test(x)), 3);
+if (t === 0) return mkChoice({ prompt: 'Welche Malaufgabe passt zum Bild?', visual: mstGruppen(Array(k).fill(n), D[3]), answer: ok, wrong: falschMal(), layout: 'grid2',
+explain: `${k} ${D[0]} mit je ${n} ${D[2]}: ${k}-mal die ${n}. Also ${ok} = ${k * n}.`, key: `mst2a|${k}|${n}` });
+if (t === 1) return mkChoice({ prompt: 'Welche Malaufgabe passt zu der Plusaufgabe?', visual: mstWort(sum), answer: ok, wrong: falschMal(), layout: 'grid2',
+explain: `Die ${n} steht ${k}-mal da. Das schreibt man kurz: ${ok} = ${k * n}.`, key: `mst2b|${k}|${n}` });
+if (t === 2) return mkNumber({ prompt: `Wie oft steht die ${n} da?`, visual: mstWort(`${sum} = ? · ${n}`), answer: k,
+explain: `Die ${n} steht ${k}-mal da: ${sum} = ${ok}.`, key: `mst2c|${k}|${n}` });
+const falsch = [...new Set([`${k} + ${n}`, mstSumme(k + 1, n), mstSumme(n === k ? k + 2 : n, n), mstSumme(k, n + 1)])].filter(x => x !== sum && x !== mstSumme(n, k));
+return mkChoice({ prompt: `Welche Plusaufgabe gehört zu ${ok}?`, visual: mstWort(ok), answer: sum, wrong: R.sample(falsch, Math.min(3, falsch.length)), layout: 'col',
+explain: `${ok} heißt: ${k}-mal die ${n}. Also ${sum} = ${k * n}.`, key: `mst2d|${k}|${n}` });
+}
+
+
+function mstS3() {
+const r = R.int(2, 5), c = R.int(2, 5), ok = `${r} · ${c}`, t = R.int(0, 3);
+if (t === 0) {
+const falsch = [...new Set([`${r} + ${c}`, `${r + 1} · ${c}`, `${r} · ${c + 1}`, `${r - 1} · ${c}`])].filter(x => x !== ok && x !== `${c} · ${r}` && !/^1 · /.test(x) && !/^0 /.test(x));
+return mkChoice({ prompt: 'Welche Malaufgabe passt zum Punktefeld? Erst die Reihen, dann die Punkte in einer Reihe.', visual: dotGrid(r, c), answer: ok, wrong: R.sample(falsch, Math.min(3, falsch.length)), layout: 'grid2',
+explain: `${r} Reihen mit je ${c} Punkten: ${ok} = ${r * c}.`, key: `mst3a|${r}|${c}` });
+}
+if (t === 1) return mkNumber({ prompt: 'Wie viele Punkte sind es? Rechne mit der Malaufgabe.', visual: dotGrid(r, c) + mathLine([r, '·', c, '=', '?']), answer: r * c,
+explain: `${r} Reihen mit je ${c} Punkten: ${mstSumme(r, c)} = ${r * c}.`, key: `${r}*${c}`, say: `${r} mal ${c}` });
+if (t === 2) return mkNumber({ prompt: 'Wie viele Reihen hat das Punktefeld?', visual: dotGrid(r, c), answer: r, explain: `Es sind ${r} Reihen. Eine Reihe geht von links nach rechts.`, key: `mst3c|${r}|${c}` });
+return mkNumber({ prompt: 'Wie viele Punkte sind in einer Reihe?', visual: dotGrid(r, c), answer: c, explain: `In jeder Reihe sind ${c} Punkte.`, key: `mst3d|${r}|${c}` });
+}
+
+
+function mstS4() {
+const k = R.int(1, 10), t = R.int(0, 3);
+if (t === 0) { const P = R.pick(MST_PAARE), kk = Math.max(2, k);
+return mkNumber({ prompt: `${kk} Kinder haben je 2 ${P[0]}. Wie viele ${P[0]} sind das?`, visual: mstGruppen(Array(kk).fill(2), P[1]), answer: 2 * kk,
+explain: `${kk} · 2 = ${2 * kk}. Das ist das Doppelte von ${kk}.`, key: `mst4a|${P[0]}|${kk}` }); }
+if (t === 1) return mkNumber({ prompt: 'Rechne aus! Das Bild hilft dir.', visual: mathLine([k, '·', 2, '=', '?']) + mstGruppen(Array(k).fill(2), null, true), answer: 2 * k,
+explain: `${k}-mal die 2: ${k === 1 ? '2' : mstSumme(k, 2)} = ${2 * k}.`, key: `${k}*2`, say: `${k} mal 2` });
+if (t === 2) { const s = R.int(1, 6);
+return mkNumber({ prompt: 'Zähle in Zweierschritten weiter.', visual: mstWort(`${2 * s}, ${2 * s + 2}, ${2 * s + 4}, ?`), answer: 2 * s + 6,
+explain: `Immer 2 mehr: ${2 * s + 4} + 2 = ${2 * s + 6}. So geht die 2er-Reihe.`, key: `mst4c|${s}` }); }
+return mkNumber({ prompt: `Verdopple ${k}. Das ist dasselbe wie ${k} · 2.`, visual: mathLine([k, '·', 2, '=', '?']), answer: 2 * k,
+explain: `Das Doppelte von ${k} ist ${k} + ${k} = ${2 * k}. Also ${k} · 2 = ${2 * k}.`, key: `${k}*2`, say: `${k} mal 2` });
+}
+
+
+function mstS5() {
+const k = R.int(1, 10), t = R.int(0, 5);
+if (t === 0) return mkNumber({ prompt: 'Das sind lauter 10-Cent-Münzen. Wie viel Geld ist das?', visual: `<div class="mst-muenzen" aria-hidden="true">${'<span class="mst-muenze">10 ct</span>'.repeat(k)}</div>`, answer: 10 * k, unit: 'ct',
+explain: `${k}-mal 10 Cent: ${k} · 10 = ${10 * k} Cent.`, key: `mst5a|${k}` });
+if (t === 1) { const kk = Math.max(2, Math.min(k, 6));
+return mkNumber({ prompt: `In jeder Packung sind 10 Eier. Wie viele Eier sind in ${kk} Packungen?`, visual: mstGruppen(Array(kk).fill(10), null), answer: 10 * kk,
+explain: `${kk} · 10 = ${10 * kk}. Bei mal 10 hängst du an die Zahl eine Null an.`, key: `mst5b|${kk}` }); }
+if (t === 2) return mkNumber({ prompt: `Wie viele Finger haben ${k} ${k === 1 ? 'Hand' : 'Hände'}? An jeder Hand sind 5 Finger.`, visual: `<div class="mst-haende" aria-hidden="true">${'✋'.repeat(k)}</div>`, answer: 5 * k,
+explain: `${k} · 5 = ${5 * k}. Zähle in Fünferschritten: ${Array.from({ length: k }, (_, i) => 5 * (i + 1)).join(', ')}.`, key: `mst5c|${k}` });
+if (t === 3) { const a = R.pick([5, 10]);
+return mkNumber({ prompt: 'Rechne aus! Das Bild hilft dir.', visual: mathLine([k, '·', a, '=', '?']) + mstGruppen(Array(k).fill(a), null, true), answer: a * k,
+explain: `${k}-mal die ${a}: ${a * k}.${a === 5 ? ` Tipp: ${k} · 5 ist die Hälfte von ${k} · 10 = ${10 * k}.` : ''}`, key: `${k}*${a}`, say: `${k} mal ${a}` }); }
+if (t === 4) { const a = R.pick([5, 10]), s = R.int(1, 6);
+return mkNumber({ prompt: `Zähle in ${a === 5 ? 'Fünfer' : 'Zehner'}schritten weiter.`, visual: mstWort(`${a * s}, ${a * s + a}, ${a * s + 2 * a}, ?`), answer: a * s + 3 * a,
+explain: `Immer ${a} mehr: ${a * s + 2 * a} + ${a} = ${a * s + 3 * a}.`, key: `mst5e|${a}|${s}` }); }
+const a = R.pick([5, 10]);
+return mkNumber({ prompt: 'Rechne aus!', visual: mathLine([k, '·', a, '=', '?']), answer: a * k, explain: `${k} · ${a} = ${a * k}.`, key: `${k}*${a}`, say: `${k} mal ${a}` });
+}
+
+
+const MST_GESCH = [
+[2, k => `Ein Fahrrad hat 2 Räder. Wie viele Räder haben ${k} Fahrräder?`, 'Räder', '🚲'],
+[5, k => `An einem Fuß sind 5 Zehen. Wie viele Zehen sind an ${k} Füßen?`, 'Zehen', '🦶'],
+[10, k => `In einer Schachtel sind 10 Stifte. Wie viele Stifte sind in ${k} Schachteln?`, 'Stifte', '✏️'],
+[2, k => `Jedes Kind hat 2 Augen. Wie viele Augen haben ${k} Kinder?`, 'Augen', '👀'],
+[5, k => `Ein Stern hat 5 Zacken. Wie viele Zacken haben ${k} Sterne?`, 'Zacken', '⭐'],
+[10, k => `Ein Bund hat 10 Möhren. Wie viele Möhren sind in ${k} Bunden?`, 'Möhren', '🥕']];
+function mstS6() {
+const t = R.int(0, 4);
+if (t === 0) { const a = R.int(2, 5), b = R.pick([2, 5, 10].filter(x => x !== a));
+return mkNumber({ prompt: 'Tauschaufgabe: Welche Zahl fehlt? Dreh das Punktefeld im Kopf.', visual: dotGrid(a, b) + mstWort(`${a} · ${b} = ${b} · ?`), answer: a,
+explain: `${a} · ${b} und ${b} · ${a} haben das gleiche Ergebnis: ${a * b}. Das sind Tauschaufgaben.`, key: `mst6a|${a}|${b}` }); }
+if (t === 1) { const G = R.pick(MST_GESCH), k = R.int(2, 6);
+return mkNumber({ prompt: G[1](k), visual: bigEmoji(G[3], 'sm'), answer: G[0] * k, unit: G[2], explain: `${k} · ${G[0]} = ${G[0] * k}.`, key: `mst6b|${G[2]}|${k}` }); }
+const a = R.pick([1, 2, 5, 10, 2, 5, 10]), k = R.int(1, 10), vorne = R.chance(.3);
+const x = vorne ? a : k, y = vorne ? k : a;
+return mkNumber({ prompt: 'Rechne aus!', visual: mathLine([x, '·', y, '=', '?']), answer: x * y,
+explain: a === 1 ? `Mal 1 ändert nichts: ${x} · ${y} = ${x * y}.` : `${x} · ${y} = ${x * y}.${vorne ? ` Tauschaufgabe: ${y} · ${x} = ${x * y}.` : ''}`, key: `${x}*${y}`, say: `${x} mal ${y}` });
+}
+
+const MST_GEN = [mstS1, mstS2, mstS3, mstS4, mstS5, mstS6];
+function mstGen(ctx) {
+const lv = Math.max(1, Math.min(6, ctx.lv || 1));
+const s = lv > 1 && R.chance(.3) ? R.int(1, lv - 1) : lv;
+return mstMit(MST_GEN[s - 1](), s);
+}
+GAMES.malstart = { id: 'malstart', w: 'mathe', g: 'm-rechnen', t: 'Einmaleins-Start', d: 'Malnehmen Schritt für Schritt verstehen', i: '2·3', txt: 2, gen: mstGen, max: 6, start: [1, 1, 1, 1], klv: [2, 2, 2, 2, 2, 2], o: -10 };
+if (typeof EK === 'object') EK.malstart = { t: 'Malnehmen verstehen', e: ['Malnehmen heißt: *gleich große Gruppen* zusammenzählen.', '3 · 4 sprichst du *3 mal 4*. Das heißt: 3-mal die 4.', 'Statt 4 + 4 + 4 schreibst du kurz *3 · 4*.', 'Du lernst in 6 Schritten. Mit 3 Sternen kommst du zum nächsten Schritt.'], b: ['🍪🍪🍪🍪   🍪🍪🍪🍪   🍪🍪🍪🍪', '4 + 4 + 4 = 3 · 4 = 12'] };
+
+
+if (typeof nxVisKlein === 'function') {
+const mstVis0 = nxVisKlein;
+nxVisKlein = function (q) { return mstVis0(Object.assign({}, q, { visual: String((q && q.visual) || '').replace(/<div class="mst-kopf">[^]*?<\/span><\/div>/, '') })); };
+}
+
+
+if (typeof lxStufe === 'function') {
+const mstStufe0 = lxStufe;
+lxStufe = function (G, st) { const vor = (st && st.lv) || 1, r = mstStufe0.apply(this, arguments); if (G && G.id === 'malstart' && st.lv > vor + 1) st.lv = vor + 1; return r; };
+}
+
+
+function mstMalBild() {
+const a = R.pick([2, 5, 10, 2, 5, 10, 2]), k = R.int(1, 10);
+return mkNumber({ prompt: 'Rechne aus! Das Bild hilft dir.', visual: mathLine([k, '·', a, '=', '?']) + mstGruppen(Array(k).fill(a), null, true), answer: a * k,
+explain: `${k}-mal die ${a}: ${k} · ${a} = ${a * k}.`, key: `${k}*${a}`, say: `${k} mal ${a}` });
+}
+if (GAMES.mal) {
+const malGen0 = GAMES.mal.gen;
+GAMES.mal.gen = function (ctx) { return ctx && ctx.lv === 1 && klasse() <= 2 && R.chance(.7) ? mstMalBild() : malGen0(ctx); };
+}
+
+try {
+if (S && S.games && !S.mst7610) {
+S.mst7610 = 1;
+if (klasse() === 2 && S.games.mal && S.games.mal.lv > 1) S.games.mal.lv = 1;
+save();
+}
+} catch (e) { }
 
 /*@@src funkel7560_kern.js@@*/
 
