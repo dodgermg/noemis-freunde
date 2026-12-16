@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7zUZIFf6uJh3RxOOfYB91hXZ3wbIgBUZCtUwcjNZ54M=' 'sha256-XIP6pKxsrlLmbDnD8cQDH1Z/k8kANJf8Rts+riUmemI=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-sf17MEDmsdDinZFGCX90ODj+NHgBmF72QO0pwtFqkPY=' 'sha256-nw25xFjo3+g5LOdNf2RCIJsMUu4rWzUWUjaEvtlY+QA=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -10951,6 +10951,169 @@ html.vl-drucken .vl-ptab tr { break-inside: avoid; page-break-inside: avoid; }
 .denk-wrap b { font-size: 24px; }
 .denk-wrap p { margin: 0 0 6px; font-size: 17px; max-width: 30ch; }
 .denk-wrap .btn { min-width: 220px; }
+:root { --mzt-papier: #FFFDF7; --mzt-tinte: #1D2533; }
+.mzt-sw { display: flex; justify-content: center; overflow-x: auto; max-width: 100%; margin: 8px 0; padding: 6px; border-radius: 14px; background: var(--mzt-papier); }
+.mzt-strich, .mzt-strahl { display: block; max-width: 100%; height: auto; }
+.mx-strich { display: flex; justify-content: center; padding: 4px; border-radius: 10px; background: var(--mzt-papier); }
+.mx-strich svg { width: 100%; height: auto; }
+.mx-uhr { display: flex; justify-content: center; }
+.mx-uhr svg { width: 104px; height: 104px; }
+.mx-uhr.gross svg { width: 170px; height: 170px; }
+.mzt-ht { border-collapse: separate; border-spacing: 2px; margin: 0 auto; }
+.mzt-ht td { width: clamp(26px, 7.6vw, 44px); height: clamp(26px, 7vw, 40px); padding: 0; text-align: center; vertical-align: middle; border-radius: 7px; border: 1px solid #C9D3E0; background: #FFFFFF; color: var(--mzt-tinte); font-weight: 700; font-size: clamp(11px, 2.6vw, 16px); }
+.mzt-ht td.zehner { color: #B5530B; font-weight: 900; }
+.mzt-ht td.an { background: #FFB866; color: #3A2200; font-weight: 900; }
+.mzt-ht.klein td { width: clamp(22px, 6vw, 32px); height: clamp(22px, 5.6vw, 30px); font-size: clamp(10px, 2.2vw, 13px); }
+.mzt-htw { display: flex; justify-content: center; overflow-x: auto; max-width: 100%; padding: 6px; border-radius: 14px; background: var(--mzt-papier); margin: 6px 0 12px; }
+.mzt-ht.tippbar td { border: 0; background: transparent; }
+.mzt-ht.tippbar button { width: 100%; height: 100%; min-height: 26px; padding: 0; border-radius: 7px; border: 1px solid #C9D3E0; background: #FFFFFF; color: var(--mzt-tinte); font: inherit; font-weight: 700; cursor: pointer; touch-action: manipulation; }
+.mzt-ht.tippbar button.zehner { color: #B5530B; font-weight: 900; }
+.mzt-ht.tippbar button.sel { background: var(--mathe); border-color: var(--mathe-deep); color: #FFFFFF; }
+.mzt-swt { border-collapse: collapse; margin: 8px auto; }
+.mzt-swt th, .mzt-swt td { width: 66px; height: 54px; text-align: center; border: 3px solid var(--line); font-family: var(--f-display); font-weight: 800; font-size: 30px; color: var(--ink); }
+.mzt-swt th { background: var(--mathe-soft); font-size: 22px; }
+.mzt-bl { display: flex; justify-content: center; overflow-x: auto; margin: 6px 0; }
+.mzt-geld { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: 8px 0; }
+.mzt-uhr { display: flex; justify-content: center; }
+.mzt-uhr svg { width: 120px; height: 120px; }
+.mzt-uhren { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 18px; margin: 8px 0; }
+.mzt-uhren figure { margin: 0; text-align: center; }
+.mzt-uhren .mzt-uhr svg { width: 108px; height: 108px; }
+.mzt-uhren figcaption { margin-top: 4px; font-weight: 800; color: var(--ink); }
+.mzt-kliste { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; margin: 8px 0; }
+.mzt-kliste figure { margin: 0; padding: 6px; border-radius: 12px; background: var(--mzt-papier); text-align: center; }
+.mzt-kliste figcaption { font-weight: 800; color: var(--mzt-tinte); font-size: 14px; }
+.mzt-koerper { width: 80px; height: 80px; }
+.mzt-leiste { margin: 14px 0; padding: 12px 14px 14px; border-radius: 20px; background: var(--mathe-soft); }
+.mzt-leiste h2 { margin: 0 0 10px; font-family: var(--f-display); font-size: 21px; color: var(--ink); }
+.mzt-leiste h2 small { display: block; margin-top: 2px; font-family: var(--f-body), system-ui, sans-serif; font-size: 14px; font-weight: 600; color: var(--ink-soft); }
+.mzt-kacheln { display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: 8px; }
+.mzt-kachel { display: grid; justify-items: center; align-content: center; gap: 4px; min-height: 86px; padding: 10px 6px; border-radius: 16px; border: 3px solid var(--mathe); background: var(--surface); color: var(--ink); font: inherit; text-align: center; cursor: pointer; touch-action: manipulation; }
+.mzt-kachel span { font-size: 30px; line-height: 1; }
+.mzt-kachel b { font-family: var(--f-display); font-size: 15px; line-height: 1.2; }
+.mzt-rw { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px; margin: 8px 0 12px; }
+.mzt-step { display: flex; align-items: center; gap: 4px; }
+.mzt-step .btn { min-width: 46px; padding-left: 8px; padding-right: 8px; }
+.mzt-step b { min-width: 56px; text-align: center; font-family: var(--f-display); font-size: 32px; color: var(--ink); }
+.mzt-op { width: 58px; height: 58px; border-radius: 50%; border: 3px solid var(--mathe); background: var(--mathe-soft); color: var(--ink); font-family: var(--f-display); font-weight: 900; font-size: 30px; cursor: pointer; }
+.mzt-wege { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 10px; }
+.mzt-weg { padding: 12px 14px; border-radius: 16px; border: 3px solid var(--line); background: var(--surface); color: var(--ink); }
+.mzt-weg h3 { margin: 0 0 2px; font-family: var(--f-display); font-size: 18px; }
+.mzt-weg p { margin: 4px 0; font-size: 17px; }
+.mzt-uw { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: center; }
+@media (max-width: 680px) { .mzt-uw { grid-template-columns: minmax(0, 1fr); } }
+.mzt-ubig { display: flex; justify-content: center; }
+.mzt-ubig svg { width: 220px; height: 220px; }
+.mzt-ubtn { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 0; }
+.mzt-palette { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0; }
+.mzt-tablett { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-height: 96px; margin: 8px 0; padding: 10px; border-radius: 16px; border: 3px dashed var(--mathe); background: var(--mathe-soft); }
+.mzt-gb { padding: 3px; border: 0; border-radius: 12px; background: transparent; cursor: pointer; touch-action: manipulation; }
+.mzt-gb .note { width: 96px; }
+.mzt-gut { font-size: 20px; font-weight: 800; color: #2F8A3A; }
+.mzt-fl { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
+.mzt-fk { display: grid; justify-items: center; gap: 2px; padding: 8px 4px; border-radius: 14px; border: 3px solid #C9D3E0; background: var(--mzt-papier); color: var(--mzt-tinte); font: inherit; cursor: pointer; touch-action: manipulation; }
+.mzt-fk b { font-size: 15px; }
+.mzt-fk.sel { border-color: var(--mathe); box-shadow: 0 0 0 3px var(--gold); }
+.mzt-finfo { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: center; margin-top: 12px; }
+@media (max-width: 520px) { .mzt-finfo { grid-template-columns: minmax(0, 1fr); } }
+.mzt-fbig { display: flex; justify-content: center; padding: 8px; border-radius: 14px; background: var(--mzt-papier); }
+.mzt-fbig svg { width: 130px; height: 130px; }
+.mzt-sp { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-top: 8px; }
+.mzt-spk { display: grid; gap: 4px; padding: 14px 16px; border-radius: 18px; border: 3px solid var(--mathe); background: var(--surface); color: var(--ink); font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; }
+.mzt-spk b { font-family: var(--f-display); font-size: 21px; }
+.mzt-spk > span:not(.mzt-spi) { font-size: 15px; color: var(--ink-soft); }
+.mzt-spk em { font-style: normal; font-weight: 800; color: var(--mathe-deep); }
+.mzt-spi { font-size: 36px; line-height: 1; }
+.mzt-blitz { max-width: 460px; margin: 0 auto; text-align: center; color: var(--ink); }
+.mzt-bkopf { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 18px; }
+.mzt-bzeit { flex: 1; height: 14px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.mzt-bzeit i { display: block; height: 100%; border-radius: 99px; background: var(--mathe); transition: width .25s linear; }
+.mzt-bzahl { min-width: 48px; text-align: right; }
+.mzt-bq { margin: 14px 0 6px; min-height: 1.3em; font-family: var(--f-display); font-weight: 900; font-size: clamp(34px, 8vw, 54px); line-height: 1.2; }
+.mzt-bq.lang, .mzt-bq:has(div) { font-size: clamp(21px, 4.6vw, 26px); font-weight: 800; line-height: 1.3; }
+.mzt-bu, .mzt-bk { display: flex; justify-content: center; margin-bottom: 6px; }
+.mzt-bu svg { width: 140px; height: 140px; }
+.mzt-bk svg { width: 96px; height: 96px; padding: 4px; border-radius: 14px; background: var(--mzt-papier); }
+.mzt-bw { display: block; font-size: clamp(22px, 5vw, 30px); line-height: 1.25; }
+.mzt-bein { max-width: 200px; min-height: 58px; margin: 0 auto 12px; border-bottom: 4px solid var(--mathe); font-family: var(--f-display); font-weight: 900; font-size: 42px; color: var(--mathe-deep); }
+.mzt-bpad { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; max-width: 320px; margin: 0 auto; }
+.mzt-bpad button { height: 62px; border-radius: 16px; border: 3px solid var(--line); background: var(--surface); color: var(--ink); font-family: var(--f-display); font-weight: 900; font-size: 26px; cursor: pointer; touch-action: manipulation; }
+.mzt-bpad button.ok { background: var(--mathe); border-color: var(--mathe-deep); color: #FFFFFF; }
+.mzt-mem { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; max-width: 600px; margin: 8px auto; }
+@media (max-width: 460px) { .mzt-mem { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.mzt-mk { display: flex; align-items: center; justify-content: center; min-height: 100px; padding: 6px; overflow: hidden; border-radius: 14px; border: 3px solid var(--mathe-deep); background: var(--mathe); color: #FFFFFF; font: inherit; cursor: pointer; touch-action: manipulation; }
+.mzt-mk.auf { background: var(--mzt-papier); color: var(--mzt-tinte); border-color: var(--mathe); }
+.mzt-mk.weg { background: #E6F6E1; border-color: #3FA66B; opacity: .9; cursor: default; }
+.mzt-mr { font-family: var(--f-display); font-size: 36px; font-weight: 900; }
+.mzt-mt { font-family: var(--f-display); font-weight: 800; font-size: 20px; }
+.mzt-mz { font-family: var(--f-display); font-weight: 900; font-size: 26px; }
+.mzt-mw { font-size: 14px; font-weight: 700; line-height: 1.25; text-align: center; }
+.mzt-mu svg { width: 74px; height: 74px; }
+.mzt-mbl { zoom: .62; }
+.mzt-mbl .ff-blocks { margin: 0; }
+.mzt-mg { zoom: .55; }
+.mzt-mg .mzt-geld { margin: 0; gap: 4px; }
+.mzt-mk2 svg { width: 66px; height: 66px; }
+.eiz-tvorrat { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; max-width: 420px; margin: 0 auto; font-size: 26px; line-height: 1.1; }
+.eiz-tgr { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.eiz-tgb { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 2px; max-width: 128px; min-width: 52px; padding: 8px; border-radius: 16px; border: 3px solid var(--mathe); background: var(--mathe-soft); font-size: 22px; line-height: 1.1; }
+.eiz-seite .mzt-sw, .eiz-seite .mzt-htw { background: none; padding: 0; overflow: visible; }
+.eiz-seite .mzt-strich { width: auto; max-width: 150mm; height: 24mm; }
+.mzt-pstrich { margin: 0 0 4mm; break-inside: avoid; }
+.mzt-pstrich p { margin: 0 0 1mm; font-size: 13pt; }
+.mzt-pleer { height: 18mm; margin: 0 4mm 3mm; border-bottom: .6mm solid #34405A; }
+.mzt-pmauern { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9mm 6mm; margin-top: 4mm; }
+.mzt-pmauer { display: grid; justify-items: center; break-inside: avoid; }
+.mzt-pmauer > div { display: flex; }
+.mzt-pmauer span { display: flex; align-items: center; justify-content: center; width: 17mm; height: 11mm; margin: -.2mm; border: .4mm solid #34405A; font-size: 14pt; font-weight: 700; }
+.mzt-pmauer span.neu { color: #1F5FBF; }
+.mzt-pmerk { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4mm; }
+.mzt-pm1 { padding: 2mm 3mm; border: .35mm solid #D9DEE8; border-radius: 3mm; break-inside: avoid; }
+.mzt-pm1 h3 { margin: 0 0 1mm; font-size: 12pt; color: #B5530B; }
+.mzt-pm1 p { margin: 1mm 0; font-size: 11pt; }
+.mzt-pm1 .mzt-strich { max-width: 100%; height: 20mm; }
+.mzt-pht { display: flex; justify-content: center; margin: 2mm 0; }
+.eiz-seite .mzt-ht { border-collapse: collapse; border-spacing: 0; }
+.eiz-seite .mzt-ht td { width: 15mm; height: 13mm; border-radius: 0; border: .3mm solid #6B7487; background: none; font-size: 13pt; }
+.eiz-seite .mzt-ht td.an { background: #FFD8A8; }
+.eiz-seite .mzt-ht td.neu { color: #1F5FBF; font-weight: 900; }
+.mzt-pbl { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4mm; }
+.mzt-pbl > div { padding: 2mm; border: .3mm solid #D9DEE8; border-radius: 3mm; break-inside: avoid; }
+.mzt-pbl p { margin: 1mm 0 0; font-size: 12pt; text-align: center; }
+.mzt-pblb .ff-blocks { margin: 0; }
+.mzt-pstr { margin: 0 0 5mm; break-inside: avoid; }
+.mzt-pstr svg { width: 100%; height: auto; }
+.mzt-pstr p { margin: 1mm 0 0; font-size: 11.5pt; }
+.mzt-puhren { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 5mm 4mm; }
+.mzt-puhren.klein { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 4mm; }
+.mzt-puhren > div { text-align: center; break-inside: avoid; }
+.mzt-puhren p { margin: 1mm 0 0; font-size: 11pt; }
+.mzt-pbastel { display: flex; flex-direction: column; align-items: center; gap: 6mm; }
+.mzt-pzeiger { display: flex; align-items: flex-end; gap: 8mm; }
+.mzt-pzeiger p { width: 60mm; margin: 0; font-size: 10pt; }
+.mzt-pgeld { display: flex; flex-wrap: wrap; gap: 3mm; margin: 2mm 0 5mm; }
+.mzt-pgeld span { display: inline-flex; flex-direction: column; align-items: center; }
+.mzt-pgeld .coin { filter: none; }
+.mzt-pgeld.scheine .note { width: 58mm; filter: none; }
+.mzt-pgeld em { font-style: normal; font-size: 8pt; color: #6B7487; }
+.mzt-pgz { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4mm; }
+.mzt-pgz > div { padding: 2mm; border: .3mm solid #D9DEE8; border-radius: 3mm; break-inside: avoid; }
+.mzt-pgz .mzt-geld { justify-content: flex-start; margin: 0; gap: 2mm; zoom: .78; }
+.mzt-pgz .coin { filter: none; }
+.mzt-pgz .note { width: 30mm; filter: none; }
+.mzt-pgz p { margin: 2mm 0 0; font-size: 12pt; }
+.mzt-ppreis { margin-bottom: 5mm; }
+.mzt-ppreis th, .mzt-ppreis td { text-align: center; }
+.mzt-peink { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4mm; }
+.mzt-peink > div { padding: 2mm 3mm; border: .3mm solid #D9DEE8; border-radius: 3mm; break-inside: avoid; }
+.mzt-peink p { margin: 1.5mm 0; font-size: 11.5pt; }
+.mzt-pnetz { display: flex; justify-content: center; margin-top: 4mm; }
+.mzt-pmess > div { display: flex; align-items: center; gap: 6mm; margin: 0 0 7mm; break-inside: avoid; }
+.mzt-pmess span { font-size: 12pt; white-space: nowrap; }
+.mzt-psym { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8mm 6mm; justify-items: center; }
+.mzt-psym > div { break-inside: avoid; }
+.eiz-seite .mzt-geld .note { width: 30mm; filter: none; }
+.eiz-seite .mzt-geld .coin { filter: none; }
 .zm, .zm-mini {
 --zm-org: #EC7A3C; --zm-org-d: #B65222; --zm-blue: #2F6FE0; --zm-blue-d: #1C4AA8; --zm-ok: #22B06E; --zm-ok-d: #13804E;
 --zm-typed: #EAF2FF; --zm-typed-ink: #1C4AA8; --zm-typed-d: #A9C4F5; --zm-bad: #FFE3E7; --zm-bad-ink: #B4233A; --zm-bad-d: #E8798A;
@@ -11370,8 +11533,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.62.0';
-var MAP = {"probe":0,"files":[[11360,"fehler_kern.js"],[11650,null],[11652,"data.js"],[12461,"data_more.js"],[12840,"data_su2.js"],[13070,"data_es.js"],[13443,"data_wissen.js"],[13645,"data_v21.js"],[14334,"data_v24.js"],[14831,"data_v25.js"],[15322,"data_v26.js"],[15421,"data_v29.js"],[15733,"data_v30.js"],[16094,"data_v31.js"],[16400,"data_kunst.js"],[16597,"data_v214.js"],[16700,"data_v216.js"],[16993,"schrift.js"],[17297,"eingabe.js"],[17508,"data_k34m.js"],[18031,"data_k34d.js"],[18385,"data_k34s.js"],[18843,"data_v224.js"],[19718,"data_v225w.js"],[20087,"data_v225k.js"],[20531,"data_herz.js"],[20885,"data_fb226.js"],[21028,"data_tf226.js"],[21235,"data_v227a.js"],[22343,"data_v227b.js"],[23297,"data_h28b.js"],[23337,"data_l28a.js"],[24203,"data_l28b.js"],[25383,"data_schaetz.js"],[25865,"data_party8.js"],[25915,"data_alce.js"],[26590,"data_alce2.js"],[26839,"data_alce3.js"],[27256,"data_alce4.js"],[28082,"registry.js"],[28596,"app.js"],[29961,"fun.js"],[30562,"fun2.js"],[30878,"atelier.js"],[31252,"kunst225.js"],[31442,"herz.js"],[31806,"reise.js"],[32108,"iglu.js"],[32274,"offline.js"],[32456,"party.js"],[32940,"meine.js"],[33296,"loeffel.js"],[33467,"trend.js"],[34009,"fun228a.js"],[34871,"fun228b.js"],[35548,"kueche.js"],[36587,"stimme.js"],[36642,"klassen.js"],[36795,"freunde_vorab.js"],[36816,"mut.js"],[37238,"schule.js"],[37727,"fussball226.js"],[38049,"schaetzen.js"],[38480,"party8.js"],[39099,"tiere.js"],[39558,"fussball232.js"],[39773,"party8b.js"],[40075,"weg.js"],[40296,"px.js"],[40752,"px_fein.js"],[40829,"px_data.js"],[41086,"pxwelt.js"],[41170,"px_abenteuer.js"],[42003,"px_abenteuer2.js"],[42758,"px_abenteuer3.js"],[43149,"px_abenteuer4.js"],[43359,"px_baukasten.js"],[43486,"px_abenteuer_fein.js"],[43715,"px_abenteuer_fein2.js"],[44067,"px_abenteuer5.js"],[44474,"px_abenteuer6.js"],[44751,"px_abenteuer7.js"],[45107,"px_level300.js"],[45658,"px_schwach300.js"],[45732,"px_zwei300.js"],[45846,"px_abenteuer8.js"],[46203,"px_abenteuer9.js"],[46557,"px_level660.js"],[46898,"px_abenteuer10.js"],[47047,"px_level730.js"],[47136,"px_abenteuer11.js"],[47290,"px_level740.js"],[47379,"px_geist740.js"],[47475,"px_abenteuer12.js"],[47621,"px_level760.js"],[47710,"px_abenteuer13.js"],[47846,"px_level770.js"],[47935,"px_abenteuer14.js"],[48059,"px_level7130.js"],[48148,"px_abenteuer15.js"],[48315,"px_level7180.js"],[48581,"px_abenteuer16.js"],[48812,"px_level7270.js"],[48986,"px_abenteuer17.js"],[49186,"px_level7440.js"],[49275,"px_abenteuer18.js"],[49441,"px_level7460.js"],[49530,"lumicheckt300.js"],[49723,"schreiben300.js"],[49937,"rechenkarte300.js"],[50057,"einmaleins730.js"],[50234,"lerncheck300.js"],[50457,"material300.js"],[50787,"lernweg300.js"],[51311,"px_ski.js"],[51953,"px_wurf.js"],[52482,"px_insel.js"],[53683,"px_kicker.js"],[54618,"px_eis.js"],[55604,"px_run.js"],[56920,"px_brk.js"],[57882,"px_pol.js"],[59233,"px_frog.js"],[60493,"px_angel.js"],[61808,"px_golf.js"],[62842,"px_tauch.js"],[64107,"px_hockey.js"],[65063,"px_lab.js"],[66398,"px_plopp.js"],[67604,"px_stadion.js"],[69115,"px_stadion2.js"],[69167,"px_training.js"],[69536,"cm.js"],[70026,"cmwelt.js"],[70082,"cm_baeck.js"],[70875,"cm_bahn.js"],[71639,"cm_detek.js"],[72356,"cm_markt.js"],[73069,"ff.js"],[73226,"ff_mathe.js"],[75216,"ff_deutsch.js"],[76808,"ff_sach_a.js"],[79068,"ff_sach_b.js"],[81298,"ff_sprachen.js"],[83710,"zm.js"],[84623,"tt.js"],[84836,"data_tagebuch.js"],[84879,"data_hoerspiel.js"],[85038,"leseecke.js"],[85365,"kt.js"],[85668,"comicbuch.js"],[85946,"alce.js"],[86109,"alce_aufg.js"],[86300,"formen.js"],[86751,"data_formen.js"],[86992,"data_formen2.js"],[87214,"spielzeit.js"],[87436,"data_faktmeinung.js"],[87555,"data_es248.js"],[87842,"data_en249.js"],[88081,"data_wissen249.js"],[88512,"data_kunst249.js"],[88795,"data_fussball250.js"],[88920,"data_werte252.js"],[89173,"data_lesen252.js"],[89234,"data_k34_252.js"],[89320,"art254.js"],[89438,"data_werte255.js"],[89576,"data_lesen255.js"],[89712,"forscher255.js"],[89860,"zufall250.js"],[89906,"stufe259.js"],[89916,"advent.js"],[90179,"wdh.js"],[90277,"eswarm288.js"],[90328,"abwechslung294.js"],[90403,"bilder293a.js"],[90493,"bilder293b.js"],[90623,"bilder293c.js"],[90721,"bilder293d.js"],[90843,"bilder293e.js"],[91007,"bilder293f.js"],[91088,"bilder292.js"],[91534,"denk.js"],[91571,"data_viaje265.js"],[91714,"klassenarbeit.js"],[91847,"quizduell.js"],[91970,"neu267.js"],[92235,"prog.js"],[92340,"lernstand.js"],[92407,"blatt.js"],[92509,"uebung295.js"],[92831,"schuh296.js"],[93039,"uebung297.js"],[93426,"minus298.js"],[93667,"schrift299.js"],[93795,"data_es271.js"],[93909,"plus269.js"],[94003,"schach.js"],[94235,"schachtaktik.js"],[94487,"schachreise740.js"],[94572,"fun270.js"],[94735,"data_neu274.js"],[94952,"plus272.js"],[95006,"spiele274.js"],[95129,"kasten.js"],[95233,"erklaer.js"],[95346,"apa.js"],[95427,"neu276.js"],[95568,"spiele276.js"],[95618,"neu277.js"],[95797,"spiele277.js"],[96052,"lernen278.js"],[96323,"spiele278.js"],[96666,"lernen279.js"],[96992,"lernen279b.js"],[97401,"spanisch280.js"],[97693,"spanisch283.js"],[97926,"mehr281.js"],[98072,"grafik280.js"],[98451,"tiefsee280.js"],[98729,"abenteuer280.js"],[98941,"abenteuer281.js"],[99053,"design281.js"],[99185,"party281.js"],[99316,"grafik281.js"],[99533,"traumtor292.js"],[99740,"kart293.js"],[100017,"lumi_live.js"],[100133,"sicher.js"],[100317,"stil.js"],[100371,"zurueck287.js"],[100414,"nfbilder300.js"],[100577,"formen300.js"],[101188,"musik300.js"],[101400,"lernweg300b.js"],[101523,"lernweg300c.js"],[101683,"espanol300.js"],[101789,"fabel310_bild.js"],[102040,"fabel310.js"],[102431,"eisbude310.js"],[102657,"turbo310.js"],[102862,"sumo310.js"],[102997,"beifahrer310.js"],[103072,"dreier310.js"],[103188,"ring310.js"],[103297,"loch330.js"],[103647,"reise340.js"],[103717,"fisch340.js"],[104273,"rutsche340.js"],[104684,"knobel340.js"],[104922,"frucht350.js"],[105286,"vulkan350.js"],[105529,"delfin350.js"],[105724,"musik350.js"],[105894,"arcade360.js"],[106010,"strasse360.js"],[106306,"blasen360.js"],[106514,"meer360.js"],[106683,"spirale360.js"],[106847,"sterne360.js"],[107054,"alt360a.js"],[107324,"alt360b.js"],[107517,"alt360c.js"],[107771,"alt360d.js"],[107934,"alt370a.js"],[108131,"alt370b.js"],[108335,"alt370c.js"],[108473,"gl390.js"],[108716,"lauf390.js"],[109225,"ab3_level.js"],[109570,"abenteuer400.js"],[110064,"figuren410.js"],[110159,"kart410.js"],[110512,"show410.js"],[110827,"ball410.js"],[111140,"fussball420.js"],[111565,"farbe420.js"],[111846,"flug430.js"],[112036,"sport430.js"],[112407,"insel440.js"],[112687,"buddel440.js"],[113046,"party450.js"],[113454,"tiere450.js"],[113866,"malbuch460a.js"],[114189,"malbuch460b.js"],[114448,"malbuch460c.js"],[114553,"malkunst590.js"],[115095,"malweihn7180.js"],[115506,"malweihn7230.js"],[115837,"malweich7240.js"],[116381,"malweich7250.js"],[116711,"malszene7260.js"],[117521,"malprofi7590.js"],[118298,"airhockey470.js"],[118575,"zwei480.js"],[118609,"minigolf480.js"],[118886,"schneeball480.js"],[119184,"billard480.js"],[119409,"kissen490.js"],[119755,"gleiter490.js"],[120129,"koch490.js"],[120563,"pxzwei501.js"],[120586,"belohnung311.js"],[120747,"belohnung480.js"],[120830,"einst502.js"],[120871,"pixmal510_bilder.js"],[121183,"pixmal530_bilder.js"],[121305,"pixmal7180_bilder.js"],[121345,"pixmal510.js"],[121947,"druck311.js"],[122129,"zwei580.js"],[122316,"gym550.js"],[122640,"gym550_mathe5.js"],[122908,"gym550_deutsch5.js"],[123112,"gym550_englisch5.js"],[123223,"gym550_nawi5.js"],[123486,"gym550_gesell5.js"],[123720,"gym550_mehr5.js"],[123874,"gym600_mathe6.js"],[124120,"gym600_deutsch6.js"],[124282,"gym600_englisch6.js"],[124435,"gym600_nawi6.js"],[124723,"gym600_gesell6.js"],[124928,"gym630_mathe7.js"],[125209,"gym630_mathe8.js"],[125428,"gym630_deutsch.js"],[125700,"gym630_englisch.js"],[125920,"gym630_nawi7.js"],[126168,"gym630_nawi8.js"],[126408,"gym630_gesell.js"],[126784,"gym630_mehr.js"],[127152,"gym700_5.js"],[127687,"gym700_6a.js"],[128078,"gym700_6b.js"],[128438,"gym720_7a.js"],[128743,"gym720_7b.js"],[129132,"gym720_8a.js"],[129415,"gym720_8b.js"],[129930,"gym730_56.js"],[130147,"gym740_mehr.js"],[130316,"gym740_9.js"],[130702,"gym750_d5.js"],[130831,"gym750_e5.js"],[131037,"gym750_e67.js"],[131132,"gym750_nawi.js"],[131277,"gym750_gesell.js"],[131430,"gym750_mathe.js"],[131701,"gym790_9m.js"],[132013,"gym790_9de.js"],[132452,"gym790_9n.js"],[132865,"gym790_9g.js"],[133252,"gym790_tief.js"],[133546,"gym7100_9.js"],[133724,"gym7130_10m.js"],[134163,"gym7130_10g.js"],[134545,"gym7130_10s.js"],[134764,"k2_610.js"],[134843,"k2_sach610a.js"],[135092,"k2_sach610b.js"],[135587,"k2_deutsch610.js"],[135921,"k2_englisch610.js"],[136086,"k34_650.js"],[136363,"k34_sach650b.js"],[136672,"k34_sach650c.js"],[137101,"k34_deutsch650.js"],[137480,"k34_mehr650.js"],[138152,"lern670.js"],[138228,"werte680.js"],[138650,"kunst680.js"],[139056,"englisch680.js"],[139276,"englisch750.js"],[139474,"kunst690.js"],[139568,"hoeren690.js"],[139710,"werte700.js"],[139980,"kunst700.js"],[140312,"es710.js"],[140767,"mehr710.js"],[141124,"es720.js"],[141636,"mehr730.js"],[141903,"mehr730d.js"],[142007,"mathe740.js"],[142288,"es740.js"],[142372,"es750.js"],[142520,"deutsch740.js"],[142691,"deutsch750.js"],[142907,"spiele760.js"],[143137,"lernen770.js"],[143364,"m4_7100.js"],[143611,"k4_7100.js"],[143974,"musport_7110.js"],[144655,"fit_7130.js"],[144791,"es7130.js"],[144911,"kunst7140.js"],[144955,"lehrplan7140.js"],[145143,"merkblatt7140.js"],[145432,"ratebremse770.js"],[145488,"pixel611.js"],[145524,"px620.js"],[145711,"px_arena.js"],[146104,"px_billard.js"],[146365,"px_koch.js"],[146764,"px_kart.js"],[147124,"px640.js"],[147147,"px_kissen.js"],[147528,"px_autoball.js"],[147823,"px_buddel.js"],[148055,"px_inselab.js"],[148287,"px720.js"],[148406,"px_tennis.js"],[148799,"px_natur.js"],[149363,"px_zweiweg.js"],[149741,"px_takt.js"],[150086,"px_buch.js"],[150461,"px_dorf.js"],[150871,"px_turm770.js"],[151163,"px_schlange770.js"],[151366,"px_bloecke770.js"],[151588,"px_kraft7180.js"],[152039,"px_karriere7180.js"],[152354,"px_tierfreunde7180.js"],[152626,"px_geschichte7180.js"],[152893,"lg800_basis.js"],[153057,"lg800_garten.js"],[153282,"lg800_bahnhof.js"],[153506,"lg800_karte.js"],[153795,"gym800_koord.js"],[153945,"lg810_kombi.js"],[154180,"lg810_buecherei.js"],[154397,"uebung7190.js"],[154683,"uebung7200.js"],[154953,"uebung7210.js"],[155081,"uebung7220.js"],[155383,"uebung7280.js"],[155943,"uebung7281.js"],[156281,"klasse7320.js"],[156799,"klasse7321.js"],[157255,"klasse7322.js"],[157571,"klasse7330.js"],[157869,"klasse7331.js"],[158119,"klasse7332.js"],[158356,"aufg7340.js"],[158790,"neu7340a.js"],[159004,"neu7340b.js"],[159111,"neu7340c.js"],[159253,"lernweg7350.js"],[159349,"lernweg7351.js"],[159503,"lernweg7360.js"],[159662,"kurs7370.js"],[160066,"schreiben7380.js"],[160450,"verkehr7380.js"],[160681,"kl34_7380.js"],[161145,"dicht7390.js"],[161358,"gym7280.js"],[161731,"gym7340.js"],[161878,"gym7341.js"],[162055,"schlitten7280.js"],[162392,"px_comic7290.js"],[162529,"px_comicfig7300.js"],[162838,"px_comicfig7310.js"],[163628,"px_comicfig7320.js"],[164314,"px_kulisse7410.js"],[164527,"px_kulisse7430.js"],[164614,"data_vokabel7420.js"],[165215,"data_vokabel7430.js"],[165460,"vokabel7420.js"],[165698,"reisetag7440.js"],[165812,"bordbuch7440.js"],[166003,"auftrag7440.js"],[166131,"seil7470.js"],[166461,"farbe7470.js"],[166703,"px_party7480.js"],[167688,"frucht7480.js"],[167759,"px_rallye7490.js"],[168244,"px_leucht7490.js"],[168612,"px_turbo7500.js"],[169028,"px_jetpack7500.js"],[169392,"px_flipper7500.js"],[169654,"px_suw7510_kern.js"],[170539,"px_suw7510_gegner.js"],[170916,"px_suw7510_figuren.js"],[171260,"px_suw7510_bild.js"],[171763,"px_suw7510_musik.js"],[171881,"px_suw7510_karte.js"],[172275,"px_suw7520_extra.js"],[172424,"px_suw7510_level.js"],[172565,"px_leg7520_welt.js"],[172625,"px_leg7520_figuren.js"],[172984,"px_leg7520_gegner.js"],[173186,"px_leg7520_kern.js"],[173821,"px_leg7520_bild.js"],[174256,"formen7530.js"],[174437,"lern7530_mathe.js"],[174678,"lern7530_deutsch.js"],[174865,"lern7530_englisch.js"],[174947,"lern7530_sach.js"],[175091,"lern7530_gym5.js"],[175171,"lern7530.js"],[175468,"kv7600_mathe.js"],[175868,"kv7600_deutsch.js"],[176099,"kv7600_englisch.js"],[176209,"kv7600_sach.js"],[176325,"malstart7610.js"],[176493,"einmaleins7620.js"],[176806,"einmaleins7620_aufg.js"],[177028,"einmaleins7620_druck.js"],[177163,"funkel7560_kern.js"],[177583,"funkel7560_level.js"],[177925,"funkel7560_bild.js"],[178338,"funkel7570_motive.js"],[178601,"funkel7560.js"],[179122,"druck7360.js"],[179235,"freunde.js"],[179372,"start.js"],[179382,null],[179392,null]]};
+var VER = '7.63.0';
+var MAP = {"probe":0,"files":[[11523,"fehler_kern.js"],[11813,null],[11815,"data.js"],[12624,"data_more.js"],[13003,"data_su2.js"],[13233,"data_es.js"],[13606,"data_wissen.js"],[13808,"data_v21.js"],[14497,"data_v24.js"],[14994,"data_v25.js"],[15485,"data_v26.js"],[15584,"data_v29.js"],[15896,"data_v30.js"],[16257,"data_v31.js"],[16563,"data_kunst.js"],[16760,"data_v214.js"],[16863,"data_v216.js"],[17156,"schrift.js"],[17460,"eingabe.js"],[17671,"data_k34m.js"],[18194,"data_k34d.js"],[18548,"data_k34s.js"],[19006,"data_v224.js"],[19881,"data_v225w.js"],[20250,"data_v225k.js"],[20694,"data_herz.js"],[21048,"data_fb226.js"],[21191,"data_tf226.js"],[21398,"data_v227a.js"],[22506,"data_v227b.js"],[23460,"data_h28b.js"],[23500,"data_l28a.js"],[24366,"data_l28b.js"],[25546,"data_schaetz.js"],[26028,"data_party8.js"],[26078,"data_alce.js"],[26753,"data_alce2.js"],[27002,"data_alce3.js"],[27419,"data_alce4.js"],[28245,"registry.js"],[28759,"app.js"],[30125,"fun.js"],[30726,"fun2.js"],[31042,"atelier.js"],[31416,"kunst225.js"],[31606,"herz.js"],[31970,"reise.js"],[32272,"iglu.js"],[32438,"offline.js"],[32620,"party.js"],[33104,"meine.js"],[33460,"loeffel.js"],[33631,"trend.js"],[34173,"fun228a.js"],[35035,"fun228b.js"],[35712,"kueche.js"],[36751,"stimme.js"],[36806,"klassen.js"],[36959,"freunde_vorab.js"],[36980,"mut.js"],[37402,"schule.js"],[37891,"fussball226.js"],[38213,"schaetzen.js"],[38644,"party8.js"],[39263,"tiere.js"],[39722,"fussball232.js"],[39937,"party8b.js"],[40239,"weg.js"],[40460,"px.js"],[40916,"px_fein.js"],[40993,"px_data.js"],[41250,"pxwelt.js"],[41334,"px_abenteuer.js"],[42167,"px_abenteuer2.js"],[42922,"px_abenteuer3.js"],[43313,"px_abenteuer4.js"],[43523,"px_baukasten.js"],[43650,"px_abenteuer_fein.js"],[43879,"px_abenteuer_fein2.js"],[44231,"px_abenteuer5.js"],[44638,"px_abenteuer6.js"],[44915,"px_abenteuer7.js"],[45271,"px_level300.js"],[45822,"px_schwach300.js"],[45896,"px_zwei300.js"],[46010,"px_abenteuer8.js"],[46367,"px_abenteuer9.js"],[46721,"px_level660.js"],[47062,"px_abenteuer10.js"],[47211,"px_level730.js"],[47300,"px_abenteuer11.js"],[47454,"px_level740.js"],[47543,"px_geist740.js"],[47639,"px_abenteuer12.js"],[47785,"px_level760.js"],[47874,"px_abenteuer13.js"],[48010,"px_level770.js"],[48099,"px_abenteuer14.js"],[48223,"px_level7130.js"],[48312,"px_abenteuer15.js"],[48479,"px_level7180.js"],[48745,"px_abenteuer16.js"],[48976,"px_level7270.js"],[49150,"px_abenteuer17.js"],[49350,"px_level7440.js"],[49439,"px_abenteuer18.js"],[49605,"px_level7460.js"],[49694,"lumicheckt300.js"],[49887,"schreiben300.js"],[50101,"rechenkarte300.js"],[50221,"einmaleins730.js"],[50398,"lerncheck300.js"],[50621,"material300.js"],[50951,"lernweg300.js"],[51475,"px_ski.js"],[52117,"px_wurf.js"],[52646,"px_insel.js"],[53847,"px_kicker.js"],[54782,"px_eis.js"],[55768,"px_run.js"],[57084,"px_brk.js"],[58046,"px_pol.js"],[59397,"px_frog.js"],[60657,"px_angel.js"],[61972,"px_golf.js"],[63006,"px_tauch.js"],[64271,"px_hockey.js"],[65227,"px_lab.js"],[66562,"px_plopp.js"],[67768,"px_stadion.js"],[69279,"px_stadion2.js"],[69331,"px_training.js"],[69700,"cm.js"],[70190,"cmwelt.js"],[70246,"cm_baeck.js"],[71039,"cm_bahn.js"],[71803,"cm_detek.js"],[72520,"cm_markt.js"],[73233,"ff.js"],[73390,"ff_mathe.js"],[75380,"ff_deutsch.js"],[76972,"ff_sach_a.js"],[79232,"ff_sach_b.js"],[81462,"ff_sprachen.js"],[83874,"zm.js"],[84787,"tt.js"],[85000,"data_tagebuch.js"],[85043,"data_hoerspiel.js"],[85202,"leseecke.js"],[85529,"kt.js"],[85832,"comicbuch.js"],[86110,"alce.js"],[86273,"alce_aufg.js"],[86464,"formen.js"],[86915,"data_formen.js"],[87156,"data_formen2.js"],[87378,"spielzeit.js"],[87600,"data_faktmeinung.js"],[87719,"data_es248.js"],[88006,"data_en249.js"],[88245,"data_wissen249.js"],[88676,"data_kunst249.js"],[88959,"data_fussball250.js"],[89084,"data_werte252.js"],[89337,"data_lesen252.js"],[89398,"data_k34_252.js"],[89484,"art254.js"],[89602,"data_werte255.js"],[89740,"data_lesen255.js"],[89876,"forscher255.js"],[90024,"zufall250.js"],[90070,"stufe259.js"],[90080,"advent.js"],[90343,"wdh.js"],[90441,"eswarm288.js"],[90492,"abwechslung294.js"],[90567,"bilder293a.js"],[90657,"bilder293b.js"],[90787,"bilder293c.js"],[90885,"bilder293d.js"],[91007,"bilder293e.js"],[91171,"bilder293f.js"],[91252,"bilder292.js"],[91698,"denk.js"],[91735,"data_viaje265.js"],[91878,"klassenarbeit.js"],[92011,"quizduell.js"],[92134,"neu267.js"],[92399,"prog.js"],[92504,"lernstand.js"],[92571,"blatt.js"],[92673,"uebung295.js"],[92995,"schuh296.js"],[93203,"uebung297.js"],[93590,"minus298.js"],[93831,"schrift299.js"],[93959,"data_es271.js"],[94073,"plus269.js"],[94167,"schach.js"],[94399,"schachtaktik.js"],[94651,"schachreise740.js"],[94736,"fun270.js"],[94899,"data_neu274.js"],[95116,"plus272.js"],[95170,"spiele274.js"],[95293,"kasten.js"],[95397,"erklaer.js"],[95510,"apa.js"],[95591,"neu276.js"],[95732,"spiele276.js"],[95782,"neu277.js"],[95961,"spiele277.js"],[96216,"lernen278.js"],[96487,"spiele278.js"],[96830,"lernen279.js"],[97156,"lernen279b.js"],[97565,"spanisch280.js"],[97857,"spanisch283.js"],[98090,"mehr281.js"],[98236,"grafik280.js"],[98615,"tiefsee280.js"],[98893,"abenteuer280.js"],[99105,"abenteuer281.js"],[99217,"design281.js"],[99349,"party281.js"],[99480,"grafik281.js"],[99697,"traumtor292.js"],[99904,"kart293.js"],[100181,"lumi_live.js"],[100297,"sicher.js"],[100481,"stil.js"],[100535,"zurueck287.js"],[100578,"nfbilder300.js"],[100741,"formen300.js"],[101352,"musik300.js"],[101564,"lernweg300b.js"],[101687,"lernweg300c.js"],[101847,"espanol300.js"],[101953,"fabel310_bild.js"],[102204,"fabel310.js"],[102595,"eisbude310.js"],[102821,"turbo310.js"],[103026,"sumo310.js"],[103161,"beifahrer310.js"],[103236,"dreier310.js"],[103352,"ring310.js"],[103461,"loch330.js"],[103811,"reise340.js"],[103881,"fisch340.js"],[104437,"rutsche340.js"],[104848,"knobel340.js"],[105086,"frucht350.js"],[105450,"vulkan350.js"],[105693,"delfin350.js"],[105888,"musik350.js"],[106058,"arcade360.js"],[106174,"strasse360.js"],[106470,"blasen360.js"],[106678,"meer360.js"],[106847,"spirale360.js"],[107011,"sterne360.js"],[107218,"alt360a.js"],[107488,"alt360b.js"],[107681,"alt360c.js"],[107935,"alt360d.js"],[108098,"alt370a.js"],[108295,"alt370b.js"],[108499,"alt370c.js"],[108637,"gl390.js"],[108880,"lauf390.js"],[109389,"ab3_level.js"],[109734,"abenteuer400.js"],[110228,"figuren410.js"],[110323,"kart410.js"],[110676,"show410.js"],[110991,"ball410.js"],[111304,"fussball420.js"],[111729,"farbe420.js"],[112010,"flug430.js"],[112200,"sport430.js"],[112571,"insel440.js"],[112851,"buddel440.js"],[113210,"party450.js"],[113618,"tiere450.js"],[114030,"malbuch460a.js"],[114353,"malbuch460b.js"],[114612,"malbuch460c.js"],[114717,"malkunst590.js"],[115259,"malweihn7180.js"],[115670,"malweihn7230.js"],[116001,"malweich7240.js"],[116545,"malweich7250.js"],[116875,"malszene7260.js"],[117685,"malprofi7590.js"],[118462,"airhockey470.js"],[118739,"zwei480.js"],[118773,"minigolf480.js"],[119050,"schneeball480.js"],[119348,"billard480.js"],[119573,"kissen490.js"],[119919,"gleiter490.js"],[120293,"koch490.js"],[120727,"pxzwei501.js"],[120750,"belohnung311.js"],[120911,"belohnung480.js"],[120994,"einst502.js"],[121035,"pixmal510_bilder.js"],[121347,"pixmal530_bilder.js"],[121469,"pixmal7180_bilder.js"],[121509,"pixmal510.js"],[122111,"druck311.js"],[122293,"zwei580.js"],[122480,"gym550.js"],[122804,"gym550_mathe5.js"],[123072,"gym550_deutsch5.js"],[123276,"gym550_englisch5.js"],[123387,"gym550_nawi5.js"],[123650,"gym550_gesell5.js"],[123884,"gym550_mehr5.js"],[124038,"gym600_mathe6.js"],[124284,"gym600_deutsch6.js"],[124446,"gym600_englisch6.js"],[124599,"gym600_nawi6.js"],[124887,"gym600_gesell6.js"],[125092,"gym630_mathe7.js"],[125373,"gym630_mathe8.js"],[125592,"gym630_deutsch.js"],[125864,"gym630_englisch.js"],[126084,"gym630_nawi7.js"],[126332,"gym630_nawi8.js"],[126572,"gym630_gesell.js"],[126948,"gym630_mehr.js"],[127316,"gym700_5.js"],[127851,"gym700_6a.js"],[128242,"gym700_6b.js"],[128602,"gym720_7a.js"],[128907,"gym720_7b.js"],[129296,"gym720_8a.js"],[129579,"gym720_8b.js"],[130094,"gym730_56.js"],[130311,"gym740_mehr.js"],[130480,"gym740_9.js"],[130866,"gym750_d5.js"],[130995,"gym750_e5.js"],[131201,"gym750_e67.js"],[131296,"gym750_nawi.js"],[131441,"gym750_gesell.js"],[131594,"gym750_mathe.js"],[131865,"gym790_9m.js"],[132177,"gym790_9de.js"],[132616,"gym790_9n.js"],[133029,"gym790_9g.js"],[133416,"gym790_tief.js"],[133710,"gym7100_9.js"],[133888,"gym7130_10m.js"],[134327,"gym7130_10g.js"],[134709,"gym7130_10s.js"],[134928,"k2_610.js"],[135007,"k2_sach610a.js"],[135256,"k2_sach610b.js"],[135751,"k2_deutsch610.js"],[136085,"k2_englisch610.js"],[136250,"k34_650.js"],[136527,"k34_sach650b.js"],[136836,"k34_sach650c.js"],[137265,"k34_deutsch650.js"],[137644,"k34_mehr650.js"],[138316,"lern670.js"],[138392,"werte680.js"],[138814,"kunst680.js"],[139220,"englisch680.js"],[139440,"englisch750.js"],[139638,"kunst690.js"],[139732,"hoeren690.js"],[139874,"werte700.js"],[140144,"kunst700.js"],[140476,"es710.js"],[140931,"mehr710.js"],[141288,"es720.js"],[141800,"mehr730.js"],[142067,"mehr730d.js"],[142171,"mathe740.js"],[142452,"es740.js"],[142536,"es750.js"],[142684,"deutsch740.js"],[142855,"deutsch750.js"],[143071,"spiele760.js"],[143301,"lernen770.js"],[143528,"m4_7100.js"],[143775,"k4_7100.js"],[144138,"musport_7110.js"],[144819,"fit_7130.js"],[144955,"es7130.js"],[145075,"kunst7140.js"],[145119,"lehrplan7140.js"],[145307,"merkblatt7140.js"],[145596,"ratebremse770.js"],[145652,"pixel611.js"],[145688,"px620.js"],[145875,"px_arena.js"],[146268,"px_billard.js"],[146529,"px_koch.js"],[146928,"px_kart.js"],[147288,"px640.js"],[147311,"px_kissen.js"],[147692,"px_autoball.js"],[147987,"px_buddel.js"],[148219,"px_inselab.js"],[148451,"px720.js"],[148570,"px_tennis.js"],[148963,"px_natur.js"],[149527,"px_zweiweg.js"],[149905,"px_takt.js"],[150250,"px_buch.js"],[150625,"px_dorf.js"],[151035,"px_turm770.js"],[151327,"px_schlange770.js"],[151530,"px_bloecke770.js"],[151752,"px_kraft7180.js"],[152203,"px_karriere7180.js"],[152518,"px_tierfreunde7180.js"],[152790,"px_geschichte7180.js"],[153057,"lg800_basis.js"],[153221,"lg800_garten.js"],[153446,"lg800_bahnhof.js"],[153670,"lg800_karte.js"],[153959,"gym800_koord.js"],[154109,"lg810_kombi.js"],[154344,"lg810_buecherei.js"],[154561,"uebung7190.js"],[154847,"uebung7200.js"],[155117,"uebung7210.js"],[155245,"uebung7220.js"],[155547,"uebung7280.js"],[156107,"uebung7281.js"],[156445,"klasse7320.js"],[156963,"klasse7321.js"],[157419,"klasse7322.js"],[157735,"klasse7330.js"],[158033,"klasse7331.js"],[158283,"klasse7332.js"],[158520,"aufg7340.js"],[158954,"neu7340a.js"],[159168,"neu7340b.js"],[159275,"neu7340c.js"],[159417,"lernweg7350.js"],[159513,"lernweg7351.js"],[159667,"lernweg7360.js"],[159826,"kurs7370.js"],[160230,"schreiben7380.js"],[160614,"verkehr7380.js"],[160845,"kl34_7380.js"],[161309,"dicht7390.js"],[161522,"gym7280.js"],[161895,"gym7340.js"],[162042,"gym7341.js"],[162219,"schlitten7280.js"],[162556,"px_comic7290.js"],[162693,"px_comicfig7300.js"],[163002,"px_comicfig7310.js"],[163792,"px_comicfig7320.js"],[164478,"px_kulisse7410.js"],[164691,"px_kulisse7430.js"],[164778,"data_vokabel7420.js"],[165379,"data_vokabel7430.js"],[165624,"vokabel7420.js"],[165862,"reisetag7440.js"],[165976,"bordbuch7440.js"],[166167,"auftrag7440.js"],[166295,"seil7470.js"],[166625,"farbe7470.js"],[166867,"px_party7480.js"],[167852,"frucht7480.js"],[167923,"px_rallye7490.js"],[168408,"px_leucht7490.js"],[168776,"px_turbo7500.js"],[169192,"px_jetpack7500.js"],[169556,"px_flipper7500.js"],[169818,"px_suw7510_kern.js"],[170703,"px_suw7510_gegner.js"],[171080,"px_suw7510_figuren.js"],[171424,"px_suw7510_bild.js"],[171927,"px_suw7510_musik.js"],[172045,"px_suw7510_karte.js"],[172439,"px_suw7520_extra.js"],[172588,"px_suw7510_level.js"],[172729,"px_leg7520_welt.js"],[172789,"px_leg7520_figuren.js"],[173148,"px_leg7520_gegner.js"],[173350,"px_leg7520_kern.js"],[173985,"px_leg7520_bild.js"],[174420,"formen7530.js"],[174601,"lern7530_mathe.js"],[174842,"lern7530_deutsch.js"],[175029,"lern7530_englisch.js"],[175111,"lern7530_sach.js"],[175255,"lern7530_gym5.js"],[175335,"lern7530.js"],[175632,"kv7600_mathe.js"],[176032,"kv7600_deutsch.js"],[176263,"kv7600_englisch.js"],[176373,"kv7600_sach.js"],[176489,"malstart7610.js"],[176657,"einmaleins7620.js"],[176970,"einmaleins7620_aufg.js"],[177192,"einmaleins7620_druck.js"],[177327,"zentrum7630.js"],[177575,"zentrum7630_pm.js"],[177688,"zentrum7630_za.js"],[177782,"zentrum7630_uz.js"],[177880,"zentrum7630_ge.js"],[177963,"zentrum7630_lf.js"],[178061,"mathe7630_mix.js"],[178268,"einmaleins7630.js"],[178407,"funkel7560_kern.js"],[178827,"funkel7560_level.js"],[179169,"funkel7560_bild.js"],[179582,"funkel7570_motive.js"],[179845,"funkel7560.js"],[180366,"druck7360.js"],[180479,"freunde.js"],[180616,"start.js"],[180626,null],[180636,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -28597,9 +28760,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.62.0';
+const APP_VERSION = '7.63.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.63.0", d: "16.12.2026", t: ["Neu in der Mathe-Welt: die Mathe-Zentren. Neben dem Einmaleins gibt es jetzt fünf weitere Zentren: Plus und Minus bis 100, Zahlen bis 100, Uhr und Zeit, Geld sowie Längen und Formen. Jedes hat die Bereiche Lernen, Ausprobieren, Blitz und Memory, Üben und Drucken.", "Lernen: 53 neue Erklärseiten mit Bildern, zum Beispiel Rechenwege am Rechenstrich, über den Zehner, Hilfsaufgaben, die Hundertertafel, Zehner und Einer, halb und Viertel auf der Uhr, Zeitspannen, Münzen und Scheine, Rückgeld, Messen mit dem Lineal, Körper und Flächen. Jede Seite kann vorlesen, und jedes Zentrum hat eine Seite für Eltern.", "Ausprobieren: Rechenwege-Rechner (zeigt zu jeder Aufgabe bis 100 mehrere Wege), Hundertertafel zum Antippen, Uhr zum Stellen, eine Kasse mit Münzen und Scheinen und ein Formen-Lexikon mit Ecken, Kanten und Flächen.", "Blitz und Memory: In jedem Zentrum eine Minute Blitzrechnen mit Rekord und ein Memory mit passenden Paaren, zum Beispiel Uhr und Uhrzeit oder Zahl und Zahlwort.", "Drucken: 25 neue Vorlagen, zum Beispiel Rechenstrich, Zahlenmauern, Hundertertafel mit Lücken, Uhren zum Ablesen und Einzeichnen, eine Bastel-Uhr, Spielgeld, Einkaufen, Würfel- und Quadernetz zum Basteln, Strecken messen und Symmetrie. Aufgabenblätter haben eine Lösungsseite.", "Einmaleins-Zentrum: neuer Bereich Blitz und Memory mit Mal-Blitz, Geteilt-Blitz und Gemischt-Blitz für die eigenen Reihen. Neues Spiel Teilen verstehen: verteilen und aufteilen mit Bildern, Geteiltaufgaben mit Probe, ab Stufe 4 auch Teilen mit Rest.", "Mehr Abwechslung in den Mathe-Spielen: 28 neue Aufgabenformen für Plus und Minus, Zahlen bis 100, Uhr, Geld und Längen, zum Beispiel den passenden Rechenstrich wählen, Rechenwege prüfen, Ausschnitte der Hundertertafel ausfüllen, die Uhr im 24-Stunden-Format, Rückgeld und Längen schätzen. Sie mischen sich in Klasse 2 in die bekannten Spiele.", "Zwei neue Spiele: die Plus-Minus-Werkstatt und die Zahlen-Werkstatt mit allen neuen Aufgabenformen."] },
 { v: "7.62.0", d: "16.12.2026", t: ["Neu: das Einmaleins-Zentrum, ganz oben in der Mathe-Welt. Alles zum kleinen Einmaleins an einem Ort: Lernen, Tafel, Üben, Kartei und Drucken.", "Lernen: 26 Erklärseiten mit Bildern, zum Beispiel was mal heißt, Tauschaufgaben, Kernaufgaben, Nachbaraufgaben, Verdoppeln, Quadratzahlen, Umkehraufgaben, Muster, jede Reihe mit Tricks, die schweren Brocken, der 9er-Fingertrick zum Antippen und eine Seite für Eltern. Jede Seite kann vorlesen.", "Tafel: die Einmaleins-Tafel zum Antippen mit Punktefeld, Rechenweg, Tausch- und Umkehraufgaben. Mit Abdecken zum Selbst-Abfragen und „Mein Stand“, der zeigt, welche Aufgaben schon sitzen.", "Kartei: eine Einmaleins-Kartei mit fünf Fächern wie in der Schule. Die Reihen kann man selbst auswählen.", "Vier neue Übungen mit vielen Aufgabenarten: Einmaleins-Tafel, Tausch und Umkehr, Einmaleins-Werkstatt (Platzhalter, vergleichen, Nachbaraufgaben, Fehler finden, ordnen, sortieren, Rätsel) und Einmaleins-Geschichten.", "Drucken: farbige Einmaleins-Tafel, alle Reihen, Merkblatt mit Regeln und Tricks, leere Tafel, Tafel mit Lücken, Arbeitsblätter (Grundlagen und Profi, mit Lösung), Faltkarten, Reihen-Poster, Hunderterfeld und ein Einmaleins-Pass mit Urkunde."] },
 { v: "7.61.0", d: "15.12.2026", t: ["Neu für Klasse 2: Einmaleins-Start. Malnehmen in 6 kleinen Schritten: gleich große Gruppen, Plus wird Mal, Punktefelder, die 2er-Reihe, die 10er- und 5er-Reihe, Tauschaufgaben. Mit 3 Sternen geht es zum nächsten Schritt.", "Das Spiel Einmaleins beginnt in Klasse 2 jetzt nur mit der 2er-, 5er- und 10er-Reihe und zeigt ein Bild mit gleich großen Gruppen als Hilfe. Wer dort schon weiter war, fängt einmal wieder bei dieser Stufe an."] },
 { v: "7.60.0", d: "14.12.2026", t: ["Lehrplan-Check für Klasse 2 bis 5: Alle Übungen in Mathe, Deutsch, Englisch und Sachunterricht wurden mit dem Kerncurriculum Niedersachsen verglichen. Für die Lücken gibt es 12 neue Übungen mit je vier Stufen für Klasse 2, 3, 4 und 5.", "Mathe: Formen legen und zerlegen, Würfel und Quader (Bauplan, Ansichten, Volumen), Gleich oder nicht? (Gleichheitszeichen und Platzhalter) und Tabellen mit Regel (Menge und Preis, Weg und Zeit, Dreisatz).", "Deutsch: Kurz oder lang? (Selbstlaute abhören), Wörter-Schlangen (Wortgrenzen und Satzgrenzen), Bücher und Medien (Inhaltsverzeichnis, Register, Lexikon, Suchwörter) und Gut miteinander sprechen.", "Englisch: Sprachmittler (Schilder, Speisekarten und Gespräche zwischen Deutsch und Englisch) und Sounds and Spelling (sh, ch, th, stumme Buchstaben, Schreibregeln).", "Sachunterricht: Warm und kalt (Thermometer lesen, Wärme leiten und dämmen) und Bestimmen und schützen (Bestimmungsschlüssel für Tiere und Bäume, Artenvielfalt).", "Die neuen Übungen wechseln die Aufgabenart wie auf einem Arbeitsblatt: Tabellen ausfüllen, sortieren, zuordnen, Wörter antippen, Stimmt-Listen, Pläne und Bilder lesen."] },
@@ -176641,12 +176805,12 @@ const sterne = typeof emmSterne === 'function' ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 const K = eizS().k, f5 = Object.values(K).filter(v => v[0] >= 5).length;
 return { sitzt, sterne, f5 };
 }
-const EIZ_TABS = [['lernen', '📖 Lernen'], ['tafel', '🔢 Tafel'], ['ueben', '🎮 Üben'], ['kartei', '🗂️ Kartei'], ['drucken', '🖨️ Drucken']];
+const EIZ_TABS = [['lernen', '📖 Lernen'], ['tafel', '🔢 Tafel'], ['spiele', '⚡ Blitz und Memory'], ['ueben', '🎮 Üben'], ['kartei', '🗂️ Kartei'], ['drucken', '🖨️ Drucken']];
 function showEIZ(tab) {
 stopTimers(); G = null; if (typeof Speech === 'object' && Speech.stop) try { Speech.stop(); } catch (e) { }
 if (tab) EIZ.tab = tab; EIZ.seite = '';
 const st = eizStand();
-const inhalt = EIZ.tab === 'tafel' ? eizTafelHTML() : EIZ.tab === 'ueben' ? eizUebenHTML() : EIZ.tab === 'kartei' ? eizKarteiHTML() : EIZ.tab === 'drucken' ? (typeof eizDruckListe === 'function' ? eizDruckListe() : '') : eizLernenHTML();
+const inhalt = EIZ.tab === 'spiele' && typeof eizSpieleHTML === 'function' ? eizSpieleHTML() : EIZ.tab === 'tafel' ? eizTafelHTML() : EIZ.tab === 'ueben' ? eizUebenHTML() : EIZ.tab === 'kartei' ? eizKarteiHTML() : EIZ.tab === 'drucken' ? (typeof eizDruckListe === 'function' ? eizDruckListe() : '') : eizLernenHTML();
 setView(`<header class="pagehead"><div class="wrap">${backBtn('eizback')}
       <div><h1>🧮 Einmaleins-Zentrum</h1><p>Alles zum kleinen Einmaleins: verstehen, üben, merken und ausdrucken</p></div><div class="art">${ART.mathe || ''}</div></div></header>
     <main class="wrap eiz">
@@ -176715,7 +176879,7 @@ return `<div class="eiz-info"><div class="eiz-ia">${a} · ${b} = ${P}</div>
 
 const EIZ_UEBEN = [
 ['1. Verstehen', ['malstart', 'punktefeld', 'eiztafel']],
-['2. Üben', ['mal', 'kernaufgaben', 'eizwerkstatt', 'eizfamilie', 'eizgeschichten', 'malreihen', 'verdoppeln']],
+['2. Üben', ['mal', 'kernaufgaben', 'eizwerkstatt', 'eizfamilie', 'eizteilen', 'eizgeschichten', 'malreihen', 'verdoppeln']],
 ['3. Festigen', ['emmeister', 'emmal', 'geteilt', 'emknobel', 'malgarten', 'rechenkarte']]];
 function eizUebenHTML() {
 return `<p class="eiz-p">Von oben nach unten: erst verstehen, dann üben, dann festigen. Bei jedem Spiel siehst du deine Sterne und die Stufe.</p>` +
@@ -176779,9 +176943,9 @@ return `<button class="card ka-entry eiz-entry" data-act="eizopen" data-world="m
 if (typeof ambWorldBtn === 'function') { const eizAmb0 = ambWorldBtn; ambWorldBtn = function (w) { return eizWorldBtn(w) + eizAmb0(w); }; }
 
 Object.assign(ACT, {
-eizopen: () => { Sound.tap(); EIZ.ks = null; showEIZ('lernen'); },
-eizback: () => { Sound.tap(); try { Speech.stop(); } catch (e) { } EIZ.ks = null; showWorld('mathe'); },
-eiztab: t => { Sound.tap(); try { Speech.stop(); } catch (e) { } if (t.dataset.t !== 'kartei') EIZ.ks = null; showEIZ(t.dataset.t); window.scrollTo(0, 0); },
+eizopen: () => { Sound.tap(); if (typeof mztBlitzStop === 'function') { mztBlitzStop(); MZT.bl = null; MZT.me = null; } EIZ.ks = null; showEIZ('lernen'); },
+eizback: () => { Sound.tap(); try { Speech.stop(); } catch (e) { } if (typeof mztBlitzStop === 'function') { mztBlitzStop(); MZT.bl = null; MZT.me = null; } EIZ.ks = null; showWorld('mathe'); },
+eiztab: t => { Sound.tap(); try { Speech.stop(); } catch (e) { } if (typeof mztBlitzStop === 'function') { mztBlitzStop(); MZT.bl = null; MZT.me = null; } if (t.dataset.t !== 'kartei') EIZ.ks = null; showEIZ(t.dataset.t); window.scrollTo(0, 0); },
 eizseite: t => { Sound.tap(); showEIZSeite(t.dataset.id); },
 eizvorlesen: t => { const s = EIZ_SEITEN.find(x => x.id === EIZ.seite); if (s) Speech.say(eizSeitenText(s), 'de-DE', t); },
 eizfinger: t => { Sound.tap(); EIZ.fk = +t.dataset.k; const f = document.querySelector('.eiz-finger'); if (f) f.outerHTML = eizFinger(EIZ.fk); },
@@ -177158,6 +177322,1086 @@ setTimeout(() => { if (!window.matchMedia || !window.matchMedia('print').matches
 Object.assign(ACT, {
 eizdruckgo: t => { Sound.tap(); eizDrucken(t.dataset.m); },
 eizdrreihe: t => { Sound.tap(); const r = +t.dataset.r, L = eizDr(), i = L.indexOf(r); if (i >= 0) { if (L.length > 1) L.splice(i, 1); else toast('Mindestens eine Reihe muss dabei sein.'); } else L.push(r); EIZ.dr = L; showEIZ('drucken'); }
+});
+
+/*@@src zentrum7630.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+const MZT = { z: '', tab: 'lernen', seite: '', bl: null, me: null };
+const MZT_Z = {};
+const MZT_REIHE = ['pm', 'za', 'uz', 'ge', 'lf'];
+function mztReg(id, o) {
+const z = MZT_Z[id] = Object.assign({ id }, o);
+if (z.drucke) { const d0 = z.drucke; z.drucke = m => d0(m).split('Einmaleins-Zentrum · kleines Einmaleins').join('Mathe-Zentrum · ' + z.t); }
+}
+function mztS() { if (!isObj(S.mzt)) S.mzt = {}; if (!isObj(S.mzt.rek)) S.mzt.rek = {}; return S.mzt; }
+
+
+function mztStrich(start, spruenge, o = {}) {
+const werte = [start]; spruenge.forEach(j => werte.push(werte[werte.length - 1] + j));
+const sort = [...new Set(werte)].sort((a, b) => a - b), d = sort.slice(1).map((v, i) => v - sort[i]), sum = d.reduce((a, b) => a + b, 0) || 1;
+const breit = d.map(x => Math.max(62, x / sum * 400)), W = breit.reduce((a, b) => a + b, 0) + 60, X = {};
+let x = 30; sort.forEach((v, i) => { X[v] = x; x += breit[i] || 0; });
+let g = `<line x1="14" y1="70" x2="${W - 14}" y2="70" stroke="#34405a" stroke-width="3" stroke-linecap="round"/>`;
+sort.forEach(v => { g += `<line x1="${X[v]}" y1="62" x2="${X[v]}" y2="78" stroke="#34405a" stroke-width="2.5"/><text x="${X[v]}" y="100" text-anchor="middle" font-size="20" font-weight="800" fill="#1d3b8f">${v}</text>`; });
+let vor = null, oben = 8;
+spruenge.forEach((j, i) => { const a = X[werte[i]], b = X[werte[i + 1]], m = (a + b) / 2, lo = Math.min(a, b), hi = Math.max(a, b);
+let h = 60 - Math.min(40, Math.abs(b - a) / 4);
+if (vor && lo < vor.hi - 1 && hi > vor.lo + 1) h = Math.min(h, vor.h) - 26;
+const ty = (52 + h) / 2 - 7; oben = Math.min(oben, ty - 18); vor = { lo, hi, h };
+g += `<path d="M${a} 62 Q${m} ${h - 10} ${b} 62" fill="none" stroke="${j > 0 ? '#e07a1f' : '#2f74a8'}" stroke-width="3"/><path d="M${b} 62 l${j > 0 ? -9 : 9} -5 l0 10 z" fill="${j > 0 ? '#e07a1f' : '#2f74a8'}"/>
+      <text x="${m}" y="${ty}" text-anchor="middle" font-size="19" font-weight="800" fill="${j > 0 ? '#b5530b' : '#1f5f8f'}">${j > 0 ? '+' : '−'}${Math.abs(j)}</text>`; });
+return `<svg class="mzt-strich" viewBox="0 ${oben} ${W} ${108 - oben}" width="${Math.min(W, 520)}" role="img" aria-label="Rechenstrich">${g}</svg>`;
+}
+function mztStrahl(von, bis, schritt, mark = [], beschr = 10) {
+const W = 600, n = (bis - von) / schritt, X = v => 20 + (v - von) / (bis - von) * (W - 40);
+let g = `<line x1="12" y1="40" x2="${W - 12}" y2="40" stroke="#34405a" stroke-width="2.5"/>`;
+for (let i = 0; i <= n; i++) { const v = von + i * schritt, lang = v % beschr === 0; g += `<line x1="${X(v)}" y1="${lang ? 28 : 33}" x2="${X(v)}" y2="${lang ? 52 : 47}" stroke="#34405a" stroke-width="${lang ? 2.2 : 1.2}"/>`; if (lang) g += `<text x="${X(v)}" y="70" text-anchor="middle" font-size="14" font-weight="700" fill="#1d3b8f">${v}</text>`; }
+mark.forEach(v => { g += `<path d="M${X(v)} 24 l-7 -12 l14 0 z" fill="#e0457b"/><text x="${X(v)}" y="8" text-anchor="middle" font-size="13" font-weight="800" fill="#e0457b">${v}</text>`; });
+return `<svg class="mzt-strahl" viewBox="0 -8 ${W} 84" width="${W}" role="img" aria-label="Zahlenstrahl">${g}</svg>`;
+}
+function mztHundert(markiert = [], o = {}) {
+const M = new Set(markiert);
+return `<table class="mzt-ht${o.klein ? ' klein' : ''}">${Array.from({ length: 10 }, (_, z) => '<tr>' + Array.from({ length: 10 }, (_, s) => { const n = z * 10 + s + 1; return `<td class="${M.has(n) ? 'an' : ''}${n % 10 === 0 ? ' zehner' : ''}">${n}</td>`; }).join('') + '</tr>').join('')}</table>`;
+}
+const mztGeld = werte => `<div class="mzt-geld">${werte.map(v => v >= 500 ? noteSVG(v) : coinSVG(v)).join('')}</div>`;
+const mztUhr = (h, m) => `<div class="mzt-uhr">${clockSVG(h, m)}</div>`;
+function mztKoerperSVG(k) {
+const st = 'fill="#ffe2b8" stroke="#34405a" stroke-width="2.2" stroke-linejoin="round"', hell = 'fill="#ffd08a" stroke="#34405a" stroke-width="2.2" stroke-linejoin="round"', dunkel = 'fill="#f0b268" stroke="#34405a" stroke-width="2.2" stroke-linejoin="round"';
+const F = {
+'Würfel': `<path d="M20 30 L50 30 L50 60 L20 60 Z" ${st}/><path d="M20 30 L32 18 L62 18 L50 30 Z" ${hell}/><path d="M50 30 L62 18 L62 48 L50 60 Z" ${dunkel}/>`,
+'Quader': `<path d="M10 34 L56 34 L56 60 L10 60 Z" ${st}/><path d="M10 34 L22 22 L68 22 L56 34 Z" ${hell}/><path d="M56 34 L68 22 L68 48 L56 60 Z" ${dunkel}/>`,
+'Kugel': `<circle cx="40" cy="40" r="24" ${st}/><ellipse cx="40" cy="40" rx="24" ry="7" fill="none" stroke="#34405a" stroke-width="1.4" stroke-dasharray="3 3"/><circle cx="32" cy="31" r="5" fill="#fff" opacity=".7"/>`,
+'Zylinder': `<path d="M18 20 L18 60 A22 7 0 0 0 62 60 L62 20" ${st}/><ellipse cx="40" cy="20" rx="22" ry="7" ${hell}/>`,
+'Kegel': `<path d="M40 10 L18 60 A22 7 0 0 0 62 60 Z" ${st}/><ellipse cx="40" cy="60" rx="22" ry="7" fill="none" stroke="#34405a" stroke-width="1.4" stroke-dasharray="3 3"/>`,
+'Pyramide': `<path d="M40 12 L14 56 L44 66 Z" ${st}/><path d="M40 12 L44 66 L66 54 Z" ${dunkel}/>`,
+'Dreieck': `<path d="M40 14 L66 62 L14 62 Z" ${st}/>`, 'Quadrat': `<rect x="16" y="16" width="48" height="48" ${st}/>`, 'Rechteck': `<rect x="8" y="24" width="64" height="34" ${st}/>`, 'Kreis': `<circle cx="40" cy="40" r="26" ${st}/>`
+};
+return `<svg class="mzt-koerper" viewBox="0 0 80 80" role="img" aria-label="${esc(k)}">${F[k] || ''}</svg>`;
+}
+function mztBaustein(b) {
+const [art, x, y, z] = b;
+if (art === 'html') return x;
+if (art === 'uhr') return `<div class="mzt-uhren">${x.map(([h, m]) => `<figure>${mztUhr(h, m)}<figcaption>${esc(y ? y(h, m) : zeitDigital(h, m))}</figcaption></figure>`).join('')}</div>`;
+if (art === 'geld') return mztGeld(x);
+if (art === 'bloecke') return `<div class="mzt-bl">${blocksHTML(x)}</div>`;
+if (art === 'strich') return `<div class="mzt-sw">${mztStrich(x, y)}</div>`;
+if (art === 'strahl') return `<div class="mzt-sw">${mztStrahl(x[0], x[1], x[2], y || [], z || 10)}</div>`;
+if (art === 'hundert') return `<div class="mzt-sw">${mztHundert(x || [], { klein: true })}</div>`;
+if (art === 'koerper') return `<div class="mzt-kliste">${x.map(k => `<figure>${mztKoerperSVG(k)}<figcaption>${esc(k)}</figcaption></figure>`).join('')}</div>`;
+return eizBaustein(b);
+}
+const mztSeitenText = s => s.b.map(b => b[0] === 'liste' ? b[1].map(eizPlain).join(' ') : ['p', 'bsp', 'tipp'].includes(b[0]) ? eizPlain(b[1]) : '').filter(Boolean).join(' ');
+
+
+const MZT_TABS = z => [['lernen', '📖 Lernen'], ['werkzeug', z.werkzeug ? z.werkzeug.t : '🧰 Ausprobieren'], ['spiele', '⚡ Blitz und Memory'], ['ueben', '🎮 Üben'], ['drucken', '🖨️ Drucken']];
+function mztSterne(z) { let s = 0, n = 0; (z.ueben || []).forEach(([, ids]) => ids.forEach(id => { if (GAMES[id]) { n++; s += ((S.games || {})[id] || {}).best || 0; } })); return [s, n * 3]; }
+function showMZT(id, tab) {
+const z = MZT_Z[id]; if (!z) { showWorld('mathe'); return; }
+stopTimers(); G = null; try { Speech.stop(); } catch (e) { }
+if (MZT.z !== id) { mztBlitzStop(); MZT.z = id; MZT.me = null; MZT.bl = null; }
+if (tab) MZT.tab = tab; MZT.seite = '';
+const [st, mx] = mztSterne(z), rek = mztS().rek;
+const inhalt = MZT.tab === 'werkzeug' && z.werkzeug ? z.werkzeug.html() : MZT.tab === 'spiele' ? mztSpieleHTML(z) : MZT.tab === 'ueben' ? mztUebenHTML(z) : MZT.tab === 'drucken' ? mztDruckListe(z) : mztLernenHTML(z);
+setView(`<header class="pagehead"><div class="wrap">${backBtn('mztback')}
+      <div><h1>${z.i} ${esc(z.t)}</h1><p>${esc(z.d)}</p></div><div class="art">${ART.mathe || ''}</div></div></header>
+    <main class="wrap eiz mzt mzt-${id}">
+      <div class="eiz-stand"><span>⭐ <b>${st}</b> von ${mx} Sternen in ${mx / 3} Spielen</span>${rek[id + '|blitz'] ? `<span>⚡ Blitz-Rekord: <b>${rek[id + '|blitz']}</b></span>` : ''}${rek[id + '|memory'] ? `<span>🃏 Memory in <b>${rek[id + '|memory']}</b> Zügen</span>` : ''}</div>
+      <div class="seg eiz-tabs" role="tablist">${MZT_TABS(z).map(([k, t]) => `<button class="${MZT.tab === k ? 'sel' : ''}" role="tab" aria-selected="${MZT.tab === k}" data-act="mzttab" data-t="${k}">${t}</button>`).join('')}</div>
+      <section class="eiz-bereich">${inhalt}</section>
+    </main>`, 'mathe');
+}
+function mztLernenHTML(z) {
+const gruppen = [...new Set(z.seiten.map(s => s.g))];
+return gruppen.map(g => `<h2 class="eiz-h">${esc(g)}</h2><div class="eiz-karten">${z.seiten.filter(s => s.g === g).map(s => `<button class="eiz-karte" data-act="mztseite" data-id="${s.id}"><span class="eiz-ki" aria-hidden="true">${s.i}</span><b>${esc(s.t)}</b></button>`).join('')}</div>`).join('');
+}
+function showMZTSeite(sid) {
+const z = MZT_Z[MZT.z], s = z && z.seiten.find(x => x.id === sid); if (!s) { showMZT(MZT.z, 'lernen'); return; }
+try { Speech.stop(); } catch (e) { }
+MZT.seite = sid; MZT.tab = 'lernen';
+const L = z.seiten, i = L.indexOf(s), vor = L[(i + L.length - 1) % L.length], nach = L[(i + 1) % L.length];
+setView(`<header class="pagehead"><div class="wrap">${backBtn('mzttab', 'data-t="lernen"')}
+      <div><h1>${s.i} ${esc(s.t)}</h1><p>${esc(z.t)} · ${esc(s.g)}</p></div><div class="art">${ART.mathe || ''}</div></div></header>
+    <main class="wrap eiz mzt eiz-seite" data-id="${s.id}">
+      <div class="eiz-leiste"><button class="btn ghost" data-act="mztvorlesen">🔊 Vorlesen</button>${z.werkzeug ? `<button class="btn ghost" data-act="mzttab" data-t="werkzeug">${z.werkzeug.t}</button>` : ''}<button class="btn ghost" data-act="mzttab" data-t="ueben">🎮 Üben</button></div>
+      <article class="eiz-art">${s.b.map(mztBaustein).join('')}</article>
+      <div class="vl-nav eiz-nav"><button class="btn ghost" data-act="mztseite" data-id="${vor.id}">‹ ${vor.i} ${esc(vor.t)}</button><button class="btn ghost" data-act="mztseite" data-id="${nach.id}">${nach.i} ${esc(nach.t)} ›</button></div>
+    </main>`, 'mathe');
+window.scrollTo(0, 0);
+}
+function mztUebenHTML(z) {
+return `<p class="eiz-p">Von oben nach unten wird es schwerer. Bei jedem Spiel siehst du deine Sterne und die Stufe.</p>` +
+z.ueben.map(([t, ids]) => { const v = ids.filter(id => GAMES[id]); return v.length ? `<h2 class="eiz-h">${esc(t)}</h2><div class="games eiz-games">${v.map(id => gameCard(id)).join('')}</div>` : ''; }).join('');
+}
+
+
+const mztWo = x => x ? String(x.rekKey || '').split('|')[0] : '';
+function mztSpieleHTML(z) {
+if (MZT.bl && mztWo(MZT.bl) === z.id) return mztBlitzHTML();
+if (MZT.me && mztWo(MZT.me) === z.id) return mztMemoryHTML();
+const rek = mztS().rek;
+return `<div class="mzt-sp">
+    <button class="mzt-spk" data-act="mztblitz"><span class="mzt-spi">⚡</span><b>Blitz</b><span>${esc(z.blitzText || 'Eine Minute Zeit: Wie viele Aufgaben schaffst du?')}</span>${rek[z.id + '|blitz'] ? `<em>Rekord: ${rek[z.id + '|blitz']} richtig</em>` : ''}</button>
+    <button class="mzt-spk" data-act="mztmemory"><span class="mzt-spi">🃏</span><b>Memory</b><span>${esc(z.memoryText || 'Finde die Paare, die zusammengehören.')}</span>${rek[z.id + '|memory'] ? `<em>Rekord: ${rek[z.id + '|memory']} Züge</em>` : ''}</button></div>`;
+}
+let mztBlitzTimer = null;
+function mztBlitzStop() { if (mztBlitzTimer) { clearInterval(mztBlitzTimer); mztBlitzTimer = null; } }
+function mztBlitzStart(quelle, zurueck, rekKey) {
+mztBlitzStop();
+MZT.bl = { quelle, zurueck, rekKey, ende: Date.now() + 60000, ok: 0, nein: 0, ein: '', q: quelle(), t0: Date.now(), fertig: false };
+zurueck();
+mztBlitzTimer = setInterval(() => {
+const B = MZT.bl; if (!B) { mztBlitzStop(); return; }
+const rest = Math.max(0, B.ende - Date.now()), bar = document.querySelector('.mzt-bzeit i'), zt = document.querySelector('.mzt-bzahl');
+if (bar) bar.style.width = (rest / 600) + '%'; if (zt) zt.textContent = Math.ceil(rest / 1000) + ' s';
+if (!rest) { mztBlitzStop(); B.fertig = true; mztBlitzEnde(); }
+}, 250);
+}
+function mztBlitzEnde() {
+const B = MZT.bl, key = (B.rekKey || '');
+if (key) { const R0 = mztS().rek, alt = R0[key] || 0; B.neu = B.ok > alt; if (B.neu) R0[key] = B.ok; }
+S.points = (S.points || 0) + B.ok; save();
+if (!document.querySelector('.mzt-blitz')) { MZT.bl = null; return; }
+try { B.ok ? Sound.good() : Sound.tap(); } catch (e) { }
+B.zurueck();
+}
+const mztBqLang = q => String(q.t).replace(/<[^>]+>/g, '').trim().length > 16;
+function mztBlitzHTML() {
+const B = MZT.bl;
+if (B.fertig) return `<div class="eiz-kfertig"><div class="eiz-kbig">${B.neu ? '🏆' : '⚡'}</div><h2>${B.ok} richtig${B.neu ? ': neuer Rekord!' : ''}</h2><p>${B.nein ? `${B.nein} noch nicht richtig. ` : ''}Jede richtige Aufgabe gibt einen Punkt.</p>
+    <div class="eiz-leiste"><button class="btn big" data-act="mztblitznochmal">⚡ Noch einmal</button><button class="btn ghost" data-act="mztspielende">Fertig</button></div></div>`;
+const rest = Math.max(0, B.ende - Date.now());
+return `<div class="mzt-blitz"><div class="mzt-bkopf"><span>✅ ${B.ok}</span><div class="mzt-bzeit"><i style="width:${rest / 600}%"></i></div><span class="mzt-bzahl">${Math.ceil(rest / 1000)} s</span></div>
+    <div class="mzt-bq${mztBqLang(B.q) ? ' lang' : ''}">${B.q.t}</div><div class="mzt-bein" aria-live="polite">${B.ein || '&nbsp;'}</div>
+    <div class="mzt-bpad">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(d => `<button data-act="mztbz" data-d="${d}">${d}</button>`).join('')}<button data-act="mztbz" data-d="weg" aria-label="Löschen">⌫</button><button data-act="mztbz" data-d="0">0</button><button class="ok" data-act="mztbz" data-d="ok">OK</button></div>
+    <div class="eiz-leiste"><button class="btn ghost" data-act="mztspielende">Aufhören</button></div></div>`;
+}
+function mztBlitzTaste(d) {
+const B = MZT.bl; if (!B || B.fertig) return;
+if (d === 'weg') B.ein = B.ein.slice(0, -1);
+else if (d === 'ok') {
+if (!B.ein) return;
+const ok = +B.ein === B.q.a, ms = Date.now() - B.t0;
+if (B.q.fakt && typeof emMerke === 'function') try { emMerke(B.q.fakt[0], B.q.fakt[1], B.q.fakt[2], ok, ms); } catch (e) { }
+if (ok) { B.ok++; try { Sound.good(); } catch (e) { } } else { B.nein++; try { Sound.bad ? Sound.bad() : Sound.tap(); } catch (e) { } const tt = String(B.q.t).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); toast(/= ?\?/.test(tt) && tt.length < 30 ? tt.replace('?', B.q.a) : `Die Lösung ist ${B.q.a}.`); }
+B.q = B.quelle(); B.ein = ''; B.t0 = Date.now();
+} else if (B.ein.length < 4) B.ein += d;
+const q = document.querySelector('.mzt-bq'), e = document.querySelector('.mzt-bein'), k = document.querySelector('.mzt-bkopf span');
+if (q && e && k) { q.innerHTML = B.q.t; q.classList.toggle('lang', mztBqLang(B.q)); e.innerHTML = B.ein || '&nbsp;'; k.textContent = '✅ ' + B.ok; } else B.zurueck();
+}
+function mztMemoryStart(paare, rekKey, zurueck) {
+const K = []; paare.forEach((p, i) => { K.push({ p: i, h: p[0] }, { p: i, h: p[1] }); });
+MZT.me = { k: R.shuffle(K), offen: [], weg: new Set(), zuege: 0, rekKey, zurueck, sperre: false };
+zurueck();
+}
+function mztMemoryHTML() {
+const M = MZT.me, fertig = M.weg.size === M.k.length;
+if (fertig) return `<div class="eiz-kfertig"><div class="eiz-kbig">${M.neu ? '🏆' : '🃏'}</div><h2>Alle Paare gefunden!</h2><p>Du hast ${M.zuege} Züge gebraucht.${M.neu ? ' Neuer Rekord!' : ''}</p>
+    <div class="eiz-leiste"><button class="btn big" data-act="mztmemorynochmal">🃏 Noch einmal</button><button class="btn ghost" data-act="mztspielende">Fertig</button></div></div>`;
+return `<p class="eiz-p eiz-klein">Tippe zwei Karten an. Gehören sie zusammen, bleiben sie offen. Züge: ${M.zuege}</p>
+    <div class="mzt-mem">${M.k.map((c, i) => { const auf = M.offen.includes(i) || M.weg.has(i); return `<button class="mzt-mk${auf ? ' auf' : ''}${M.weg.has(i) ? ' weg' : ''}" data-act="mztmk" data-i="${i}" ${M.weg.has(i) ? 'disabled' : ''}>${auf ? c.h : '<span class="mzt-mr">?</span>'}</button>`; }).join('')}</div>
+    <div class="eiz-leiste"><button class="btn ghost" data-act="mztspielende">Aufhören</button></div>`;
+}
+function mztMemoryTipp(i) {
+const M = MZT.me; if (!M || M.sperre || M.weg.has(i) || M.offen.includes(i)) return;
+M.offen.push(i); try { Sound.tap(); } catch (e) { }
+if (M.offen.length === 2) {
+M.zuege++; const [a, b] = M.offen;
+if (M.k[a].p === M.k[b].p) { M.weg.add(a); M.weg.add(b); M.offen = []; try { Sound.good(); } catch (e) { }
+if (M.weg.size === M.k.length) { const R0 = mztS().rek, alt = R0[M.rekKey]; M.neu = !alt || M.zuege < alt; if (M.neu) R0[M.rekKey] = M.zuege; S.points = (S.points || 0) + 5; save(); } }
+else { M.sperre = true; M.zurueck(); setTimeout(() => { if (MZT.me === M) { M.offen = []; M.sperre = false; if (document.querySelector('.mzt-mem')) M.zurueck(); } }, 1100); return; }
+}
+M.zurueck();
+}
+const mztNeuZeichnen = () => { const y = window.scrollY; if (MZT.heim) MZT.heim(); else showMZT(MZT.z, 'spiele'); window.scrollTo(0, y); };
+
+
+function mztDruckListe(z) {
+return `<p class="eiz-p">Such dir ein Blatt aus. Es öffnet sich das Drucken. Aufgabenblätter haben eine Lösungsseite und sind jedes Mal neu.</p>
+    <div class="eiz-dw">${z.druck.map(([m, i, t, d]) => `<button class="vl-dk eiz-dk" data-act="mztdruck" data-m="${m}"><b>${i} ${esc(t)}</b><span>${esc(d)}</span></button>`).join('')}</div>`;
+}
+function mztDrucken(html) {
+let d = document.getElementById('eizDruck'); if (d) d.remove();
+d = document.createElement('div'); d.id = 'eizDruck'; d.className = 'eiz-druck'; d.innerHTML = html;
+document.body.appendChild(d); document.documentElement.classList.add('eiz-drucken');
+const weg = () => { document.documentElement.classList.remove('eiz-drucken'); const x = document.getElementById('eizDruck'); if (x) x.remove(); window.removeEventListener('afterprint', weg); };
+window.addEventListener('afterprint', weg);
+try { window.print(); } catch (e) { weg(); toast('Drucken klappt auf diesem Gerät leider nicht.'); return; }
+setTimeout(() => { if (!window.matchMedia || !window.matchMedia('print').matches) weg(); }, 60000);
+}
+
+function mztBlatt(titel, abschnitte) {
+const teil = los => abschnitte.map(([h, L, sp], n) => `<div class="eiz-ps"><h2><span>${String.fromCharCode(65 + n)}</span> ${h}</h2><div class="eiz-pg" style="--sp:${sp || 3}">${L.map(([a, l]) => `<div>${los ? l : a}</div>`).join('')}</div></div>`).join('');
+return eizSeite(eizPKopf(titel, true) + teil(false)) + eizSeite(eizPKopf(titel + ' · Lösung', false) + teil(true), 'los');
+}
+const MZT_L = '<span class="eiz-pl"></span>', MZT_B = '<span class="eiz-pbox"></span>';
+
+
+function mztWorldBtn(w) {
+if (w !== 'mathe' || klasse() < 2 || klasse() > 4) return '';
+const kacheln = [['eizopen', '', '🧮', 'Einmaleins']].concat(MZT_REIHE.filter(id => MZT_Z[id]).map(id => ['mztopen', id, MZT_Z[id].i, MZT_Z[id].kurz || MZT_Z[id].t]));
+return `<section class="mzt-leiste" aria-label="Mathe-Zentren"><h2>🏫 Mathe-Zentren <small>Erklären, Tricks, Ausprobieren, Blitz, Memory und Blätter zum Ausdrucken</small></h2>
+    <div class="mzt-kacheln">${kacheln.map(([a, id, i, t]) => `<button class="mzt-kachel" data-act="${a}" data-z="${id}"><span aria-hidden="true">${i}</span><b>${esc(t)}</b></button>`).join('')}</div></section>`;
+}
+if (typeof eizWorldBtn === 'function') eizWorldBtn = mztWorldBtn;
+
+Object.assign(ACT, {
+mztopen: t => { Sound.tap(); mztBlitzStop(); MZT.bl = null; MZT.me = null; MZT.tab = 'lernen'; showMZT(t.dataset.z, 'lernen'); window.scrollTo(0, 0); },
+mztback: () => { Sound.tap(); mztBlitzStop(); MZT.bl = null; MZT.me = null; try { Speech.stop(); } catch (e) { } showWorld('mathe'); },
+mzttab: t => { Sound.tap(); mztBlitzStop(); MZT.bl = null; MZT.me = null; try { Speech.stop(); } catch (e) { } showMZT(MZT.z, t.dataset.t); window.scrollTo(0, 0); },
+mztseite: t => { Sound.tap(); showMZTSeite(t.dataset.id); },
+mztvorlesen: t => { const z = MZT_Z[MZT.z], s = z && z.seiten.find(x => x.id === MZT.seite); if (s) Speech.say(mztSeitenText(s), 'de-DE', t); },
+mztblitz: () => { Sound.tap(); const z = MZT_Z[MZT.z]; MZT.heim = () => showMZT(z.id, 'spiele'); MZT.nochmal = ACT.mztblitz; mztBlitzStart(z.blitz, () => showMZT(z.id, 'spiele'), z.id + '|blitz'); },
+mztblitznochmal: () => { if (MZT.nochmal) MZT.nochmal(); },
+mztbz: t => mztBlitzTaste(t.dataset.d),
+mztmemory: () => { Sound.tap(); const z = MZT_Z[MZT.z]; MZT.heim = () => showMZT(z.id, 'spiele'); MZT.nochmal = ACT.mztmemory; mztMemoryStart(z.memory(), z.id + '|memory', mztNeuZeichnen); },
+mztmemorynochmal: () => { if (MZT.nochmal) MZT.nochmal(); },
+mztmk: t => mztMemoryTipp(+t.dataset.i),
+mztspielende: () => { Sound.tap(); mztBlitzStop(); MZT.bl = null; MZT.me = null; if (MZT.heim) MZT.heim(); else showMZT(MZT.z, 'spiele'); },
+mztdruck: t => { Sound.tap(); const z = MZT_Z[MZT.z]; mztDrucken(z.drucke(t.dataset.m)); },
+mztw: t => { const z = MZT_Z[MZT.z]; if (z && z.werkzeug && z.werkzeug.act) { z.werkzeug.act(t.dataset); const y = window.scrollY; showMZT(MZT.z, 'werkzeug'); window.scrollTo(0, y); } }
+});
+
+/*@@src zentrum7630_pm.js@@*/
+
+
+
+
+
+const MZT_PM = { a: 47, b: 28, op: '+' };
+function mztPmTeile(n) { return [Math.floor(n / 10) * 10, n % 10]; }
+function mztPmWege(a, b, op) {
+const W = [], [Z, E] = mztPmTeile(b);
+if (op === '+') {
+const s = a + b, zw = a + Z, ueber = (zw % 10) + E > 10 && E > 0;
+W.push(['👣 Schrittweise', 'Erst die Zehner, dann die Einer.', mztStrich(a, [Z, E].filter(Boolean)), `${a} + ${Z} = ${zw}, dann ${zw} + ${E} = ${s}`]);
+if (ueber) { const bis = 10 - zw % 10; W.push(['🔟 Über den Zehner', 'Die Einer zerlegen: erst bis zum nächsten Zehner, dann den Rest.', mztStrich(a, [Z, bis, E - bis].filter(Boolean)), `${zw} + ${bis} = ${zw + bis}, dann ${zw + bis} + ${E - bis} = ${s}`]); }
+const [aZ, aE] = mztPmTeile(a);
+if (Z && a >= 10) W.push(['🧱 Stellenweise', 'Zehner mit Zehnern, Einer mit Einern, dann zusammen.', '', `${aZ} + ${Z} = ${aZ + Z} und ${aE} + ${E} = ${aE + E}, zusammen ${aZ + Z} + ${aE + E} = ${s}`]);
+if (E >= 8 && b + 10 - E <= 100 && a + b + 10 - E <= 100) { const v = b + 10 - E, d = 10 - E; W.push(['🪄 Hilfsaufgabe', `Rechne mit ${v} und nimm dann ${d} wieder weg.`, mztStrich(a, [v, -d]), `${a} + ${v} = ${a + v}, dann ${a + v} − ${d} = ${s}`]); }
+W.push(['🔄 Tauschaufgabe', 'Bei Plus darfst du tauschen.', '', `${b} + ${a} = ${s}`], ['✅ Probe', 'Mit der Umkehraufgabe prüfen.', '', `${s} − ${b} = ${a}`]);
+return [s, W];
+}
+const d = a - b, zw = a - Z, ueber = E > zw % 10 && E > 0;
+W.push(['👣 Schrittweise', 'Erst die Zehner weg, dann die Einer.', mztStrich(a, [-Z, -E].filter(Boolean)), `${a} − ${Z} = ${zw}, dann ${zw} − ${E} = ${d}`]);
+if (ueber) { const bis = zw % 10; W.push(['🔟 Über den Zehner', 'Die Einer zerlegen: erst zurück bis zum Zehner, dann den Rest.', mztStrich(a, [-Z, -bis, -(E - bis)].filter(Boolean)), `${zw} − ${bis} = ${zw - bis}, dann ${zw - bis} − ${E - bis} = ${d}`]); }
+if (b > 0 && d <= 20) { const L = []; let v = b; const z1 = Math.min(a, Math.ceil(v / 10) * 10); if (z1 > v) { L.push(z1 - v); v = z1; } const z2 = Math.floor(a / 10) * 10; if (z2 > v) { L.push(z2 - v); v = z2; } if (a > v) L.push(a - v);
+W.push(['🧩 Ergänzen', `Wie weit ist es von ${b} bis ${a}?`, mztStrich(b, L), `${L.join(' + ')} = ${d}, also ${a} − ${b} = ${d}`]); }
+if (E >= 8) { const v = b + 10 - E, dd = 10 - E; if (v <= a) W.push(['🪄 Hilfsaufgabe', `Nimm ${v} weg und gib ${dd} wieder dazu.`, mztStrich(a, [-v, dd]), `${a} − ${v} = ${a - v}, dann ${a - v} + ${dd} = ${d}`]); }
+W.push(['✅ Probe', 'Mit Plus prüfen.', '', `${d} + ${b} = ${a}`]);
+return [d, W];
+}
+const MZT_PM_WERKZEUG = {
+t: '🧭 Rechenwege',
+html() {
+const { a, b, op } = MZT_PM, [erg, W] = mztPmWege(a, b, op);
+const ctl = (k, v) => `<div class="mzt-step"><button class="btn ghost" data-act="mztw" data-k="${k}" data-d="-10">−10</button><button class="btn ghost" data-act="mztw" data-k="${k}" data-d="-1">−1</button><b>${v}</b><button class="btn ghost" data-act="mztw" data-k="${k}" data-d="1">+1</button><button class="btn ghost" data-act="mztw" data-k="${k}" data-d="10">+10</button></div>`;
+return `<p class="eiz-p">Stell zwei Zahlen ein. Dann siehst du verschiedene Wege, wie man rechnen kann.</p>
+      <div class="mzt-rw">${ctl('a', a)}<button class="mzt-op" data-act="mztw" data-k="op">${op === '+' ? '+' : '−'}</button>${ctl('b', b)}<button class="btn" data-act="mztw" data-k="zufall">🎲 Zufall</button></div>
+      <div class="eiz-bsp">${a} ${op === '+' ? '+' : '−'} ${b} = ${erg}</div>
+      <div class="mzt-wege">${W.map(([t, d, bild, txt]) => `<div class="mzt-weg"><h3>${t}</h3><p class="eiz-klein">${esc(d)}</p>${bild ? `<div class="mzt-sw">${bild}</div>` : ''}<p><b>${esc(txt)}</b></p></div>`).join('')}</div>`;
+},
+act(d) {
+const P = MZT_PM;
+if (d.k === 'op') P.op = P.op === '+' ? '−' : '+';
+else if (d.k === 'zufall') { if (R.chance(.5)) { P.op = '+'; P.a = R.int(12, 79); P.b = R.int(11, 99 - P.a); } else { P.op = '−'; P.a = R.int(31, 99); P.b = R.int(11, P.a - 5); } }
+else P[d.k] = Math.max(0, Math.min(100, P[d.k] + +d.d));
+if (P.op === '+' && P.a + P.b > 100) { if (d.k === 'a') P.b = 100 - P.a; else P.a = 100 - P.b; }
+if (P.op !== '+' && P.b > P.a) { if (d.k === 'b') P.a = P.b; else P.b = P.a; }
+}
+};
+function mztPmBlitz() {
+const t = R.int(0, 4);
+if (t <= 1) { const a = R.int(3, 9), b = R.int(11 - a, 9); return { t: `${a} + ${b} = ?`, a: a + b, fakt: ['p', a, b] }; }
+if (t === 2) { const c = R.int(11, 18), b = R.int(c - 9, 9); return { t: `${c} − ${b} = ?`, a: c - b }; }
+if (t === 3) { const z = R.int(1, 8) * 10, e = R.int(1, 9), x = R.int(1, 9 - z / 10) * 10; return R.chance(.5) ? { t: `${z + e} + ${x} = ?`, a: z + e + x } : { t: `${z + x + e} − ${x} = ?`, a: z + e }; }
+const a = R.int(2, 8) * 10 + R.int(1, 5), e = R.int(1, 9 - a % 10); return R.chance(.5) ? { t: `${a} + ${e} = ?`, a: a + e } : { t: `${a + e} − ${e} = ?`, a };
+}
+function mztPmMemory() {
+const P = [], seen = new Set();
+for (let i = 0; i < 80 && P.length < 6; i++) { const q = mztPmBlitz(); if (seen.has(q.a)) continue; seen.add(q.a); P.push([`<span class="mzt-mt">${q.t.replace(' = ?', '')}</span>`, `<span class="mzt-mz">${q.a}</span>`]); }
+return P;
+}
+const MZT_PM_SEITEN = [
+{ id: 'zusammen', g: 'Grundlagen', i: '🔁', t: 'Plus und Minus gehören zusammen', b: [['p', 'Was du mit Plus dazutust, kannst du mit Minus wieder wegnehmen.'], ['bsp', '8 + 5 = 13'], ['bsp', '13 − 5 = 8'], ['p', 'Die zweite Aufgabe heißt *Umkehraufgabe*. Mit ihr prüfst du dein Ergebnis. Das nennt man *Probe*.'], ['tipp', 'Mach nach einer schweren Minusaufgabe die Probe mit Plus.']] },
+{ id: 'tausch', g: 'Grundlagen', i: '🔄', t: 'Tauschaufgaben bei Plus', b: [['p', 'Bei Plus darfst du die Zahlen tauschen. Das Ergebnis bleibt gleich.'], ['bsp', '3 + 9 = 9 + 3 = 12'], ['tipp', 'Fang mit der größeren Zahl an: 9 + 3 ist leichter als 3 + 9.'], ['p', '*Achtung:* Bei Minus darfst du nicht tauschen. 9 − 3 ist etwas ganz anderes als 3 − 9.']] },
+{ id: 'freunde', g: 'Grundlagen', i: '🤝', t: 'Zehnerfreunde', b: [['p', 'Zwei Zahlen, die zusammen 10 ergeben, sind *Zehnerfreunde*.'], ['bsp', '1 + 9   2 + 8   3 + 7   4 + 6   5 + 5'], ['p', 'Genauso gibt es *Hunderterfreunde*:'], ['bsp', '30 + 70   45 + 55   62 + 38'], ['tipp', 'Bei drei Zahlen suchst du zuerst Zehnerfreunde: 7 + 6 + 3 = 7 + 3 + 6 = 16.']] },
+{ id: 'zehn', g: 'Rechnen bis 20', i: '🔟', t: 'Über die Zehn', b: [['p', 'Rechne erst bis zur 10, dann den Rest.'], ['strich', 8, [2, 3]], ['bsp', '8 + 5 = 8 + 2 + 3 = 13'], ['p', 'Die 5 wird zerlegt in 2 und 3, weil 8 + 2 genau 10 ergibt.'], ['strich', 13, [-3, -2]], ['bsp', '13 − 5 = 13 − 3 − 2 = 8']] },
+{ id: 'doppel', g: 'Rechnen bis 20', i: '✌️', t: 'Verdoppeln und fast verdoppeln', b: [['p', 'Verdopplungen kann man sich gut merken: 6 + 6 = 12, 7 + 7 = 14, 8 + 8 = 16.'], ['p', 'Bei *Fast-Verdopplungen* rechnest du das Doppelte und dann eins mehr oder weniger.'], ['bsp', '7 + 8 = 7 + 7 + 1 = 15'], ['bsp', '25 + 26 = 25 + 25 + 1 = 51']] },
+{ id: 'verwandt', g: 'Rechnen bis 100', i: '👪', t: 'Verwandte Aufgaben', b: [['p', 'Kleine Aufgaben helfen bei großen.'], ['bsp', '3 + 4 = 7'], ['bsp', '23 + 4 = 27'], ['bsp', '53 + 4 = 57'], ['p', 'Mit Zehnern geht es genauso: Aus 3 + 4 = 7 wird 30 + 40 = 70.'], ['tipp', 'Die Einer rechnest du wie im kleinen Einspluseins.']] },
+{ id: 'zehner', g: 'Rechnen bis 100', i: '➕', t: 'Zehner oder Einer dazu', b: [['bloecke', 34], ['p', 'Bei 34 + 20 kommen nur Zehner dazu. Die Einer bleiben gleich.'], ['bsp', '34 + 20 = 54'], ['p', 'Bei 34 + 5 kommen nur Einer dazu. Die Zehner bleiben gleich.'], ['bsp', '34 + 5 = 39']] },
+{ id: 'schritt', g: 'Rechenwege', i: '👣', t: 'Schrittweise rechnen', b: [['p', 'Erst die Zehner, dann die Einer.'], ['strich', 47, [20, 8]], ['bsp', '47 + 28 = 47 + 20 + 8 = 67 + 8 = 75'], ['tipp', 'Geht es über einen Zehner, zerlegst du die Einer noch einmal: 67 + 3 + 5 = 75.']] },
+{ id: 'stelle', g: 'Rechenwege', i: '🧱', t: 'Stellenweise rechnen', b: [['p', 'Rechne Zehner mit Zehnern und Einer mit Einern. Dann zählst du beides zusammen.'], ['liste', ['40 + 20 = 60', '7 + 8 = 15', '60 + 15 = 75']], ['bsp', '47 + 28 = 75'], ['tipp', 'Dieser Weg klappt bei Plus besonders gut.']] },
+{ id: 'hilf', g: 'Rechenwege', i: '🪄', t: 'Hilfsaufgabe', b: [['p', 'Endet die zweite Zahl auf 9 oder 8, rechnest du erst mit dem vollen Zehner und gleichst dann aus.'], ['strich', 47, [30, -1]], ['bsp', '47 + 29 = 47 + 30 − 1 = 76'], ['bsp', '63 − 19 = 63 − 20 + 1 = 44'], ['tipp', 'Bei Minus gibst du zurück, was du zu viel weggenommen hast.']] },
+{ id: 'minus', g: 'Rechenwege', i: '⬅️', t: 'Minus schrittweise', b: [['strich', 72, [-20, -2, -6]], ['bsp', '72 − 28 = 72 − 20 − 8 = 52 − 8 = 44'], ['p', 'Über den Zehner geht es in zwei kleinen Schritten: 52 − 2 − 6 = 44.']] },
+{ id: 'ergaenzen', g: 'Rechenwege', i: '🧩', t: 'Ergänzen', b: [['p', 'Liegen zwei Zahlen nah beieinander, fragst du: Wie weit ist es von der kleinen zur großen Zahl?'], ['strich', 68, [2, 2]], ['bsp', '72 − 68 = 4, denn 68 + 4 = 72'], ['tipp', 'Ergänzen hilft auch beim Rückgeld an der Kasse.']] },
+{ id: 'strich', g: 'Rechenwege', i: '📏', t: 'Der Rechenstrich', b: [['p', 'Ein Rechenstrich ist ein Zahlenstrahl ohne feste Abstände. Du zeichnest nur die Sprünge, die du brauchst.'], ['strich', 35, [10, 10, 4]], ['bsp', '35 + 24 = 59'], ['tipp', 'Plus springt nach rechts, Minus nach links.']] },
+{ id: 'eltern', g: 'Für Eltern', i: '👪', t: 'Für Eltern', b: [['p', 'In Klasse 2 rechnen die Kinder im Zahlenraum bis 100 im Kopf und mit Notizen. Wichtig ist, dass sie verschiedene Wege kennen und den passenden auswählen: schrittweise, stellenweise, Hilfsaufgabe oder Ergänzen. Das schriftliche Rechnen untereinander kommt erst in Klasse 3.'], ['liste', ['Frag dein Kind lieber „Wie hast du gerechnet?“ als nur nach dem Ergebnis.', 'Das Werkzeug „Rechenwege“ zeigt zu jeder Aufgabe mehrere Wege mit Rechenstrich.', 'Blitzrunden helfen, das kleine Einspluseins bis 20 schnell abzurufen.']]] }
+];
+function mztPmDruck(m) {
+const z = (a, b, op) => [`${a} ${op} ${b} = ${MZT_L}`, `${a} ${op} ${b} = <b>${op === '+' ? a + b : a - b}</b>`];
+if (m === 'p20') {
+const P = Array.from({ length: 16 }, () => { const a = R.int(3, 9); return z(a, R.int(11 - a, 9), '+'); });
+const M = Array.from({ length: 16 }, () => { const c = R.int(11, 18); return z(c, R.int(c - 9, 9), '−'); });
+const Zl = Array.from({ length: 8 }, () => { const a = R.int(5, 9), b = R.int(11 - a, 9), r = 10 - a; return [`${a} + ${b} = ${a} + ${r} + ${MZT_B} = ${MZT_L}`, `${a} + ${b} = ${a} + ${r} + <b>${b - r}</b> = <b>${a + b}</b>`]; });
+return mztBlatt('Plus und Minus über die Zehn', [['Rechne.', P, 4], ['Rechne.', M, 4], ['Erst bis zur 10, dann den Rest.', Zl, 2]]);
+}
+if (m === 'p100') {
+const A = Array.from({ length: 12 }, () => { const a = R.int(1, 8) * 10; return R.chance(.5) ? z(a, R.int(1, 9 - a / 10) * 10, '+') : z(a + 10, R.int(1, a / 10) * 10, '−'); });
+const B = Array.from({ length: 12 }, () => { const a = R.int(2, 8) * 10 + R.int(1, 5); return R.chance(.5) ? z(a, R.int(1, 9 - a % 10), '+') : z(a, R.int(1, a % 10), '−'); });
+const C = Array.from({ length: 15 }, () => { if (R.chance(.5)) { const a = R.int(15, 69), b = R.int(12, 99 - a); return z(a, b, '+'); } const a = R.int(41, 99), b = R.int(12, a - 8); return z(a, b, '−'); });
+return mztBlatt('Plus und Minus bis 100', [['Zehner plus und minus Zehner.', A, 4], ['Einer dazu und weg.', B, 4], ['Rechne. Wähle deinen Rechenweg.', C, 3]]);
+}
+if (m === 'strich') {
+const L = Array.from({ length: 6 }, (_, i) => { if (i % 2 === 0) { const a = R.int(21, 69), b = R.int(13, 99 - a); return [a, b, '+']; } const a = R.int(45, 98), b = R.int(13, a - 12); return [a, b, '−']; });
+const blatt = los => L.map(([a, b, op]) => { const [erg, W] = mztPmWege(a, b, op === '+' ? '+' : '−'); return `<div class="mzt-pstrich"><p><b>${a} ${op} ${b} = ${los ? erg : MZT_L}</b></p>${los ? W[0][2] : '<div class="mzt-pleer"></div>'}</div>`; }).join('');
+return eizSeite(eizPKopf('Rechnen am Rechenstrich', true) + `<p class="eiz-pauf">Zeichne die Sprünge auf den Rechenstrich und rechne.</p>${blatt(false)}`) + eizSeite(eizPKopf('Rechnen am Rechenstrich · Lösung', false) + blatt(true), 'los');
+}
+if (m === 'mauer') {
+const M = Array.from({ length: 9 }, () => { const u = [R.int(2, 20), R.int(2, 20), R.int(2, 20)], mi = [u[0] + u[1], u[1] + u[2]], o = mi[0] + mi[1]; const zeigen = R.pick([[1, 1, 1, 0, 0, 0], [1, 0, 1, 0, 0, 1], [0, 1, 0, 1, 0, 1], [1, 1, 0, 0, 1, 0]]); return [[o], mi, u, zeigen]; });
+const mauer = (Z, los) => { const [o, mi, u, sh] = Z, w = [u[0], u[1], u[2], mi[0], mi[1], o[0]]; const f = i => sh[i] || los ? `<span${!sh[i] ? ' class="neu"' : ''}>${w[i]}</span>` : '<span></span>'; return `<div class="mzt-pmauer"><div>${f(5)}</div><div>${f(3)}${f(4)}</div><div>${f(0)}${f(1)}${f(2)}</div></div>`; };
+const s = los => `<p class="eiz-pauf">Zwei Steine nebeneinander ergeben zusammen den Stein darüber.</p><div class="mzt-pmauern">${M.map(Z => mauer(Z, los)).join('')}</div>`;
+return eizSeite(eizPKopf('Zahlenmauern', true) + s(false)) + eizSeite(eizPKopf('Zahlenmauern · Lösung', false) + s(true), 'los');
+}
+return eizSeite(eizPKopf('Merkblatt: Rechenwege bei Plus und Minus', false) + `<div class="mzt-pmerk">${[['Über die Zehn', '8 + 5 = 8 + 2 + 3 = 13', mztStrich(8, [2, 3])], ['Schrittweise', '47 + 28 = 47 + 20 + 8 = 75', mztStrich(47, [20, 8])], ['Stellenweise', '40 + 20 = 60, 7 + 8 = 15, 60 + 15 = 75', ''], ['Hilfsaufgabe', '47 + 29 = 47 + 30 − 1 = 76', mztStrich(47, [30, -1])], ['Minus schrittweise', '72 − 28 = 72 − 20 − 8 = 44', mztStrich(72, [-20, -8])], ['Ergänzen', '72 − 68 = 4, denn 68 + 4 = 72', mztStrich(68, [2, 2])], ['Probe', '75 − 28 = 47, also stimmt 47 + 28 = 75', '']].map(([t, b, s]) => `<div class="mzt-pm1"><h3>${t}</h3><p><b>${b}</b></p>${s}</div>`).join('')}</div>`);
+}
+mztReg('pm', { t: 'Plus und Minus bis 100', kurz: 'Plus und Minus', i: '➕', d: 'Rechenwege, Tricks und Übungen von 20 bis 100',
+seiten: MZT_PM_SEITEN, werkzeug: MZT_PM_WERKZEUG, blitz: mztPmBlitz, memory: mztPmMemory,
+blitzText: 'Eine Minute Plus und Minus: über die Zehn, mit Zehnern und Einern.', memoryText: 'Finde zu jeder Aufgabe das Ergebnis.',
+ueben: [['Bis 20', ['zehnerweg', 'emplus', 'zerlegen', 'tausch', 'ergaenzen', 'mtsprung', 'mtklein']],
+['Bis 100: Rechenwege', ['pmwerk', 'rechenwege', 'rechenstrich', 'mwstrich', 'mwrechnen', 'mtzehner', 'mthilfs', 'mterg', 'mtprobe', 'mtwelcher', 'hundertprofi']],
+['Üben und knobeln', ['plus', 'minus', 'mauer', 'rechendreieck', 'rechenkette', 'paeckchen', 'zahlenhaus', 'raetsel', 'rechendetektiv', 'rechenvergleich', 'rechensortieren']]],
+druck: [['p20', '🔟', 'Über die Zehn', 'Plus und Minus bis 20 mit Zehnerübergang, dazu Zerlegen. Mit Lösung.'], ['p100', '💯', 'Plus und Minus bis 100', 'Zehner, Einer und gemischte Aufgaben. Mit Lösung.'],
+['strich', '📏', 'Rechenstrich', 'Sechs Aufgaben zum Zeichnen. Die Lösung zeigt die Sprünge.'], ['mauer', '🧱', 'Zahlenmauern', 'Sechs Zahlenmauern mit Lücken. Mit Lösung.'], ['merk', '💡', 'Merkblatt Rechenwege', 'Alle Wege mit Beispiel und Rechenstrich auf einer Seite.']],
+drucke: mztPmDruck });
+
+/*@@src zentrum7630_za.js@@*/
+
+
+
+
+
+const MZT_ZA = { n: 47 };
+const mztGU = n => n % 2 === 0 ? 'gerade' : 'ungerade';
+const MZT_ZA_WERKZEUG = {
+t: '💯 Hundertertafel',
+html() {
+const n = MZT_ZA.n, z = Math.floor(n / 10), e = n % 10, uz = z * 10, oz = n % 10 ? uz + 10 : n;
+const tafel = `<div class="mzt-htw"><table class="mzt-ht tippbar">${Array.from({ length: 10 }, (_, r) => '<tr>' + Array.from({ length: 10 }, (_, s) => { const k = r * 10 + s + 1; return `<td><button class="${k === n ? 'sel' : ''}${k % 10 === 0 ? ' zehner' : ''}" data-act="mztw" data-k="n" data-n="${k}">${k}</button></td>`; }).join('') + '</tr>').join('')}</table></div>`;
+return `<p class="eiz-p">Tippe eine Zahl an. Dann siehst du alles über diese Zahl.</p><div class="eiz-tw">${tafel}
+      <div class="eiz-info"><div class="eiz-ia">${n}</div><div class="mzt-bl">${blocksHTML(n)}</div>
+        <p><b>${z} Zehner und ${e} Einer:</b> ${z ? uz : ''}${z && e ? ' + ' : ''}${e || !z ? e : ''} = ${n}</p>
+        <p><b>Zahlwort:</b> ${esc(numDE(n))}</p>
+        <p><b>Nachbarzahlen:</b> ${n > 1 ? n - 1 : '·'} und ${n < 100 ? n + 1 : '·'}</p>
+        <p><b>Nachbarzehner:</b> ${n % 10 ? `${uz} < ${n} < ${oz}` : `${n} ist selbst eine Zehnerzahl`}</p>
+        <p><b>${mztGU(n) === 'gerade' ? 'Gerade' : 'Ungerade'}:</b> ${n} endet auf ${e}.</p>
+        <div class="mzt-sw">${mztStrahl(0, 100, 5, [n], 10)}</div>
+        <div class="eiz-leiste"><button class="btn ghost" data-act="mztw" data-k="sag">🔊 Vorlesen</button><button class="btn ghost" data-act="mztw" data-k="zufall">🎲 Zufallszahl</button></div></div></div>`;
+},
+act(d) {
+if (d.k === 'n') MZT_ZA.n = +d.n;
+else if (d.k === 'zufall') MZT_ZA.n = R.int(11, 99);
+else if (d.k === 'sag') try { Speech.say(`${MZT_ZA.n}. ${numDE(MZT_ZA.n)}`, 'de-DE'); } catch (e) { }
+}
+};
+function mztZaBlitz() {
+const n = R.int(12, 98), t = R.int(0, 5);
+if (t === 0) return { t: `Welche Zahl kommt nach ${n}?`, a: n + 1 };
+if (t === 1) return { t: `Welche Zahl kommt vor ${n}?`, a: n - 1 };
+if (t === 2) return { t: `${Math.floor(n / 10)} Zehner und ${n % 10} Einer sind?`, a: n };
+if (t === 3) return { t: `<span class="mzt-bw">${esc(numDE(n))}</span>`, a: n };
+if (t === 4) { const p = R.pick([10, -10]); if (n + p > 0 && n + p <= 100) return { t: `${n} ${p > 0 ? '+' : '−'} 10 = ?`, a: n + p }; }
+return { t: `Wie viele Zehner hat die Zahl ${n}?`, a: Math.floor(n / 10) };
+}
+function mztZaMemory() {
+const P = [], seen = new Set();
+const a = R.int(2, 9), b = R.int(1, 9); if (a !== b) { P.push([`<span class="mzt-mz">${a}${b}</span>`, `<span class="mzt-mw">${esc(numDE(a * 10 + b))}</span>`], [`<span class="mzt-mz">${b}${a}</span>`, `<span class="mzt-mw">${esc(numDE(b * 10 + a))}</span>`]); seen.add(a * 10 + b); seen.add(b * 10 + a); }
+for (let i = 0; i < 60 && P.length < 6; i++) { const n = R.int(11, 99); if (seen.has(n) || n % 10 === 0) continue; seen.add(n);
+P.push(P.length % 2 ? [`<span class="mzt-mz">${n}</span>`, `<span class="mzt-mw">${esc(numDE(n))}</span>`] : [`<span class="mzt-mz">${n}</span>`, `<div class="mzt-mbl">${ffBlocks(n)}</div>`]); }
+return P;
+}
+const MZT_ZA_SEITEN = [
+{ id: 'zehner', g: 'Zahlen verstehen', i: '🧱', t: 'Zehner und Einer', b: [['bloecke', 34], ['p', '10 Einer kann man zu 1 Zehner bündeln. So sieht man große Zahlen schneller.'], ['bsp', '34 = 3 Zehner + 4 Einer = 30 + 4'], ['tipp', 'Beim Zählen vieler Dinge hilft Bündeln: Leg immer 10 zusammen.']] },
+{ id: 'stellen', g: 'Zahlen verstehen', i: '📊', t: 'Die Stellenwerttafel', b: [['html', '<table class="mzt-swt"><tr><th>Z</th><th>E</th></tr><tr><td>4</td><td>7</td></tr></table>'], ['p', 'In der Stellenwerttafel steht links die Zahl der *Zehner* (Z) und rechts die Zahl der *Einer* (E).'], ['bsp', '4 Z und 7 E = 47'], ['tipp', 'Steht bei den Einern eine 0, ist es eine Zehnerzahl: 5 Z und 0 E = 50.']] },
+{ id: 'lesen', g: 'Zahlen verstehen', i: '🔤', t: 'Zahlen lesen und schreiben', b: [['p', 'Bei Zahlen über 20 sprechen wir zuerst die Einer und dann die Zehner. Geschrieben wird aber zuerst der Zehner.'], ['bsp', '47 = siebenundvierzig'], ['tipp', 'Pass auf, dass du die Ziffern nicht vertauschst: 47 und 74 sind ganz verschiedene Zahlen.']] },
+{ id: 'hundertertafel', g: 'Ordnung der Zahlen', i: '💯', t: 'Die Hundertertafel', b: [['hundert', [7, 17, 27, 37, 47, 57, 67, 77, 87, 97]], ['p', 'In jeder Reihe stehen 10 Zahlen. Nach rechts wird es immer 1 mehr, nach unten immer 10 mehr.'], ['tipp', 'In einer Spalte haben alle Zahlen die gleichen Einer, hier die 7.']] },
+{ id: 'nachbarn', g: 'Ordnung der Zahlen', i: '🏘️', t: 'Nachbarzahlen und Nachbarzehner', b: [['bsp', '46, 47, 48'], ['p', 'Die Zahl davor ist eins kleiner, die Zahl danach eins größer.'], ['strahl', [40, 50, 1], [47], 10], ['p', 'Die *Nachbarzehner* von 47 sind 40 und 50.'], ['bsp', '40 < 47 < 50']] },
+{ id: 'vergleichen', g: 'Ordnung der Zahlen', i: '⚖️', t: 'Größer, kleiner, gleich', b: [['p', 'Vergleiche zuerst die Zehner. Sind sie gleich, vergleichst du die Einer.'], ['bsp', '52 > 48'], ['bsp', '63 < 67'], ['tipp', 'Die Spitze des Zeichens zeigt immer zur kleineren Zahl.']] },
+{ id: 'gerade', g: 'Ordnung der Zahlen', i: '👫', t: 'Gerade und ungerade', b: [['gruppen', 3, 2, '🍎'], ['p', 'Gerade Zahlen kann man ohne Rest in Zweiergruppen aufteilen. 6 Äpfel sind 3 Paare.'], ['liste', ['Gerade Zahlen enden auf 0, 2, 4, 6 oder 8.', 'Ungerade Zahlen enden auf 1, 3, 5, 7 oder 9.']]] },
+{ id: 'strahl', g: 'Ordnung der Zahlen', i: '📏', t: 'Der Zahlenstrahl', b: [['strahl', [0, 100, 5], [35, 70], 10], ['p', 'Auf dem Zahlenstrahl stehen die Zahlen der Größe nach. Hier ist jeder kleine Strich 5 weiter.'], ['tipp', 'Schau zuerst, wie weit ein Strich ist. Dann zählst du von der nächsten Zehnerzahl aus.']] },
+{ id: 'ordnen', g: 'Muster und Schätzen', i: '🔢', t: 'Ordnen und Zahlenfolgen', b: [['p', 'Ordnen heißt: von der kleinsten zur größten Zahl.'], ['bsp', '18, 35, 53, 81'], ['p', 'Bei einer Zahlenfolge suchst du die Regel:'], ['bsp', '5, 10, 15, 20, 25 (immer plus 5)'], ['bsp', '90, 80, 70, 60 (immer minus 10)']] },
+{ id: 'schaetzen', g: 'Muster und Schätzen', i: '🤔', t: 'Schätzen', b: [['p', 'Schätzen heißt: ungefähr sagen, wie viele es sind, ohne alles zu zählen.'], ['tipp', 'Zähl einen kleinen Teil, zum Beispiel 10 Stück. Dann schau, wie oft dieser Teil ungefähr hineinpasst.'], ['p', 'Eine gute Schätzung liegt nah an der echten Zahl. Ganz genau muss sie nicht sein.']] },
+{ id: 'eltern', g: 'Für Eltern', i: '👪', t: 'Für Eltern', b: [['p', 'In Klasse 2 erweitern die Kinder den Zahlenraum bis 100. Sie bündeln in Zehner und Einer, lesen und schreiben Zahlen, ordnen sie in der Hundertertafel und am Zahlenstrahl und vergleichen sie.'], ['liste', ['Zahlendreher (47 und 74) sind am Anfang häufig. Lass dein Kind die Zahl mit Zehnern und Einern legen.', 'Die Hundertertafel im Werkzeug zeigt zu jeder Zahl alles Wichtige.', 'Schätzen und dann zählen macht Spaß, zum Beispiel mit Nudeln oder Murmeln.']]] }
+];
+function mztZaDruck(m) {
+if (m === 'tafel') return eizSeite(eizPKopf('Die Hundertertafel', false) + `<div class="mzt-pht">${mztHundert(Array.from({ length: 10 }, (_, i) => (i + 1) * 10))}</div><p class="eiz-pauf">Nach rechts immer 1 mehr, nach unten immer 10 mehr. Die Zehnerzahlen sind farbig.</p>`);
+if (m === 'luecken') {
+const frei = new Set(); for (let n = 1; n <= 100; n++) if (R.chance(.45)) frei.add(n);
+const t = los => `<table class="mzt-ht">${Array.from({ length: 10 }, (_, r) => '<tr>' + Array.from({ length: 10 }, (_, s) => { const n = r * 10 + s + 1; return `<td class="${frei.has(n) && los ? 'neu' : ''}">${!frei.has(n) || los ? n : ''}</td>`; }).join('') + '</tr>').join('')}</table>`;
+return eizSeite(eizPKopf('Die Hundertertafel hat Lücken', true) + `<div class="mzt-pht">${t(false)}</div><p class="eiz-pauf">Trag die fehlenden Zahlen ein.</p>`) + eizSeite(eizPKopf('Hundertertafel · Lösung', false) + `<div class="mzt-pht">${t(true)}</div>`, 'los');
+}
+if (m === 'stangen') {
+const L = Array.from({ length: 12 }, () => R.int(12, 98));
+const s = los => `<div class="mzt-pbl">${L.map(n => `<div><div class="mzt-pblb">${ffBlocks(n)}</div><p>${los ? `${Math.floor(n / 10)} Z ${n % 10} E = <b>${n}</b>` : `${MZT_L} Z ${MZT_L} E = ${MZT_L}`}</p></div>`).join('')}</div>`;
+return eizSeite(eizPKopf('Zehner und Einer zählen', true) + `<p class="eiz-pauf">Zähle die Stangen (Zehner) und die Würfel (Einer). Schreib die Zahl auf.</p>` + s(false)) + eizSeite(eizPKopf('Zehner und Einer · Lösung', false) + s(true), 'los');
+}
+if (m === 'strahl') {
+const B = Array.from({ length: 6 }, () => { const von = R.pick([0, 20, 40, 50]), L = R.sample(Array.from({ length: 49 }, (_, i) => von + 1 + i).filter(v => v % 10), 3).sort((x, y) => x - y); return [von, L]; });
+const s = los => B.map(([von, L]) => `<div class="mzt-pstr">${mztStrahl(von, von + 50, 1, los ? L : [], 10)}${los ? '' : `<p>Zeichne diese Zahlen ein: <b>${L.join(', ')}</b></p>`}</div>`).join('');
+return eizSeite(eizPKopf('Zahlen am Zahlenstrahl', true) + s(false)) + eizSeite(eizPKopf('Zahlenstrahl · Lösung', false) + s(true), 'los');
+}
+if (m === 'nachbarn') {
+const N = Array.from({ length: 12 }, () => R.int(12, 98)), Z = Array.from({ length: 12 }, () => { let n; do n = R.int(11, 99); while (n % 10 === 0); return n; });
+return mztBlatt('Nachbarzahlen und Nachbarzehner', [['Schreib die Nachbarzahlen.', N.map(n => [`${MZT_L} ${n} ${MZT_L}`, `<b>${n - 1}</b> ${n} <b>${n + 1}</b>`]), 2],
+['Schreib die Nachbarzehner.', Z.map(n => [`${MZT_L} &lt; ${n} &lt; ${MZT_L}`, `<b>${Math.floor(n / 10) * 10}</b> &lt; ${n} &lt; <b>${Math.floor(n / 10) * 10 + 10}</b>`]), 2]]);
+}
+const A = R.sample(Array.from({ length: 88 }, (_, i) => i + 12), 22);
+return mztBlatt('Zahlwörter', [['Schreib als Zahlwort.', A.slice(0, 10).map(n => [`${n} = ${MZT_L}${MZT_L}${MZT_L}`, `${n} = <b>${esc(numDE(n))}</b>`]), 1],
+['Schreib als Zahl.', A.slice(10).map(n => [`${esc(numDE(n))} = ${MZT_L}`, `${esc(numDE(n))} = <b>${n}</b>`]), 2]]);
+}
+mztReg('za', { t: 'Zahlen bis 100', kurz: 'Zahlen bis 100', i: '💯', d: 'Zehner und Einer, Hundertertafel, Zahlenstrahl und mehr',
+seiten: MZT_ZA_SEITEN, werkzeug: MZT_ZA_WERKZEUG, blitz: mztZaBlitz, memory: mztZaMemory,
+blitzText: 'Eine Minute Zahlen: Nachbarn, Zehner und Einer, Zahlwörter.', memoryText: 'Zahl und Zahlwort oder Zahl und Stangenbild gehören zusammen. Vorsicht bei Zahlendrehern!',
+ueben: [['Zahlen verstehen', ['zawerk', 'stellen', 'mwlegen', 'mwbuendeln', 'blitzblick', 'zahlwort', 'schaetzen']],
+['Ordnen und vergleichen', ['hundertertafel', 'zahlenstrahl', 'nfstrahl', 'nachbarn', 'vergleich', 'ordnen', 'gerade']],
+['Knobeln', ['reihe', 'zahlenraetsel', 'zdet2', 'lxstrahl', 'lxfolge']]],
+druck: [['tafel', '💯', 'Hundertertafel', 'Die ganze Tafel zum Aufhängen.'], ['luecken', '🧩', 'Hundertertafel mit Lücken', 'Jedes Mal anders. Mit Lösung.'], ['stangen', '🧱', 'Zehner und Einer', 'Stangen und Würfel zählen. Mit Lösung.'],
+['strahl', '📏', 'Zahlenstrahl', 'Zahlen einzeichnen. Mit Lösung.'], ['nachbarn', '🏘️', 'Nachbarzahlen', 'Nachbarzahlen und Nachbarzehner. Mit Lösung.'], ['woerter', '🔤', 'Zahlwörter', 'Zahl als Wort und Wort als Zahl. Mit Lösung.']],
+drucke: mztZaDruck });
+
+/*@@src zentrum7630_uz.js@@*/
+
+
+
+
+
+
+const MZT_UZ = { h: 3, m: 15 };
+const mztStd = n => STUNDEN[((n - 1) % 12 + 12) % 12 + 1];
+function mztZeitWorte(h, m) {
+const jetzt = mztStd(h), naechste = mztStd(h + 1);
+return { 0: (h % 12 === 1 ? 'ein' : jetzt) + ' Uhr', 5: 'fünf nach ' + jetzt, 10: 'zehn nach ' + jetzt, 15: 'Viertel nach ' + jetzt, 20: 'zwanzig nach ' + jetzt, 25: 'fünf vor halb ' + naechste,
+30: 'halb ' + naechste, 35: 'fünf nach halb ' + naechste, 40: 'zwanzig vor ' + naechste, 45: 'Viertel vor ' + naechste, 50: 'zehn vor ' + naechste, 55: 'fünf vor ' + naechste }[m] || `${m} Minuten nach ${jetzt}`;
+}
+const mztZeit = (h, m) => `${h}:${String(m).padStart(2, '0')} Uhr`;
+const mztTZ = H => H < 5 ? 'nachts' : H < 10 ? 'morgens' : H < 12 ? 'vormittags' : H < 13 ? 'mittags' : H < 18 ? 'nachmittags' : H < 23 ? 'abends' : 'nachts';
+function mztPUhr(h, m, zeiger, mm = 42) {
+let s = `<svg viewBox="0 0 100 100" style="width:${mm}mm;height:${mm}mm"><circle cx="50" cy="50" r="47" fill="#fff" stroke="#1d2533" stroke-width="2.4"/>`;
+for (let i = 0; i < 60; i++) { const a = i * Math.PI / 30, r1 = i % 5 ? 43 : 39; s += `<line x1="${(50 + Math.sin(a) * r1).toFixed(1)}" y1="${(50 - Math.cos(a) * r1).toFixed(1)}" x2="${(50 + Math.sin(a) * 45.5).toFixed(1)}" y2="${(50 - Math.cos(a) * 45.5).toFixed(1)}" stroke="#1d2533" stroke-width="${i % 5 ? .8 : 2}"/>`; }
+for (let n = 1; n <= 12; n++) { const a = n * Math.PI / 6; s += `<text x="${(50 + Math.sin(a) * 31).toFixed(1)}" y="${(50 - Math.cos(a) * 31 + 4.2).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="#1d2533">${n}</text>`; }
+if (zeiger) { const am = m * Math.PI / 30, ah = ((h % 12) + m / 60) * Math.PI / 6;
+s += `<line x1="50" y1="50" x2="${(50 + Math.sin(ah) * 21).toFixed(1)}" y2="${(50 - Math.cos(ah) * 21).toFixed(1)}" stroke="#b5530b" stroke-width="4.5" stroke-linecap="round"/><line x1="50" y1="50" x2="${(50 + Math.sin(am) * 35).toFixed(1)}" y2="${(50 - Math.cos(am) * 35).toFixed(1)}" stroke="#1f5fbf" stroke-width="2.6" stroke-linecap="round"/>`; }
+return s + '<circle cx="50" cy="50" r="2.6" fill="#1d2533"/></svg>';
+}
+const MZT_UZ_WERKZEUG = {
+t: '🕐 Uhr stellen',
+html() {
+const { h, m } = MZT_UZ, bis = m ? 60 - m : 0;
+return `<p class="eiz-p">Stell die Uhr mit den Knöpfen. Darunter siehst du die Uhrzeit digital und in Worten.</p>
+      <div class="mzt-uw"><div class="mzt-ubig">${clockSVG(h, m)}</div>
+      <div class="eiz-info"><div class="eiz-ia">${esc(mztZeitWorte(h, m))}</div>
+        <p><b>${mztTZ(h % 12).replace(/^./, c => c.toUpperCase())}:</b> ${mztZeit(h % 12, m)} · <b>${mztTZ((h % 12) + 12)}:</b> ${mztZeit((h % 12) + 12, m)}</p>
+        <p><b>Kleiner Zeiger:</b> ${m < 30 ? `kurz nach der ${h}` : `zwischen ${h} und ${h % 12 + 1}`}. <b>Großer Zeiger:</b> ${m ? `auf der ${m / 5}, also ${m / 5} · 5 = ${m} Minuten` : 'oben auf der 12'}.</p>
+        ${bis ? `<p><b>Bis zur vollen Stunde:</b> noch ${bis} Minuten</p>` : ''}
+        <div class="mzt-ubtn"><button class="btn ghost" data-act="mztw" data-k="h" data-d="-1">− 1 Std</button><button class="btn ghost" data-act="mztw" data-k="m" data-d="-5">− 5 Min</button><button class="btn ghost" data-act="mztw" data-k="m" data-d="5">+ 5 Min</button><button class="btn ghost" data-act="mztw" data-k="h" data-d="1">+ 1 Std</button></div>
+        <div class="mzt-ubtn"><button class="btn ghost" data-act="mztw" data-k="m" data-d="15">+ Viertelstunde</button><button class="btn" data-act="mztw" data-k="zufall">🎲 Zufall</button><button class="btn ghost" data-act="mztw" data-k="sag">🔊</button></div></div></div>`;
+},
+act(d) {
+const U = MZT_UZ;
+if (d.k === 'h') U.h = ((U.h - 1 + +d.d) % 12 + 12) % 12 + 1;
+else if (d.k === 'm') { let t = (U.h % 12) * 60 + U.m + +d.d; t = (t % 720 + 720) % 720; U.h = Math.floor(t / 60) || 12; U.m = t % 60; }
+else if (d.k === 'zufall') { U.h = R.int(1, 12); U.m = R.int(0, 11) * 5; }
+else if (d.k === 'sag') try { Speech.say(mztZeitWorte(U.h, U.m), 'de-DE'); } catch (e) { }
+}
+};
+function mztUzBlitz() {
+const t = R.int(0, 5), h = R.int(1, 12), m = R.int(1, 11) * 5;
+if (t <= 1) return { t: `<div class="mzt-bu">${clockSVG(h, m)}</div>Wie viele Minuten nach ${h} Uhr?`, a: m };
+if (t === 2) return { t: `Der große Zeiger zeigt auf die ${m / 5}. Wie viele Minuten sind das?`, a: m };
+if (t === 3) return { t: `Es ist ${mztZeit(h, m)}. Wie viele Minuten bis zur vollen Stunde?`, a: 60 - m };
+if (t === 4) { const hh = R.int(1, 11); return { t: `${hh + 12} Uhr ist ${mztTZ(hh + 12)}. Wie viel Uhr zeigt die Uhr mit Zeigern?`, a: hh }; }
+return R.pick([{ t: 'Wie viele Minuten hat eine Stunde?', a: 60 }, { t: 'Wie viele Stunden hat ein Tag?', a: 24 }, { t: 'Wie viele Tage hat eine Woche?', a: 7 }, { t: 'Wie viele Monate hat ein Jahr?', a: 12 }, { t: 'Wie viele Minuten hat eine halbe Stunde?', a: 30 }, { t: 'Wie viele Minuten hat eine Viertelstunde?', a: 15 }]);
+}
+function mztUzMemory() {
+const P = [], seen = new Set();
+for (let i = 0; i < 80 && P.length < 6; i++) { const h = R.int(1, 12), m = R.pick([0, 15, 30, 45, 5, 10, 20, 40, 50]); if (seen.has(h + ':' + m)) continue; seen.add(h + ':' + m);
+P.push([`<div class="mzt-mu">${clockSVG(h, m)}</div>`, P.length % 2 ? `<span class="mzt-mz">${h}:${String(m).padStart(2, '0')}</span>` : `<span class="mzt-mw">${esc(mztZeitWorte(h, m))}</span>`]); }
+return P;
+}
+const mztWortZeit = (h, m) => mztZeitWorte(h, m);
+const MZT_UZ_SEITEN = [
+{ id: 'zeiger', g: 'Die Uhr lesen', i: '🕐', t: 'Die Zeiger', b: [['uhr', [[3, 0]], mztWortZeit], ['p', 'Der *kleine Zeiger* zeigt die Stunden. Der *große Zeiger* zeigt die Minuten.'], ['tipp', 'Schau immer zuerst auf den kleinen Zeiger: Welche Stunde ist es? Dann auf den großen.']] },
+{ id: 'voll', g: 'Die Uhr lesen', i: '🕒', t: 'Volle Stunden', b: [['uhr', [[3, 0], [7, 0]], mztWortZeit], ['p', 'Bei einer vollen Stunde zeigt der große Zeiger genau nach oben auf die 12. Der kleine Zeiger zeigt die Stunde.']] },
+{ id: 'halb', g: 'Die Uhr lesen', i: '🕞', t: 'Halbe Stunden', b: [['uhr', [[3, 30]], mztWortZeit], ['p', 'Der große Zeiger zeigt nach unten auf die 6. Eine halbe Stunde ist vorbei.'], ['p', 'Wir sagen *halb vier*. Das heißt: Es ist eine halbe Stunde *bis vier* Uhr. Digital schreibt man 3:30 Uhr.'], ['tipp', 'Bei „halb“ denkst du schon an die nächste Stunde!']] },
+{ id: 'viertel', g: 'Die Uhr lesen', i: '🕓', t: 'Viertel nach und Viertel vor', b: [['uhr', [[3, 15], [3, 45]], mztWortZeit], ['p', 'Steht der große Zeiger auf der 3, ist eine Viertelstunde vorbei: *Viertel nach*. Steht er auf der 9, fehlt noch eine Viertelstunde: *Viertel vor*.'], ['bsp', 'Viertel nach drei = 3:15 Uhr'], ['bsp', 'Viertel vor vier = 3:45 Uhr'], ['tipp', 'In manchen Gegenden sagt man auch „viertel vier“ für 3:15 Uhr und „dreiviertel vier“ für 3:45 Uhr.']] },
+{ id: 'minuten', g: 'Die Uhr lesen', i: '⏱️', t: 'Minuten in Fünferschritten', b: [['uhr', [[3, 20], [3, 40]], mztWortZeit], ['p', 'Von einer Zahl zur nächsten sind es 5 Minuten. Zeigt der große Zeiger auf die 4, sind es 4 · 5 = 20 Minuten.'], ['tipp', 'Hier hilft dir die 5er-Reihe aus dem Einmaleins!']] },
+{ id: 'tag', g: 'Uhrzeit am Tag', i: '🌗', t: 'Vormittags und nachmittags', b: [['p', 'Ein Tag hat 24 Stunden. Der kleine Zeiger läuft an einem Tag zweimal herum.'], ['liste', ['3 Uhr nachts = 3:00 Uhr', '8 Uhr morgens = 8:00 Uhr', '3 Uhr nachmittags = 15:00 Uhr', '8 Uhr abends = 20:00 Uhr']], ['tipp', 'Nachmittags rechnest du plus 12: 3 + 12 = 15.']] },
+{ id: 'digital', g: 'Uhrzeit am Tag', i: '📟', t: 'Die Digitaluhr', b: [['p', 'Bei der Digitaluhr stehen vor dem Doppelpunkt die Stunden und dahinter die Minuten.'], ['bsp', '07:45 = Viertel vor acht'], ['bsp', '16:30 = halb fünf am Nachmittag']] },
+{ id: 'dauer', g: 'Zeit rechnen', i: '⏳', t: 'Wie lange dauert das?', b: [['p', 'Eine Zeitspanne ist die Zeit von einem Zeitpunkt bis zu einem anderen.'], ['bsp', 'von 3:40 Uhr bis 4:15 Uhr'], ['p', 'Erst bis zur vollen Stunde: 20 Minuten bis 4 Uhr. Dann noch 15 Minuten. Zusammen sind es 35 Minuten.'], ['tipp', 'Wie beim Rechnen: erst bis zum Zehner, hier erst bis zur vollen Stunde.']] },
+{ id: 'einheiten', g: 'Zeit rechnen', i: '📐', t: 'Zeiteinheiten', b: [['liste', ['1 Minute = 60 Sekunden', '1 Stunde = 60 Minuten', 'eine halbe Stunde = 30 Minuten, eine Viertelstunde = 15 Minuten', '1 Tag = 24 Stunden', '1 Woche = 7 Tage', '1 Jahr = 12 Monate, ungefähr 365 Tage']]] },
+{ id: 'kalender', g: 'Kalender', i: '📅', t: 'Monate und Jahreszeiten', b: [['liste', ['Frühling: März, April, Mai', 'Sommer: Juni, Juli, August', 'Herbst: September, Oktober, November', 'Winter: Dezember, Januar, Februar']], ['p', '*Knöchel-Trick:* Mach eine Faust. Zähl die Monate über die Knöchel und die Täler dazwischen. Monate auf einem Knöchel haben 31 Tage, Monate in einem Tal weniger. Nach Juli fängst du an der anderen Hand wieder mit einem Knöchel an: August hat auch 31 Tage.'], ['tipp', 'Der Februar hat 28 Tage, in einem Schaltjahr 29.']] },
+{ id: 'eltern', g: 'Für Eltern', i: '👪', t: 'Für Eltern', b: [['p', 'In Klasse 2 lesen die Kinder volle, halbe und Viertelstunden und dann Minuten in Fünferschritten. Sie lernen die Uhrzeit vormittags und nachmittags und einfache Zeitspannen.'], ['liste', ['Im Alltag fragen: „Wie spät ist es?“ und „Wie lange noch bis zum Essen?“', 'Das Werkzeug „Uhr stellen“ zeigt jede Uhrzeit digital und in Worten.', 'Die Bastel-Uhr zum Ausdrucken eignet sich gut zum Üben mit den Händen.']]] }
+];
+function mztUzZeiten(n, fein) { const L = [], seen = new Set(); for (let i = 0; i < 200 && L.length < n; i++) { const h = R.int(1, 12), m = fein ? R.int(0, 11) * 5 : R.pick([0, 15, 30, 45]); if (!seen.has(h + ':' + m)) { seen.add(h + ':' + m); L.push([h, m]); } } return L; }
+function mztUzDruck(m) {
+if (m === 'ablesen') { const L = mztUzZeiten(12, true);
+const s = los => `<div class="mzt-puhren">${L.map(([h, mi]) => `<div>${mztPUhr(h, mi, true)}<p>${los ? `<b>${mztZeit(h, mi)}</b><br>${esc(mztZeitWorte(h, mi))}` : `${MZT_L} Uhr`}</p></div>`).join('')}</div>`;
+return eizSeite(eizPKopf('Wie spät ist es?', true) + '<p class="eiz-pauf">Schreib die Uhrzeit unter jede Uhr.</p>' + s(false)) + eizSeite(eizPKopf('Wie spät ist es? · Lösung', false) + s(true), 'los'); }
+if (m === 'zeichnen') { const L = mztUzZeiten(12, true);
+const s = los => `<div class="mzt-puhren">${L.map(([h, mi], i) => `<div>${mztPUhr(h, mi, los)}<p><b>${i % 2 ? mztZeit(h, mi) : esc(mztZeitWorte(h, mi))}</b></p></div>`).join('')}</div>`;
+return eizSeite(eizPKopf('Zeichne die Zeiger ein', true) + '<p class="eiz-pauf">Zeichne den kleinen Zeiger kurz und den großen Zeiger lang.</p>' + s(false)) + eizSeite(eizPKopf('Zeiger einzeichnen · Lösung', false) + s(true), 'los'); }
+if (m === 'bastel') return eizSeite(eizPKopf('Bastel-Uhr', false) + `<p class="eiz-pauf">Schneide das Ziffernblatt und die zwei Zeiger aus. Klebe das Ziffernblatt auf Pappe. Mach in die Mitte und in die Zeiger ein kleines Loch und befestige sie mit einer Musterklammer.</p>
+    <div class="mzt-pbastel">${mztPUhr(12, 0, false, 150)}<div class="mzt-pzeiger"><svg viewBox="0 0 24 120" style="width:12mm;height:60mm"><path d="M12 4 L20 26 L15 26 L15 112 L9 112 L9 26 L4 26 Z" fill="#cfe1ff" stroke="#1d2533" stroke-width="1.5"/><circle cx="12" cy="104" r="3" fill="#fff" stroke="#1d2533"/></svg><svg viewBox="0 0 24 80" style="width:12mm;height:40mm"><path d="M12 4 L21 24 L15 24 L15 72 L9 72 L9 24 L3 24 Z" fill="#ffd6b0" stroke="#1d2533" stroke-width="1.5"/><circle cx="12" cy="64" r="3" fill="#fff" stroke="#1d2533"/></svg><p>großer Zeiger (Minuten) und kleiner Zeiger (Stunden)</p></div></div>`);
+if (m === 'spanne') { const L = Array.from({ length: 12 }, () => { const h = R.int(1, 10), m1 = R.int(0, 11) * 5, dauer = R.pick([10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 75, 90]); const e = h * 60 + m1 + dauer; return [h, m1, Math.floor(e / 60), e % 60, dauer]; });
+return mztBlatt('Wie lange dauert das?', [['Rechne die Zeitspanne aus.', L.map(([h, m1, h2, m2, d]) => [`von ${mztZeit(h, m1)} bis ${mztZeit(h2, m2)}: ${MZT_L} Minuten`, `von ${mztZeit(h, m1)} bis ${mztZeit(h2, m2)}: <b>${d} Minuten</b>`]), 2]]); }
+const monate = ['Januar 31', 'Februar 28 oder 29', 'März 31', 'April 30', 'Mai 31', 'Juni 30', 'Juli 31', 'August 31', 'September 30', 'Oktober 31', 'November 30', 'Dezember 31'];
+return eizSeite(eizPKopf('Merkblatt: Uhr und Zeit', false) + `<div class="mzt-puhren klein">${[[3, 0], [3, 15], [3, 30], [3, 45], [3, 20], [3, 50]].map(([h, mi]) => `<div>${mztPUhr(h, mi, true, 30)}<p><b>${mztZeit(h, mi)}</b><br>${esc(mztZeitWorte(h, mi))}</p></div>`).join('')}</div>
+    <ul class="eiz-pregeln"><li><b>Kleiner Zeiger:</b> Stunden. <b>Großer Zeiger:</b> Minuten.</li><li><b>Halb vier</b> heißt 3:30 Uhr. Bei „halb“ denkst du an die nächste Stunde.</li><li>Nachmittags plus 12: 3 Uhr nachmittags = 15 Uhr.</li><li>1 Stunde = 60 Minuten · 1 Tag = 24 Stunden · 1 Woche = 7 Tage · 1 Jahr = 12 Monate</li></ul>
+    <table class="eiz-ptricks"><tr><th>Monat und Tage</th><th>Jahreszeit</th></tr>${monate.map((x, i) => `<tr><td>${x}</td><td>${['Winter', 'Winter', 'Frühling', 'Frühling', 'Frühling', 'Sommer', 'Sommer', 'Sommer', 'Herbst', 'Herbst', 'Herbst', 'Winter'][i]}</td></tr>`).join('')}</table>`);
+}
+mztReg('uz', { t: 'Uhr und Zeit', kurz: 'Uhr und Zeit', i: '🕐', d: 'Uhr lesen, Zeitspannen, Kalender und Zeiteinheiten',
+seiten: MZT_UZ_SEITEN, werkzeug: MZT_UZ_WERKZEUG, blitz: mztUzBlitz, memory: mztUzMemory,
+blitzText: 'Eine Minute Uhr: Minuten ablesen, bis zur vollen Stunde, Zeiteinheiten.', memoryText: 'Finde zu jeder Uhr die passende Uhrzeit.',
+ueben: [['Uhr lesen', ['uhr', 'uhrworte', 'uhrwerkstatt']], ['Zeit rechnen', ['dauer', 'zeitspanne', 'fahrplan']], ['Kalender', ['kalenderblatt']]],
+druck: [['ablesen', '🕐', 'Uhren ablesen', '12 Uhren, Uhrzeit aufschreiben. Mit Lösung.'], ['zeichnen', '✏️', 'Zeiger einzeichnen', '12 Uhren ohne Zeiger. Mit Lösung.'], ['bastel', '✂️', 'Bastel-Uhr', 'Ziffernblatt und Zeiger zum Ausschneiden.'],
+['spanne', '⏳', 'Zeitspannen', 'Wie lange dauert das? Mit Lösung.'], ['merk', '💡', 'Merkblatt Uhr und Zeit', 'Uhrzeiten, Zeiteinheiten, Monate und Jahreszeiten.']],
+drucke: mztUzDruck });
+
+/*@@src zentrum7630_ge.js@@*/
+
+
+
+
+
+const MZT_GE = { tab: [], ziel: 0 };
+const MZT_GELDWERTE = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000];
+const mztBetrag = ct => ct >= 100 ? `${Math.floor(ct / 100)} €${ct % 100 ? ` ${ct % 100} ct` : ''}` : `${ct} ct`;
+const mztKomma = ct => `${Math.floor(ct / 100)},${String(ct % 100).padStart(2, '0')} €`;
+function mztWenigste(ct) { const L = []; [2000, 1000, 500, 200, 100, 50, 20, 10, 5, 2, 1].forEach(v => { while (ct >= v) { L.push(v); ct -= v; } }); return L; }
+const MZT_GE_WERKZEUG = {
+t: '🪙 Kasse',
+html() {
+const G0 = MZT_GE, sum = G0.tab.reduce((a, b) => a + b, 0), z = G0.ziel;
+const status = z ? (sum === z ? '<p class="mzt-gut">🎉 Passt genau!</p>' : sum < z ? `<p>Es fehlen noch <b>${mztBetrag(z - sum)}</b>.</p>` : `<p>Das sind <b>${mztBetrag(sum - z)}</b> zu viel.</p>`) : '';
+return `<p class="eiz-p">Tippe Münzen und Scheine an. Sie kommen auf das Tablett. Tippst du auf dem Tablett etwas an, kommt es wieder weg.</p>
+      <div class="mzt-palette">${MZT_GELDWERTE.map(v => `<button class="mzt-gb" data-act="mztw" data-k="dazu" data-v="${v}" aria-label="${mztBetrag(v)} dazu">${v >= 500 ? noteSVG(v) : coinSVG(v)}</button>`).join('')}</div>
+      ${z ? `<div class="eiz-tipp">🎯 Aufgabe: Lege <b>${mztBetrag(z)}</b> (${mztKomma(z)}).</div>` : ''}
+      <div class="mzt-tablett">${G0.tab.length ? G0.tab.map((v, i) => `<button class="mzt-gb" data-act="mztw" data-k="weg" data-i="${i}" aria-label="${mztBetrag(v)} wegnehmen">${v >= 500 ? noteSVG(v) : coinSVG(v)}</button>`).join('') : '<span class="eiz-klein">Das Tablett ist leer.</span>'}</div>
+      <div class="eiz-bsp">${mztBetrag(sum)} = ${mztKomma(sum)}</div>${status}
+      <div class="eiz-leiste"><button class="btn" data-act="mztw" data-k="aufgabe">🎯 Neue Aufgabe</button><button class="btn ghost" data-act="mztw" data-k="wenig">🪄 Mit wenigsten Münzen legen</button><button class="btn ghost" data-act="mztw" data-k="leer">🧹 Leeren</button></div>`;
+},
+act(d) {
+const G0 = MZT_GE;
+if (d.k === 'dazu' && G0.tab.length < 30) { G0.tab.push(+d.v); G0.tab.sort((a, b) => b - a); try { Sound.tap(); } catch (e) { } }
+else if (d.k === 'weg') G0.tab.splice(+d.i, 1);
+else if (d.k === 'leer') { G0.tab = []; G0.ziel = 0; }
+else if (d.k === 'aufgabe') { G0.tab = []; G0.ziel = R.chance(.5) ? R.int(11, 99) : R.int(2, 19) * 100 + R.pick([0, 50, R.int(1, 99)]); }
+else if (d.k === 'wenig') { const s = G0.ziel || G0.tab.reduce((a, b) => a + b, 0); G0.tab = mztWenigste(s); }
+if (G0.ziel && G0.tab.reduce((a, b) => a + b, 0) === G0.ziel) try { Sound.good(); } catch (e) { }
+}
+};
+function mztGeBlitz() {
+const t = R.int(0, 4);
+if (t === 0) { const L = R.sample([1, 2, 5, 10, 20, 50, 10, 20, 50, 5], R.int(2, 4)), s = L.reduce((a, b) => a + b, 0); return { t: `${mztGeld(L.sort((a, b) => b - a))}Wie viel Cent sind das?`, a: s }; }
+if (t === 1) { const c = R.int(1, 19) * 5; return { t: `Du hast ${c} ct. Wie viel Cent fehlen bis 1 €?`, a: 100 - c }; }
+if (t === 2) { const e = R.int(1, 9), c = R.int(1, 19) * 5; return { t: `${e} € ${c} ct sind wie viel Cent?`, a: e * 100 + c }; }
+if (t === 3) { const p = R.int(1, 9), s = R.pick([10, 20]); return { t: `Etwas kostet ${p} €. Du zahlst mit ${s} €. Wie viel Euro bekommst du zurück?`, a: s - p }; }
+const a = R.int(1, 9) * 10, b = R.int(1, 9) * 5; return { t: `${a} ct + ${b} ct = ? ct`, a: a + b };
+}
+function mztGeMemory() {
+const P = [], seen = new Set();
+for (let i = 0; i < 80 && P.length < 6; i++) { const L = R.sample([1, 2, 5, 10, 20, 50, 100, 200], R.int(2, 3)).sort((a, b) => b - a), s = L.reduce((a, b) => a + b, 0); if (seen.has(s)) continue; seen.add(s);
+P.push([`<div class="mzt-mg">${mztGeld(L)}</div>`, `<span class="mzt-mw">${mztBetrag(s)}</span>`]); }
+return P;
+}
+const MZT_GE_SEITEN = [
+{ id: 'muenzen', g: 'Geld kennen', i: '🪙', t: 'Münzen', b: [['geld', [1, 2, 5, 10, 20, 50, 100, 200]], ['p', 'Es gibt 8 Münzen: 1, 2, 5, 10, 20 und 50 Cent und 1 und 2 Euro.'], ['tipp', 'Die 1-Euro- und die 2-Euro-Münze haben zwei Farben.']] },
+{ id: 'scheine', g: 'Geld kennen', i: '💶', t: 'Scheine', b: [['geld', [500, 1000, 2000]], ['p', 'Scheine gibt es für 5, 10, 20, 50, 100 und 200 Euro. Je mehr er wert ist, desto größer ist der Schein.']] },
+{ id: 'eurocent', g: 'Geld kennen', i: '💱', t: 'Euro und Cent', b: [['bsp', '1 € = 100 ct'], ['p', 'Man schreibt *3 € 45 ct* oder kurz *3,45 €*. Vor dem Komma stehen die Euro, dahinter die Cent.'], ['tipp', 'Hinter dem Komma stehen immer zwei Ziffern: 3,05 € sind 3 Euro und 5 Cent.']] },
+{ id: 'legen', g: 'Mit Geld rechnen', i: '🧮', t: 'Geld legen', b: [['geld', [100, 50, 20, 5]], ['p', 'Leg zuerst die großen Münzen und Scheine, dann die kleinen. So brauchst du wenige Münzen.'], ['bsp', '1 € + 50 ct + 20 ct + 5 ct = 1 € 75 ct']] },
+{ id: 'zaehlen', g: 'Mit Geld rechnen', i: '👛', t: 'Geld zählen', b: [['p', 'Sortiere zuerst: Scheine zu Scheinen, Euro zu Euro und Cent zu Cent. Dann zählst du vom größten zum kleinsten Wert.'], ['geld', [200, 100, 100, 50, 20, 20]], ['bsp', '2 € + 1 € + 1 € = 4 €, 50 ct + 20 ct + 20 ct = 90 ct, zusammen 4,90 €']] },
+{ id: 'rueckgeld', g: 'Mit Geld rechnen', i: '🔙', t: 'Rückgeld', b: [['p', 'Rückgeld rechnest du mit Ergänzen: vom Preis bis zu dem Geld, mit dem du bezahlt hast.'], ['strich', 360, [40, 100]], ['p', 'Das Brot kostet 3,60 €. Du zahlst mit 5 €. Von 3,60 € bis 4 € sind es 40 ct, dann noch 1 € bis 5 €. Du bekommst 1,40 € zurück.'], ['tipp', 'Der Rechenstrich zeigt hier Cent: 360 ct sind 3,60 €.']] },
+{ id: 'preise', g: 'Mit Geld rechnen', i: '🏷️', t: 'Preise überschlagen', b: [['p', 'Überschlagen heißt: grob runden und schnell rechnen.'], ['bsp', '2,95 € + 1,10 € sind ungefähr 3 € + 1 € = 4 €'], ['tipp', 'So merkst du an der Kasse schnell, ob dein Geld reicht.']] },
+{ id: 'eltern', g: 'Für Eltern', i: '👪', t: 'Für Eltern', b: [['p', 'In Klasse 2 lernen die Kinder Münzen und Scheine kennen, legen und zählen Beträge bis 100 € und rechnen einfache Einkäufe und Rückgeld. Die Kommaschreibweise wird in Klasse 3 vertieft.'], ['liste', ['Beim Einkaufen kleine Beträge selbst bezahlen lassen.', 'Die Kasse im Werkzeug stellt Aufgaben und zeigt den Weg mit wenigen Münzen.', 'Das Spielgeld zum Ausdrucken eignet sich für Kaufladen-Spiele.']]] }
+];
+function mztGeDruck(m) {
+if (m === 'spielgeld') {
+const muenzen = [1, 2, 5, 10, 20, 50, 100, 200].flatMap(v => Array(v >= 100 ? 5 : 4).fill(v)), scheine = [500, 500, 1000, 1000, 2000, 2000];
+return eizSeite(eizPKopf('Spielgeld zum Ausschneiden', false) + `<p class="eiz-pauf">Das ist Spielgeld für den Kaufladen, kein echtes Geld. Schneide die Münzen und Scheine aus.</p><div class="mzt-pgeld">${muenzen.map(v => `<span>${coinSVG(v)}</span>`).join('')}</div><div class="mzt-pgeld scheine">${scheine.map(v => `<span>${noteSVG(v)}<em>Spielgeld</em></span>`).join('')}</div>`);
+}
+if (m === 'zaehlen') {
+const L = Array.from({ length: 8 }, () => R.sample([1, 2, 5, 10, 20, 50, 100, 200, 100, 50, 20, 10], R.int(3, 5)).sort((a, b) => b - a));
+const s = los => `<div class="mzt-pgz">${L.map(x => `<div>${mztGeld(x)}<p>${los ? `<b>${mztBetrag(x.reduce((a, b) => a + b, 0))}</b>` : `${MZT_L} € ${MZT_L} ct`}</p></div>`).join('')}</div>`;
+return eizSeite(eizPKopf('Wie viel Geld ist das?', true) + '<p class="eiz-pauf">Zähle das Geld. Fang bei den großen Münzen an.</p>' + s(false)) + eizSeite(eizPKopf('Wie viel Geld ist das? · Lösung', false) + s(true), 'los');
+}
+if (m === 'einkauf') {
+const W = R.sample([['Brezel', 80], ['Apfel', 45], ['Saft', 120], ['Heft', 95], ['Stift', 150], ['Brot', 260], ['Käse', 230], ['Muffin', 110], ['Eis', 130], ['Banane', 35]], 6);
+const A = Array.from({ length: 6 }, () => { const k = R.sample(W, 2), s = k[0][1] + k[1][1], bez = s <= 200 ? 200 : s <= 500 ? 500 : 1000; return [k, s, bez]; });
+const liste = `<table class="eiz-ptricks mzt-ppreis"><tr>${W.map(([n]) => `<th>${n}</th>`).join('')}</tr><tr>${W.map(([, p]) => `<td>${mztKomma(p)}</td>`).join('')}</tr></table>`;
+const s = los => liste + `<div class="mzt-peink">${A.map(([k, s0, bez]) => `<div><p>${k[0][0]} und ${k[1][0]}</p><p>Das kostet: ${los ? `<b>${mztKomma(s0)}</b>` : MZT_L}</p><p>Du zahlst mit ${mztKomma(bez)}. Rückgeld: ${los ? `<b>${mztKomma(bez - s0)}</b>` : MZT_L}</p></div>`).join('')}</div>`;
+return eizSeite(eizPKopf('Einkaufen', true) + s(false)) + eizSeite(eizPKopf('Einkaufen · Lösung', false) + s(true), 'los');
+}
+return eizSeite(eizPKopf('Merkblatt: Geld', false) + mztGeld([1, 2, 5, 10, 20, 50, 100, 200]) + mztGeld([500, 1000, 2000]) + `<ul class="eiz-pregeln"><li><b>1 € = 100 ct</b></li><li>3 € 45 ct schreibt man kurz <b>3,45 €</b>. Hinter dem Komma stehen immer zwei Ziffern: 3,05 €.</li><li>Geld legen: erst die großen Werte, dann die kleinen.</li><li>Rückgeld mit Ergänzen: Preis 3,60 €, bezahlt 5 €: 40 ct bis 4 €, dann 1 €, zusammen 1,40 €.</li><li>Überschlagen: 2,95 € sind ungefähr 3 €.</li></ul>`);
+}
+mztReg('ge', { t: 'Geld', kurz: 'Geld', i: '🪙', d: 'Münzen und Scheine, Euro und Cent, Einkaufen und Rückgeld',
+seiten: MZT_GE_SEITEN, werkzeug: MZT_GE_WERKZEUG, blitz: mztGeBlitz, memory: mztGeMemory,
+blitzText: 'Eine Minute Geld: zählen, bis 1 € ergänzen, Rückgeld.', memoryText: 'Finde zu jedem Geldhäufchen den passenden Betrag.',
+ueben: [['Geld kennen und zählen', ['geld', 'muenzen', 'geldwerkstatt']], ['Rechnen mit Geld', ['geldrechnen', 'einkaufen', 'wechselgeld']], ['Spiel-Läden', ['fischbude', 'eisbude']]],
+druck: [['spielgeld', '✂️', 'Spielgeld', 'Münzen und Scheine zum Ausschneiden für den Kaufladen.'], ['zaehlen', '👛', 'Geld zählen', 'Acht Geldhäufchen zählen. Mit Lösung.'], ['einkauf', '🛒', 'Einkaufen', 'Preise zusammenrechnen und Rückgeld. Mit Lösung.'], ['merk', '💡', 'Merkblatt Geld', 'Münzen, Scheine, Euro und Cent auf einer Seite.']],
+drucke: mztGeDruck });
+
+/*@@src zentrum7630_lf.js@@*/
+
+
+
+
+
+
+const MZT_LF = { k: 'Würfel' };
+const MZT_FORMEN = {
+'Würfel': [8, 12, 6, '6 gleich große Quadrate', 'nein', 'Spielwürfel, Zuckerwürfel, Bauklotz', 'k'],
+'Quader': [8, 12, 6, '6 Rechtecke, gegenüberliegende sind gleich', 'nein', 'Schuhkarton, Ziegelstein, Buch', 'k'],
+'Kugel': [0, 0, 1, '1 gewölbte Fläche', 'ja, in alle Richtungen', 'Ball, Murmel, Orange', 'k'],
+'Zylinder': [0, 2, 3, '2 Kreise und 1 gewölbte Fläche', 'ja, geradeaus', 'Dose, Kerze, Papprolle', 'k'],
+'Kegel': [1, 1, 2, '1 Kreis und 1 gewölbte Fläche, oben eine Spitze', 'ja, im Kreis', 'Eistüte, Partyhut, Leitkegel', 'k'],
+'Pyramide': [5, 8, 5, '1 Quadrat unten und 4 Dreiecke', 'nein', 'Dachspitze eines Turms, Zeltspitze', 'k'],
+'Dreieck': [3, 3, 0, '3 Seiten', '', 'Verkehrsschild, Pizzastück', 'f'],
+'Quadrat': [4, 4, 0, '4 gleich lange Seiten, 4 rechte Winkel', '', 'Fliese, Serviette', 'f'],
+'Rechteck': [4, 4, 0, 'gegenüberliegende Seiten gleich lang, 4 rechte Winkel', '', 'Tafel, Tür, Handyfläche', 'f'],
+'Kreis': [0, 0, 0, 'eine runde Linie, keine Ecken', '', 'Teller, Münze, Uhr', 'f']
+};
+const MZT_LF_WERKZEUG = {
+t: '🔷 Formen-Lexikon',
+html() {
+const k = MZT_LF.k, F = MZT_FORMEN[k], koerper = F[6] === 'k';
+const knopf = n => `<button class="mzt-fk${n === k ? ' sel' : ''}" data-act="mztw" data-k="form" data-n="${n}">${mztKoerperSVG(n)}<b>${n}</b></button>`;
+return `<p class="eiz-p">Tippe einen Körper oder eine Fläche an.</p><h2 class="eiz-h">Körper</h2><div class="mzt-fl">${Object.keys(MZT_FORMEN).filter(n => MZT_FORMEN[n][6] === 'k').map(knopf).join('')}</div>
+      <h2 class="eiz-h">Flächen</h2><div class="mzt-fl">${Object.keys(MZT_FORMEN).filter(n => MZT_FORMEN[n][6] === 'f').map(knopf).join('')}</div>
+      <div class="eiz-info mzt-finfo"><div class="mzt-fbig">${mztKoerperSVG(k)}</div><div><div class="eiz-ia">${k}</div>
+        ${koerper ? `<p><b>Ecken:</b> ${F[0]}${k === 'Kegel' ? ' (die Spitze)' : ''} · <b>Kanten:</b> ${F[1]} · <b>Flächen:</b> ${F[2]}</p><p><b>Seine Flächen:</b> ${esc(F[3])}</p><p><b>Kann er rollen?</b> ${esc(F[4])}</p>`
+: `<p><b>Ecken:</b> ${F[0]} · <b>Seiten:</b> ${F[1] || 'keine geraden'}</p><p>${esc(F[3])}</p>`}
+        <p><b>Zum Beispiel:</b> ${esc(F[5])}</p></div></div>`;
+},
+act(d) { if (d.k === 'form' && MZT_FORMEN[d.n]) MZT_LF.k = d.n; }
+};
+function mztLfBlitz() {
+const t = R.int(0, 3);
+if (t === 0) { const k = R.pick(['Würfel', 'Quader', 'Pyramide', 'Dreieck', 'Quadrat', 'Rechteck']), F = MZT_FORMEN[k], was = R.pick(F[6] === 'k' ? [['Ecken', 0], ['Kanten', 1], ['Flächen', 2]] : [['Ecken', 0], ['Seiten', 1]]);
+return { t: `<div class="mzt-bk">${mztKoerperSVG(k)}</div>Wie viele ${was[0]} hat ${k === 'Pyramide' ? 'eine' : 'ein'} ${k}?`, a: F[was[1]] }; }
+if (t === 1) { const n = R.int(1, 9); return { t: `${n} m = ? cm`, a: n * 100 }; }
+if (t === 2) { const n = R.int(1, 9), c = R.int(1, 9) * 10; return { t: `${n} m ${c} cm = ? cm`, a: n * 100 + c }; }
+const n = R.int(2, 9); return { t: `${n * 100} cm = ? m`, a: n };
+}
+function mztLfMemory() {
+const P = R.sample(Object.keys(MZT_FORMEN), 6).map(k => [`<div class="mzt-mk2">${mztKoerperSVG(k)}</div>`, `<span class="mzt-mw">${k}</span>`]);
+return P;
+}
+const MZT_LF_SEITEN = [
+{ id: 'messen', g: 'Längen', i: '📏', t: 'Messen mit dem Lineal', b: [['html', `<div class="mzt-sw">${mztStrahl(0, 15, 1, [9], 1).replace('aria-label="Zahlenstrahl"', 'aria-label="Lineal"')}</div>`], ['p', 'Leg das Lineal so an, dass der Anfang der Linie genau bei der *0* liegt, nicht beim Rand des Lineals.'], ['p', 'Dann liest du am Ende der Linie ab: hier 9 cm.'], ['tipp', 'Halte das Lineal gut fest, damit es nicht verrutscht.']] },
+{ id: 'cmm', g: 'Längen', i: '📐', t: 'Zentimeter und Meter', b: [['bsp', '1 m = 100 cm'], ['p', 'Kurze Dinge misst man in *Zentimetern* (cm), lange in *Metern* (m).'], ['liste', ['1 m 50 cm = 150 cm', '2 m = 200 cm', '300 cm = 3 m']], ['tipp', 'Ein Meter ist ungefähr so lang wie ein großer Schritt eines Erwachsenen.']] },
+{ id: 'schaetzen', g: 'Längen', i: '🤔', t: 'Längen schätzen', b: [['p', 'Mit Dingen, die du kennst, kannst du gut schätzen:'], ['liste', ['Dein Finger ist ungefähr 1 cm breit.', 'Ein Bleistift ist ungefähr 15 bis 20 cm lang.', 'Eine Tür ist ungefähr 2 m hoch.', 'Ein Bus ist ungefähr 12 m lang.']], ['tipp', 'Erst schätzen, dann messen. So wirst du immer besser.']] },
+{ id: 'flaechen', g: 'Formen', i: '🔺', t: 'Flächenformen', b: [['koerper', ['Dreieck', 'Quadrat', 'Rechteck', 'Kreis']], ['liste', ['Ein *Dreieck* hat 3 Ecken und 3 Seiten.', 'Ein *Quadrat* hat 4 Ecken und 4 gleich lange Seiten.', 'Ein *Rechteck* hat 4 Ecken. Gegenüberliegende Seiten sind gleich lang.', 'Ein *Kreis* hat keine Ecken.']], ['tipp', 'Jedes Quadrat ist auch ein Rechteck, nur ein ganz besonderes.']] },
+{ id: 'koerper', g: 'Formen', i: '🧊', t: 'Körper', b: [['koerper', ['Würfel', 'Quader', 'Kugel', 'Zylinder', 'Kegel', 'Pyramide']], ['p', 'Körper kann man anfassen und von allen Seiten anschauen. Flächen sind flach wie ein Blatt Papier.'], ['tipp', 'Such Körper in deinem Zimmer: Ist dein Radiergummi ein Quader?']] },
+{ id: 'ecken', g: 'Formen', i: '📦', t: 'Ecken, Kanten, Flächen', b: [['koerper', ['Würfel']], ['liste', ['Eine *Fläche* ist eine Seite des Körpers. Der Würfel hat 6.', 'Eine *Kante* ist eine Linie, an der zwei Flächen zusammenstoßen. Der Würfel hat 12.', 'Eine *Ecke* ist ein Punkt, an dem Kanten zusammenstoßen. Der Würfel hat 8.']], ['tipp', 'Im Formen-Lexikon findest du die Zahlen für alle Körper.']] },
+{ id: 'symmetrie', g: 'Formen', i: '🦋', t: 'Symmetrie', b: [['p', 'Eine Figur ist *symmetrisch*, wenn man sie so falten kann, dass beide Hälften genau aufeinanderpassen.'], ['p', 'Die Faltlinie heißt *Spiegelachse*.'], ['tipp', 'Mit einem kleinen Spiegel auf der Spiegelachse siehst du die ganze Figur.']] },
+{ id: 'lage', g: 'Formen', i: '🧭', t: 'Links, rechts, oben, unten', b: [['liste', ['Die Hand, mit der du meistens schreibst, ist bei vielen Kindern die rechte.', 'Oben ist der Himmel, unten der Boden.', 'Vor dir ist, was du siehst. Hinter dir, was du nicht siehst.', 'Zwischen zwei Dingen ist etwas in der Mitte.']], ['tipp', 'Steht dir jemand gegenüber, ist sein Rechts dein Links.']] },
+{ id: 'eltern', g: 'Für Eltern', i: '👪', t: 'Für Eltern', b: [['p', 'In Klasse 2 messen die Kinder Längen in cm und m, schätzen mit Vergleichsgrößen und lernen ebene Figuren und Körper mit ihren Eigenschaften kennen. Dazu kommen Symmetrie und Lagebeziehungen.'], ['liste', ['Zum Messen ein Lineal und ein Maßband bereitlegen.', 'Würfel- und Quadernetz ausdrucken und zusammen basteln.', 'Im Alltag Körper suchen: Dose, Ball, Schachtel.']]] }
+];
+function mztNetz(art) {
+const a = 40, b = art === 'quader' ? 25 : 40, c = art === 'quader' ? 60 : 40;
+const R0 = [], L = [];
+const rect = (x, y, w, h) => R0.push(`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="#fff6e8" stroke="#1d2533" stroke-width=".6"/>`);
+const lasche = (x, y, w, h, dir) => { const t = 6; const p = { o: `${x},${y} ${x + t},${y - t} ${x + w - t},${y - t} ${x + w},${y}`, u: `${x},${y + h} ${x + t},${y + h + t} ${x + w - t},${y + h + t} ${x + w},${y + h}`, l: `${x},${y} ${x - t},${y + t} ${x - t},${y + h - t} ${x},${y + h}`, r: `${x + w},${y} ${x + w + t},${y + t} ${x + w + t},${y + h - t} ${x + w},${y + h}` }[dir]; L.push(`<polygon points="${p}" fill="#dde6f3" stroke="#1d2533" stroke-width=".5"/>`); };
+const x0 = 10, y0 = 14 + b;
+rect(x0, y0, b, c); rect(x0 + b, y0, a, c); rect(x0 + b + a, y0, b, c); rect(x0 + 2 * b + a, y0, a, c);
+rect(x0 + b, y0 - b, a, b); rect(x0 + b, y0 + c, a, b);
+lasche(x0, y0, b, c, 'l'); lasche(x0 + b + a, y0, b, c, 'o'); lasche(x0 + b + a, y0, b, c, 'u'); lasche(x0, y0, b, c, 'o'); lasche(x0, y0, b, c, 'u'); lasche(x0 + 2 * b + a, y0, a, c, 'o'); lasche(x0 + 2 * b + a, y0, a, c, 'u');
+const W = x0 + 2 * b + 2 * a + 6, H = y0 + c + b + 14;
+return `<svg viewBox="0 0 ${W} ${H}" style="width:${W}mm;height:${H}mm;max-width:100%">${L.join('')}${R0.join('')}</svg>`;
+}
+function mztLfDruck(m) {
+if (m === 'wuerfelnetz' || m === 'quadernetz') {
+const q = m === 'quadernetz';
+return eizSeite(eizPKopf(q ? 'Quadernetz zum Basteln' : 'Würfelnetz zum Basteln', false) + `<p class="eiz-pauf">Male die Flächen an, wenn du magst. Schneide das Netz an der äußeren Linie aus, auch die grauen Klebelaschen. Knicke alle Linien und klebe den ${q ? 'Quader' : 'Würfel'} zusammen.${q ? '' : ' Du kannst Punkte wie bei einem Spielwürfel aufmalen: Gegenüberliegende Seiten ergeben zusammen 7.'}</p><div class="mzt-pnetz">${mztNetz(q ? 'quader' : 'wuerfel')}</div>`);
+}
+if (m === 'messen') {
+const L = Array.from({ length: 8 }, () => R.int(3, 16));
+const s = los => `<div class="mzt-pmess">${L.map((l, i) => `<div><svg viewBox="0 0 ${l * 10 + 4} 8" style="width:${l + .4}cm;height:8mm"><line x1="2" y1="4" x2="${l * 10 + 2}" y2="4" stroke="#1d2533" stroke-width="1.6"/><line x1="2" y1="0" x2="2" y2="8" stroke="#1d2533" stroke-width="1.2"/><line x1="${l * 10 + 2}" y1="0" x2="${l * 10 + 2}" y2="8" stroke="#1d2533" stroke-width="1.2"/></svg><span>${String.fromCharCode(97 + i)}) ${los ? `<b>${l} cm</b>` : `${MZT_L} cm`}</span></div>`).join('')}</div>`;
+return eizSeite(eizPKopf('Miss die Strecken', true) + '<p class="eiz-pauf">Drucke dieses Blatt mit 100 % (ohne „an Seite anpassen“), damit die Längen stimmen. Leg das Lineal bei der 0 an.</p>' + s(false)) + eizSeite(eizPKopf('Miss die Strecken · Lösung', false) + s(true), 'los');
+}
+if (m === 'symmetrie') {
+const F = Array.from({ length: 4 }, () => { const h = R.int(4, 6), cells = []; for (let y = 0; y < h; y++) { const w = R.int(1, 3); for (let x = 0; x < w; x++) cells.push([x, y]); } return [h, cells]; });
+const fig = ([h, cells], los) => { const s = 7, B = 6 * s * 2, H0 = (h + 1) * s; let g = '';
+for (let x = 0; x <= 12; x++) g += `<line x1="${x * s}" y1="0" x2="${x * s}" y2="${H0}" stroke="#c9d3e0" stroke-width=".4"/>`; for (let y = 0; y <= h + 1; y++) g += `<line x1="0" y1="${y * s}" x2="${B}" y2="${y * s}" stroke="#c9d3e0" stroke-width=".4"/>`;
+cells.forEach(([x, y]) => { g += `<rect x="${(5 - x) * s}" y="${(y + .5) * s}" width="${s}" height="${s}" fill="#ffb866"/>`; if (los) g += `<rect x="${(6 + x) * s}" y="${(y + .5) * s}" width="${s}" height="${s}" fill="#9fc6f0"/>`; });
+return `<svg viewBox="0 0 ${B} ${H0}" style="width:${B * 1.1}mm;height:${H0 * 1.1}mm">${g}<line x1="${6 * s}" y1="0" x2="${6 * s}" y2="${H0}" stroke="#e0457b" stroke-width="1"/></svg>`; };
+const s = los => `<div class="mzt-psym">${F.map(f => `<div>${fig(f, los)}</div>`).join('')}</div>`;
+return eizSeite(eizPKopf('Spiegle die Figur', true) + '<p class="eiz-pauf">Die rote Linie ist die Spiegelachse. Male die andere Hälfte so an, dass die Figur symmetrisch wird.</p>' + s(false)) + eizSeite(eizPKopf('Spiegle die Figur · Lösung', false) + s(true), 'los');
+}
+return eizSeite(eizPKopf('Merkblatt: Längen und Formen', false) + `<ul class="eiz-pregeln"><li><b>1 m = 100 cm.</b> Beim Messen das Lineal bei der 0 anlegen.</li><li>Schätzen: Finger ungefähr 1 cm breit, Bleistift ungefähr 15 bis 20 cm, Tür ungefähr 2 m hoch.</li></ul>
+    <table class="eiz-ptricks"><tr><th>Form</th><th>Ecken</th><th>Kanten oder Seiten</th><th>Flächen</th><th>Beispiele</th></tr>${Object.entries(MZT_FORMEN).map(([k, F]) => `<tr><td><b>${k}</b></td><td>${F[0]}</td><td>${F[1]}</td><td>${F[6] === 'k' ? F[2] : ''}</td><td>${esc(F[5])}</td></tr>`).join('')}</table>`);
+}
+mztReg('lf', { t: 'Längen und Formen', kurz: 'Längen und Formen', i: '📏', d: 'Messen, cm und m, Flächen, Körper und Symmetrie',
+seiten: MZT_LF_SEITEN, werkzeug: MZT_LF_WERKZEUG, blitz: mztLfBlitz, memory: mztLfMemory,
+blitzText: 'Eine Minute: Ecken und Kanten zählen, Meter und Zentimeter umrechnen.', memoryText: 'Finde zu jeder Form ihren Namen.',
+ueben: [['Längen', ['laengen', 'nflineal', 'ablesen', 'groessen', 'laengenwerkstatt']], ['Flächen und Körper', ['formen', 'formenversteck', 'wuerfelnetz', 'wuerfel', 'lxlegen', 'lxquader']], ['Symmetrie, Lage und Muster', ['symmetrie', 'lxspiegel', 'nfkaro', 'lage', 'muster', 'kopfgeometrie']]],
+druck: [['wuerfelnetz', '🎲', 'Würfelnetz', 'Zum Ausschneiden und Kleben.'], ['quadernetz', '📦', 'Quadernetz', 'Zum Ausschneiden und Kleben.'], ['messen', '📏', 'Strecken messen', 'Acht Strecken mit dem Lineal messen. Mit Lösung.'], ['symmetrie', '🦋', 'Symmetrie', 'Figuren spiegeln. Mit Lösung.'], ['merk', '💡', 'Merkblatt Längen und Formen', 'Alle Formen mit Ecken, Kanten und Flächen.']],
+drucke: mztLfDruck });
+
+/*@@src mathe7630_mix.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+const mxGross = h => `<div class="mst-word">${h}</div>`;
+const MX_LUECKE = '<span class="q-gap">?</span>';
+
+function mxStrichWahl(minus) {
+let a, b; if (minus) { a = R.int(41, 98); b = R.int(12, a - 12); } else { a = R.int(14, 69); b = R.int(12, 99 - a); }
+const [Z, E] = [Math.floor(b / 10) * 10, b % 10], s = minus ? -1 : 1;
+const rechts = [s * Z, s * E].filter(Boolean), varianten = [[s * (Z + 10), s * E], [s * Z, s * (E + 1)], [s * Z, -s * E], [s * Z, s * Math.max(1, E - 1)]].map(v => v.filter(Boolean));
+const k = v => v.join(','), seen = new Set([k(rechts)]), falsch = []; varianten.forEach(v => { if (!seen.has(k(v)) && v.length && falsch.length < 3) { seen.add(k(v)); falsch.push(v); } });
+const o = v => ({ html: `<div class="mx-strich">${mztStrich(a, v)}</div>`, label: v.map(x => (x > 0 ? '+' : '−') + Math.abs(x)).join(' ') });
+return mkChoice({ prompt: `Welcher Rechenstrich passt zu ${a} ${minus ? '−' : '+'} ${b}?`, answer: o(rechts), wrong: falsch.map(o), layout: 'col',
+explain: `Erst ${minus ? 'minus' : 'plus'} ${Z}, dann ${minus ? 'minus' : 'plus'} ${E}: ${a} ${minus ? '−' : '+'} ${b} = ${minus ? a - b : a + b}.`, key: `mxsw|${a}|${b}|${minus}` });
+}
+function mxZweiSchritte(minus) {
+let a, b; if (minus) { a = R.int(41, 98); b = R.int(13, a - 12); } else { a = R.int(14, 69); b = R.int(13, 99 - a); }
+if (b % 10 === 0) b++;
+const Z = Math.floor(b / 10) * 10, E = b % 10, m = minus ? a - Z : a + Z, e = minus ? m - E : m + E, op = minus ? '−' : '+';
+return mkTabelle({ prompt: `Rechne ${a} ${op} ${b} in zwei Schritten: erst die Zehner, dann die Einer.`, head: ['Schritt', 'Ergebnis'], rows: [[`${a} ${op} ${Z} =`, [String(m)]], [`${m} ${op} ${E} =`, [String(e)]]],
+explain: `${a} ${op} ${Z} = ${m}, dann ${m} ${op} ${E} = ${e}.`, key: `mxzs|${a}|${b}|${minus}` });
+}
+function mxHundertFreunde() {
+const a = R.chance(.5) ? R.int(1, 9) * 10 : R.int(11, 89);
+return mkNumber({ prompt: `Hunderterfreunde: Welche Zahl fehlt bis 100?`, visual: mxGross(`${a} + ${MX_LUECKE} = 100`), answer: 100 - a,
+explain: a % 10 ? `${a} + ${10 - a % 10} = ${a + 10 - a % 10}, dann noch ${100 - a - 10 + a % 10} bis 100. Zusammen ${100 - a}.` : `${a} + ${100 - a} = 100.`, key: `mxhf|${a}` });
+}
+function mxDreiZahlen() {
+const x = R.int(2, 8), y = 10 - x, z = R.int(2, 9), L = R.shuffle([x, z, y]);
+if (L[0] + L[1] === 10) L.reverse();
+return mkNumber({ prompt: 'Rechne geschickt. Suche zuerst die Zehnerfreunde.', visual: mathLine([L[0], '+', L[1], '+', L[2], '=', '?']), answer: x + y + z,
+explain: `${x} + ${y} = 10 sind Zehnerfreunde. 10 + ${z} = ${10 + z}.`, key: `mxdz|${L.join(',')}` });
+}
+function mxWegePruefen() {
+const zeilen = [];
+const a1 = R.int(21, 59), b1 = R.int(1, 3) * 10 + 9; zeilen.push([`${a1} + ${b1} = ${a1} + ${b1 + 1} − 1`, true]);
+const a2 = R.int(41, 89), b2 = R.int(1, 3) * 10 + 9; zeilen.push([`${a2} − ${b2} = ${a2} − ${b2 + 1} − 1`, false, `Du hast 1 zu viel weggenommen. Richtig: ${a2} − ${b2 + 1} + 1.`]);
+const a3 = R.int(21, 59), b3 = R.int(1, 3) * 10 + R.int(1, 8); zeilen.push([`${a3} + ${b3} = ${a3} + ${Math.floor(b3 / 10) * 10} + ${b3 % 10}`, true]);
+const a4 = R.int(51, 89), b4 = R.int(1, 3) * 10 + R.int(1, 8); zeilen.push([`${a4} − ${b4} = ${a4} − ${Math.floor(b4 / 10) * 10} + ${b4 % 10}`, false, `Beide Teile müssen weg: ${a4} − ${Math.floor(b4 / 10) * 10} − ${b4 % 10}.`]);
+return u8Row(['sl', 'Stimmt der Rechenweg? Entscheide bei jeder Zeile.', R.shuffle(zeilen), 'Bei Minus nimmt man Zehner und Einer weg. Bei einer Hilfsaufgabe mit Minus gibt man zurück, was zu viel war.']);
+}
+function mxFamilie() {
+const a = R.int(12, 58), b = R.int(11, 99 - a), c = a + b;
+return mkTabelle({ prompt: `Die Zahlen ${a}, ${b} und ${c} gehören zusammen. Rechne die vier Aufgaben.`, head: ['Aufgabe', 'Ergebnis'],
+rows: [[`${a} + ${b} =`, [String(c)]], [`${b} + ${a} =`, [String(c)]], [`${c} − ${a} =`, [String(b)]], [`${c} − ${b} =`, [String(a)]]],
+explain: `${a} + ${b} = ${c}. Tauschaufgabe und zwei Umkehraufgaben gehören dazu.`, key: `mxfa|${a}|${b}` });
+}
+function mxFastDoppelt() {
+const n = R.chance(.5) ? R.int(5, 9) : R.pick([15, 25, 35, 45, 20, 30, 40]), d = R.pick([1, -1]), b = n + d;
+return mkNumber({ prompt: `Fast verdoppeln: Rechne erst ${n} + ${n} und dann eins ${d > 0 ? 'mehr' : 'weniger'}.`, visual: mathLine([n, '+', b, '=', '?']), answer: n + b,
+explain: `${n} + ${n} = ${2 * n}, dann ${d > 0 ? 'eins mehr' : 'eins weniger'}: ${n + b}.`, key: `mxfd|${n}|${b}` });
+}
+const MX_PLUS = [() => mxStrichWahl(false), () => mxZweiSchritte(false), mxHundertFreunde, mxDreiZahlen, mxWegePruefen, mxFamilie, mxFastDoppelt];
+const MX_MINUS = [() => mxStrichWahl(true), () => mxZweiSchritte(true), mxWegePruefen, mxFamilie, mxHundertFreunde];
+
+function mxUhrWahl() {
+const h = R.int(1, 12), m = R.pick([0, 15, 30, 45, 10, 20, 40, 50]), vari = [[h % 12 + 1, m], [h, (m + 30) % 60], [(h + 10) % 12 + 1, m], [h, (m + 15) % 60]];
+const seen = new Set([h + ':' + m]), falsch = []; vari.forEach(([x, y]) => { if (!seen.has(x + ':' + y) && falsch.length < 3) { seen.add(x + ':' + y); falsch.push([x, y]); } });
+const o = ([x, y]) => ({ html: `<div class="mx-uhr">${clockSVG(x, y)}</div>`, label: mztZeit(x, y) });
+return mkChoice({ prompt: `Welche Uhr zeigt ${mztZeitWorte(h, m)}?`, answer: o([h, m]), wrong: falsch.map(o), layout: 'grid2',
+explain: `${mztZeitWorte(h, m)} ist ${mztZeit(h, m)}.`, key: `mxuw|${h}|${m}` });
+}
+function mxUhrDigital() {
+const h = R.int(1, 11), m = R.int(1, 11) * 5, falsch = [mztZeit(h + 1, m), mztZeit(h, (60 - m) % 60 || 30), mztZeit(m / 5, h * 5 % 60), mztZeit(h, (m + 5) % 60), mztZeit(h === 1 ? 12 : h - 1, m)].filter((x, i, A) => x !== mztZeit(h, m) && A.indexOf(x) === i).slice(0, 3);
+return mkChoice({ prompt: 'Wie spät ist es? Wähle die Digitalzeit.', visual: `<div class="mx-uhr gross">${clockSVG(h, m)}</div>`, answer: mztZeit(h, m), wrong: falsch, layout: 'grid2',
+explain: `Der kleine Zeiger steht ${m >= 30 ? 'nach' : 'bei'} der ${h}, der große auf der ${m / 5}: ${m} Minuten. Also ${mztZeit(h, m)}.`, key: `mxud|${h}|${m}` });
+}
+function mxUhr24() {
+const h = R.int(1, 11), m = R.pick([0, 15, 30, 45]);
+return mkChoice({ prompt: `Es ist ${mztZeit(h + 12, m)}, also ${mztTZ(h + 12)}. Wie zeigt das eine Uhr mit Zeigern?`, answer: mztZeit(h, m), wrong: [mztZeit(h + 1, m), mztZeit(h + 2 > 12 ? h - 2 : h + 2, m), mztZeit(h, (m + 30) % 60)], layout: 'grid2',
+explain: `${h + 12} − 12 = ${h}. Die Uhr mit Zeigern zeigt ${mztZeit(h, m)}.`, key: `mxu24|${h}|${m}` });
+}
+const mxZeitEinheiten = () => u8Row(['mx', 'Was stimmt? Tippe alle richtigen Sätze an.', R.sample(['1 Stunde hat 60 Minuten.', 'Ein Tag hat 24 Stunden.', 'Eine Woche hat 7 Tage.', 'Ein Jahr hat 12 Monate.', 'Eine halbe Stunde hat 30 Minuten.'], 3), R.sample(['1 Stunde hat 100 Minuten.', 'Ein Tag hat 12 Stunden.', 'Eine Woche hat 5 Tage.', 'Eine Viertelstunde hat 25 Minuten.'], 2), 'Zeiteinheiten: 60 Minuten, 24 Stunden, 7 Tage, 12 Monate.']);
+function mxTagesablauf() {
+const L = R.sample([['aufstehen', 7, 0], ['frühstücken', 7, 15], ['Schule beginnt', 8, 0], ['große Pause', 9, 30], ['Mittagessen', 13, 0], ['Hausaufgaben', 14, 30], ['Sport', 16, 0], ['Abendessen', 18, 30], ['schlafen gehen', 20, 0]], 4).sort((x, y) => x[1] * 60 + x[2] - y[1] * 60 - y[2]);
+return u8Row(['o', 'Ordne den Tag: Was kommt zuerst?', L.map(([t, h, m]) => `${mztZeit(h, m)} ${t}`), 'Von morgens bis abends werden die Uhrzeiten größer.']);
+}
+const MX_UHR = [mxUhrWahl, mxUhrDigital, mxUhr24, mxZeitEinheiten, mxTagesablauf];
+
+function mxGeldWahl() {
+const ziel = R.pick([100, 150, 200, 75, 120, 250, 90]), richtig = mztWenigste(ziel);
+const varianten = [richtig.slice(1), richtig.concat([R.pick([10, 20, 50])]), richtig.map(v => v === 50 ? 20 : v), richtig.slice(0, -1).concat([R.pick([5, 2])])];
+const s = L => L.reduce((a, b) => a + b, 0), seen = new Set([ziel]), falsch = []; varianten.forEach(L => { const x = s(L); if (L.length && !seen.has(x) && falsch.length < 3) { seen.add(x); falsch.push(L); } });
+const o = L => ({ html: mztGeld(L), label: mztBetrag(s(L)) });
+return mkChoice({ prompt: `Welches Geld ist genau ${mztBetrag(ziel)}?`, answer: o(richtig), wrong: falsch.map(o), layout: 'col',
+explain: `${richtig.map(mztBetrag).join(' + ')} = ${mztBetrag(ziel)}.`, key: `mxgw|${ziel}` });
+}
+function mxKommaSchreib() {
+const e = R.int(1, 9), c = R.pick([5, 8, 50, 45, 30, 9, 75]), ok = mztKomma(e * 100 + c);
+const falsch = [`${e},${c} €`, `${e}${String(c).padStart(2, '0')} €`, `${e},${String(c).padStart(2, '0')}0 €`].filter(x => x !== ok);
+return mkChoice({ prompt: `Wie schreibt man ${e} € ${c} ct mit Komma?`, answer: ok, wrong: [...new Set(falsch)].slice(0, 3), layout: 'grid2',
+explain: `Hinter dem Komma stehen immer zwei Ziffern für die Cent: ${ok}.`, key: `mxgk|${e}|${c}` });
+}
+function mxGeldOrdnen() {
+const L = [], seen = new Set(); for (let i = 0; i < 40 && L.length < 4; i++) { const x = R.int(1, 19) * 25 + R.pick([0, 5, 10]); if (!seen.has(x)) { seen.add(x); L.push(x); } }
+L.sort((a, b) => a - b);
+return u8Row(['o', 'Ordne die Beträge. Der kleinste kommt zuerst.', L.map(mztKomma), 'Vergleiche erst die Euro, dann die Cent.']);
+}
+function mxRueckgeld() {
+const preis = R.int(11, 189), bez = preis < 100 ? 100 : 200;
+return mkNumber({ prompt: `Ein Heft kostet ${mztKomma(preis)}. Du bezahlst mit ${mztBetrag(bez)}. Wie viel Cent bekommst du zurück?`, visual: bigEmoji('🧾', 'sm'), answer: bez - preis, unit: 'ct',
+explain: `Ergänze von ${mztKomma(preis)} bis ${mztKomma(bez)}: ${bez - preis} ct.`, key: `mxgr|${preis}` });
+}
+const MX_GELD = [mxGeldWahl, mxKommaSchreib, mxGeldOrdnen, mxRueckgeld];
+
+const MX_LAENGEN = [['ein Bleistift', 15, 'cm'], ['ein Schulbus', 12, 'm'], ['eine Tür', 2, 'm'], ['ein Daumen breit', 2, 'cm'], ['ein Fußballtor breit', 7, 'm'], ['ein Schulheft', 30, 'cm'], ['ein Turnhallen-Seil', 5, 'm'], ['ein Radiergummi', 4, 'cm']];
+function mxSchaetzLaenge() {
+const [was, n, e] = R.pick(MX_LAENGEN), ok = `${n} ${e}`, anders = e === 'cm' ? 'm' : 'cm';
+return mkChoice({ prompt: `Wie lang ist ${was} ungefähr?`, answer: ok, wrong: [`${n} ${anders}`, `${n * 10} ${e}`, e === 'cm' ? `${n * 100} m` : `${n} mm`].filter(x => x !== ok).slice(0, 3), layout: 'grid2',
+explain: `${was[0].toUpperCase() + was.slice(1)} ist ungefähr ${ok}.`, key: `mxls|${was}` });
+}
+function mxLaengeRechnen() {
+const t = R.int(0, 2);
+if (t === 0) { const c = R.int(1, 9) * 5; return mkNumber({ prompt: `1 m − ${c} cm = ? cm`, visual: bigEmoji('📏', 'sm'), answer: 100 - c, unit: 'cm', explain: `1 m = 100 cm. 100 − ${c} = ${100 - c} cm.`, key: `mxlr0|${c}` }); }
+if (t === 1) { const a = R.int(15, 60), b = R.int(15, 100 - a); return mkNumber({ prompt: `Ein Band ist ${a} cm lang, ein anderes ${b} cm. Wie lang sind beide zusammen?`, visual: bigEmoji('🎀', 'sm'), answer: a + b, unit: 'cm', explain: `${a} + ${b} = ${a + b} cm.`, key: `mxlr1|${a}|${b}` }); }
+const m = R.int(1, 3), c = R.int(1, 9) * 10; return mkNumber({ prompt: `Wie viele Zentimeter sind ${m} m ${c} cm?`, visual: bigEmoji('📐', 'sm'), answer: m * 100 + c, unit: 'cm', explain: `${m} m = ${m * 100} cm, dazu ${c} cm: ${m * 100 + c} cm.`, key: `mxlr2|${m}|${c}` });
+}
+const MX_LANG = [mxSchaetzLaenge, mxLaengeRechnen];
+
+function mxHundertAusschnitt() {
+const z = R.int(1, 8), s = R.int(2, 9), n = z * 10 + s, rows = [];
+for (let r = -1; r <= 1; r++) { const row = []; for (let c = -1; c <= 1; c++) { const v = n + r * 10 + c; row.push(r === 0 && c === 0 ? String(v) : (R.chance(.6) ? [String(v)] : String(v))); } rows.push(row); }
+if (!rows.flat().some(Array.isArray)) rows[0][0] = [rows[0][0]];
+return mkTabelle({ prompt: 'Das ist ein Stück aus der Hundertertafel. Füll die leeren Felder aus.', rows,
+explain: `Nach rechts immer 1 mehr, nach unten immer 10 mehr. In der Mitte steht ${n}.`, key: `mxha|${n}` });
+}
+function mxStellenwert() {
+const z = R.int(1, 9), e = R.int(1, 9); if (z === e) return mxStellenwert();
+return mkChoice({ prompt: `Welche Zahl hat ${z} Zehner und ${e} Einer?`, visual: '', answer: String(z * 10 + e), wrong: [String(e * 10 + z), String(z + e), `${z}0${e}`], layout: 'grid2',
+explain: `${z} Zehner = ${z * 10}, dazu ${e} Einer: ${z * 10 + e}. Achtung, ${e * 10 + z} wäre ein Zahlendreher.`, key: `mxsw2|${z}|${e}` });
+}
+function mxZahlwortZuordnen() {
+const P = [], seen = new Set(); const a = R.int(2, 9), b = R.int(1, 9); if (a !== b) { [a * 10 + b, b * 10 + a].forEach(n => { seen.add(n); P.push([String(n), numDE(n)]); }); }
+for (let i = 0; i < 40 && P.length < 4; i++) { const n = R.int(21, 99); if (!seen.has(n) && n % 10) { seen.add(n); P.push([String(n), numDE(n)]); } }
+return u8Row(['z', 'Welches Zahlwort gehört zu welcher Zahl?', P, 'Beim Sprechen kommen erst die Einer, dann die Zehner. Vorsicht bei Zahlendrehern!']);
+}
+function mxNachbarzehner() {
+let n; do n = R.int(11, 99); while (n % 10 === 0);
+const unten = R.chance(.5), z = Math.floor(n / 10) * 10;
+return mkNumber({ prompt: unten ? 'Welcher Nachbarzehner liegt vor der Zahl?' : 'Welcher Nachbarzehner liegt nach der Zahl?', visual: mxGross(unten ? `${MX_LUECKE} &lt; ${n} &lt; ${z + 10}` : `${z} &lt; ${n} &lt; ${MX_LUECKE}`), answer: unten ? z : z + 10,
+explain: `${n} liegt zwischen ${z} und ${z + 10}.`, key: `mxnz|${n}|${unten}` });
+}
+function mxZahlenOrdnen() {
+const a = R.int(2, 9), b = R.int(1, 9), L = new Set(a !== b ? [a * 10 + b, b * 10 + a] : []);
+for (let i = 0; i < 40 && L.size < 4; i++) L.add(R.int(11, 99));
+const S0 = [...L].sort((x, y) => x - y);
+return u8Row(['o', 'Ordne die Zahlen. Die kleinste kommt zuerst.', S0.map(String), `Vergleiche zuerst die Zehner, dann die Einer: ${S0.join(' < ')}.`]);
+}
+function mxGeradeSort() {
+const L = R.sample(Array.from({ length: 89 }, (_, i) => i + 11), 6), g = L.filter(x => x % 2 === 0), u = L.filter(x => x % 2);
+if (!g.length || !u.length) return mxGeradeSort();
+return u8Row(['k', 'Gerade oder ungerade? Sortiere.', [['gerade', g.map(String)], ['ungerade', u.map(String)]], 'Schau auf die Einer: 0, 2, 4, 6, 8 sind gerade.']);
+}
+function mxVergleichListe() {
+const zeilen = [0, 1, 2, 3].map(i => { const a = R.int(11, 99); let b = R.chance(.5) && a % 10 && Math.floor(a / 10) !== a % 10 ? (a % 10) * 10 + Math.floor(a / 10) : R.int(11, 99); if (b === a) b = a + 1; const z = a < b ? '<' : '>', ok = i % 2 === 0, gez = ok ? z : (z === '<' ? '>' : '<');
+return [`${a} ${gez} ${b}`, ok, ok ? '' : `Richtig: ${a} ${z} ${b}.`]; });
+return u8Row(['sl', 'Stimmt der Vergleich? Entscheide bei jeder Zeile.', zeilen, 'Die Spitze zeigt immer zur kleineren Zahl.']);
+}
+function mxZahlRaetsel() {
+const z = R.int(2, 7), d = R.int(1, 2), e = z + d;
+return mkNumber({ prompt: `Meine Zahl hat ${z} Zehner. Sie hat ${d === 1 ? 'einen Einer' : `${d} Einer`} mehr als Zehner. Welche Zahl ist es?`, visual: bigEmoji('🕵️', 'sm'), answer: z * 10 + e,
+explain: `${z} Zehner und ${e} Einer: ${z * 10 + e}.`, key: `mxzr|${z}|${d}` });
+}
+function mxStrahlWahl() {
+const von = R.pick([0, 20, 40, 50]), n = von + R.int(1, 49); if (n % 10 === 0) return mxStrahlWahl();
+return mkChoice({ prompt: 'Auf welche Zahl zeigt der Pfeil?', visual: `<div class="mzt-sw">${mztStrahl(von, von + 50, 1, [n], 10).replace(/<text x="[^"]*" y="8"[^<]*<\/text>/, '')}</div>`, answer: String(n), wrong: [String(n + 1), String(n - 1), String(n + 10 <= von + 50 ? n + 10 : n - 10)], layout: 'grid2',
+explain: `Von ${Math.floor(n / 10) * 10} sind es ${n % 10} kleine Striche weiter: ${n}.`, key: `mxsa|${n}` });
+}
+function mxReiheUnten() {
+const n = R.int(11, 89), unten = R.chance(.6);
+return mkNumber({ prompt: unten ? `In der Hundertertafel gehst du von ${n} ein Feld nach unten. Welche Zahl steht dort?` : `In der Hundertertafel gehst du von ${n + 10} ein Feld nach oben. Welche Zahl steht dort?`, visual: bigEmoji(unten ? '⬇️' : '⬆️', 'sm'), answer: unten ? n + 10 : n,
+explain: `Nach unten sind es immer 10 mehr, nach oben 10 weniger.`, key: `mxru|${n}|${unten}` });
+}
+const MX_ZAHL = [mxHundertAusschnitt, mxStellenwert, mxZahlwortZuordnen, mxNachbarzehner, mxZahlenOrdnen, mxGeradeSort, mxVergleichListe, mxZahlRaetsel, mxStrahlWahl, mxReiheUnten];
+
+
+if (typeof M7_PLUS !== 'undefined') {
+M7_PLUS.push(...MX_PLUS); M7_MINUS.push(...MX_MINUS); M7_UHR.push(...MX_UHR); M7_GELD.push(...MX_GELD); M7_LANG.push(...MX_LANG);
+['zehnerweg', 'rechenwege'].forEach(id => { if (M7_SPIELE[id]) M7_SPIELE[id].push(...MX_PLUS, ...MX_MINUS); });
+}
+const MX_ZAHL_SPIELE = ['stellen', 'hundertertafel', 'zahlenstrahl', 'nachbarn', 'vergleich', 'ordnen', 'gerade', 'zahlwort'], MX_LETZT = {};
+function mxAus(L, id) { let f = R.pick(L); for (let t = 0; t < 6 && f === MX_LETZT[id] && L.length > 1; t++) f = R.pick(L); MX_LETZT[id] = f; return f(); }
+MX_ZAHL_SPIELE.forEach(id => {
+const g = GAMES[id]; if (!g || !g.gen || g.mx) return;
+const gen0 = g.gen; g.mx = 1;
+g.gen = ctx => {
+if (klOf(id, (ctx && ctx.lv) || 1) === 2 && R.chance(.35)) { try { const q = mxAus(MX_ZAHL, id); if (q && q.prompt) return q; } catch (e) { if (typeof reportProblem === 'function') reportProblem(e, 'mx-' + id); } }
+return gen0(ctx);
+};
+});
+const mxPmAlle = () => (typeof M7_PLUS !== 'undefined' ? M7_PLUS.concat(M7_MINUS) : MX_PLUS.concat(MX_MINUS));
+Object.assign(GAMES, {
+pmwerk: { id: 'pmwerk', w: 'mathe', g: 'm-rechnen', t: 'Plus-Minus-Werkstatt', d: 'Rechenstrich, Rechenwege, Platzhalter, Fehler finden und mehr bis 100', i: '🧰', txt: 2, gen: () => mxAus(mxPmAlle(), 'pmwerk'), max: 1, start: [1, 1, 1, 1], klv: [2] },
+zawerk: { id: 'zawerk', w: 'mathe', g: 'm-zahlen', t: 'Zahlen-Werkstatt', d: 'Hundertertafel, Zehner und Einer, Zahlwörter, ordnen und vergleichen', i: '🔢', txt: 2, gen: () => mxAus(MX_ZAHL, 'zawerk'), max: 1, start: [1, 1, 1, 1], klv: [2] }
+});
+
+/*@@src einmaleins7630.js@@*/
+
+
+
+
+
+
+
+const EIZ_TEIL = [
+['🍓', 'Erdbeeren', (P, r) => `${P} Erdbeeren werden gerecht an ${r} Kinder verteilt. Wie viele Erdbeeren bekommt jedes Kind?`, 'Erdbeeren',
+(P, r) => `${P} Erdbeeren kommen in Schälchen. In jedes Schälchen kommen ${r}. Wie viele Schälchen werden voll?`, 'Schälchen'],
+['🍪', 'Kekse', (P, r) => `${P} Kekse werden gerecht auf ${r} Teller gelegt. Wie viele Kekse liegen auf jedem Teller?`, 'Kekse',
+(P, r) => `${P} Kekse werden verpackt, immer ${r} in eine Tüte. Wie viele Tüten werden voll?`, 'Tüten'],
+['🔵', 'Murmeln', (P, r) => `${P} Murmeln werden gerecht in ${r} Säckchen gefüllt. Wie viele Murmeln sind in jedem Säckchen?`, 'Murmeln',
+(P, r) => `${P} Murmeln, immer ${r} in ein Säckchen. Wie viele Säckchen braucht man?`, 'Säckchen'],
+['✏️', 'Stifte', (P, r) => `${P} Stifte werden gerecht an ${r} Tische verteilt. Wie viele Stifte liegen auf jedem Tisch?`, 'Stifte',
+(P, r) => `${P} Stifte werden gebündelt, immer ${r} mit einem Gummi. Wie viele Bündel gibt es?`, 'Bündel'],
+['🥚', 'Eier', (P, r) => `${P} Eier werden gerecht in ${r} Körbe gelegt. Wie viele Eier liegen in jedem Korb?`, 'Eier',
+(P, r) => `${P} Eier kommen in Kartons. In jeden Karton passen ${r}. Wie viele Kartons werden voll?`, 'Kartons'],
+['🌷', 'Blumen', (P, r) => `${P} Blumen werden gerecht auf ${r} Vasen verteilt. Wie viele Blumen stehen in jeder Vase?`, 'Blumen',
+(P, r) => `${P} Blumen werden zu Sträußen gebunden, immer ${r} zusammen. Wie viele Sträuße gibt es?`, 'Sträuße'],
+['🧒', 'Kinder', (P, r) => `${P} Kinder teilen sich gerecht auf ${r} Gruppen auf. Wie viele Kinder sind in jeder Gruppe?`, 'Kinder',
+(P, r) => `${P} Kinder fahren Boot. In jedes Boot passen ${r} Kinder. Wie viele Boote braucht man?`, 'Boote'],
+['🍎', 'Äpfel', (P, r) => `${P} Äpfel werden gerecht in ${r} Körbe gelegt. Wie viele Äpfel liegen in jedem Korb?`, 'Äpfel',
+(P, r) => `${P} Äpfel kommen in Tüten, immer ${r} in eine Tüte. Wie viele Tüten werden voll?`, 'Tüten']
+];
+const eizTVorrat = (n, e) => `<div class="eiz-tvorrat" aria-label="${n} Dinge">${Array.from({ length: n }, () => `<span>${e}</span>`).join('')}</div>`;
+const eizTGruppen = (g, n, e) => `<div class="eiz-tgr" aria-label="${g} Gruppen mit je ${n}">${Array.from({ length: g }, () => `<div class="eiz-tgb">${Array.from({ length: n }, () => `<span>${e}</span>`).join('')}</div>`).join('')}</div>`;
+function eizTeilAufg(lv, bildMax) {
+for (let i = 0; i < 60; i++) {
+const r = R.pick(eizReihen(lv).filter(x => x > 1)), k = R.int(lv === 1 ? 1 : 2, lv === 1 ? 6 : 10), P = k * r;
+if (!bildMax || P <= bildMax) return [k, r, P];
+}
+return [3, 2, 6];
+}
+function eizTeilenQ(lv) {
+const t = lv === 1 ? R.pick([0, 0, 1, 1, 2, 3, 5]) : lv === 2 ? R.int(0, 6) : lv === 3 ? R.int(0, 7) : R.int(0, 9);
+const T = R.pick(EIZ_TEIL);
+if (t === 0) {
+const [k, r, P] = eizTeilAufg(lv, lv <= 2 ? 24 : 0);
+return mkNumber({ prompt: T[2](P, r), visual: P <= 30 ? eizTVorrat(P, T[0]) : bigEmoji(T[0], 'sm'), answer: k, unit: T[3],
+explain: `Verteilen: ${P} : ${r} = ${k}, denn ${k} · ${r} = ${P}. Jeder bekommt ${k}.`, key: `eizte|v|${T[1]}|${P}|${r}` });
+}
+if (t === 1) {
+const [k, r, P] = eizTeilAufg(lv, lv <= 2 ? 24 : 0);
+return mkNumber({ prompt: T[4](P, r), visual: P <= 30 ? eizTVorrat(P, T[0]) : bigEmoji(T[0], 'sm'), answer: k, unit: T[5],
+explain: `Aufteilen: Wie oft passt ${r} in ${P}? ${P} : ${r} = ${k}, denn ${k} · ${r} = ${P}.`, key: `eizte|a|${T[1]}|${P}|${r}` });
+}
+if (t === 2) {
+let k, r, P; do { [k, r, P] = eizTeilAufg(Math.min(lv, 2), 30); } while (k < 2);
+const richtig = `${P} : ${r} = ${k}`;
+const falsch = [`${P} − ${r} = ${P - r}`, `${P} : ${r} = ${k + 1}`, `${P} + ${r} = ${P + r}`, `${k} : ${r} = ${P}`].filter(x => x !== richtig);
+return mkChoice({ prompt: `${P} ${T[1]} wurden gerecht in ${r} Gruppen verteilt. Welche Geteiltaufgabe passt zum Bild?`, visual: eizTGruppen(r, k, T[0]), answer: richtig, wrong: R.sample(falsch, 3), layout: 'grid2',
+explain: `${r} Gruppen mit je ${k}: ${P} : ${r} = ${k}. Die Probe: ${k} · ${r} = ${P}.`, key: `eizte|b|${P}|${r}` });
+}
+if (t === 3) {
+const n = lv === 1 ? 3 : 4, rows = [], seen = new Set();
+for (let i = 0; i < 40 && rows.length < n; i++) { const [k, r, P] = eizTeilAufg(lv); if (!seen.has(P + ':' + r)) { seen.add(P + ':' + r); rows.push([`${P} : ${r} =`, [String(k)], `denn ${k} · ${r} = ${P}`]); } }
+return mkTabelle({ prompt: 'Rechne die Geteiltaufgaben. Die Malaufgabe daneben hilft dir.', head: ['Aufgabe', 'Ergebnis', 'Probe'], rows: rows.map(r => [r[0], r[1], r[2]]),
+explain: rows.map(r => `${r[0]} ${r[1][0]}`).join(', ') + '.', key: 'eizte|p|' + rows.map(r => r[0]).join(',') });
+}
+if (t === 4) {
+const rechts = [], falsch = [], seen = new Set();
+for (let i = 0; i < 60 && (rechts.length < 3 || falsch.length < 2); i++) {
+const [k, r, P] = eizTeilAufg(lv); if (seen.has(P + ':' + r)) continue; seen.add(P + ':' + r);
+if (rechts.length < 3 && (falsch.length >= 2 || R.chance(.55))) rechts.push(`${P} : ${r} = ${k}`);
+else if (falsch.length < 2) falsch.push(`${P} : ${r} = ${k + R.pick([1, -1].filter(d => k + d >= 1))}`);
+}
+return u8Row(['mx', 'Welche Geteiltaufgaben stimmen? Tippe alle richtigen an.', rechts, falsch, 'Prüfe mit der Malaufgabe: Ergebnis mal die zweite Zahl muss die erste Zahl geben.']);
+}
+if (t === 5) {
+const paare = [], erg = new Set();
+for (let i = 0; i < 60 && paare.length < (lv === 1 ? 3 : 4); i++) { const [k, r, P] = eizTeilAufg(lv); if (!erg.has(k)) { erg.add(k); paare.push([`${P} : ${r}`, String(k)]); } }
+return u8Row(['z', 'Welches Ergebnis gehört zu welcher Geteiltaufgabe?', paare, 'Denk an die passende Malaufgabe.']);
+}
+if (t === 6) {
+const [k, r, P] = eizTeilAufg(lv), art = R.int(0, 1);
+if (art === 0) return mkNumber({ prompt: 'Welche Zahl fehlt?', visual: mathLine([P, ':', '?', '=', k]), answer: r,
+explain: `${P} : ${r} = ${k}, denn ${k} · ${r} = ${P}.`, key: `eizte|l1|${P}|${r}` });
+return mkNumber({ prompt: 'Welche Zahl fehlt?', visual: mathLine(['?', ':', r, '=', k]), answer: P,
+explain: `Rückwärts gedacht: ${k} · ${r} = ${P}. Also ${P} : ${r} = ${k}.`, key: `eizte|l2|${P}|${r}` });
+}
+if (t === 7) {
+const r = R.pick(eizReihen(lv).filter(x => x > 2)), glatt = R.chance(.5), k = R.int(2, 9), N = glatt ? k * r : k * r + R.int(1, r - 1);
+return mkChoice({ prompt: `Kann man ${N} ${T[1]} gerecht an ${r} Kinder verteilen, ohne dass etwas übrig bleibt?`, visual: bigEmoji(T[0], 'sm'), answer: glatt ? 'Ja' : 'Nein', wrong: [glatt ? 'Nein' : 'Ja'], fixed: true, order: ['Ja', 'Nein'],
+explain: glatt ? `Ja: ${N} : ${r} = ${k}, denn ${k} · ${r} = ${N}.` : `Nein: ${N} steht nicht in der ${r}er-Reihe. ${k} · ${r} = ${k * r}, dann bleiben ${N - k * r} übrig.`, key: `eizte|o|${N}|${r}` });
+}
+
+const r = R.pick([3, 4, 5, 6, 7, 8, 9]), k = R.int(2, 9), rest = R.int(1, r - 1), N = k * r + rest;
+if (t === 8) return mkNumber({ prompt: `${N} ${T[1]} werden gerecht an ${r} Kinder verteilt. Jedes Kind bekommt ${k}. Wie viele bleiben übrig?`, visual: mathLine([N, ':', r, '=', k, 'Rest', '?']), answer: rest, unit: T[1],
+explain: `${k} · ${r} = ${k * r}. Von ${N} bleiben ${N - k * r} übrig: ${N} : ${r} = ${k} Rest ${rest}.`, key: `eizte|r1|${N}|${r}` });
+return mkTabelle({ prompt: 'Teilen mit Rest: Schreib Ergebnis und Rest auf. Der Rest muss kleiner sein als die Zahl, durch die du teilst.', head: ['Aufgabe', 'Ergebnis', 'Rest'],
+rows: [[`${N} : ${r}`, [String(k)], [String(rest)]]], explain: `${k} · ${r} = ${k * r}, ${N} − ${k * r} = ${rest}. Also ${N} : ${r} = ${k} Rest ${rest}.`, key: `eizte|r2|${N}|${r}` });
+}
+const eizTeilenGen = ctx => eizTeilenQ(eizLv(ctx));
+GAMES.eizteilen = { id: 'eizteilen', w: 'mathe', g: 'm-rechnen', t: 'Teilen verstehen', d: 'Verteilen und aufteilen mit Bildern, Geteiltaufgaben und Probe', i: '🍪', txt: 2, gen: eizTeilenGen, max: 4, start: [1, 1, 3, 4], klv: [2, 2, 2, 3] };
+
+
+const EIZ_BL = { letzt: '' };
+function eizBlitzAufg(geteilt) {
+const R0 = eizS().reihen.slice();
+let k, r, key; for (let i = 0; i < 8; i++) { r = R.pick(R0); k = R.int(1, 10); key = k + ',' + r + geteilt; if (key !== EIZ_BL.letzt) break; }
+EIZ_BL.letzt = key;
+if (geteilt === 'g') return { t: `${k * r} : ${r} = ?`, a: k };
+if (geteilt === 'x' && R.chance(.4)) return { t: `${k * r} : ${r} = ?`, a: k };
+return R.chance(.5) ? { t: `${k} · ${r} = ?`, a: k * r, fakt: ['m', k, r] } : { t: `${r} · ${k} = ?`, a: k * r, fakt: ['m', r, k] };
+}
+function eizMemoryPaare() {
+const R0 = eizS().reihen.slice(), P = [], karten = new Set();
+const dazu = (r, k, geteilt) => { const e = k * r, p = geteilt ? [`${e} : ${r}`, String(k)] : [`${k} · ${r}`, String(e)];
+if (karten.has(p[0]) || karten.has(p[1]) || karten.has(`${r} · ${k}`) || karten.has(String(e)) || karten.has(String(k))) return; karten.add(p[0]); karten.add(p[1]); karten.add(`${r} · ${k}`); karten.add(String(e)); if (geteilt) karten.add(String(k)); P.push(p); };
+for (let i = 0; i < 300 && P.length < 6; i++) { const r = R.pick(R0), k = R.int(2, 10); dazu(r, k, R.chance(.25) && k * r <= 50); }
+
+for (let i = 0; i < 300 && P.length < 6; i++) dazu(R.pick([2, 5, 10]), R.int(2, 10), false);
+return P;
+}
+function eizSpieleHTML() {
+if (typeof mztBlitzHTML !== 'function') return '';
+if (MZT.bl && mztWo(MZT.bl) === 'eiz') return mztBlitzHTML();
+if (MZT.me && mztWo(MZT.me) === 'eiz') return mztMemoryHTML();
+const rek = mztS().rek, R0 = eizS().reihen.slice().sort((a, b) => a - b);
+const karte = (act, ikon, titel, text, key, einheit) => `<button class="mzt-spk" data-act="${act}"><span class="mzt-spi">${ikon}</span><b>${titel}</b><span>${text}</span>${rek[key] ? `<em>Rekord: ${rek[key]} ${einheit}</em>` : ''}</button>`;
+return `<p class="eiz-p">Gespielt wird mit deinen Reihen: <b>${R0.map(r => r + 'er').join(', ')}</b>. Ändern kannst du sie im Tab Kartei.</p>
+    <div class="mzt-sp">${karte('eizblitz', '⚡', 'Mal-Blitz', 'Eine Minute Zeit: Wie viele Malaufgaben schaffst du?', 'eiz|blitz', 'richtig')}
+    ${karte('eizblitzg', '🍪', 'Geteilt-Blitz', 'Eine Minute nur Geteiltaufgaben. Denk an die Malaufgabe.', 'eiz|blitzg', 'richtig')}
+    ${karte('eizblitzx', '🔀', 'Gemischt-Blitz', 'Mal und geteilt durcheinander.', 'eiz|blitzx', 'richtig')}
+    ${karte('eizmemory', '🃏', 'Memory', 'Finde Aufgabe und Ergebnis, die zusammengehören.', 'eiz|memory', 'Züge')}</div>`;
+}
+const eizSpielStart = (art, rek) => () => {
+Sound.tap(); MZT.heim = () => showEIZ('spiele'); MZT.nochmal = ACT['eizblitz' + art];
+mztBlitzStart(() => eizBlitzAufg(art), () => showEIZ('spiele'), rek);
+};
+Object.assign(ACT, {
+eizblitz: eizSpielStart('', 'eiz|blitz'),
+eizblitzg: eizSpielStart('g', 'eiz|blitzg'),
+eizblitzx: eizSpielStart('x', 'eiz|blitzx'),
+eizmemory: () => { Sound.tap(); MZT.heim = () => showEIZ('spiele'); MZT.nochmal = ACT.eizmemory; mztMemoryStart(eizMemoryPaare(), 'eiz|memory', mztNeuZeichnen); }
 });
 
 /*@@src funkel7560_kern.js@@*/
