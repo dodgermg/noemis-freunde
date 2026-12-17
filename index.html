@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-U42bUqpFNJ0MJRuYzmAaT3oBea4CKZxXYwr1FneGofs=' 'sha256-LuHpgiMKArekntdLOz2Zk4o6OsHv/7eXJB6CpxwYNss=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-038vbIWCuhFr6AHRof3jP/3C5rSEFwNwxiCxeP1mhl8=' 'sha256-UqJ9SQSoZsVoI6gAcUu9kr7R72PkfCR/lKPTp99gRWY=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -4917,6 +4917,68 @@ html.eiz-drucken #eizDruck * { -webkit-print-color-adjust: exact; print-color-ad
 .fb-la .el-goal { margin-top: 26px; }
 .fb-zone:nth-child(-n+3) { border-bottom: 2px dashed rgba(30, 80, 140, .16); }
 .fb-zone:nth-child(3n+1), .fb-zone:nth-child(3n+2) { border-right: 2px dashed rgba(30, 80, 140, .16); }
+.fer-card .wdh-ci { background: linear-gradient(135deg, #FFE08A, #7FD3F7); }
+.fer h2 small { font-weight: 600; font-size: 14px; color: var(--ink-soft); margin-left: 6px; }
+.fer-neu { font-weight: 800; font-size: 17px; }
+.fer-sts { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 10px; }
+.fer-st { display: grid; justify-items: center; align-content: start; gap: 4px; min-height: 124px; padding: 12px 8px; border-radius: 20px; border: 3px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; text-align: center; cursor: pointer; touch-action: manipulation; }
+.fer-st b { font-family: var(--f-display); font-size: 19px; }
+.fer-st small { font-size: 13px; color: var(--ink-soft); line-height: 1.25; }
+.fer-si { font-size: 40px; line-height: 1.1; }
+.fer-st.ok { border-color: #3FA66B; background: #EAF8EF; }
+.fer-st.extra { border-style: dashed; }
+.fer-kal { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 8px; margin: 10px 0; }
+@media (max-width: 560px) { .fer-kal { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+.fer-k { aspect-ratio: 1 / 1; border-radius: 50%; border: 3px dashed #B9C8D6; background: var(--surface); color: var(--ink-soft); font-family: var(--f-display); font-weight: 800; font-size: 18px; display: grid; place-items: center; padding: 0; cursor: pointer; touch-action: manipulation; }
+.fer-k:disabled { opacity: .5; cursor: default; font-size: 14px; }
+.fer-k.st { border: 3px solid #7FD3F7; background: #EAF7FD; font-size: 26px; }
+.fer-k.gold { border-color: #E0A100; background: radial-gradient(circle, #FFF6D6, #FFE08A); box-shadow: 0 0 0 3px rgba(224, 161, 0, .25); }
+.fer-k.sel { outline: 4px solid var(--w, #2F7FD8); outline-offset: 2px; }
+.fer-auftrag { text-align: center; }
+.fer-ai { font-size: 72px; line-height: 1.1; }
+.fer-auftrag p { font-size: 19px; line-height: 1.5; max-width: 560px; margin: 8px auto 14px; }
+.fer-ok { font-family: var(--f-display); font-weight: 800; font-size: 20px; color: #1C7A3E; text-align: center; }
+.fer-lesen h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.fer-text { font-size: 20px; line-height: 1.65; margin: 6px 0 0; }
+.fer-frage b { font-size: 18px; }
+.fer-opts { display: grid; gap: 8px; margin-top: 10px; }
+.fer-opts button { min-height: 52px; padding: 10px 14px; border-radius: 16px; border: 3px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; font-size: 17px; font-weight: 700; text-align: left; cursor: pointer; touch-action: manipulation; }
+.fer-opts button:disabled { cursor: default; opacity: 1; }
+.fer-opts button.ok { border-color: #3FA66B; background: #DDF3D6; color: #1C5A2E; }
+.fer-opts button.nein { border-color: #C62828; background: #F8E1E1; color: #7A1C1C; }
+.fer-seite { font-size: 11pt; }
+.fer-pk h1 { font-size: 17pt; }
+.fer-ps { margin: 0 0 3mm; break-inside: avoid; }
+.fer-ps h2 { font-size: 12pt; margin: 0 0 1.6mm; color: #1d2533; }
+.fer-ps h2 small { font-weight: 500; color: #5b6578; }
+.fer-ps h2 > span { display: inline-flex; align-items: center; justify-content: center; width: 6.5mm; height: 6.5mm; border-radius: 50%; background: #2f8bc8; color: #fff; font-size: 10pt; margin-right: 2mm; }
+.fer-pg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4mm 5mm; font-size: 12.5pt; }
+.fer-pg.zwei { grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: 12pt; }
+.fer-pg > div { line-height: 1.75; }
+.fer-pl { display: inline-block; border-bottom: .3mm solid #555; height: 4.5mm; vertical-align: bottom; margin: 0 1mm; }
+.fer-gap { display: inline-block; width: 9mm; height: 6mm; border: .3mm solid #555; border-radius: 1mm; vertical-align: middle; margin: 0 .5mm; }
+.fer-pbox { display: inline-block; width: 7mm; height: 6.5mm; border: .35mm solid #555; border-radius: 1.2mm; vertical-align: middle; margin-right: 1mm; }
+.fer-mauern { display: flex; gap: 14mm; justify-content: center; }
+.fer-mauer { display: grid; justify-items: center; gap: 0; }
+.fer-mauer > div { display: flex; }
+.fer-mauer span { display: inline-flex; align-items: center; justify-content: center; width: 15mm; height: 8.5mm; border: .35mm solid #6b7487; margin: -0.175mm; font-weight: 700; font-size: 12pt; background: #fff; }
+.fer-mauer span.g { background: #fff1de; }
+.fer-ptext { font-size: 11.5pt; line-height: 1.5; margin: 0 0 1.6mm; }
+.fer-pq { margin: 0 0 1.2mm; font-size: 10.5pt; line-height: 1.45; }
+.fer-pq span { display: inline-block; margin-right: 4mm; white-space: nowrap; }
+.fer-pv { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3mm; }
+.fer-pv > div { display: flex; align-items: flex-end; gap: 1.5mm; }
+.fer-pe { font-size: 18pt; line-height: 1; }
+.fer-pmein { display: grid; grid-template-columns: 1fr 52mm; gap: 6mm; align-items: start; }
+.fer-pmein > div:first-child { line-height: 2.4; }
+.fer-pbild { height: 30mm; border: .35mm dashed #8a93a6; border-radius: 3mm; }
+.fer-plos { break-inside: avoid; margin-bottom: 4mm; font-size: 9.5pt; line-height: 1.4; border-bottom: .2mm solid #d0d6e0; padding-bottom: 2mm; }
+.fer-plos h3 { font-size: 11pt; margin: 0 0 1mm; }
+.fer-plos p { margin: .6mm 0; }
+.fer-plm { display: flex; align-items: center; gap: 6mm; }
+.fer-plm .fer-mauer span { width: 9mm; height: 5.5mm; font-size: 8.5pt; }
+.flg-bar { height: 14px; border-radius: 7px; background: #E3ECF4; overflow: hidden; }
+.flg-bar i { display: block; height: 100%; background: linear-gradient(90deg, #2F7FD8, #3FA66B); transition: width .2s; }
 :root { --ff-f-bg: #eefaee; --ff-f-line: #7ac96c; --ff-x-bg: #fff5e6; --ff-x-line: #ffb24a; --ff-low: #b42318; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ff-f-bg: #163524; --ff-f-line: #4fae5f; --ff-x-bg: #3a2a15; --ff-x-line: #d98c2b; --ff-low: #ff8a80; } }
 :root[data-theme="dark"] { --ff-f-bg: #163524; --ff-f-line: #4fae5f; --ff-x-bg: #3a2a15; --ff-x-line: #d98c2b; --ff-low: #ff8a80; }
@@ -9926,6 +9988,106 @@ border: 3px solid #ffd84a; box-shadow: 0 0 0 3px #11162e, 0 0 24px rgba(255, 216
 .auf-chips.auf-kicker { top: auto; bottom: 10px; max-width: 62%; }
 .auf-chips.auf-autoball { top: auto; bottom: 10px; max-width: 70%; }
 .auf-chips.auf-karriere { top: 4px; max-width: 80%; }
+.rs { position: absolute; inset: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; touch-action: pan-y; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 12px 12px 28px; color: #12324A; background: linear-gradient(#E7F4FB, #CDE8F6); box-sizing: border-box; }
+.rs-msg { font-family: var(--f-display); font-weight: 800; font-size: 19px; margin: 2px 0; text-align: center; min-height: 1.4em; max-width: 680px; }
+.rs-tipp { font-size: 14px; color: #3D5A73; text-align: center; max-width: 560px; margin: 0; }
+.rs-wahl { justify-content: center; }
+.rs-wbox { max-width: 560px; background: #FFFFFF; border-radius: 26px; padding: 22px 20px; box-shadow: 0 10px 30px rgba(18, 50, 74, .16); text-align: center; }
+.rs-wi { font-size: 64px; line-height: 1; }
+.rs-wbox h2 { font-family: var(--f-display); margin: 8px 0 6px; font-size: 28px; }
+.rs-wbox p { font-size: 16px; line-height: 1.45; color: #34405A; margin: 0 0 14px; }
+.rs-wk { display: grid; gap: 10px; }
+.rs-wk .btn { display: grid; justify-items: center; gap: 2px; font-size: 20px; padding: 12px 16px; }
+.rs-wk .btn small { font-size: 13px; font-weight: 600; opacity: .85; }
+.rs-knoepfe { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.rs-kb { width: min(94vw, calc(100dvh - 230px), 560px); height: auto; background: #FFFDF7; border-radius: 22px; box-shadow: 0 6px 18px rgba(18, 50, 74, .15); touch-action: manipulation; }
+.rs-hit { cursor: pointer; }
+.rs-kbrett { display: grid; grid-template-columns: minmax(58px, 1fr) minmax(0, 6fr) minmax(58px, 1fr); grid-template-rows: auto auto; gap: 8px; width: min(96vw, 760px); padding: 12px; border-radius: 30px; background: linear-gradient(#B9784A, #8E5532); box-shadow: inset 0 3px 0 rgba(255, 255, 255, .25), 0 8px 20px rgba(60, 30, 10, .3); box-sizing: border-box; }
+.rs-reihe { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; grid-column: 2; }
+.rs-reihe.oben { grid-row: 1; } .rs-reihe.unten { grid-row: 2; }
+.rs-haus { grid-row: 1 / span 2; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: space-between; padding: 8px 4px; border-radius: 40px; background: #6E3F22; box-shadow: inset 0 4px 10px rgba(0, 0, 0, .35); color: #FFF3E0; min-height: 190px; }
+.rs-haus.h1 { grid-column: 1; } .rs-haus.h0 { grid-column: 3; }
+.rs-haus small { font-size: 12px; text-align: center; line-height: 1.2; }
+.rs-haus b, .rs-mu b { font-family: var(--f-display); font-size: 22px; }
+.rs-haus .rs-st { position: relative; width: 80%; flex: 1; }
+.rs-mu { position: relative; aspect-ratio: 1 / 1; border: 0; border-radius: 50%; background: #6E3F22; box-shadow: inset 0 4px 10px rgba(0, 0, 0, .35); color: #FFF3E0; padding: 0; display: flex; align-items: flex-end; justify-content: center; touch-action: manipulation; }
+.rs-mu b { position: absolute; bottom: -2px; right: -2px; min-width: 26px; height: 26px; line-height: 26px; border-radius: 13px; background: #FFF3E0; color: #6E3F22; font-size: 16px; box-shadow: 0 2px 4px rgba(0, 0, 0, .3); }
+.rs-mu.kann { cursor: pointer; box-shadow: inset 0 4px 10px rgba(0, 0, 0, .35), 0 0 0 4px #FFD166; }
+.rs-mu.neu, .rs-haus.neu { box-shadow: inset 0 4px 10px rgba(0, 0, 0, .35), 0 0 0 4px #7FE3A6; }
+.rs-mu:disabled { opacity: 1; cursor: default; }
+.rs-st { position: absolute; inset: 14%; }
+.rs-st i { position: absolute; width: 22%; height: 22%; border-radius: 50%; transform: translate(-50%, -50%); box-shadow: inset -2px -2px 0 rgba(0, 0, 0, .25), inset 2px 2px 0 rgba(255, 255, 255, .45); }
+.rs-haus .rs-st i { width: 18%; height: auto; aspect-ratio: 1 / 1; }
+.rs-schiffe h3 { margin: 6px 0 0; font-family: var(--f-display); font-size: 18px; }
+.rs-schiffe h3 small { font-weight: 600; color: #3D5A73; font-size: 14px; margin-left: 6px; }
+.rs-sv { display: grid; grid-template-columns: 26px repeat(6, var(--sv, min(12.5vw, 64px))); grid-template-rows: 26px; grid-auto-rows: var(--sv, min(12.5vw, 64px)); gap: 4px; align-items: center; justify-items: center; }
+.rs-sv > b, .rs-sv > span { font-family: var(--f-display); font-size: 17px; color: #2C5B80; }
+.rs-sv.klein { --sv: min(7vw, 34px); }
+.rs-sv.vor { --sv: min(12vw, 60px); }
+.rs-svz { width: 100%; height: 100%; border: 0; border-radius: 10px; background: #5DADE2; box-shadow: inset 0 -4px 0 rgba(0, 0, 0, .12); font-size: calc(var(--sv, 56px) * .5); padding: 0; display: grid; place-items: center; touch-action: manipulation; cursor: pointer; }
+.rs-svz:disabled { cursor: default; opacity: 1; }
+.rs-svz.s1 { background: #A9D6F0; } .rs-svz.s1 i { width: 26%; height: 26%; border-radius: 50%; background: #FFFFFF; }
+.rs-svz.s2 { background: #FFB45C; } .rs-svz.s3 { background: #E8505B; }
+.rs-svz.schiff { background: #7A8BA3; box-shadow: inset 0 -4px 0 rgba(0, 0, 0, .2); }
+.rs-svz.schiff.s2, .rs-svz.schiff.s3 { background: #E8505B; }
+.rs-rv { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 4px; width: min(94vw, calc(100dvh - 200px), 600px); padding: 10px; border-radius: 20px; background: #1E7A4F; box-shadow: 0 8px 20px rgba(0, 0, 0, .25); box-sizing: border-box; }
+.rs-rvz { aspect-ratio: 1 / 1; border: 0; border-radius: 8px; background: #2FA66B; padding: 0; display: grid; place-items: center; touch-action: manipulation; cursor: pointer; }
+.rs-rvz:disabled { cursor: default; opacity: 1; }
+.rs-rvz.letzt { box-shadow: inset 0 0 0 3px #FFD166; }
+.rs-rvz i { width: 24%; height: 24%; border-radius: 50%; background: rgba(255, 255, 255, .7); }
+.rs-stein { width: 80%; height: 80%; border-radius: 50%; box-shadow: inset -3px -4px 0 rgba(0, 0, 0, .22), 0 2px 4px rgba(0, 0, 0, .3); transition: transform .35s; }
+.rs-stein.p1 { background: radial-gradient(circle at 35% 30%, #FFC27A, #F08A24); }
+.rs-stein.p2 { background: radial-gradient(circle at 35% 30%, #8EC5FF, #2F7FD8); }
+.rs-stein.dreh { animation: rs-dreh .45s; }
+@keyframes rs-dreh { 0% { transform: scaleX(1); } 50% { transform: scaleX(.05); } 100% { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) { .rs-stein.dreh { animation: none; } }
+.rs-wue { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.rs-wf { position: relative; width: min(16vw, 74px); height: min(16vw, 74px); border: 0; background: transparent; padding: 0; touch-action: manipulation; cursor: pointer; }
+.rs-wf:disabled { cursor: default; opacity: 1; }
+.rs-wf svg { width: 100%; height: 100%; }
+.rs-wf > span { display: grid; place-items: center; width: 100%; height: 100%; border-radius: 16px; border: 4px dashed #9DB3C7; font-family: var(--f-display); font-size: 28px; color: #9DB3C7; box-sizing: border-box; }
+.rs-wf.halt svg rect { fill: #FFF1C9; stroke: #E0A100; }
+.rs-wf em { position: absolute; left: 50%; bottom: -10px; transform: translateX(-50%); font-style: normal; font-size: 11px; font-weight: 800; background: #E0A100; color: #FFFFFF; border-radius: 8px; padding: 1px 6px; }
+.rs-wk2 { display: flex; justify-content: center; }
+.rs-wk2 > .btn { font-size: 20px; padding: 12px 22px; }
+.rs-frage { display: grid; justify-items: center; gap: 6px; background: #FFFFFF; border-radius: 20px; padding: 12px 14px; box-shadow: 0 6px 16px rgba(18, 50, 74, .15); max-width: 420px; }
+.rs-frage > span { font-family: var(--f-display); font-size: 22px; }
+.rs-frage .mzt-bpad { max-width: 300px; }
+.rs-karte { width: min(96vw, 620px); }
+.rs-karte table { width: 100%; border-collapse: collapse; background: #FFFFFF; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 12px rgba(18, 50, 74, .12); font-size: 15px; }
+.rs-karte th, .rs-karte td { padding: 5px 8px; border-bottom: 1px solid #E3ECF4; text-align: left; }
+.rs-karte td { text-align: center; width: 23%; font-family: var(--f-display); font-weight: 800; }
+.rs-karte th small { display: block; font-weight: 500; font-size: 11px; color: #5B7189; }
+.rs-karte tr:first-child th { background: #12324A; color: #FFFFFF; text-align: center; }
+.rs-karte tr:first-child th:first-child { text-align: left; }
+.rs-karte th.dran { background: #F08A24; }
+.rs-karte tr.zw th, .rs-karte tr.zw td { background: #EEF5FB; }
+.rs-karte tr.ges th, .rs-karte tr.ges td { background: #FFE2B8; font-size: 17px; }
+.rs-karte td.fest { color: #12324A; }
+.rs-kat { min-width: 52px; min-height: 36px; border: 2px solid #2F7FD8; border-radius: 10px; background: #EAF3FF; color: #1D4E89; font-family: var(--f-display); font-weight: 900; font-size: 17px; cursor: pointer; touch-action: manipulation; }
+.rs-kat.null { border-color: #C3CFDA; background: #F4F7FA; color: #8A9AAB; }
+.rs-dgeg { font-size: 15px; font-weight: 700; color: #3D5A73; }
+.rs-dgeg span { letter-spacing: 2px; color: #7A8BA3; }
+.rs-dkette { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; width: min(96vw, 760px); min-height: 70px; padding: 10px; border-radius: 18px; background: #1E7A4F; box-sizing: border-box; }
+.rs-dkette p { color: #FFFFFF; font-weight: 700; margin: 16px; }
+.rs-ds { display: inline-block; width: min(18vw, 86px); line-height: 0; }
+.rs-ds svg { width: 100%; height: auto; }
+.rs-dkette .rs-ds { width: min(14vw, 72px); }
+.rs-dkette .rs-ds.ende svg rect { fill: #FFF1C9; stroke: #E0A100; }
+.rs-dhand { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 760px; }
+.rs-dhand .rs-ds { border: 0; background: transparent; padding: 4px; border-radius: 12px; touch-action: manipulation; cursor: pointer; }
+.rs-dhand .rs-ds:disabled { opacity: .55; cursor: default; }
+.rs-dhand .rs-ds.geht { background: #FFE9B8; box-shadow: 0 0 0 3px #E0A100; }
+.rs-dhand .rs-ds.wahl { background: #CFF5DC; box-shadow: 0 0 0 3px #2FA66B; }
+.rs-dknopf { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; min-height: 10px; }
+@media (max-width: 520px) {
+.rs-kbrett { gap: 5px; padding: 8px; grid-template-columns: minmax(44px, 1fr) minmax(0, 6fr) minmax(44px, 1fr); }
+.rs-reihe { gap: 5px; }
+.rs-mu { align-items: center; }
+.rs-mu .rs-st { display: none; }
+.rs-mu b { position: static; background: none; box-shadow: none; color: #FFF3E0; font-size: 20px; min-width: 0; }
+.rs-haus { min-height: 130px; }
+}
 .sw{display:grid;gap:10px;max-width:640px;width:100%;margin:0 auto}
 .sw-disp{min-height:70px;border-radius:20px;background:var(--surface);border:3px solid var(--w);display:flex;align-items:center;justify-content:center;flex-wrap:wrap;padding:8px 12px;font-family:var(--f-display);font-weight:800;font-size:clamp(26px,4.5vw,40px);letter-spacing:.03em;line-height:1.25;word-break:break-word}
 .sw-in{color:var(--w-deep);border-bottom:3px dashed var(--w);min-width:.6em;white-space:pre-wrap}
@@ -11756,8 +11918,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.65.0';
-var MAP = {"probe":0,"files":[[11746,"fehler_kern.js"],[12036,null],[12038,"data.js"],[12847,"data_more.js"],[13226,"data_su2.js"],[13456,"data_es.js"],[13829,"data_wissen.js"],[14031,"data_v21.js"],[14720,"data_v24.js"],[15217,"data_v25.js"],[15708,"data_v26.js"],[15807,"data_v29.js"],[16119,"data_v30.js"],[16480,"data_v31.js"],[16786,"data_kunst.js"],[16983,"data_v214.js"],[17086,"data_v216.js"],[17379,"schrift.js"],[17683,"eingabe.js"],[17894,"data_k34m.js"],[18417,"data_k34d.js"],[18771,"data_k34s.js"],[19229,"data_v224.js"],[20104,"data_v225w.js"],[20473,"data_v225k.js"],[20917,"data_herz.js"],[21271,"data_fb226.js"],[21414,"data_tf226.js"],[21621,"data_v227a.js"],[22729,"data_v227b.js"],[23683,"data_h28b.js"],[23723,"data_l28a.js"],[24589,"data_l28b.js"],[25769,"data_schaetz.js"],[26251,"data_party8.js"],[26301,"data_alce.js"],[26976,"data_alce2.js"],[27225,"data_alce3.js"],[27642,"data_alce4.js"],[28468,"registry.js"],[28982,"app.js"],[30350,"fun.js"],[30951,"fun2.js"],[31267,"atelier.js"],[31641,"kunst225.js"],[31831,"herz.js"],[32195,"reise.js"],[32497,"iglu.js"],[32663,"offline.js"],[32845,"party.js"],[33329,"meine.js"],[33685,"loeffel.js"],[33856,"trend.js"],[34398,"fun228a.js"],[35260,"fun228b.js"],[35937,"kueche.js"],[36976,"stimme.js"],[37031,"klassen.js"],[37184,"freunde_vorab.js"],[37205,"mut.js"],[37627,"schule.js"],[38116,"fussball226.js"],[38438,"schaetzen.js"],[38869,"party8.js"],[39488,"tiere.js"],[39947,"fussball232.js"],[40162,"party8b.js"],[40464,"weg.js"],[40685,"px.js"],[41141,"px_fein.js"],[41218,"px_data.js"],[41475,"pxwelt.js"],[41559,"px_abenteuer.js"],[42392,"px_abenteuer2.js"],[43147,"px_abenteuer3.js"],[43538,"px_abenteuer4.js"],[43748,"px_baukasten.js"],[43875,"px_abenteuer_fein.js"],[44104,"px_abenteuer_fein2.js"],[44456,"px_abenteuer5.js"],[44863,"px_abenteuer6.js"],[45140,"px_abenteuer7.js"],[45496,"px_level300.js"],[46047,"px_schwach300.js"],[46121,"px_zwei300.js"],[46235,"px_abenteuer8.js"],[46592,"px_abenteuer9.js"],[46946,"px_level660.js"],[47287,"px_abenteuer10.js"],[47436,"px_level730.js"],[47525,"px_abenteuer11.js"],[47679,"px_level740.js"],[47768,"px_geist740.js"],[47864,"px_abenteuer12.js"],[48010,"px_level760.js"],[48099,"px_abenteuer13.js"],[48235,"px_level770.js"],[48324,"px_abenteuer14.js"],[48448,"px_level7130.js"],[48537,"px_abenteuer15.js"],[48704,"px_level7180.js"],[48970,"px_abenteuer16.js"],[49201,"px_level7270.js"],[49375,"px_abenteuer17.js"],[49575,"px_level7440.js"],[49664,"px_abenteuer18.js"],[49830,"px_level7460.js"],[49919,"lumicheckt300.js"],[50112,"schreiben300.js"],[50326,"rechenkarte300.js"],[50446,"einmaleins730.js"],[50623,"lerncheck300.js"],[50846,"material300.js"],[51176,"lernweg300.js"],[51700,"px_ski.js"],[52342,"px_wurf.js"],[52871,"px_insel.js"],[54072,"px_kicker.js"],[55007,"px_eis.js"],[55993,"px_run.js"],[57309,"px_brk.js"],[58271,"px_pol.js"],[59622,"px_frog.js"],[60882,"px_angel.js"],[62197,"px_golf.js"],[63231,"px_tauch.js"],[64496,"px_hockey.js"],[65452,"px_lab.js"],[66787,"px_plopp.js"],[67993,"px_stadion.js"],[69504,"px_stadion2.js"],[69556,"px_training.js"],[69925,"cm.js"],[70415,"cmwelt.js"],[70471,"cm_baeck.js"],[71264,"cm_bahn.js"],[72028,"cm_detek.js"],[72745,"cm_markt.js"],[73458,"ff.js"],[73615,"ff_mathe.js"],[75605,"ff_deutsch.js"],[77197,"ff_sach_a.js"],[79457,"ff_sach_b.js"],[81687,"ff_sprachen.js"],[84099,"zm.js"],[85012,"tt.js"],[85225,"data_tagebuch.js"],[85268,"data_hoerspiel.js"],[85427,"leseecke.js"],[85754,"kt.js"],[86057,"comicbuch.js"],[86335,"alce.js"],[86498,"alce_aufg.js"],[86689,"formen.js"],[87140,"data_formen.js"],[87381,"data_formen2.js"],[87603,"spielzeit.js"],[87825,"data_faktmeinung.js"],[87944,"data_es248.js"],[88231,"data_en249.js"],[88470,"data_wissen249.js"],[88901,"data_kunst249.js"],[89184,"data_fussball250.js"],[89309,"data_werte252.js"],[89562,"data_lesen252.js"],[89623,"data_k34_252.js"],[89709,"art254.js"],[89827,"data_werte255.js"],[89965,"data_lesen255.js"],[90101,"forscher255.js"],[90249,"zufall250.js"],[90295,"stufe259.js"],[90305,"advent.js"],[90568,"wdh.js"],[90666,"eswarm288.js"],[90717,"abwechslung294.js"],[90792,"bilder293a.js"],[90882,"bilder293b.js"],[91012,"bilder293c.js"],[91110,"bilder293d.js"],[91232,"bilder293e.js"],[91396,"bilder293f.js"],[91477,"bilder292.js"],[91923,"denk.js"],[91960,"data_viaje265.js"],[92103,"klassenarbeit.js"],[92236,"quizduell.js"],[92359,"neu267.js"],[92624,"prog.js"],[92729,"lernstand.js"],[92796,"blatt.js"],[92898,"uebung295.js"],[93220,"schuh296.js"],[93428,"uebung297.js"],[93815,"minus298.js"],[94056,"schrift299.js"],[94184,"data_es271.js"],[94298,"plus269.js"],[94392,"schach.js"],[94624,"schachtaktik.js"],[94876,"schachreise740.js"],[94961,"fun270.js"],[95124,"data_neu274.js"],[95341,"plus272.js"],[95395,"spiele274.js"],[95518,"kasten.js"],[95622,"erklaer.js"],[95735,"apa.js"],[95816,"neu276.js"],[95957,"spiele276.js"],[96007,"neu277.js"],[96186,"spiele277.js"],[96441,"lernen278.js"],[96712,"spiele278.js"],[97055,"lernen279.js"],[97381,"lernen279b.js"],[97790,"spanisch280.js"],[98082,"spanisch283.js"],[98315,"mehr281.js"],[98461,"grafik280.js"],[98840,"tiefsee280.js"],[99118,"abenteuer280.js"],[99330,"abenteuer281.js"],[99442,"design281.js"],[99574,"party281.js"],[99705,"grafik281.js"],[99922,"traumtor292.js"],[100129,"kart293.js"],[100406,"lumi_live.js"],[100522,"sicher.js"],[100706,"stil.js"],[100760,"zurueck287.js"],[100803,"nfbilder300.js"],[100966,"formen300.js"],[101577,"musik300.js"],[101789,"lernweg300b.js"],[101912,"lernweg300c.js"],[102072,"espanol300.js"],[102178,"fabel310_bild.js"],[102429,"fabel310.js"],[102820,"eisbude310.js"],[103046,"turbo310.js"],[103251,"sumo310.js"],[103386,"beifahrer310.js"],[103461,"dreier310.js"],[103577,"ring310.js"],[103686,"loch330.js"],[104036,"reise340.js"],[104106,"fisch340.js"],[104662,"rutsche340.js"],[105073,"knobel340.js"],[105311,"frucht350.js"],[105675,"vulkan350.js"],[105918,"delfin350.js"],[106113,"musik350.js"],[106283,"arcade360.js"],[106399,"strasse360.js"],[106695,"blasen360.js"],[106903,"meer360.js"],[107072,"spirale360.js"],[107236,"sterne360.js"],[107443,"alt360a.js"],[107713,"alt360b.js"],[107906,"alt360c.js"],[108160,"alt360d.js"],[108323,"alt370a.js"],[108520,"alt370b.js"],[108724,"alt370c.js"],[108862,"gl390.js"],[109105,"lauf390.js"],[109614,"ab3_level.js"],[109959,"abenteuer400.js"],[110453,"figuren410.js"],[110548,"kart410.js"],[110901,"show410.js"],[111216,"ball410.js"],[111529,"fussball420.js"],[111954,"farbe420.js"],[112235,"flug430.js"],[112425,"sport430.js"],[112796,"insel440.js"],[113076,"buddel440.js"],[113435,"party450.js"],[113843,"tiere450.js"],[114255,"malbuch460a.js"],[114578,"malbuch460b.js"],[114837,"malbuch460c.js"],[114942,"malkunst590.js"],[115484,"malweihn7180.js"],[115895,"malweihn7230.js"],[116226,"malweich7240.js"],[116770,"malweich7250.js"],[117100,"malszene7260.js"],[117910,"malprofi7590.js"],[118687,"airhockey470.js"],[118964,"zwei480.js"],[118998,"minigolf480.js"],[119275,"schneeball480.js"],[119573,"billard480.js"],[119798,"kissen490.js"],[120144,"gleiter490.js"],[120518,"koch490.js"],[120952,"pxzwei501.js"],[120975,"belohnung311.js"],[121136,"belohnung480.js"],[121219,"einst502.js"],[121260,"pixmal510_bilder.js"],[121572,"pixmal530_bilder.js"],[121694,"pixmal7180_bilder.js"],[121734,"pixmal510.js"],[122336,"druck311.js"],[122518,"zwei580.js"],[122705,"gym550.js"],[123029,"gym550_mathe5.js"],[123297,"gym550_deutsch5.js"],[123501,"gym550_englisch5.js"],[123612,"gym550_nawi5.js"],[123875,"gym550_gesell5.js"],[124109,"gym550_mehr5.js"],[124263,"gym600_mathe6.js"],[124509,"gym600_deutsch6.js"],[124671,"gym600_englisch6.js"],[124824,"gym600_nawi6.js"],[125112,"gym600_gesell6.js"],[125317,"gym630_mathe7.js"],[125598,"gym630_mathe8.js"],[125817,"gym630_deutsch.js"],[126089,"gym630_englisch.js"],[126309,"gym630_nawi7.js"],[126557,"gym630_nawi8.js"],[126797,"gym630_gesell.js"],[127173,"gym630_mehr.js"],[127541,"gym700_5.js"],[128076,"gym700_6a.js"],[128467,"gym700_6b.js"],[128827,"gym720_7a.js"],[129132,"gym720_7b.js"],[129521,"gym720_8a.js"],[129804,"gym720_8b.js"],[130319,"gym730_56.js"],[130536,"gym740_mehr.js"],[130705,"gym740_9.js"],[131091,"gym750_d5.js"],[131220,"gym750_e5.js"],[131426,"gym750_e67.js"],[131521,"gym750_nawi.js"],[131666,"gym750_gesell.js"],[131819,"gym750_mathe.js"],[132090,"gym790_9m.js"],[132402,"gym790_9de.js"],[132841,"gym790_9n.js"],[133254,"gym790_9g.js"],[133641,"gym790_tief.js"],[133935,"gym7100_9.js"],[134113,"gym7130_10m.js"],[134552,"gym7130_10g.js"],[134934,"gym7130_10s.js"],[135153,"k2_610.js"],[135232,"k2_sach610a.js"],[135481,"k2_sach610b.js"],[135976,"k2_deutsch610.js"],[136310,"k2_englisch610.js"],[136475,"k34_650.js"],[136752,"k34_sach650b.js"],[137061,"k34_sach650c.js"],[137490,"k34_deutsch650.js"],[137869,"k34_mehr650.js"],[138541,"lern670.js"],[138617,"werte680.js"],[139039,"kunst680.js"],[139445,"englisch680.js"],[139665,"englisch750.js"],[139863,"kunst690.js"],[139957,"hoeren690.js"],[140099,"werte700.js"],[140369,"kunst700.js"],[140701,"es710.js"],[141156,"mehr710.js"],[141513,"es720.js"],[142025,"mehr730.js"],[142292,"mehr730d.js"],[142396,"mathe740.js"],[142677,"es740.js"],[142761,"es750.js"],[142909,"deutsch740.js"],[143080,"deutsch750.js"],[143296,"spiele760.js"],[143526,"lernen770.js"],[143753,"m4_7100.js"],[144000,"k4_7100.js"],[144363,"musport_7110.js"],[145044,"fit_7130.js"],[145180,"es7130.js"],[145300,"kunst7140.js"],[145344,"lehrplan7140.js"],[145532,"merkblatt7140.js"],[145821,"ratebremse770.js"],[145877,"pixel611.js"],[145913,"px620.js"],[146100,"px_arena.js"],[146493,"px_billard.js"],[146754,"px_koch.js"],[147153,"px_kart.js"],[147513,"px640.js"],[147536,"px_kissen.js"],[147917,"px_autoball.js"],[148212,"px_buddel.js"],[148444,"px_inselab.js"],[148676,"px720.js"],[148795,"px_tennis.js"],[149188,"px_natur.js"],[149752,"px_zweiweg.js"],[150130,"px_takt.js"],[150475,"px_buch.js"],[150850,"px_dorf.js"],[151260,"px_turm770.js"],[151552,"px_schlange770.js"],[151755,"px_bloecke770.js"],[151977,"px_kraft7180.js"],[152428,"px_karriere7180.js"],[152743,"px_tierfreunde7180.js"],[153015,"px_geschichte7180.js"],[153282,"lg800_basis.js"],[153446,"lg800_garten.js"],[153671,"lg800_bahnhof.js"],[153895,"lg800_karte.js"],[154184,"gym800_koord.js"],[154334,"lg810_kombi.js"],[154569,"lg810_buecherei.js"],[154786,"uebung7190.js"],[155072,"uebung7200.js"],[155342,"uebung7210.js"],[155470,"uebung7220.js"],[155772,"uebung7280.js"],[156332,"uebung7281.js"],[156670,"klasse7320.js"],[157188,"klasse7321.js"],[157644,"klasse7322.js"],[157960,"klasse7330.js"],[158258,"klasse7331.js"],[158508,"klasse7332.js"],[158745,"aufg7340.js"],[159179,"neu7340a.js"],[159393,"neu7340b.js"],[159500,"neu7340c.js"],[159642,"lernweg7350.js"],[159738,"lernweg7351.js"],[159892,"lernweg7360.js"],[160051,"kurs7370.js"],[160455,"schreiben7380.js"],[160839,"verkehr7380.js"],[161070,"kl34_7380.js"],[161534,"dicht7390.js"],[161747,"gym7280.js"],[162120,"gym7340.js"],[162267,"gym7341.js"],[162444,"schlitten7280.js"],[162781,"px_comic7290.js"],[162918,"px_comicfig7300.js"],[163227,"px_comicfig7310.js"],[164017,"px_comicfig7320.js"],[164703,"px_kulisse7410.js"],[164916,"px_kulisse7430.js"],[165003,"data_vokabel7420.js"],[165604,"data_vokabel7430.js"],[165849,"vokabel7420.js"],[166087,"reisetag7440.js"],[166201,"bordbuch7440.js"],[166392,"auftrag7440.js"],[166520,"seil7470.js"],[166850,"farbe7470.js"],[167092,"px_party7480.js"],[168077,"frucht7480.js"],[168148,"px_rallye7490.js"],[168633,"px_leucht7490.js"],[169001,"px_turbo7500.js"],[169417,"px_jetpack7500.js"],[169781,"px_flipper7500.js"],[170043,"px_suw7510_kern.js"],[170928,"px_suw7510_gegner.js"],[171305,"px_suw7510_figuren.js"],[171649,"px_suw7510_bild.js"],[172152,"px_suw7510_musik.js"],[172270,"px_suw7510_karte.js"],[172664,"px_suw7520_extra.js"],[172813,"px_suw7510_level.js"],[172954,"px_leg7520_welt.js"],[173014,"px_leg7520_figuren.js"],[173373,"px_leg7520_gegner.js"],[173575,"px_leg7520_kern.js"],[174210,"px_leg7520_bild.js"],[174645,"formen7530.js"],[174826,"lern7530_mathe.js"],[175067,"lern7530_deutsch.js"],[175254,"lern7530_englisch.js"],[175336,"lern7530_sach.js"],[175480,"lern7530_gym5.js"],[175560,"lern7530.js"],[175857,"kv7600_mathe.js"],[176257,"kv7600_deutsch.js"],[176488,"kv7600_englisch.js"],[176598,"kv7600_sach.js"],[176714,"malstart7610.js"],[176882,"einmaleins7620.js"],[177195,"einmaleins7620_aufg.js"],[177417,"einmaleins7620_druck.js"],[177552,"zentrum7630.js"],[177808,"zentrum7630_pm.js"],[177921,"zentrum7630_za.js"],[178015,"zentrum7630_uz.js"],[178113,"zentrum7630_ge.js"],[178196,"zentrum7630_lf.js"],[178294,"mathe7630_mix.js"],[178501,"einmaleins7630.js"],[178640,"zentrum7640.js"],[178829,"zentrum7640_deutsch.js"],[179218,"zentrum7640_sprachen.js"],[179516,"zentrum7640_sach.js"],[179805,"zentrum7640_mehr.js"],[180067,"zentrum7650.js"],[180315,"spiele7650.js"],[180691,"lerntyp7650.js"],[180780,"funkel7560_kern.js"],[181200,"funkel7560_level.js"],[181542,"funkel7560_bild.js"],[181955,"funkel7570_motive.js"],[182218,"funkel7560.js"],[182739,"druck7360.js"],[182852,"freunde.js"],[182989,"start.js"],[182999,null],[183009,null]]};
+var VER = '7.66.0';
+var MAP = {"probe":0,"files":[[11908,"fehler_kern.js"],[12198,null],[12200,"data.js"],[13009,"data_more.js"],[13388,"data_su2.js"],[13618,"data_es.js"],[13991,"data_wissen.js"],[14193,"data_v21.js"],[14882,"data_v24.js"],[15379,"data_v25.js"],[15870,"data_v26.js"],[15969,"data_v29.js"],[16281,"data_v30.js"],[16642,"data_v31.js"],[16948,"data_kunst.js"],[17145,"data_v214.js"],[17248,"data_v216.js"],[17541,"schrift.js"],[17845,"eingabe.js"],[18056,"data_k34m.js"],[18579,"data_k34d.js"],[18933,"data_k34s.js"],[19391,"data_v224.js"],[20266,"data_v225w.js"],[20635,"data_v225k.js"],[21079,"data_herz.js"],[21433,"data_fb226.js"],[21576,"data_tf226.js"],[21783,"data_v227a.js"],[22891,"data_v227b.js"],[23845,"data_h28b.js"],[23885,"data_l28a.js"],[24751,"data_l28b.js"],[25931,"data_schaetz.js"],[26413,"data_party8.js"],[26463,"data_alce.js"],[27138,"data_alce2.js"],[27387,"data_alce3.js"],[27804,"data_alce4.js"],[28630,"registry.js"],[29144,"app.js"],[30514,"fun.js"],[31115,"fun2.js"],[31431,"atelier.js"],[31805,"kunst225.js"],[31995,"herz.js"],[32359,"reise.js"],[32661,"iglu.js"],[32827,"offline.js"],[33009,"party.js"],[33493,"meine.js"],[33849,"loeffel.js"],[34020,"trend.js"],[34562,"fun228a.js"],[35424,"fun228b.js"],[36101,"kueche.js"],[37140,"stimme.js"],[37195,"klassen.js"],[37348,"freunde_vorab.js"],[37369,"mut.js"],[37791,"schule.js"],[38280,"fussball226.js"],[38602,"schaetzen.js"],[39033,"party8.js"],[39652,"tiere.js"],[40111,"fussball232.js"],[40326,"party8b.js"],[40628,"weg.js"],[40849,"px.js"],[41305,"px_fein.js"],[41382,"px_data.js"],[41639,"pxwelt.js"],[41723,"px_abenteuer.js"],[42556,"px_abenteuer2.js"],[43311,"px_abenteuer3.js"],[43702,"px_abenteuer4.js"],[43912,"px_baukasten.js"],[44039,"px_abenteuer_fein.js"],[44268,"px_abenteuer_fein2.js"],[44620,"px_abenteuer5.js"],[45027,"px_abenteuer6.js"],[45304,"px_abenteuer7.js"],[45660,"px_level300.js"],[46211,"px_schwach300.js"],[46285,"px_zwei300.js"],[46399,"px_abenteuer8.js"],[46756,"px_abenteuer9.js"],[47110,"px_level660.js"],[47451,"px_abenteuer10.js"],[47600,"px_level730.js"],[47689,"px_abenteuer11.js"],[47843,"px_level740.js"],[47932,"px_geist740.js"],[48028,"px_abenteuer12.js"],[48174,"px_level760.js"],[48263,"px_abenteuer13.js"],[48399,"px_level770.js"],[48488,"px_abenteuer14.js"],[48612,"px_level7130.js"],[48701,"px_abenteuer15.js"],[48868,"px_level7180.js"],[49134,"px_abenteuer16.js"],[49365,"px_level7270.js"],[49539,"px_abenteuer17.js"],[49739,"px_level7440.js"],[49828,"px_abenteuer18.js"],[49994,"px_level7460.js"],[50083,"lumicheckt300.js"],[50276,"schreiben300.js"],[50490,"rechenkarte300.js"],[50610,"einmaleins730.js"],[50787,"lerncheck300.js"],[51010,"material300.js"],[51340,"lernweg300.js"],[51864,"px_ski.js"],[52506,"px_wurf.js"],[53035,"px_insel.js"],[54236,"px_kicker.js"],[55171,"px_eis.js"],[56157,"px_run.js"],[57473,"px_brk.js"],[58435,"px_pol.js"],[59786,"px_frog.js"],[61046,"px_angel.js"],[62361,"px_golf.js"],[63395,"px_tauch.js"],[64660,"px_hockey.js"],[65616,"px_lab.js"],[66951,"px_plopp.js"],[68157,"px_stadion.js"],[69668,"px_stadion2.js"],[69720,"px_training.js"],[70089,"cm.js"],[70579,"cmwelt.js"],[70635,"cm_baeck.js"],[71428,"cm_bahn.js"],[72192,"cm_detek.js"],[72909,"cm_markt.js"],[73622,"ff.js"],[73779,"ff_mathe.js"],[75769,"ff_deutsch.js"],[77361,"ff_sach_a.js"],[79621,"ff_sach_b.js"],[81851,"ff_sprachen.js"],[84263,"zm.js"],[85176,"tt.js"],[85389,"data_tagebuch.js"],[85432,"data_hoerspiel.js"],[85591,"leseecke.js"],[85918,"kt.js"],[86221,"comicbuch.js"],[86499,"alce.js"],[86662,"alce_aufg.js"],[86853,"formen.js"],[87304,"data_formen.js"],[87545,"data_formen2.js"],[87767,"spielzeit.js"],[87989,"data_faktmeinung.js"],[88108,"data_es248.js"],[88395,"data_en249.js"],[88634,"data_wissen249.js"],[89065,"data_kunst249.js"],[89348,"data_fussball250.js"],[89473,"data_werte252.js"],[89726,"data_lesen252.js"],[89787,"data_k34_252.js"],[89873,"art254.js"],[89991,"data_werte255.js"],[90129,"data_lesen255.js"],[90265,"forscher255.js"],[90413,"zufall250.js"],[90459,"stufe259.js"],[90469,"advent.js"],[90732,"wdh.js"],[90830,"eswarm288.js"],[90881,"abwechslung294.js"],[90956,"bilder293a.js"],[91046,"bilder293b.js"],[91176,"bilder293c.js"],[91274,"bilder293d.js"],[91396,"bilder293e.js"],[91560,"bilder293f.js"],[91641,"bilder292.js"],[92087,"denk.js"],[92124,"data_viaje265.js"],[92267,"klassenarbeit.js"],[92400,"quizduell.js"],[92523,"neu267.js"],[92788,"prog.js"],[92893,"lernstand.js"],[92960,"blatt.js"],[93062,"uebung295.js"],[93384,"schuh296.js"],[93592,"uebung297.js"],[93979,"minus298.js"],[94220,"schrift299.js"],[94348,"data_es271.js"],[94462,"plus269.js"],[94556,"schach.js"],[94788,"schachtaktik.js"],[95040,"schachreise740.js"],[95125,"fun270.js"],[95288,"data_neu274.js"],[95505,"plus272.js"],[95559,"spiele274.js"],[95682,"kasten.js"],[95786,"erklaer.js"],[95899,"apa.js"],[95980,"neu276.js"],[96121,"spiele276.js"],[96171,"neu277.js"],[96350,"spiele277.js"],[96605,"lernen278.js"],[96876,"spiele278.js"],[97219,"lernen279.js"],[97545,"lernen279b.js"],[97954,"spanisch280.js"],[98246,"spanisch283.js"],[98479,"mehr281.js"],[98625,"grafik280.js"],[99004,"tiefsee280.js"],[99282,"abenteuer280.js"],[99494,"abenteuer281.js"],[99606,"design281.js"],[99738,"party281.js"],[99869,"grafik281.js"],[100086,"traumtor292.js"],[100293,"kart293.js"],[100570,"lumi_live.js"],[100686,"sicher.js"],[100870,"stil.js"],[100924,"zurueck287.js"],[100967,"nfbilder300.js"],[101130,"formen300.js"],[101741,"musik300.js"],[101953,"lernweg300b.js"],[102076,"lernweg300c.js"],[102236,"espanol300.js"],[102342,"fabel310_bild.js"],[102593,"fabel310.js"],[102984,"eisbude310.js"],[103210,"turbo310.js"],[103415,"sumo310.js"],[103550,"beifahrer310.js"],[103625,"dreier310.js"],[103741,"ring310.js"],[103850,"loch330.js"],[104200,"reise340.js"],[104270,"fisch340.js"],[104826,"rutsche340.js"],[105237,"knobel340.js"],[105475,"frucht350.js"],[105839,"vulkan350.js"],[106082,"delfin350.js"],[106277,"musik350.js"],[106447,"arcade360.js"],[106563,"strasse360.js"],[106859,"blasen360.js"],[107067,"meer360.js"],[107236,"spirale360.js"],[107400,"sterne360.js"],[107607,"alt360a.js"],[107877,"alt360b.js"],[108070,"alt360c.js"],[108324,"alt360d.js"],[108487,"alt370a.js"],[108684,"alt370b.js"],[108888,"alt370c.js"],[109026,"gl390.js"],[109269,"lauf390.js"],[109778,"ab3_level.js"],[110123,"abenteuer400.js"],[110617,"figuren410.js"],[110712,"kart410.js"],[111065,"show410.js"],[111380,"ball410.js"],[111693,"fussball420.js"],[112118,"farbe420.js"],[112399,"flug430.js"],[112589,"sport430.js"],[112960,"insel440.js"],[113240,"buddel440.js"],[113599,"party450.js"],[114007,"tiere450.js"],[114419,"malbuch460a.js"],[114742,"malbuch460b.js"],[115001,"malbuch460c.js"],[115106,"malkunst590.js"],[115648,"malweihn7180.js"],[116059,"malweihn7230.js"],[116390,"malweich7240.js"],[116934,"malweich7250.js"],[117264,"malszene7260.js"],[118074,"malprofi7590.js"],[118851,"airhockey470.js"],[119128,"zwei480.js"],[119162,"minigolf480.js"],[119439,"schneeball480.js"],[119737,"billard480.js"],[119962,"kissen490.js"],[120308,"gleiter490.js"],[120682,"koch490.js"],[121116,"pxzwei501.js"],[121139,"belohnung311.js"],[121300,"belohnung480.js"],[121383,"einst502.js"],[121424,"pixmal510_bilder.js"],[121736,"pixmal530_bilder.js"],[121858,"pixmal7180_bilder.js"],[121898,"pixmal510.js"],[122500,"druck311.js"],[122682,"zwei580.js"],[122869,"gym550.js"],[123193,"gym550_mathe5.js"],[123461,"gym550_deutsch5.js"],[123665,"gym550_englisch5.js"],[123776,"gym550_nawi5.js"],[124039,"gym550_gesell5.js"],[124273,"gym550_mehr5.js"],[124427,"gym600_mathe6.js"],[124673,"gym600_deutsch6.js"],[124835,"gym600_englisch6.js"],[124988,"gym600_nawi6.js"],[125276,"gym600_gesell6.js"],[125481,"gym630_mathe7.js"],[125762,"gym630_mathe8.js"],[125981,"gym630_deutsch.js"],[126253,"gym630_englisch.js"],[126473,"gym630_nawi7.js"],[126721,"gym630_nawi8.js"],[126961,"gym630_gesell.js"],[127337,"gym630_mehr.js"],[127705,"gym700_5.js"],[128240,"gym700_6a.js"],[128631,"gym700_6b.js"],[128991,"gym720_7a.js"],[129296,"gym720_7b.js"],[129685,"gym720_8a.js"],[129968,"gym720_8b.js"],[130483,"gym730_56.js"],[130700,"gym740_mehr.js"],[130869,"gym740_9.js"],[131255,"gym750_d5.js"],[131384,"gym750_e5.js"],[131590,"gym750_e67.js"],[131685,"gym750_nawi.js"],[131830,"gym750_gesell.js"],[131983,"gym750_mathe.js"],[132254,"gym790_9m.js"],[132566,"gym790_9de.js"],[133005,"gym790_9n.js"],[133418,"gym790_9g.js"],[133805,"gym790_tief.js"],[134099,"gym7100_9.js"],[134277,"gym7130_10m.js"],[134716,"gym7130_10g.js"],[135098,"gym7130_10s.js"],[135317,"k2_610.js"],[135396,"k2_sach610a.js"],[135645,"k2_sach610b.js"],[136140,"k2_deutsch610.js"],[136474,"k2_englisch610.js"],[136639,"k34_650.js"],[136916,"k34_sach650b.js"],[137225,"k34_sach650c.js"],[137654,"k34_deutsch650.js"],[138033,"k34_mehr650.js"],[138705,"lern670.js"],[138781,"werte680.js"],[139203,"kunst680.js"],[139609,"englisch680.js"],[139829,"englisch750.js"],[140027,"kunst690.js"],[140121,"hoeren690.js"],[140263,"werte700.js"],[140533,"kunst700.js"],[140865,"es710.js"],[141320,"mehr710.js"],[141677,"es720.js"],[142189,"mehr730.js"],[142456,"mehr730d.js"],[142560,"mathe740.js"],[142841,"es740.js"],[142925,"es750.js"],[143073,"deutsch740.js"],[143244,"deutsch750.js"],[143460,"spiele760.js"],[143690,"lernen770.js"],[143917,"m4_7100.js"],[144164,"k4_7100.js"],[144527,"musport_7110.js"],[145208,"fit_7130.js"],[145344,"es7130.js"],[145464,"kunst7140.js"],[145508,"lehrplan7140.js"],[145696,"merkblatt7140.js"],[145985,"ratebremse770.js"],[146041,"pixel611.js"],[146077,"px620.js"],[146264,"px_arena.js"],[146657,"px_billard.js"],[146918,"px_koch.js"],[147317,"px_kart.js"],[147677,"px640.js"],[147700,"px_kissen.js"],[148081,"px_autoball.js"],[148376,"px_buddel.js"],[148608,"px_inselab.js"],[148840,"px720.js"],[148959,"px_tennis.js"],[149352,"px_natur.js"],[149916,"px_zweiweg.js"],[150294,"px_takt.js"],[150639,"px_buch.js"],[151014,"px_dorf.js"],[151424,"px_turm770.js"],[151716,"px_schlange770.js"],[151919,"px_bloecke770.js"],[152141,"px_kraft7180.js"],[152592,"px_karriere7180.js"],[152907,"px_tierfreunde7180.js"],[153179,"px_geschichte7180.js"],[153446,"lg800_basis.js"],[153610,"lg800_garten.js"],[153835,"lg800_bahnhof.js"],[154059,"lg800_karte.js"],[154348,"gym800_koord.js"],[154498,"lg810_kombi.js"],[154733,"lg810_buecherei.js"],[154950,"uebung7190.js"],[155236,"uebung7200.js"],[155506,"uebung7210.js"],[155634,"uebung7220.js"],[155936,"uebung7280.js"],[156496,"uebung7281.js"],[156834,"klasse7320.js"],[157352,"klasse7321.js"],[157808,"klasse7322.js"],[158124,"klasse7330.js"],[158422,"klasse7331.js"],[158672,"klasse7332.js"],[158909,"aufg7340.js"],[159343,"neu7340a.js"],[159557,"neu7340b.js"],[159664,"neu7340c.js"],[159806,"lernweg7350.js"],[159902,"lernweg7351.js"],[160056,"lernweg7360.js"],[160215,"kurs7370.js"],[160619,"schreiben7380.js"],[161003,"verkehr7380.js"],[161234,"kl34_7380.js"],[161698,"dicht7390.js"],[161911,"gym7280.js"],[162284,"gym7340.js"],[162431,"gym7341.js"],[162608,"schlitten7280.js"],[162945,"px_comic7290.js"],[163082,"px_comicfig7300.js"],[163391,"px_comicfig7310.js"],[164181,"px_comicfig7320.js"],[164867,"px_kulisse7410.js"],[165080,"px_kulisse7430.js"],[165167,"data_vokabel7420.js"],[165768,"data_vokabel7430.js"],[166013,"vokabel7420.js"],[166251,"reisetag7440.js"],[166365,"bordbuch7440.js"],[166556,"auftrag7440.js"],[166684,"seil7470.js"],[167014,"farbe7470.js"],[167256,"px_party7480.js"],[168241,"frucht7480.js"],[168312,"px_rallye7490.js"],[168797,"px_leucht7490.js"],[169165,"px_turbo7500.js"],[169581,"px_jetpack7500.js"],[169945,"px_flipper7500.js"],[170207,"px_suw7510_kern.js"],[171092,"px_suw7510_gegner.js"],[171469,"px_suw7510_figuren.js"],[171813,"px_suw7510_bild.js"],[172316,"px_suw7510_musik.js"],[172434,"px_suw7510_karte.js"],[172828,"px_suw7520_extra.js"],[172977,"px_suw7510_level.js"],[173118,"px_leg7520_welt.js"],[173178,"px_leg7520_figuren.js"],[173537,"px_leg7520_gegner.js"],[173739,"px_leg7520_kern.js"],[174374,"px_leg7520_bild.js"],[174809,"formen7530.js"],[174990,"lern7530_mathe.js"],[175231,"lern7530_deutsch.js"],[175418,"lern7530_englisch.js"],[175500,"lern7530_sach.js"],[175644,"lern7530_gym5.js"],[175724,"lern7530.js"],[176021,"kv7600_mathe.js"],[176421,"kv7600_deutsch.js"],[176652,"kv7600_englisch.js"],[176762,"kv7600_sach.js"],[176878,"malstart7610.js"],[177046,"einmaleins7620.js"],[177359,"einmaleins7620_aufg.js"],[177581,"einmaleins7620_druck.js"],[177716,"zentrum7630.js"],[177972,"zentrum7630_pm.js"],[178085,"zentrum7630_za.js"],[178179,"zentrum7630_uz.js"],[178277,"zentrum7630_ge.js"],[178360,"zentrum7630_lf.js"],[178458,"mathe7630_mix.js"],[178665,"einmaleins7630.js"],[178804,"zentrum7640.js"],[178993,"zentrum7640_deutsch.js"],[179382,"zentrum7640_sprachen.js"],[179680,"zentrum7640_sach.js"],[179969,"zentrum7640_mehr.js"],[180231,"zentrum7650.js"],[180479,"spiele7650.js"],[180855,"lerntyp7650.js"],[180944,"reise7660.js"],[181417,"flug7660.js"],[181479,"ferien7660.js"],[181834,"funkel7560_kern.js"],[182254,"funkel7560_level.js"],[182596,"funkel7560_bild.js"],[183009,"funkel7570_motive.js"],[183272,"funkel7560.js"],[183793,"druck7360.js"],[183906,"freunde.js"],[184043,"start.js"],[184053,null],[184063,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -28983,9 +29145,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.65.0';
+const APP_VERSION = '7.66.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.66.0", d: "17.12.2026", t: ["Spielhalle: sechs neue Reise-Spiele für lange Fahrten und Flüge: Käsekästchen, Kalaha, Schiffe versenken mit Koordinaten wie B3, Reversi, Würfel-Kniffel und Domino. Gegen das Maskottchen in drei Stufen, die sich anpassen, oder zu zweit auf einem Gerät.", "Würfel-Kniffel: Bei Augen-Summen rechnest du selbst und sammelst Rechensterne. Kalaha übt das Zählen, Domino das Vergleichen und am Ende das Zusammenzählen der Augen.", "Neu: das Ferien-Training. 20 Ferientage mit je fünf kurzen Stationen: Rechnen mit Einmaleins, Deutsch, Englisch oder Spanisch, Lesen und Knobeln, dazu ein Ferien-Auftrag für draußen. Ab drei Stationen gibt es einen Sticker im Sticker-Kalender und Münzen. Die Karte erscheint in den Ferien auf der Startseite.", "20 neue Ferien-Lesetexte mit Fragen und Vorlesen, zum Beispiel über den Flughafen, Vulkane, Delfine, Meeresschildkröten, Silvester in Spanien und die Heiligen Drei Könige.", "Ferienheft zum Ausdrucken: eine Seite pro Ferientag mit Rechnen, Zahlenmauern, Deutsch, Lesen, Englisch oder Spanisch und einem Feld für den eigenen Tag. Die Lösungen stehen hinten im Heft.", "Elternbereich, Flugmodus und Offline: neue Flug-Generalprobe. Sie prüft auf dem Gerät jedes Lernspiel auf jeder Stufe, alle Spiele der Spielekiste und der Spielhalle und das Ferienheft. Am besten im Flugmodus starten."] },
 { v: "7.65.0", d: "17.12.2026", t: ["Neu: die Spielekiste. In jedem Zentrum gibt es im Bereich Spiele neue Spielformen: Bingo, Wortgitter, Buchstaben-Ballons, Zahlen-Labyrinth, Knobel-Figuren, Beweg-Spiele und den Hör-Blitz, bei dem die Aufgaben nur vorgelesen werden. Der Bereich Blitz und Memory heißt jetzt Spiele.", "Einmaleins: Einmaleins-Bingo, Hör-Bingo, Hör-Einmaleins, Reihen-Labyrinth und Aufgaben-Labyrinth, Malkreuz und Mal-Mauer zum Ausfüllen, Rechenketten mit mal und geteilt, Klatsch-Reihen zum Mitmachen und der Einmaleins-Stern, mit dem man die Muster der Endziffern entdeckt.", "Rechnen: Knobel-Figuren mit Rechendreiecken, Zahlenhäusern, Zauberquadraten und Rechenketten, auch als Profi-Stufe, dazu Plus-Minus-Bingo, Ergebnis-Labyrinth, Beweg-Rechnen, Zahlen-Hör-Bingo, Uhren-Bingo und Geld-Bingo. Die bekannten Zahlenmauern und Knobel-Spiele stehen jetzt gesammelt unter Auf deine Art, Knobeln.", "Sprachen: Listening Bingo, Simon says, Word Search und Guess the Word in Englisch, Bingo de escuchar, Simón dice, Sopa de letras und Adivina la palabra in Spanisch. Deutsch: Silben-Hüpfen. Sachunterricht: Körper-Befehle. Jedes Zentrum hat außerdem Paare-Bingo, Wortgitter, Buchstaben-Ballons und Hör-Blitz.", "Neu: Lernen auf deine Art. In jeder Welt gibt es in der Zentren-Leiste die Kachel Auf deine Art. Dort sind alle Angebote nach Sehen, Hören, Bewegen, Lesen und Schreiben, Knobeln und Spielen geordnet, dazu die fünf Lernarten Entdecken, Üben, Wiederholen, Prüfen und Erklären und ein kleiner Test mit fünf Fragen.", "Drei neue Zentren für Klasse 2 und 3 mit 24 Erklärseiten und 14 Druckvorlagen: Zahlen bis 1000 mit Stellenwert-Werkstatt und schriftlichem Rechnen, Wörter und Wortschatz mit Wort-Baukasten, Orientierung und Zeit mit Schatzkarte. Dazu drei neue Werkstatt-Spiele, deren Aufgaben sich auch in passende bekannte Spiele mischen."] },
 { v: "7.64.0", d: "16.12.2026", t: ["Neu in jedem Fach: Lern-Zentren, wie in Mathe. Oben in jeder Welt gibt es jetzt die Leiste Lern-Zentren, insgesamt 16 neue Zentren. Jedes hat Lernen, Ausprobieren, Blitz und Memory, Üben und Drucken.", "Deutsch: Rechtschreib-Tricks (Trick-Finder), Wortarten und Sätze (Satz-Färber zeigt Wortarten in Farbe), ABC, Silben und Laute (ABC-Leiste zum Anhören), Lesen und Schreiben (Geschichten-Würfel mit Schreibplan).", "Englisch: Words mit Picture Dictionary zum Anhören und Sentences mit Sentence Builder. Spanisch: Vocabulario mit Diccionario und Frases y gramática mit Verbtabelle. Wörter und Sätze werden vorgelesen.", "Sachunterricht: Körper und Gesundheit (Körper-Lexikon), Tiere und Pflanzen (Tier-Lexikon), Wasser, Wetter und Technik (Stromkreis-Labor). Allgemeinwissen: Welt-Entdecker mit Länder-Lexikon.", "Kunst: Farben und Kunst mit Farb-Mischer. Musik: Klavier zum Spielen mit zwei alten Kinderliedern. Sport: Bewegungs-Würfel für Pausen. Werte und Normen: Gefühle und Miteinander mit Gefühle-Lexikon.", "Lernen: 129 neue Erklärseiten mit Bildern, Tabellen und Vorlesen. Blitz: eine Minute mit Antwortknöpfen, in Englisch und Spanisch mit Aussprache. Memory mit passenden Paaren.", "Drucken: 75 neue Vorlagen, zum Beispiel Merkblätter, Lückensätze, Sortier-Tabellen, Bilder beschriften, Memory zum Ausschneiden, Verbinden, ABC mit Lücken, Lies genau, Geschichten-Plan und ein Farbkreis zum Anmalen. Aufgabenblätter haben eine Lösungsseite.", "16 neue Werkstatt-Spiele, eines je Zentrum, mit je vier Stufen für Klasse 2 bis 4. Dazu mischen sich die neuen Aufgaben in 133 bekannte Spiele aller Fächer, immer passend zum Thema des Spiels."] },
 { v: "7.63.0", d: "16.12.2026", t: ["Neu in der Mathe-Welt: die Mathe-Zentren. Neben dem Einmaleins gibt es jetzt fünf weitere Zentren: Plus und Minus bis 100, Zahlen bis 100, Uhr und Zeit, Geld sowie Längen und Formen. Jedes hat die Bereiche Lernen, Ausprobieren, Blitz und Memory, Üben und Drucken.", "Lernen: 53 neue Erklärseiten mit Bildern, zum Beispiel Rechenwege am Rechenstrich, über den Zehner, Hilfsaufgaben, die Hundertertafel, Zehner und Einer, halb und Viertel auf der Uhr, Zeitspannen, Münzen und Scheine, Rückgeld, Messen mit dem Lineal, Körper und Flächen. Jede Seite kann vorlesen, und jedes Zentrum hat eine Seite für Eltern.", "Ausprobieren: Rechenwege-Rechner (zeigt zu jeder Aufgabe bis 100 mehrere Wege), Hundertertafel zum Antippen, Uhr zum Stellen, eine Kasse mit Münzen und Scheinen und ein Formen-Lexikon mit Ecken, Kanten und Flächen.", "Blitz und Memory: In jedem Zentrum eine Minute Blitzrechnen mit Rekord und ein Memory mit passenden Paaren, zum Beispiel Uhr und Uhrzeit oder Zahl und Zahlwort.", "Drucken: 25 neue Vorlagen, zum Beispiel Rechenstrich, Zahlenmauern, Hundertertafel mit Lücken, Uhren zum Ablesen und Einzeichnen, eine Bastel-Uhr, Spielgeld, Einkaufen, Würfel- und Quadernetz zum Basteln, Strecken messen und Symmetrie. Aufgabenblätter haben eine Lösungsseite.", "Einmaleins-Zentrum: neuer Bereich Blitz und Memory mit Mal-Blitz, Geteilt-Blitz und Gemischt-Blitz für die eigenen Reihen. Neues Spiel Teilen verstehen: verteilen und aufteilen mit Bildern, Geteiltaufgaben mit Probe, ab Stufe 4 auch Teilen mit Rest.", "Mehr Abwechslung in den Mathe-Spielen: 28 neue Aufgabenformen für Plus und Minus, Zahlen bis 100, Uhr, Geld und Längen, zum Beispiel den passenden Rechenstrich wählen, Rechenwege prüfen, Ausschnitte der Hundertertafel ausfüllen, die Uhr im 24-Stunden-Format, Rückgeld und Längen schätzen. Sie mischen sich in Klasse 2 in die bekannten Spiele.", "Zwei neue Spiele: die Plus-Minus-Werkstatt und die Zahlen-Werkstatt mit allen neuen Aufgabenformen."] },
@@ -29543,6 +29706,7 @@ setView(`<header class="hero">
       ${typeof panHomeCard === 'function' ? safeCard(panHomeCard) : ''}
       ${typeof ubHomeCard === 'function' ? safeCard(ubHomeCard) : ''}
       ${typeof tfrHomeCard === 'function' ? safeCard(tfrHomeCard) : ''}
+      ${typeof ferHomeCard === 'function' ? safeCard(ferHomeCard) : ''}
       ${typeof eswHomeCard === 'function' ? safeCard(eswHomeCard) : ''}
       ${typeof wdhHomeCard === 'function' ? safeCard(wdhHomeCard) : ''}
       ${typeof homeHint === 'function' ? safeCard(homeHint) : ''}
@@ -180776,6 +180940,896 @@ return h.replace(/<\/div><\/section>$/, `<button class="mzt-kachel lty-kachel" d
 };
 })(mztWorldBtn);
 if (typeof eizWorldBtn === 'function') eizWorldBtn = mztWorldBtn;
+
+/*@@src reise7660.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+const RS_DU = '🐧', RS_FARBE = ['#F08A24', '#2F7FD8'];
+const rsIch = () => { const a = (S.profile && S.profile.avatar) || '🙂'; return a === RS_DU ? '🙂' : a; };
+function rsLv(id) { const f = funToday(); if (!isObj(f.rsLv)) f.rsLv = {}; return Math.max(0, Math.min(2, f.rsLv[id] | 0)); }
+function rsLvNeu(id, res) { const f = funToday(), lv = rsLv(id); f.rsLv[id] = Math.max(0, Math.min(2, lv + (res === 'win' ? 1 : res === 'lose' ? -1 : 0))); save(); }
+const rsSterne = lv => '★'.repeat(lv + 1) + '☆'.repeat(2 - lv);
+const rsNamen = modus => modus === 'z' ? [['🟠', 'Spieler 1'], ['🔵', 'Spieler 2']] : [[rsIch(), 'Du'], [RS_DU, M()]];
+const rsDran = n => `${n[0]} <b>${esc(n[1])}</b> ${n[1] === 'Du' ? 'bist' : 'ist'} dran`;
+function rsT(ms, fn) { if (!FUN) return; const t = setTimeout(() => { if (FUN && FUN.alive) fn(); }, ms); FUN.timeouts.push(t); }
+function rsWahl(stage, id, regel, opt, start) {
+const g = FUN_GAMES[id], lv = rsLv(id);
+stage.innerHTML = `<div class="rs rs-wahl"><div class="rs-wbox"><div class="rs-wi">${g.i}</div><h2>${esc(g.t)}</h2><p>${regel}</p>
+    <div class="rs-wk">${opt.allein ? '<button class="btn" data-rs="a">🏆 Allein<small>Schaffst du einen neuen Rekord?</small></button>' : ''}
+      <button class="btn" data-rs="m">${RS_DU} Gegen ${esc(M())}<small>Stufe ${rsSterne(lv)}</small></button>
+      ${opt.zweit ? '<button class="btn ghost" data-rs="z">👫 Zu zweit<small>Abwechselnd auf einem Gerät</small></button>' : ''}</div></div></div>`;
+stage.querySelector('.rs-wk').addEventListener('click', e => { const b = e.target.closest('[data-rs]'); if (!b || !FUN) return; Sound.tap(); start(b.dataset.rs, lv); });
+}
+function rsErgebnis(id, modus, p, namen, was) {
+const w = p[0] === p[1] ? -1 : p[0] > p[1] ? 0 : 1;
+const kopf = w < 0 ? 'Unentschieden!' : `${namen[w][0]} ${esc(namen[w][1])} ${namen[w][1] === 'Du' ? 'hast' : 'hat'} gewonnen!`;
+if (modus === 'm') { FUN.result = w < 0 ? 'draw' : w === 0 ? 'win' : 'lose'; rsLvNeu(id, FUN.result); }
+FUN.note = `${p[0]} : ${p[1]}`;
+return `<p class="res-score">${modus === 'm' ? '' : kopf + ' '}${namen[0][0]} ${p[0]} : ${p[1]} ${namen[1][0]}${was ? ' ' + was : ''}</p>`;
+}
+const rsMsg = (stage, t) => { const e = stage.querySelector('.rs-msg'); if (e) e.innerHTML = t; };
+
+
+function rsKaese(stage) {
+const id = 'kaese';
+rsWahl(stage, id, 'Zieh immer einen Strich zwischen zwei Punkten. Wer den vierten Strich an ein Kästchen setzt, bekommt das Kästchen und ist gleich noch einmal dran. Wer am Ende mehr Kästchen hat, gewinnt.', { zweit: true }, (modus, lv) => {
+const N = modus === 'm' && lv === 2 ? 5 : 4, namen = rsNamen(modus), L = [], B = Array.from({ length: N * N }, () => ({ s: [], p: 0 })), pkt = [0, 0];
+for (let r = 0; r <= N; r++) for (let c = 0; c < N; c++) L.push({ h: 1, r, c, p: 0 });
+for (let r = 0; r < N; r++) for (let c = 0; c <= N; c++) L.push({ h: 0, r, c, p: 0 });
+L.forEach((l, i) => { l.b = (l.h ? [l.r > 0 ? (l.r - 1) * N + l.c : -1, l.r < N ? l.r * N + l.c : -1] : [l.c > 0 ? l.r * N + l.c - 1 : -1, l.c < N ? l.r * N + l.c : -1]).filter(b => b >= 0); l.b.forEach(b => B[b].s.push(i)); });
+const seiten = b => B[b].s.filter(i => L[i].p).length, frei = () => L.map((l, i) => l.p ? -1 : i).filter(i => i >= 0);
+const schliesst = i => L[i].b.filter(b => seiten(b) === 3).length, gefaehrlich = i => L[i].b.some(b => seiten(b) === 2);
+let dran = 0, letzte = -1, busy = false;
+const Z = 100, R0 = 26, W = N * Z + 2 * R0, P = (r, c) => [R0 + c * Z, R0 + r * Z];
+stage.innerHTML = `<div class="rs rs-kaese"><p class="rs-msg"></p><svg class="rs-kb" viewBox="0 0 ${W} ${W}" role="img" aria-label="Spielfeld"></svg><p class="rs-tipp">Tipp: Setz keinen dritten Strich an ein Kästchen, sonst holt es sich der andere.</p></div>`;
+const svg = stage.querySelector('svg');
+function zeichne() {
+let h = '';
+B.forEach((b, k) => { if (!b.p) return; const [x, y] = P(Math.floor(k / N), k % N); h += `<rect x="${x + 7}" y="${y + 7}" width="${Z - 14}" height="${Z - 14}" rx="12" fill="${RS_FARBE[b.p - 1]}" opacity=".2"/><text x="${x + Z / 2}" y="${y + Z / 2 + 15}" text-anchor="middle" font-size="42">${namen[b.p - 1][0]}</text>`; });
+L.forEach((l, i) => { const [x1, y1] = P(l.r, l.c), [x2, y2] = l.h ? P(l.r, l.c + 1) : P(l.r + 1, l.c);
+h += l.p ? `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${RS_FARBE[l.p - 1]}" stroke-width="${i === letzte ? 12 : 8}" stroke-linecap="round"/>`
+: `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#C3D1DF" stroke-width="3" stroke-dasharray="3 10" stroke-linecap="round"/><line class="rs-hit" data-l="${i}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="transparent" stroke-width="38"/>`; });
+for (let r = 0; r <= N; r++) for (let c = 0; c <= N; c++) { const [x, y] = P(r, c); h += `<circle cx="${x}" cy="${y}" r="8" fill="#34405A"/>`; }
+svg.innerHTML = h; funHud(`${namen[0][0]} ${pkt[0]} : ${pkt[1]} ${namen[1][0]}`);
+}
+function zug(i) { const l = L[i]; l.p = dran + 1; letzte = i; let n = 0; l.b.forEach(b => { if (!B[b].p && seiten(b) === 4) { B[b].p = dran + 1; pkt[dran]++; n++; } }); return n; }
+function kette(i) {
+const gesetzt = [i]; L[i].p = 9; let n = 0, weiter = true;
+while (weiter) { weiter = false; for (const k of frei()) if (schliesst(k)) { L[k].p = 9; gesetzt.push(k); n += L[k].b.filter(b => seiten(b) === 4).length; weiter = true; break; } }
+gesetzt.forEach(k => { L[k].p = 0; }); return n;
+}
+function kiZug() {
+const F = frei(), mit = F.filter(schliesst);
+if (mit.length && (lv > 0 || R.chance(.7))) return mit.sort((a, b) => schliesst(b) - schliesst(a))[0];
+const sicher = F.filter(i => !gefaehrlich(i) && !schliesst(i));
+if (sicher.length && (lv > 0 || R.chance(.5))) return R.pick(sicher);
+if (lv === 2) { let best = F[0], bn = 99; for (const i of R.shuffle(F)) { const n = kette(i); if (n < bn) { bn = n; best = i; } } return best; }
+return R.pick(F);
+}
+function weiter() {
+zeichne();
+if (!frei().length) { busy = true; const t = rsErgebnis(id, modus, pkt, namen, 'Kästchen'); rsMsg(stage, 'Alle Striche sind gezogen!'); rsT(1100, () => funEnd(t)); return; }
+if (modus === 'm' && dran === 1) { busy = true; rsMsg(stage, `${RS_DU} ${esc(M())} überlegt …`); rsT(650, () => { const n = zug(kiZug()); if (n) Sound.bad(); else { Sound.tap(); dran = 0; } busy = false; weiter(); }); }
+else { busy = false; rsMsg(stage, rsDran(namen[dran])); }
+}
+svg.addEventListener('click', e => {
+const t = e.target.closest('[data-l]'); if (!t || busy || (modus === 'm' && dran === 1)) return;
+const n = zug(+t.dataset.l); if (n) Sound.good(); else { Sound.tap(); dran = 1 - dran; } weiter();
+});
+weiter();
+});
+}
+
+
+function rsSteine(n) {
+if (!n) return '';
+const P = [[50, 50], [30, 34], [70, 66], [68, 32], [32, 68], [50, 20], [50, 80], [18, 50], [82, 50], [26, 18], [76, 82], [80, 16], [20, 82], [40, 52], [60, 46]], F = ['#9C6ADE', '#2F7FD8', '#E8505B', '#2FA66B', '#F2B705'];
+return P.slice(0, Math.min(n, P.length)).map(([x, y], i) => `<i style="left:${x}%;top:${y}%;background:${F[i % F.length]}"></i>`).join('');
+}
+function rsKalaha(stage) {
+const id = 'kalaha';
+rsWahl(stage, id, 'Nimm alle Steine aus einer Mulde auf deiner Seite und verteile sie einzeln, immer eine Mulde weiter. Landet der letzte Stein in deinem Haus, bist du noch einmal dran. Landet er in einer leeren Mulde auf deiner Seite, bekommst du auch die Steine gegenüber. Wer am Ende mehr Steine im Haus hat, gewinnt.', { zweit: true }, (modus, lv) => {
+const namen = rsNamen(modus), b = Array(14).fill(4); b[6] = 0; b[13] = 0;
+const meine = p => p === 0 ? [0, 1, 2, 3, 4, 5] : [7, 8, 9, 10, 11, 12], haus = p => p === 0 ? 6 : 13;
+let dran = 0, busy = false, neu = -1;
+function saeen(B, i, p) { let n = B[i], k = i; B[i] = 0; while (n) { k = (k + 1) % 14; if (k === haus(1 - p)) continue; B[k]++; n--; }
+const nochmal = k === haus(p); if (!nochmal && meine(p).includes(k) && B[k] === 1 && B[12 - k] > 0) { B[haus(p)] += B[k] + B[12 - k]; B[k] = 0; B[12 - k] = 0; } return nochmal; }
+const leer = B => [0, 1].some(p => meine(p).every(i => !B[i]));
+const abschluss = B => [0, 1].forEach(p => meine(p).forEach(i => { B[haus(p)] += B[i]; B[i] = 0; }));
+function wert(B, p, t) {
+if (t === 0 || leer(B)) { const C = B.slice(); if (leer(C)) abschluss(C); return C[13] - C[6]; }
+let best = p === 1 ? -999 : 999;
+for (const i of meine(p).filter(i => B[i])) { const C = B.slice(), nm = saeen(C, i, p), v = wert(C, nm ? p : 1 - p, t - 1); best = p === 1 ? Math.max(best, v) : Math.min(best, v); }
+return best;
+}
+function kiZug() {
+const Z = meine(1).filter(i => b[i]); if (lv === 0 && R.chance(.5)) return R.pick(Z);
+const t = lv === 0 ? 1 : lv === 1 ? 3 : 5; let best = Z[0], bv = -999;
+for (const i of R.shuffle(Z)) { const C = b.slice(), nm = saeen(C, i, 1), v = wert(C, nm ? 1 : 0, t - 1); if (v > bv) { bv = v; best = i; } }
+return best;
+}
+stage.innerHTML = `<div class="rs rs-kalaha"><p class="rs-msg"></p><div class="rs-kbrett"></div><p class="rs-tipp">${modus === 'z' ? 'Spieler 1 spielt mit den Mulden unten, Spieler 2 mit den Mulden oben.' : 'Deine Mulden sind unten, dein Haus ist rechts.'} Zähl mit: Wo landet der letzte Stein?</p></div>`;
+const brett = stage.querySelector('.rs-kbrett');
+function zeichne(hand) {
+const kann = i => !busy && b[i] > 0 && ((dran === 0 && i < 6) || (modus === 'z' && dran === 1 && i > 6 && i < 13));
+const mulde = i => `<button class="rs-mu${kann(i) ? ' kann' : ''}${i === neu ? ' neu' : ''}" data-m="${i}" ${kann(i) ? '' : 'disabled'} aria-label="${b[i]} Steine"><span class="rs-st">${rsSteine(b[i])}</span><b>${b[i]}</b></button>`;
+const hs = p => `<div class="rs-haus h${p}${neu === haus(p) ? ' neu' : ''}"><small>${namen[p][0]} ${esc(namen[p][1])}</small><span class="rs-st">${rsSteine(b[haus(p)])}</span><b>${b[haus(p)]}</b></div>`;
+brett.innerHTML = hs(1) + `<div class="rs-reihe oben">${[12, 11, 10, 9, 8, 7].map(mulde).join('')}</div><div class="rs-reihe unten">${[0, 1, 2, 3, 4, 5].map(mulde).join('')}</div>` + hs(0);
+funHud(`${namen[0][0]} ${b[6]} : ${b[13]} ${namen[1][0]}${hand ? ` · ✋ ${hand}` : ''}`);
+}
+function spiele(i) {
+busy = true; const p = dran; let n = b[i], k = i; const pfad = []; while (n) { k = (k + 1) % 14; if (k === haus(1 - p)) continue; pfad.push(k); n--; }
+b[i] = 0; neu = -1; let s = 0; zeichne(pfad.length);
+const schritt = () => {
+if (s < pfad.length) { b[pfad[s]]++; neu = pfad[s]; s++; zeichne(pfad.length - s); Sound.tap(); rsT(200, schritt); return; }
+const z = pfad[pfad.length - 1], nochmal = z === haus(p); let fang = 0;
+if (!nochmal && meine(p).includes(z) && b[z] === 1 && b[12 - z] > 0) { fang = b[12 - z] + 1; b[haus(p)] += fang; b[z] = 0; b[12 - z] = 0; }
+if (leer(b)) { abschluss(b); neu = -1; busy = true; zeichne(); const t = rsErgebnis(id, modus, [b[6], b[13]], namen, 'Steine'); rsMsg(stage, 'Eine Seite ist leer. Die übrigen Steine kommen ins eigene Haus.'); rsT(1500, () => funEnd(t)); return; }
+if (fang) { rsMsg(stage, `${namen[p][0]} Gefangen! ${fang} Steine kommen ins Haus.`); Sound.good(); }
+else if (nochmal) { rsMsg(stage, `${namen[p][0]} Der letzte Stein liegt im Haus: noch einmal!`); Sound.good(); }
+if (!nochmal) dran = 1 - p;
+rsT(fang || nochmal ? 1100 : 400, weiter);
+};
+rsT(250, schritt);
+}
+function weiter() {
+busy = false; zeichne();
+if (modus === 'm' && dran === 1) { busy = true; zeichne(); rsMsg(stage, `${RS_DU} ${esc(M())} überlegt …`); rsT(700, () => spiele(kiZug())); }
+else rsMsg(stage, rsDran(namen[dran]));
+}
+brett.addEventListener('click', e => { const t = e.target.closest('[data-m]'); if (!t || busy || t.disabled) return; spiele(+t.dataset.m); });
+weiter();
+});
+}
+
+
+const RS_SV_N = 6, RS_SV_ABC = 'ABCDEF', RS_SV_L = [3, 2, 2, 1, 1];
+const rsFeld = z => RS_SV_ABC[z % RS_SV_N] + (Math.floor(z / RS_SV_N) + 1);
+const rsNb = (z, acht) => { const N = RS_SV_N, x = z % N, y = Math.floor(z / N), o = []; for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) { if (!dx && !dy) continue; if (!acht && dx && dy) continue; const xx = x + dx, yy = y + dy; if (xx >= 0 && xx < N && yy >= 0 && yy < N) o.push(yy * N + xx); } return o; };
+function rsFlotte() {
+const N = RS_SV_N;
+for (let t = 0; t < 500; t++) {
+const F = [], nah = new Set(); let ok = true;
+for (const n of RS_SV_L) {
+let gesetzt = false;
+for (let v = 0; v < 120 && !gesetzt; v++) {
+const h = R.chance(.5), x = R.int(0, h ? N - n : N - 1), y = R.int(0, h ? N - 1 : N - n), Z = Array.from({ length: n }, (_, k) => (y + (h ? 0 : k)) * N + x + (h ? k : 0));
+if (Z.some(z => nah.has(z))) continue;
+Z.forEach(z => { nah.add(z); rsNb(z, true).forEach(k => nah.add(k)); }); F.push({ z: Z, t: 0 }); gesetzt = true;
+}
+if (!gesetzt) { ok = false; break; }
+}
+if (ok) return F;
+}
+return [{ z: [0, 1, 2], t: 0 }, { z: [24, 30], t: 0 }, { z: [10, 16], t: 0 }, { z: [5], t: 0 }, { z: [33], t: 0 }];
+}
+function rsSchuss(F, S0, z) {
+if (S0[z]) return null;
+const s = F.find(x => x.z.includes(z)); if (!s) { S0[z] = 1; return 'wasser'; }
+S0[z] = 2; s.t++;
+if (s.t < s.z.length) return 'treffer';
+s.z.forEach(k => { S0[k] = 3; }); s.z.forEach(k => rsNb(k, true).forEach(n => { if (!S0[n]) S0[n] = 1; })); return 'versenkt';
+}
+function rsSchiffe(stage) {
+const id = 'schiffe', N = RS_SV_N;
+rsWahl(stage, id, 'Jeder hat fünf Schiffe auf einem Feld mit 6 mal 6 Kästchen. Tippe ein Feld beim Gegner an, zum Beispiel B3. Triffst du, darfst du noch einmal. Wer zuerst alle Schiffe versenkt, gewinnt. Schiffe berühren sich nie, auch nicht an den Ecken.', {}, (modus, lv) => {
+let meine = rsFlotte(); const seine = rsFlotte(), aufIhn = Array(36).fill(0), aufMich = Array(36).fill(0);
+let busy = false, laeuft = false;
+const versenkt = F => F.filter(s => s.t === s.z.length).length;
+function brett(S0, F, offen, art) {
+let h = `<div class="rs-sv${art ? ' ' + art : ''}"><span></span>${[...RS_SV_ABC].map(c => `<b>${c}</b>`).join('')}`;
+for (let y = 0; y < N; y++) { h += `<b>${y + 1}</b>`; for (let x = 0; x < N; x++) { const z = y * N + x, s = S0[z], schiff = offen && F.some(sh => sh.z.includes(z));
+h += `<button class="rs-svz s${s}${schiff ? ' schiff' : ''}" data-z="${z}" ${art || s || busy ? 'disabled' : ''} aria-label="${rsFeld(z)}">${s === 1 ? '<i></i>' : s === 2 ? '💥' : s === 3 ? '🔥' : ''}</button>`; } }
+return h + '</div>';
+}
+function zeige(text) {
+if (!laeuft) {
+stage.innerHTML = `<div class="rs rs-schiffe"><p class="rs-msg">So liegen deine Schiffe. Gefällt dir das?</p>${brett(aufMich, meine, true, 'vor')}
+          <div class="rs-knoepfe"><button class="btn ghost" data-sv="neu">🔀 Neu verteilen</button><button class="btn" data-sv="los">⚓ Los geht es</button></div></div>`;
+return;
+}
+stage.innerHTML = `<div class="rs rs-schiffe"><p class="rs-msg">${text || ''}</p><h3>Das Meer von ${esc(M())} <small>versenkt: ${versenkt(seine)} von 5</small></h3>${brett(aufIhn, seine, false, '')}
+        <h3>Deine Schiffe <small>versenkt: ${versenkt(meine)} von 5</small></h3>${brett(aufMich, meine, true, 'klein')}</div>`;
+funHud(`🎯 ${versenkt(seine)} : ${versenkt(meine)} ${RS_DU}`);
+}
+function kiZiel() {
+const S0 = aufMich, offen = [...Array(36).keys()].filter(z => !S0[z]);
+if (lv > 0) {
+const hits = [...Array(36).keys()].filter(z => S0[z] === 2);
+if (hits.length) {
+let kand = [];
+if (hits.length >= 2) { const so = hits.slice().sort((a, b) => a - b), waag = so.every(z => Math.floor(z / N) === Math.floor(so[0] / N)), st = waag ? 1 : N;
+kand = [so[0] - st, so[so.length - 1] + st].filter(z => z >= 0 && z < 36 && !S0[z] && (!waag || Math.floor(z / N) === Math.floor(so[0] / N))); }
+if (!kand.length) kand = hits.flatMap(z => rsNb(z, false)).filter(z => !S0[z]);
+if (kand.length) return R.pick(kand);
+}
+if (lv === 2) { const par = offen.filter(z => (z % N + Math.floor(z / N)) % 2 === 0); if (par.length) return R.pick(par); }
+}
+return R.pick(offen);
+}
+function kiRunde() {
+busy = true; const z = kiZiel(), r = rsSchuss(meine, aufMich, z);
+const t = `${RS_DU} ${esc(M())} zielt auf <b>${rsFeld(z)}</b>: ${r === 'wasser' ? 'Wasser. Jetzt bist du dran!' : r === 'treffer' ? 'Treffer! Noch einmal.' : 'Versenkt! Noch einmal.'}`;
+if (r === 'wasser') Sound.tap(); else Sound.bad();
+if (versenkt(meine) === 5) { zeige(t); const tx = rsErgebnis(id, modus, [versenkt(seine), 5], [[rsIch(), 'Du'], [RS_DU, M()]], 'versenkte Schiffe'); rsT(1400, () => funEnd(tx)); return; }
+if (r === 'wasser') { busy = false; zeige(t); return; }
+zeige(t); rsT(1000, kiRunde);
+}
+stage.addEventListener('click', e => {
+const k = e.target.closest('[data-sv]');
+if (k && !laeuft) { Sound.tap(); if (k.dataset.sv === 'neu') { meine = rsFlotte(); zeige(); } else { laeuft = true; zeige(`${rsDran([rsIch(), 'Du'])}: Tippe ein Feld im Meer von ${esc(M())} an.`); } return; }
+const b = e.target.closest('.rs-sv:not(.klein):not(.vor) [data-z]'); if (!b || !laeuft || busy || b.disabled) return;
+const z = +b.dataset.z, r = rsSchuss(seine, aufIhn, z); if (!r) return;
+const t = `Du zielst auf <b>${rsFeld(z)}</b>: ${r === 'wasser' ? `Wasser. ${esc(M())} ist dran.` : r === 'treffer' ? 'Treffer! Du darfst noch einmal.' : 'Versenkt! Du darfst noch einmal.'}`;
+if (r === 'wasser') Sound.tap(); else Sound.good();
+if (versenkt(seine) === 5) { busy = true; zeige(t); const tx = rsErgebnis(id, modus, [5, versenkt(meine)], [[rsIch(), 'Du'], [RS_DU, M()]], 'versenkte Schiffe'); rsT(1400, () => funEnd(tx)); return; }
+if (r === 'wasser') { busy = true; zeige(t); rsT(1100, kiRunde); } else zeige(t);
+});
+zeige();
+});
+}
+
+
+function rsReversi(stage) {
+const id = 'reversi';
+rsWahl(stage, id, 'Setz deinen Stein so, dass gegnerische Steine zwischen deinem neuen und einem deiner alten Steine liegen, waagerecht, senkrecht oder schräg. Die eingeschlossenen Steine werden umgedreht. Die kleinen Punkte zeigen, wo du setzen kannst. Wer am Ende mehr Steine hat, gewinnt.', { zweit: true }, (modus, lv) => {
+const N = modus === 'm' && lv === 2 ? 8 : 6, namen = rsNamen(modus), b = Array(N * N).fill(0), m = N / 2;
+b[(m - 1) * N + m - 1] = 2; b[m * N + m] = 2; b[(m - 1) * N + m] = 1; b[m * N + m - 1] = 1;
+const D = [[1, 0], [-1, 0], [0, 1], [0, -1], [1, 1], [1, -1], [-1, 1], [-1, -1]];
+function dreht(B, z, p) {
+if (B[z]) return []; const o = 3 - p, x0 = z % N, y0 = Math.floor(z / N), out = [];
+for (const [dx, dy] of D) { const L = []; let x = x0 + dx, y = y0 + dy; while (x >= 0 && x < N && y >= 0 && y < N && B[y * N + x] === o) { L.push(y * N + x); x += dx; y += dy; } if (L.length && x >= 0 && x < N && y >= 0 && y < N && B[y * N + x] === p) out.push(...L); }
+return out;
+}
+const zuege = (B, p) => B.map((_, z) => z).filter(z => dreht(B, z, p).length);
+const setze = (B, z, p) => { const F = dreht(B, z, p); B[z] = p; F.forEach(k => { B[k] = p; }); return F; };
+const ecke = z => [0, N - 1, N * (N - 1), N * N - 1].includes(z);
+const gw = z => { const x = z % N, y = Math.floor(z / N), rand = x === 0 || y === 0 || x === N - 1 || y === N - 1, nah = (x <= 1 || x >= N - 2) && (y <= 1 || y >= N - 2);
+return ecke(z) ? 100 : nah && !rand ? -40 : nah ? -15 : rand ? 8 : 1; };
+const bew = B => B.reduce((s, v, z) => s + (v === 2 ? gw(z) : v === 1 ? -gw(z) : 0), 0);
+function kiZug() {
+const Z = zuege(b, 2);
+if (lv === 0) return R.chance(.6) ? R.pick(Z) : Z.slice().sort((a, c) => dreht(b, c, 2).length - dreht(b, a, 2).length)[0];
+if (lv === 1) { const E = Z.filter(ecke); if (E.length) return R.pick(E); return Z.map(z => [z, dreht(b, z, 2).length + gw(z) / 8 + Math.random()]).sort((a, c) => c[1] - a[1])[0][0]; }
+let best = Z[0], bv = -1e9;
+for (const z of Z) { const C = b.slice(); setze(C, z, 2); const G = zuege(C, 1); let v = 1e9; if (!G.length) v = bew(C) + 30; else for (const g of G) { const E = C.slice(); setze(E, g, 1); v = Math.min(v, bew(E)); } v += Math.random(); if (v > bv) { bv = v; best = z; } }
+return best;
+}
+let dran = 0, busy = false, letzte = -1, gedreht = [];
+stage.innerHTML = `<div class="rs rs-reversi"><p class="rs-msg"></p><div class="rs-rv" style="--n:${N}"></div></div>`;
+const feld = stage.querySelector('.rs-rv'), zahl = p => b.filter(v => v === p).length;
+function zeichne() {
+const Z = busy || (modus === 'm' && dran === 1) ? [] : zuege(b, dran + 1);
+feld.innerHTML = b.map((v, z) => `<button class="rs-rvz${z === letzte ? ' letzt' : ''}" data-z="${z}" ${Z.includes(z) ? '' : 'disabled'} aria-label="Feld ${z + 1}">${v ? `<span class="rs-stein p${v}${gedreht.includes(z) ? ' dreh' : ''}"></span>` : Z.includes(z) ? '<i></i>' : ''}</button>`).join('');
+funHud(`${namen[0][0]} ${zahl(1)} : ${zahl(2)} ${namen[1][0]}`);
+}
+function ende() { busy = true; zeichne(); const t = rsErgebnis(id, modus, [zahl(1), zahl(2)], namen, 'Steine'); rsMsg(stage, 'Keiner kann mehr setzen. Zählt eure Steine!'); rsT(1500, () => funEnd(t)); }
+function weiter() {
+const p = dran + 1;
+if (!zuege(b, p).length) { if (!zuege(b, 3 - p).length) return ende(); rsMsg(stage, `${namen[dran][0]} ${esc(namen[dran][1])} ${namen[dran][1] === 'Du' ? 'kannst nicht setzen und musst' : 'kann nicht setzen und muss'} aussetzen.`); dran = 1 - dran; busy = true; zeichne(); rsT(1400, () => { busy = false; weiter(); }); return; }
+if (modus === 'm' && dran === 1) { busy = true; zeichne(); rsMsg(stage, `${RS_DU} ${esc(M())} überlegt …`); rsT(750, () => { const z = kiZug(); gedreht = setze(b, z, 2); letzte = z; Sound.tap(); dran = 0; busy = false; weiter(); }); return; }
+busy = false; zeichne(); rsMsg(stage, rsDran(namen[dran]));
+}
+feld.addEventListener('click', e => { const t = e.target.closest('[data-z]'); if (!t || busy || t.disabled) return; const z = +t.dataset.z; gedreht = setze(b, z, dran + 1); letzte = z; Sound.good(); dran = 1 - dran; weiter(); });
+weiter();
+});
+}
+
+
+const RS_KAT = [['1', 'Einer', 'Nur die Einser zählen'], ['2', 'Zweier', 'Nur die Zweier zählen'], ['3', 'Dreier', 'Nur die Dreier zählen'], ['4', 'Vierer', 'Nur die Vierer zählen'], ['5', 'Fünfer', 'Nur die Fünfer zählen'], ['6', 'Sechser', 'Nur die Sechser zählen'],
+['3p', 'Dreierpasch', 'Drei gleiche: alle Augen zählen'], ['4p', 'Viererpasch', 'Vier gleiche: alle Augen zählen'], ['fh', 'Full House', 'Drei gleiche und zwei gleiche: 25'], ['ks', 'Kleine Straße', 'Vier in einer Folge: 30'],
+['gs', 'Große Straße', 'Fünf in einer Folge: 40'], ['kn', 'Kniffel', 'Fünf gleiche: 50'], ['ch', 'Chance', 'Alle Augen zählen']];
+const RS_SUMME = ['1', '2', '3', '4', '5', '6', '3p', '4p', 'ch'];
+function rsPunkte(k, W) {
+const c = [0, 0, 0, 0, 0, 0, 0]; W.forEach(w => c[w]++); const sum = W.reduce((a, x) => a + x, 0), max = Math.max(...c), set = new Set(W);
+if (/^[1-6]$/.test(k)) return c[+k] * +k;
+if (k === '3p') return max >= 3 ? sum : 0;
+if (k === '4p') return max >= 4 ? sum : 0;
+if (k === 'fh') return c.includes(3) && c.includes(2) ? 25 : 0;
+if (k === 'ks') return [[1, 2, 3, 4], [2, 3, 4, 5], [3, 4, 5, 6]].some(f => f.every(x => set.has(x))) ? 30 : 0;
+if (k === 'gs') return [[1, 2, 3, 4, 5], [2, 3, 4, 5, 6]].some(f => f.every(x => set.has(x))) ? 40 : 0;
+if (k === 'kn') return max === 5 ? 50 : 0;
+return sum;
+}
+function rsKarteSumme(K) { const oben = ['1', '2', '3', '4', '5', '6'].reduce((s, k) => s + (K[k] || 0), 0), bonus = oben >= 63 ? 35 : 0; return { oben, bonus, ges: oben + bonus + ['3p', '4p', 'fh', 'ks', 'gs', 'kn', 'ch'].reduce((s, k) => s + (K[k] || 0), 0) }; }
+function rsKiHalten(W, frei) {
+const c = [0, 0, 0, 0, 0, 0, 0]; W.forEach(w => c[w]++); const set = new Set(W);
+if (frei.includes('gs') || frei.includes('ks')) { const f = [[2, 3, 4, 5], [3, 4, 5, 6], [1, 2, 3, 4]].find(f => f.every(x => set.has(x))); if (f) { const u = new Set(); return W.map(w => { if (f.includes(w) && !u.has(w)) { u.add(w); return true; } return false; }); } }
+let best = 6, bn = 0; for (let v = 6; v >= 1; v--) if (c[v] > bn) { bn = c[v]; best = v; }
+return W.map(w => w === best);
+}
+function rsKiKat(W, frei) {
+let best = null, bv = -99;
+for (const k of frei) { const p = rsPunkte(k, W); let v = p;
+if (/^[1-6]$/.test(k)) v = p / +k >= 3 ? p + 10 : p - 3;
+else if (k === 'ch') v = p >= 22 ? p - 4 : p - 16;
+else if (k === '3p' || k === '4p') v = p ? p - 2 : -1;
+else if (!p) v = -1;
+if (v > bv) { bv = v; best = k; } }
+if (bv <= 0) for (const k of ['1', 'kn', '2', 'gs', '4p', '3', 'fh', 'ks', '3p', '4', '5', '6', 'ch']) if (frei.includes(k)) return k;
+return best;
+}
+const RS_AUGEN = { 1: [[50, 50]], 2: [[27, 27], [73, 73]], 3: [[27, 27], [50, 50], [73, 73]], 4: [[27, 27], [73, 27], [27, 73], [73, 73]], 5: [[27, 27], [73, 27], [50, 50], [27, 73], [73, 73]], 6: [[27, 24], [73, 24], [27, 50], [73, 50], [27, 76], [73, 76]] };
+const rsWuerfelSVG = n => `<svg viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="20" fill="#FFFFFF" stroke="#34405A" stroke-width="5"/>${(RS_AUGEN[n] || []).map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9.5" fill="#34405A"/>`).join('')}</svg>`;
+function rsKniffel(stage) {
+const id = 'kniffel';
+rsWahl(stage, id, 'Du hast in jeder Runde drei Würfe. Tippe Würfel an, die du behalten willst. Dann trägst du die Augen in eine freie Zeile ein. Nach 13 Runden zählt alles zusammen. Bei Summen darfst du selbst rechnen und sammelst Rechensterne.', { allein: true, zweit: true }, (modus) => {
+const namen = modus === 'a' ? [[rsIch(), 'Du']] : rsNamen(modus), ki = modus === 'm', K = namen.map(() => ({})), rs = namen.map(() => [0, 0]);
+let dran = 0, runde = 1, W = [1, 2, 3, 4, 5], halt = [false, false, false, false, false], wurf = 0, busy = false, frage = null;
+const frei = p => RS_KAT.map(k => k[0]).filter(k => K[p][k] === undefined);
+stage.innerHTML = '<div class="rs rs-kniffel"><p class="rs-msg"></p><div class="rs-wue"></div><div class="rs-wk2"></div><div class="rs-karte"></div></div>';
+function zeichne() {
+const mensch = !(ki && dran === 1), kannWerfen = mensch && !busy && !frage && wurf < 3;
+stage.querySelector('.rs-wue').innerHTML = W.map((w, i) => `<button class="rs-wf${halt[i] ? ' halt' : ''}" data-w="${i}" ${mensch && wurf && wurf < 3 && !busy && !frage ? '' : 'disabled'} aria-label="Würfel ${w}${halt[i] ? ', gehalten' : ''}">${wurf ? rsWuerfelSVG(w) : '<span>?</span>'}${halt[i] ? '<em>halten</em>' : ''}</button>`).join('');
+stage.querySelector('.rs-wk2').innerHTML = frage ? `<div class="rs-frage"><b>Rechne selbst: Wie viele Punkte sind das?</b><span>${frage.text}</span><div class="mzt-bein">${frage.ein || '&nbsp;'}</div>
+          <div class="mzt-bpad">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(d => `<button data-d="${d}">${d}</button>`).join('')}<button data-d="weg">⌫</button><button data-d="0">0</button><button class="ok" data-d="ok">OK</button></div></div>`
+: `<button class="btn" data-k="wurf" ${kannWerfen ? '' : 'disabled'}>🎲 Würfeln ${wurf < 3 ? `(noch ${3 - wurf})` : ''}</button>`;
+const zeile = ([k, t, d]) => `<tr><th title="${esc(d)}">${t}<small>${esc(d)}</small></th>${namen.map((_, p) => { const v = K[p][k];
+if (v !== undefined) return `<td class="fest">${v}</td>`;
+if (p === dran && mensch && wurf && !busy && !frage) { const pt = rsPunkte(k, W); return `<td><button class="rs-kat${pt ? '' : ' null'}" data-kat="${k}">${pt}</button></td>`; }
+return '<td></td>'; }).join('')}</tr>`;
+const sum = namen.map((_, p) => rsKarteSumme(K[p]));
+stage.querySelector('.rs-karte').innerHTML = `<table><tr><th>Runde ${runde} von 13</th>${namen.map((n, p) => `<th class="${p === dran ? 'dran' : ''}">${n[0]} ${esc(n[1])}</th>`).join('')}</tr>
+        ${RS_KAT.slice(0, 6).map(zeile).join('')}<tr class="zw"><th>Oben zusammen<small>Ab 63 gibt es 35 Bonuspunkte</small></th>${sum.map(s => `<td>${s.oben}${s.bonus ? ' +35' : ''}</td>`).join('')}</tr>
+        ${RS_KAT.slice(6).map(zeile).join('')}<tr class="zw ges"><th>Gesamt</th>${sum.map(s => `<td>${s.ges}</td>`).join('')}</tr></table>`;
+funHud(namen.map((n, p) => `${n[0]} ${sum[p].ges}`).join(' : '));
+}
+function werfen(dann) {
+busy = true; wurf++; let n = 0; const roll = () => { W = W.map((w, i) => halt[i] ? w : R.int(1, 6)); zeichne(); if (++n < 6) rsT(70, roll); else { busy = false; Sound.tap(); zeichne(); if (dann) dann(); } };
+roll();
+}
+function eintragen(k) {
+const p = dran; K[p][k] = rsPunkte(k, W); Sound.good();
+if (frei(namen.length - 1).length === 0 && p === namen.length - 1) return ende();
+dran = (dran + 1) % namen.length; if (dran === 0) runde++;
+W = [1, 2, 3, 4, 5]; halt = halt.map(() => false); wurf = 0;
+rsMsg(stage, ki && dran === 1 ? `${RS_DU} ${esc(M())} ist dran.` : namen.length > 1 ? rsDran(namen[dran]) + ': Würfel!' : 'Würfel!');
+zeichne(); if (ki && dran === 1) rsT(700, kiZug);
+}
+function kiZug() {
+const f = frei(1);
+const schritt = () => werfen(() => {
+const k = rsKiKat(W, f), p = rsPunkte(k, W);
+if (wurf >= 3 || ['kn', 'gs'].includes(k) && p || (k === 'fh' && p) || (k === 'ks' && p && !f.includes('gs'))) { rsMsg(stage, `${RS_DU} ${esc(M())} trägt ${p} bei ${RS_KAT.find(x => x[0] === k)[1]} ein.`); rsT(1200, () => eintragen(k)); return; }
+halt = rsKiHalten(W, f); zeichne(); rsT(800, schritt);
+});
+schritt();
+}
+function ende() {
+busy = true; zeichne(); const sum = namen.map((_, p) => rsKarteSumme(K[p]).ges); FUN.score = sum[0];
+const rsTxt = namen.map((n, p) => !(ki && p === 1) && rs[p][1] ? `${n[0]} ⭐ Rechensterne: ${rs[p][0]} von ${rs[p][1]} Summen richtig gerechnet` : '').filter(Boolean).join(' · ');
+const t = (namen.length > 1 ? rsErgebnis(id, modus, sum, namen, 'Punkte') : `<p class="res-score">${sum[0]} Punkte</p>`) + (rsTxt ? `<p class="res-score">${rsTxt}</p>` : '');
+rsMsg(stage, 'Alle 13 Runden sind gespielt!'); rsT(1300, () => funEnd(t));
+}
+stage.addEventListener('click', e => {
+if (busy || (ki && dran === 1)) return;
+const d = e.target.closest('[data-d]');
+if (d && frage) { const v = d.dataset.d;
+if (v === 'weg') frage.ein = frage.ein.slice(0, -1);
+else if (v === 'ok') { if (!frage.ein) return; const ok = +frage.ein === frage.soll; rs[dran][1]++; if (ok) { rs[dran][0]++; Sound.good(); rsMsg(stage, `⭐ Richtig gerechnet: ${frage.soll} Punkte!`); } else { Sound.bad(); rsMsg(stage, `Fast! Es sind ${frage.soll} Punkte: ${frage.text}`); } const k = frage.k; frage = null; eintragen(k); return; }
+else if (frage.ein.length < 2) frage.ein += v;
+zeichne(); return; }
+const w = e.target.closest('[data-w]'); if (w && !w.disabled) { halt[+w.dataset.w] = !halt[+w.dataset.w]; Sound.tap(); zeichne(); return; }
+const b = e.target.closest('[data-k="wurf"]'); if (b && !b.disabled) { werfen(() => { if (wurf >= 3) rsMsg(stage, 'Das war der letzte Wurf. Wähle eine Zeile!'); }); return; }
+const k = e.target.closest('[data-kat]');
+if (k) { const kat = k.dataset.kat, pt = rsPunkte(kat, W);
+if (RS_SUMME.includes(kat) && pt > 0) { const z = /^[1-6]$/.test(kat) ? W.filter(x => x === +kat) : W; frage = { k: kat, soll: pt, ein: '', text: z.join(' + ') }; rsMsg(stage, `${RS_KAT.find(x => x[0] === kat)[1]}: Zähl die Augen zusammen.`); zeichne(); return; }
+eintragen(kat); }
+});
+rsMsg(stage, namen.length > 1 ? rsDran(namen[0]) + ': Würfel!' : 'Würfel!'); zeichne();
+});
+}
+
+
+const RS_PIPS = { 0: [], 1: [[50, 50]], 2: [[25, 25], [75, 75]], 3: [[25, 25], [50, 50], [75, 75]], 4: [[25, 25], [75, 25], [25, 75], [75, 75]], 5: [[25, 25], [75, 25], [50, 50], [25, 75], [75, 75]], 6: [[25, 22], [75, 22], [25, 50], [75, 50], [25, 78], [75, 78]] };
+const rsStein = ([a, b]) => `<svg viewBox="0 0 200 100" aria-label="${a} und ${b}"><rect x="3" y="3" width="194" height="94" rx="16" fill="#FFFDF7" stroke="#34405A" stroke-width="5"/><line x1="100" y1="14" x2="100" y2="86" stroke="#34405A" stroke-width="4"/>${[a, b].map((n, h) => RS_PIPS[n].map(([x, y]) => `<circle cx="${h * 100 + x}" cy="${y}" r="9" fill="#34405A"/>`).join('')).join('')}</svg>`;
+function rsDomino(stage) {
+const id = 'domino';
+rsWahl(stage, id, 'Leg einen Stein an, wenn eine Hälfte die gleiche Augenzahl hat wie ein Ende der Schlange. Passt nichts, ziehst du einen Stein vom Stapel. Wer zuerst keine Steine mehr hat, gewinnt. Geht gar nichts mehr, gewinnt, wer weniger Augen übrig hat.', {}, (modus, lv) => {
+const alle = []; for (let a = 0; a <= 6; a++) for (let c = a; c <= 6; c++) alle.push([a, c]);
+const stapel = R.shuffle(alle), hand = [stapel.splice(0, 7), stapel.splice(0, 7)], kette = [];
+let dran = 0, busy = false, wahl = -1, passen = 0;
+const enden = () => kette.length ? [kette[0][0], kette[kette.length - 1][1]] : null;
+const passt = s => { const e = enden(); if (!e) return ['r']; const o = []; if (s[0] === e[0] || s[1] === e[0]) o.push('l'); if (s[0] === e[1] || s[1] === e[1]) o.push('r'); return o; };
+function lege(p, i, seite) {
+const s = hand[p].splice(i, 1)[0], e = enden(); passen = 0;
+if (!e) kette.push(s.slice()); else if (seite === 'l') kette.unshift(s[1] === e[0] ? [s[0], s[1]] : [s[1], s[0]]); else kette.push(s[0] === e[1] ? [s[0], s[1]] : [s[1], s[0]]);
+}
+const augen = p => hand[p].reduce((s, x) => s + x[0] + x[1], 0);
+stage.innerHTML = '<div class="rs rs-domino"><p class="rs-msg"></p><div class="rs-dgeg"></div><div class="rs-dkette"></div><div class="rs-dknopf"></div><div class="rs-dhand"></div></div>';
+function zeichne() {
+const e = enden(), meinZug = dran === 0 && !busy;
+stage.querySelector('.rs-dgeg').innerHTML = `${RS_DU} ${esc(M())}: ${hand[1].length} ${hand[1].length === 1 ? 'Stein' : 'Steine'} <span>${'▮'.repeat(hand[1].length)}</span> · Stapel: ${stapel.length}`;
+stage.querySelector('.rs-dkette').innerHTML = kette.length ? kette.map((s, i) => `<span class="rs-ds${i === 0 || i === kette.length - 1 ? ' ende' : ''}">${rsStein(s)}</span>`).join('') : '<p>Leg den ersten Stein!</p>';
+const geht = hand[0].map(s => passt(s).length > 0);
+stage.querySelector('.rs-dhand').innerHTML = hand[0].map((s, i) => `<button class="rs-ds${geht[i] && meinZug ? ' geht' : ''}${i === wahl ? ' wahl' : ''}" data-h="${i}" ${meinZug ? '' : 'disabled'}>${rsStein(s)}</button>`).join('');
+let k = '';
+if (meinZug && wahl >= 0) k = `<button class="btn" data-s="l">◀ Links an die ${e[0]}</button><button class="btn" data-s="r">Rechts an die ${e[1]} ▶</button>`;
+else if (meinZug && !geht.some(Boolean)) k = stapel.length ? '<button class="btn" data-s="ziehen">➕ Einen Stein ziehen</button>' : '<button class="btn ghost" data-s="passen">Passen</button>';
+stage.querySelector('.rs-dknopf').innerHTML = k;
+funHud(`${rsIch()} ${hand[0].length} · ${hand[1].length} ${RS_DU}`);
+}
+function pruefeEnde() {
+if (!hand[0].length || !hand[1].length || passen >= 2) {
+busy = true; zeichne(); const a = [augen(0), augen(1)];
+let txt, p;
+if (!hand[0].length) { p = [1, 0]; txt = 'Du hast alle Steine angelegt!'; }
+else if (!hand[1].length) { p = [0, 1]; txt = `${esc(M())} hat alle Steine angelegt.`; }
+else { p = [a[1], a[0]]; txt = `Nichts geht mehr. Deine Augen: ${hand[0].map(s => s[0] + s[1]).join(' + ') || 0} = ${a[0]}. Augen von ${esc(M())}: ${a[1]}. Weniger gewinnt.`; }
+rsMsg(stage, txt); const t = rsErgebnis(id, 'm', p, [[rsIch(), 'Du'], [RS_DU, M()]], '') + `<p class="res-score">${txt}</p>`; rsT(1800, () => funEnd(t)); return true;
+}
+return false;
+}
+function kiZug() {
+const M0 = hand[1].map((s, i) => [i, passt(s)]).filter(x => x[1].length);
+if (!M0.length) {
+if (stapel.length) { hand[1].push(stapel.pop()); rsMsg(stage, `${RS_DU} ${esc(M())} zieht einen Stein.`); zeichne(); rsT(700, kiZug); return; }
+passen++; rsMsg(stage, `${RS_DU} ${esc(M())} kann nicht anlegen und passt.`); if (pruefeEnde()) return; dran = 0; busy = false; zeichne(); return;
+}
+const zahl = n => hand[1].filter(s => s[0] === n || s[1] === n).length;
+const w = lv === 0 ? R.pick(M0) : M0.map(x => [x, hand[1][x[0]][0] + hand[1][x[0]][1] + (lv === 2 ? 2 * (zahl(hand[1][x[0]][0]) + zahl(hand[1][x[0]][1])) + (hand[1][x[0]][0] === hand[1][x[0]][1] ? 4 : 0) : 0)]).sort((a, c) => c[1] - a[1])[0][0];
+const s = hand[1][w[0]]; lege(1, w[0], R.pick(w[1])); Sound.tap(); rsMsg(stage, `${RS_DU} ${esc(M())} legt ${s[0]} und ${s[1]} an. Du bist dran!`);
+if (pruefeEnde()) return; dran = 0; busy = false; zeichne();
+}
+function kiDran() { dran = 1; busy = true; wahl = -1; zeichne(); rsT(800, kiZug); }
+stage.addEventListener('click', e => {
+if (busy || dran !== 0) return;
+const s = e.target.closest('[data-s]');
+if (s) { const a = s.dataset.s;
+if (a === 'ziehen') { hand[0].push(stapel.pop()); Sound.tap(); rsMsg(stage, 'Du hast einen Stein gezogen.'); zeichne(); return; }
+if (a === 'passen') { passen++; rsMsg(stage, 'Du passt.'); if (!pruefeEnde()) kiDran(); return; }
+if (wahl >= 0 && passt(hand[0][wahl]).includes(a)) { lege(0, wahl, a); wahl = -1; Sound.good(); if (!pruefeEnde()) kiDran(); } return; }
+const h = e.target.closest('[data-h]'); if (!h) return;
+const i = +h.dataset.h, o = passt(hand[0][i]);
+if (!o.length) { Sound.bad(); rsMsg(stage, `Dieser Stein passt nicht. Die Enden sind ${enden().join(' und ')}.`); wahl = -1; zeichne(); return; }
+const e0 = enden();
+if (o.length === 1 || !e0 || e0[0] === e0[1]) { lege(0, i, o[0]); wahl = -1; Sound.good(); if (!pruefeEnde()) kiDran(); return; }
+wahl = i; rsMsg(stage, 'Der Stein passt an beide Enden. Wo willst du ihn anlegen?'); zeichne();
+});
+rsMsg(stage, 'Du fängst an. Leg einen beliebigen Stein!'); zeichne();
+});
+}
+
+
+Object.assign(FUN_GAMES, {
+kaese: { c: 'reise', t: 'Käsekästchen', d: 'Striche ziehen und Kästchen schließen, gegen {M} oder zu zweit.', i: '✏️', wins: 1 },
+kalaha: { c: 'reise', t: 'Kalaha', d: 'Steine verteilen und mitzählen, gegen {M} oder zu zweit.', i: '🟣', wins: 1 },
+schiffe: { c: 'reise', t: 'Schiffe versenken', d: 'Finde die Schiffe von {M} mit Koordinaten wie B3.', i: '🚢', wins: 1 },
+reversi: { c: 'reise', t: 'Reversi', d: 'Steine einschließen und umdrehen, gegen {M} oder zu zweit.', i: '⚫', wins: 1 },
+kniffel: { c: 'reise', t: 'Würfel-Kniffel', d: 'Würfeln, Augen zählen, Punkte sammeln: allein, gegen {M} oder zu zweit.', i: '🎲' },
+domino: { c: 'reise', t: 'Domino', d: 'Augen vergleichen und anlegen gegen {M}.', i: '🧱', wins: 1 }
+});
+Object.assign(FUN_IMPL, { kaese: rsKaese, kalaha: rsKalaha, schiffe: rsSchiffe, reversi: rsReversi, kniffel: rsKniffel, domino: rsDomino });
+if (!FUN_CATS.some(c => c[0] === 'reise')) FUN_CATS.splice(1, 0, ['reise', '✈️ Reise-Spiele, auch zu zweit']);
+
+if (typeof BLW_FUN_ID !== 'undefined') ['kaese', 'kalaha', 'schiffe', 'reversi', 'kniffel', 'domino'].forEach(id => { BLW_FUN_ID[id] = 'brett'; });
+if (typeof BLW_ZWEI !== 'undefined') ['kaese', 'kalaha', 'reversi', 'kniffel'].forEach(id => BLW_ZWEI.add('fun:' + id));
+
+/*@@src flug7660.js@@*/
+
+
+
+
+
+
+
+var FLG = null;
+function flgHTML() {
+return `<section class="card" id="flgsec"><h2>🧪 Flug-Generalprobe</h2>
+    <p class="muted">Prüft auf diesem Gerät jedes Lernspiel auf jeder Stufe, alle Spiele der Spielekiste und der Spielhalle und die Ferien-Seiten. Am besten vorher den Flugmodus einschalten. Dauert etwa eine Minute, der Spielstand bleibt unverändert.</p>
+    <div id="flgres"><button class="btn sm" data-act="flglauf">🧪 Generalprobe starten</button></div></section>`;
+}
+const flgPause = () => new Promise(r => setTimeout(r, 0));
+async function flgLauf() {
+const box = document.getElementById('flgres'); if (!box || FLG) return;
+const snap = JSON.stringify(S), Gvor = G, t0 = Date.now(), fehl = [], z = { spiele: 0, aufg: 0, kiste: 0, halle: 0, seiten: 0 };
+FLG = 1;
+const stand = (p, t) => { box.innerHTML = `<p class="muted">${t}</p><div class="flg-bar"><i style="width:${Math.round(p * 100)}%"></i></div>`; };
+try {
+const ids = Object.keys(GAMES).filter(id => typeof GAMES[id].gen === 'function');
+for (let i = 0; i < ids.length; i++) {
+const id = ids[i], g = GAMES[id], max = Math.max(1, Math.min(g.max || 4, 5)); z.spiele++;
+for (let lv = 1; lv <= max; lv++) {
+try { G = newG('game', id, { lv }); const q = g.gen(ctxFor(id, lv)); z.aufg++; if (!q || !q.prompt || !q.kind) fehl.push(`${g.t || id} (Stufe ${lv}): keine Aufgabe`); }
+catch (e) { z.aufg++; fehl.push(`${g.t || id} (Stufe ${lv}): ${String((e && e.message) || e).slice(0, 80)}`); }
+}
+if (i % 12 === 0) { stand(i / ids.length * .8, `Lernspiele: ${i} von ${ids.length}`); await flgPause(); }
+}
+if (typeof spkListe === 'function' && typeof MZT_Z !== 'undefined') {
+const wo = ['eiz'].concat(Object.keys(MZT_Z));
+for (let k = 0; k < wo.length; k++) {
+spkListe(wo[k]).forEach(e => { z.kiste++;
+try {
+if (e[0] === 'hoer') { const q = e[4](); if (!q || q.a == null) fehl.push(`Spielekiste ${e[1]}: keine Frage`); return; }
+const S0 = { wo: wo[k], typ: e[0], titel: e[1], cfg: typeof e[4] === 'function' ? e[4]() : {}, heim() { }, fehler: 0, ok: 0, fertig: false };
+SPK_TYP[e[0]].neu(S0); const h = SPK_TYP[e[0]].html(S0); if (!h || /undefined|NaN/.test(h)) fehl.push(`Spielekiste ${e[1]}: Anzeige fehlerhaft`);
+} catch (x) { fehl.push(`Spielekiste ${e[1]}: ${String((x && x.message) || x).slice(0, 80)}`); }
+});
+stand(.8 + k / wo.length * .15, `Spielekiste: ${wo[k]}`); await flgPause();
+}
+}
+Object.keys(FUN_GAMES).forEach(id => { z.halle++; if (typeof FUN_IMPL[id] !== 'function') fehl.push(`Spielhalle ${FUN_GAMES[id].t}: fehlt`); });
+if (typeof ferSeite === 'function') for (let n = 1; n <= FER_N; n++) { z.seiten++; try { const h = ferSeite(n) + ferLoesung(n); if (/undefined|NaN/.test(h)) fehl.push(`Ferienheft Tag ${n}: fehlerhaft`); } catch (e) { fehl.push(`Ferienheft Tag ${n}: ${String((e && e.message) || e).slice(0, 80)}`); } }
+} finally {
+const alt = JSON.parse(snap); Object.keys(S).forEach(k => { if (!(k in alt)) delete S[k]; }); Object.assign(S, alt); G = Gvor; FLG = null; save();
+}
+const sek = Math.max(1, Math.round((Date.now() - t0) / 1000)), offline = navigator.onLine === false;
+box.innerHTML = `<p class="off-sum ${fehl.length ? 'warn' : 'ok'}">${fehl.length ? `⚠️ ${fehl.length} ${fehl.length === 1 ? 'Stelle braucht' : 'Stellen brauchen'} einen Blick` : '✅ Alles bereit für den Flug'}</p>
+    <ul class="off-list"><li class="ok"><span>🎮</span><div><b>${z.spiele} Lernspiele, ${z.aufg} Aufgaben erzeugt</b><small>jedes Spiel auf jeder Stufe</small></div></li>
+      <li class="ok"><span>🎲</span><div><b>${z.kiste} Spiele der Spielekiste</b><small>Spielfeld aufgebaut und gezeichnet</small></div></li>
+      <li class="ok"><span>🕹️</span><div><b>${z.halle} Spiele in der Spielhalle</b><small>alle vorhanden</small></div></li>
+      ${z.seiten ? `<li class="ok"><span>🏖️</span><div><b>${z.seiten} Seiten im Ferienheft</b><small>mit Lösungen</small></div></li>` : ''}
+      <li class="${offline ? 'ok' : 'warn'}"><span>${offline ? '✈️' : '📶'}</span><div><b>${offline ? 'Ohne Internet geprüft' : 'Mit Internet geprüft'}</b><small>${offline ? 'Damit ist gezeigt: Alles läuft im Flugmodus.' : 'Für den echten Beweis: Flugmodus einschalten und noch einmal prüfen.'} Dauer: ${sek} ${sek === 1 ? 'Sekunde' : 'Sekunden'}.</small></div></li>
+      ${fehl.slice(0, 12).map(f => `<li class="warn"><span>⚠️</span><div><b>${esc(f)}</b></div></li>`).join('')}</ul>
+    <button class="btn ghost sm" data-act="flglauf">Noch einmal prüfen</button>`;
+return { fehl, z, sek };
+}
+Object.assign(ACT, { flglauf: () => { Sound.tap(); flgLauf(); } });
+if (typeof offSectionHTML === 'function') { const f = offSectionHTML; offSectionHTML = function () { return f.apply(this, arguments) + flgHTML(); }; }
+
+/*@@src ferien7660.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+const FER_N = 20;
+const FER_STICKER = ['🐬', '🌋', '🏖️', '🐚', '✈️', '⛵', '🌴', '🦀', '🐢', '☀️', '🍦', '🎄', '🎆', '👑', '⭐', '🌊', '🐠', '🪁', '🏝️', '🎉'];
+const FER_ST = [['r', '🧮', 'Rechnen'], ['d', '✏️', 'Deutsch'], ['s', '🗣️', 'Sprache'], ['l', '📖', 'Lesen'], ['k', '🧩', 'Knobeln'], ['a', '☀️', 'Ferien-Auftrag']];
+const FER_LERN = ['r', 'd', 's', 'l', 'k'];
+
+const FER_LESEN = [
+['✈️', 'Am Flughafen', 'Am Flughafen ist viel los. Zuerst gibt man die großen Koffer ab. Sie fahren auf einem Band davon und kommen in den Bauch des Flugzeugs. Danach wird das Handgepäck durchleuchtet. So sieht man, was in den Taschen ist. Dann wartet man am Ausgang, bis das Flugzeug bereit ist. Wer aus dem Fenster schaut, sieht Tankwagen, kleine Gepäckwagen und viele Flugzeuge.',
+[['Wohin kommen die großen Koffer?', 'in den Bauch des Flugzeugs', ['in die Küche', 'zum Piloten ins Cockpit']], ['Was passiert mit dem Handgepäck?', 'Es wird durchleuchtet.', ['Es wird gewaschen.', 'Es wird verschenkt.']], ['Was sieht man aus dem Fenster?', 'Tankwagen und Flugzeuge', ['Kühe und Schafe', 'Schiffe im Hafen']]]],
+['🧳', 'Koffer packen', 'Vor einer Reise packt man den Koffer. Am besten schreibt man vorher eine Liste. Dann vergisst man nichts. Die Kleidung kommt nach unten, schwere Schuhe kommen an den Rand. Die Zahnbürste und ein Lieblingsbuch dürfen nicht fehlen. In die Tasche für das Flugzeug kommen Dinge für unterwegs: etwas zu trinken, ein Spiel und eine warme Jacke. Im Flugzeug kann es nämlich kühl sein.',
+[['Was hilft, damit man nichts vergisst?', 'eine Liste', ['ein Regenschirm', 'ein Würfel']], ['Warum braucht man im Flugzeug eine Jacke?', 'Es kann kühl sein.', ['Es schneit im Flugzeug.', 'Die Fenster sind offen.']], ['Wohin kommen schwere Schuhe?', 'an den Rand', ['ganz oben auf die Kleidung', 'in die Hosentasche']]]],
+['🛫', 'Warum fliegt ein Flugzeug?', 'Ein Flugzeug ist sehr schwer. Trotzdem fliegt es. Das liegt an den Flügeln. Sie sind oben gewölbt. Wenn das Flugzeug schnell fährt, strömt Luft an den Flügeln vorbei und drückt sie nach oben. Die Triebwerke schieben das Flugzeug kräftig nach vorn. Erst auf einer langen Startbahn wird es schnell genug, um abzuheben. Dann fliegt es hoch über den Wolken.',
+[['Was drückt die Flügel nach oben?', 'die Luft', ['das Wasser', 'der Pilot']], ['Was schiebt das Flugzeug nach vorn?', 'die Triebwerke', ['die Räder', 'die Fenster']], ['Wo fliegt das Flugzeug oben?', 'über den Wolken', ['unter der Erde', 'im Meer']]]],
+['🌋', 'Vulkane', 'Ein Vulkan ist ein Berg mit einem Loch oben. Tief unter der Erde ist es so heiß, dass Gestein flüssig wird. Dieses flüssige Gestein heißt Lava. Bricht ein Vulkan aus, fließt die Lava heraus. Wenn sie abkühlt, wird sie hart und dunkel. Viele Inseln sind so entstanden. Der höchste Berg von Spanien ist ein Vulkan auf einer Insel. Er heißt Teide.',
+[['Wie heißt das flüssige Gestein?', 'Lava', ['Sand', 'Kakao']], ['Was passiert, wenn Lava abkühlt?', 'Sie wird hart.', ['Sie wird zu Wasser.', 'Sie wird bunt wie ein Regenbogen.']], ['Wie heißt der höchste Berg von Spanien?', 'Teide', ['Zugspitze', 'Brocken']]]],
+['🏝️', 'Inseln', 'Eine Insel ist ein Stück Land, um das herum Wasser ist. Man kommt nur mit dem Schiff oder mit dem Flugzeug hin. Manche Inseln sind so klein, dass nur ein Leuchtturm darauf steht. Andere sind so groß, dass dort Städte, Berge und Wälder Platz haben. Auch in Deutschland gibt es Inseln, zum Beispiel in der Nordsee und in der Ostsee.',
+[['Was ist um eine Insel herum?', 'Wasser', ['eine Mauer', 'eine Wüste']], ['Wie kommt man auf eine Insel?', 'mit dem Schiff oder dem Flugzeug', ['nur mit dem Fahrrad', 'mit der Straßenbahn']], ['Wo gibt es in Deutschland Inseln?', 'in der Nordsee und in der Ostsee', ['im Rathaus', 'auf dem Mond']]]],
+['🌊', 'Warum ist das Meer salzig?', 'Wer im Meer badet, merkt es sofort: Das Wasser schmeckt salzig. Das Salz kommt aus den Steinen an Land. Der Regen löst winzige Mengen davon, und Flüsse bringen sie ins Meer. Die Sonne lässt Wasser verdunsten, das Salz aber bleibt zurück. So ist das Meer über sehr lange Zeit salzig geworden. Meerwasser darf man nicht trinken. Es macht noch durstiger.',
+[['Woher kommt das Salz im Meer?', 'aus den Steinen an Land', ['aus den Wolken', 'von den Fischen']], ['Was bleibt zurück, wenn Wasser verdunstet?', 'das Salz', ['der Sand', 'die Wellen']], ['Warum soll man Meerwasser nicht trinken?', 'Es macht noch durstiger.', ['Es ist zu süß.', 'Es ist zu warm.']]]],
+['🐬', 'Delfine', 'Delfine leben im Meer, aber sie sind keine Fische. Sie sind Säugetiere wie wir. Sie atmen Luft durch ein Loch oben auf dem Kopf. Deshalb müssen sie immer wieder auftauchen. Delfine leben in Gruppen und rufen sich mit Pfiffen. Beim Schlafen ruht immer nur eine Hälfte ihres Gehirns. Die andere Hälfte passt auf, dass sie weiter atmen.',
+[['Was sind Delfine?', 'Säugetiere', ['Fische', 'Vögel']], ['Warum tauchen Delfine immer wieder auf?', 'Sie müssen Luft atmen.', ['Sie wollen sich sonnen.', 'Sie suchen Muscheln.']], ['Wie rufen sich Delfine?', 'mit Pfiffen', ['mit Trommeln', 'mit Zetteln']]]],
+['🐢', 'Meeresschildkröten', 'Meeresschildkröten schwimmen durch alle warmen Meere. Statt Füßen haben sie Flossen. Zum Eierlegen kommen die Weibchen nachts an den Strand. Sie graben ein Loch in den Sand und legen viele Eier hinein. Die Sonne wärmt den Sand. Nach etwa zwei Monaten schlüpfen die kleinen Schildkröten und krabbeln schnell zum Meer. Meeresschildkröten können sehr alt werden.',
+[['Was haben Meeresschildkröten statt Füßen?', 'Flossen', ['Flügel', 'Räder']], ['Wohin legen sie ihre Eier?', 'in ein Loch im Sand', ['in ein Vogelnest', 'auf einen Baum']], ['Wohin krabbeln die Kleinen nach dem Schlüpfen?', 'zum Meer', ['in die Berge', 'in eine Höhle im Wald']]]],
+['🎄', 'Weihnachten in Spanien', 'In Spanien feiern viele Familien am Abend des 24. Dezember. Dieser Abend heißt Nochebuena, das heißt gute Nacht. Es gibt ein großes Essen und zum Nachtisch oft Turrón. Das ist eine süße Leckerei aus Mandeln und Honig. Geschenke bringen in vielen Familien aber erst die Heiligen Drei Könige, in der Nacht zum 6. Januar.',
+[['Wie heißt der Abend des 24. Dezember auf Spanisch?', 'Nochebuena', ['Buenos días', 'Hasta luego']], ['Woraus ist Turrón?', 'aus Mandeln und Honig', ['aus Kartoffeln', 'aus Fisch']], ['Wann kommen in vielen Familien die Geschenke?', 'in der Nacht zum 6. Januar', ['am 1. Mai', 'zu Ostern']]]],
+['🍇', 'Silvester', 'Am 31. Dezember endet das Jahr. Um Mitternacht beginnt ein neues. In Deutschland stoßen viele Menschen an und schauen sich das Feuerwerk an. In Spanien isst man um Mitternacht zwölf Weintrauben, eine bei jedem Glockenschlag. Das soll Glück für die zwölf Monate bringen. Haustiere haben vor dem Krach oft Angst. Sie bleiben besser drinnen.',
+[['Wann beginnt das neue Jahr?', 'um Mitternacht', ['am Mittag', 'am Morgen']], ['Wie viele Weintrauben isst man in Spanien?', 'zwölf', ['drei', 'hundert']], ['Warum bleiben Haustiere drinnen?', 'Sie haben Angst vor dem Krach.', ['Sie mögen keine Trauben.', 'Draußen ist es zu warm.']]]],
+['👑', 'Die Heiligen Drei Könige', 'Am 6. Januar ist der Dreikönigstag. Eine alte Geschichte erzählt von drei weisen Männern. Sie folgten einem hellen Stern und brachten dem Jesuskind Geschenke. Bei uns ziehen um diese Zeit Kinder als Sternsinger von Haus zu Haus. Sie sammeln Geld für Kinder in Not und schreiben einen Segen an die Tür. In Spanien gibt es große Umzüge mit Musik und Süßigkeiten.',
+[['Wann ist der Dreikönigstag?', 'am 6. Januar', ['am 24. Dezember', 'am 1. April']], ['Wem folgten die drei Weisen?', 'einem hellen Stern', ['einem Regenbogen', 'einem Hund']], ['Wofür sammeln die Sternsinger Geld?', 'für Kinder in Not', ['für ein neues Fahrrad', 'für Süßigkeiten']]]],
+['❄️', 'Der kürzeste Tag', 'Im Winter wird es bei uns früh dunkel. Um den 21. Dezember ist der kürzeste Tag des Jahres. Danach werden die Tage langsam wieder länger, jeden Tag ein kleines bisschen. Im Süden, zum Beispiel in Spanien, ist es im Winter meistens wärmer als bei uns. Dort steht die Sonne höher am Himmel. Darum reisen im Winter viele Menschen in den Süden.',
+[['Wann ist der kürzeste Tag des Jahres?', 'um den 21. Dezember', ['am 1. Juli', 'an Ostern']], ['Was passiert danach?', 'Die Tage werden länger.', ['Es wird immer dunkler.', 'Am nächsten Tag ist Sommer.']], ['Warum ist es im Süden wärmer?', 'Die Sonne steht dort höher.', ['Dort gibt es mehr Heizungen.', 'Dort gibt es nie Wolken.']]]],
+['☀️', 'Sonne und Haut', 'Die Sonne macht gute Laune und schenkt uns Wärme. Ihre Strahlen können der Haut aber schaden. Dann bekommt man einen Sonnenbrand. Darum cremt man sich mit Sonnencreme ein, setzt einen Hut auf und trägt ein Shirt. In der Mittagszeit ist die Sonne am stärksten. Dann spielt man besser im Schatten. Wer viel draußen ist, muss auch viel trinken.',
+[['Was bekommt man, wenn die Sonne der Haut schadet?', 'einen Sonnenbrand', ['einen Schnupfen', 'einen Muskelkater']], ['Wann ist die Sonne am stärksten?', 'in der Mittagszeit', ['am Abend', 'in der Nacht']], ['Was schützt vor Sonnenbrand?', 'Sonnencreme und ein Hut', ['ein Eis', 'eine Taschenlampe']]]],
+['🐚', 'Muscheln am Strand', 'Am Strand findet man viele Muscheln. Früher hat in jeder Muschel ein kleines Tier gewohnt. Es hatte einen weichen Körper und baute sich die harte Schale als Schutz. Muschelschalen gibt es in vielen Farben und Formen. Manche sind rund, andere sind lang und schmal. Hält man eine große Schneckenschale ans Ohr, hört man ein Rauschen wie vom Meer.',
+[['Wofür war die harte Schale da?', 'zum Schutz', ['zum Schwimmen', 'zum Fliegen']], ['Wie war der Körper des Tieres?', 'weich', ['aus Holz', 'aus Glas']], ['Was hört man an einer großen Schneckenschale?', 'ein Rauschen', ['ein Lied', 'eine Klingel']]]],
+['⭐', 'Sterne im Winter', 'In klaren Winternächten sieht man besonders viele Sterne. Manche bilden Bilder am Himmel. Sie heißen Sternbilder. Im Winter sieht man abends den Orion. Er sieht aus wie ein Jäger mit einem Gürtel aus drei hellen Sternen in einer Reihe. Der Polarstern zeigt immer nach Norden. Früher fanden Seeleute mit ihm den Weg.',
+[['Wie heißen Bilder aus Sternen?', 'Sternbilder', ['Sternschnuppen', 'Sternfrüchte']], ['Woran erkennt man den Orion?', 'an drei hellen Sternen in einer Reihe', ['an einem roten Mond', 'an einem Regenbogen']], ['Wohin zeigt der Polarstern?', 'nach Norden', ['nach Süden', 'nach unten']]]],
+['🍌', 'Bananen', 'Bananen wachsen in warmen Ländern, auch auf Inseln im Atlantik. Die Pflanze sieht aus wie ein Baum, ist aber eine riesige Staude. Die Bananen hängen in großen Büscheln daran. Erstaunlich: Sie wachsen mit der Spitze nach oben, zum Licht hin. Darum sind sie krumm. Geerntet werden sie, wenn sie noch grün sind. Auf dem langen Weg zu uns werden sie gelb.',
+[['Was ist die Bananenpflanze?', 'eine riesige Staude', ['ein Kaktus', 'ein Tannenbaum']], ['Warum sind Bananen krumm?', 'Sie wachsen zum Licht nach oben.', ['Sie werden mit der Hand gebogen.', 'Der Wind biegt sie.']], ['Welche Farbe haben Bananen bei der Ernte?', 'grün', ['blau', 'schwarz']]]],
+['🕐', 'Eine Stunde früher', 'Wenn man weit reist, kann die Uhrzeit am Ziel anders sein. Auf den Kanarischen Inseln und in England ist es eine Stunde früher als bei uns. Ist es in Deutschland 10 Uhr, ist es dort erst 9 Uhr. Darum stellt man nach der Landung die Uhr um. Ganz weit weg, zum Beispiel in Amerika, ist der Unterschied noch viel größer.',
+[['Wie spät ist es dort, wenn es bei uns 10 Uhr ist?', '9 Uhr', ['11 Uhr', '12 Uhr']], ['Was macht man nach der Landung?', 'die Uhr umstellen', ['den Koffer verschenken', 'sofort schlafen gehen']], ['Wo ist der Unterschied noch größer?', 'in Amerika', ['in der Nachbarstadt', 'im Garten']]]],
+['📮', 'Eine Postkarte schreiben', 'Aus den Ferien schreibt man gern eine Postkarte. Vorne ist ein schönes Bild. Hinten ist die linke Seite für den Text. Rechts steht die Adresse: der Name, die Straße mit Hausnummer, die Postleitzahl und der Ort. Oben rechts klebt man die Marke. Dann wirft man die Karte in den gelben Kasten der Post. Ein paar Tage später freut sich jemand zu Hause.',
+[['Wohin schreibt man die Adresse?', 'auf die rechte Seite', ['vorne auf das Bild', 'auf die linke Seite']], ['Wohin klebt man die Marke?', 'oben rechts', ['unten links', 'in die Mitte']], ['Was ist vorne auf der Postkarte?', 'ein schönes Bild', ['die Adresse', 'gar nichts']]]],
+['⚓', 'Im Hafen', 'Im Hafen liegen viele Boote. Segelboote haben einen hohen Mast. Damit ein Boot nicht wegtreibt, wird es mit Seilen festgebunden. Draußen auf dem Meer wirft man einen Anker. Am Ende der Hafenmauer steht oft ein Leuchtturm. Nachts leuchtet sein Licht weit über das Wasser. So finden die Schiffe sicher den Weg in den Hafen.',
+[['Was haben Segelboote?', 'einen hohen Mast', ['ein Dach aus Ziegeln', 'vier Räder']], ['Was wirft man draußen auf dem Meer?', 'einen Anker', ['einen Ball', 'eine Angel aus Holz']], ['Wozu leuchtet der Leuchtturm?', 'damit Schiffe den Weg finden', ['damit Fische schlafen', 'damit das Wasser warm wird']]]],
+['🏠', 'Wieder zu Hause', 'Die Ferien gehen zu Ende. Zu Hause riecht alles ein bisschen anders. Jetzt packt man den Koffer aus und erzählt von der Reise. Mit Fotos kann man ein Ferienbuch basteln. Unter jedes Bild schreibt man einen Satz. Bald beginnt die Schule wieder. Dann gibt es viel zu erzählen, und man sieht die Freundinnen und Freunde wieder.',
+[['Was kann man mit Fotos basteln?', 'ein Ferienbuch', ['einen Drachen', 'ein Vogelhaus']], ['Was schreibt man unter jedes Bild?', 'einen Satz', ['eine Rechnung', 'eine Telefonnummer']], ['Was beginnt bald wieder?', 'die Schule', ['der Sommer', 'die Reise']]]]
+];
+const FER_AUFTRAG = [
+['🪟', 'Fenster-Blick', 'Schau aus dem Fenster, im Auto, im Zug oder im Flugzeug. Zähle zehn Dinge, die du siehst, und sag sie laut.'],
+['📮', 'Postkarte', 'Schreib eine Postkarte an jemanden, den du magst. Mal ein kleines Bild dazu.'],
+['🔎', 'Buchstaben-Jagd', 'Finde fünf Dinge, die mit B anfangen. Danach fünf Dinge mit S.'],
+['🍳', 'Küchenhilfe', 'Hilf heute beim Kochen oder Backen. Miss eine Zutat selbst ab: Wie viel Gramm oder wie viele Löffel?'],
+['🎲', 'Spiele-Abend', 'Spiel mit deiner Familie ein Spiel, zum Beispiel ein Reise-Spiel aus der Spielhalle zu zweit oder ein Brettspiel.'],
+['📚', 'Lesezeit', 'Lies 15 Minuten in einem Buch. Erzähl danach, was passiert ist.'],
+['🤸', 'Beweg dich', 'Mach 20 Hampelmänner, 10 Kniebeugen und hüpfe 15 Mal auf einem Bein. Zähl laut mit!'],
+['🎨', 'Ferienbild', 'Mal deinen schönsten Ferienmoment bis jetzt. Schreib einen Satz darunter.'],
+['🗣️', 'Neues Wort', 'Lerne ein neues Wort auf Englisch oder Spanisch. Benutze es heute dreimal.'],
+['🔢', 'Zahlen-Jagd', 'Finde fünf Zahlen, die größer als 100 sind: auf Schildern, Hausnummern oder Preisen.'],
+['⏰', 'Uhr-Detektiv', 'Schau heute fünfmal auf eine Uhr und sag jedes Mal genau, wie spät es ist.'],
+['🛒', 'Rechnen beim Einkaufen', 'Rechne beim Einkaufen mit: Was kosten zwei Dinge zusammen? Wie viel Geld bekommt man zurück?'],
+['🌤️', 'Wetterbericht', 'Wie ist das Wetter heute? Schreib drei passende Wörter auf und schätze, wie warm es ist.'],
+['🧩', 'Rätsel erfinden', 'Denk dir ein Rätsel aus und lass jemanden raten. Zum Beispiel: Es ist gelb, krumm und schmeckt süß.'],
+['💛', 'Etwas Nettes', 'Sag heute drei Menschen etwas Nettes. Wie haben sie geguckt?'],
+['🐚', 'Schätze sammeln', 'Sammle drei kleine Schätze, zum Beispiel Steine, Blätter oder Muscheln. Sortiere sie nach Größe.'],
+['👣', 'Schritte messen', 'Miss mit deinen Schritten, wie lang ein Zimmer oder ein Weg ist. Wie viele Schritte sind es?'],
+['🎵', 'Lied der Ferien', 'Sing ein Lied in einer anderen Sprache oder denk dir ein eigenes Ferienlied aus.'],
+['📸', 'Foto-Geschichte', 'Such dir ein Foto vom Tag aus. Erzähl die Geschichte dazu in fünf Sätzen.'],
+['🏆', 'Ferien-Rückblick', 'Was war dein schönster Ferientag? Erzähl es jemandem und mal ein Bild dazu.']
+];
+var FER = { tag: 0, spielTag: 0, lesen: null, neu: '' };
+function ferS() {
+if (!isObj(S.fer)) S.fer = {};
+const s = S.fer; if (!isObj(s.tage)) s.tage = {}; if (!isObj(s.datum)) s.datum = {};
+return s;
+}
+const ferModus = () => (S.settings && S.settings.fer) || 'auto';
+function ferFerien(d = new Date()) {
+try { if (typeof tfrOn === 'function' && tfrOn() && typeof tfrNr === 'function' && tfrNr(dayKey(d))) return true; } catch (e) { }
+try { if (typeof schFrei === 'function') { const f = schFrei(d); if (f && /ferien/i.test(f.n || '')) return true; } } catch (e) { }
+return false;
+}
+function ferTagHeute(merken) {
+const s = ferS(), k = dayKey(); if (s.datum[k]) return s.datum[k];
+const n = Math.min(FER_N, Object.keys(s.datum).length + 1);
+if (merken && Object.keys(s.datum).length < FER_N) { s.datum[k] = n; save(); }
+return n;
+}
+const ferMaxTag = () => Math.max(1, ...Object.values(ferS().datum).map(Number).filter(n => n > 0));
+const ferT = n => { const s = ferS(); if (!isObj(s.tage[n])) s.tage[n] = { st: {} }; if (!isObj(s.tage[n].st)) s.tage[n].st = {}; return s.tage[n]; };
+const ferLernZahl = n => FER_LERN.filter(k => ferT(n).st[k]).length;
+function ferErledigt(n, st) {
+const T = ferT(n); if (T.st[st]) return;
+T.st[st] = 1; const z = ferLernZahl(n);
+if (z >= 3 && !T.sticker) { T.sticker = 1; S.coins = (S.coins || 0) + 3; FER.neu = `${FER_STICKER[(n - 1) % FER_N]} Ferien-Sticker für Tag ${n}! Du bekommst 3 Münzen.`; }
+if (z === FER_LERN.length && !T.gold) { T.gold = 1; S.coins = (S.coins || 0) + 2; FER.neu = `🌟 Gold-Sticker für Tag ${n}! Alle fünf Lern-Stationen geschafft. Noch 2 Münzen dazu.`; }
+save();
+}
+
+
+function ferIds(z) {
+const L = z === 'eiz' ? (typeof EIZ_UEBEN !== 'undefined' ? EIZ_UEBEN : []) : ((typeof MZT_Z !== 'undefined' && MZT_Z[z] && MZT_Z[z].ueben) || []);
+return [...new Set(L.flatMap(x => x[1] || []))].filter(id => GAMES[id] && typeof GAMES[id].gen === 'function' && !GAMES[id].type && klStatus(id) === 'ok');
+}
+function ferAuffuellen(L, w, n) { const P = MIX_POOL().filter(id => GAMES[id].w === w); for (let i = 0; L.length < n && P.length && i < 50; i++) L.push(R.pick(P)); return R.shuffle(L).slice(0, n); }
+function ferThema(n, st) {
+const kl = klasse();
+if (st === 'r') { const Z = kl >= 3 ? ['zt', 'pm', 'uz', 'ge', 'lf'] : ['pm', 'uz', 'za', 'ge', 'lf']; return Z[(n - 1) % Z.length]; }
+if (st === 'd') return ['drs', 'dab', 'dle', 'dwa', 'dww'][(n - 1) % 5];
+if (st === 's') return ['ewo', 'svo', 'esa', 'sgr'][(n - 1) % 4];
+return '';
+}
+const ferZName = z => z === 'eiz' ? 'Einmaleins' : (typeof MZT_Z !== 'undefined' && MZT_Z[z]) ? (MZT_Z[z].kurz || MZT_Z[z].t) : '';
+function ferPool(n, st) {
+const z = ferThema(n, st), kl = klasse(); let L = [];
+if (st === 'r') { const a = kl >= 2 ? ferIds('eiz') : []; if (a.length) L = L.concat(R.sample(a, Math.min(3, a.length))); }
+const b = ferIds(z); if (b.length) L = L.concat(R.sample(b, Math.min(6 - L.length, b.length)));
+return ferAuffuellen(L, st === 'r' ? 'mathe' : st === 'd' ? 'deutsch' : (n - 1) % 2 ? 'spanisch' : 'englisch', 6);
+}
+function ferUnterzeile(n, st) {
+if (st === 'r') return (klasse() >= 2 ? 'Einmaleins und ' : '') + ferZName(ferThema(n, 'r'));
+if (st === 'd' || st === 's') return ferZName(ferThema(n, st));
+if (st === 'l') return FER_LESEN[(n - 1) % FER_LESEN.length][1];
+if (st === 'k') { const e = ferSpiel(n); return e ? e[2][1] : ''; }
+const a = ferAuftrag(n); return a[1];
+}
+function ferSpiele() {
+if (typeof spkListe !== 'function' || typeof MZT_Z === 'undefined') return [];
+const kl = klasse(), Z = (kl >= 2 ? ['eiz'] : []).concat(Object.keys(MZT_Z).filter(id => { const k = MZT_Z[id].kl || [1, 4]; return kl >= k[0] && kl <= k[1]; }));
+return Z.flatMap(wo => spkListe(wo).map((e, i) => [wo, i, e]).filter(([, , e]) => ['knobel', 'labyrinth', 'gitter', 'ballons', 'stern', 'bingo'].includes(e[0]) && !/Hör|Listening|escuchar/.test(e[1])));
+}
+function ferSpiel(n) {
+const L = ferSpiele(); if (!L.length) return null;
+const typ = ['knobel', 'labyrinth', 'gitter', 'bingo', 'ballons'][(n - 1) % 5], T = L.filter(x => x[2][0] === typ), A = T.length ? T : L;
+return A[(Math.floor((n - 1) / 5) + 2 * n) % A.length];
+}
+function ferAuftrag(n) {
+try { if (typeof tfrOn === 'function' && tfrOn() && typeof tfrNr === 'function' && n === ferTagHeute(false)) { const nr = tfrNr(); if (nr) return tfrMission(nr); } } catch (e) { }
+return FER_AUFTRAG[(n - 1) % FER_AUFTRAG.length];
+}
+
+
+function ferHomeCard() {
+if (ferModus() === 'aus' || (ferModus() !== 'immer' && !ferFerien())) return '';
+const s = ferS(), n = ferTagHeute(false), z = s.datum[dayKey()] ? ferLernZahl(n) : 0;
+return `<button class="card wdh-card fer-card" data-act="feropen"><span class="wdh-ci" aria-hidden="true">🏖️</span>
+    <span class="wdh-ct"><small>Ferien-Training</small><b>Ferientag ${n} von ${FER_N}${z ? `: ${z} von 5 geschafft` : ''}</b><span>Jeden Tag ein bisschen Rechnen, Deutsch, Sprache, Lesen und Knobeln. Ab drei Stationen gibt es einen Sticker!</span></span>
+    <span class="wdh-cn" aria-hidden="true">▶</span></button>`;
+}
+
+
+function showFER(tag) {
+try { MZT.sp = null; } catch (e) { }
+const heute = ferTagHeute(true), n = Math.max(1, Math.min(FER_N, tag || FER.tag || heute)); FER.tag = n;
+const T = ferT(n), z = ferLernZahl(n), max = Math.max(ferMaxTag(), heute);
+const stationen = FER_ST.map(([k, i, t]) => `<button class="fer-st${T.st[k] ? ' ok' : ''}${k === 'a' ? ' extra' : ''}" data-act="ferst" data-st="${k}"><span class="fer-si">${T.st[k] ? '✅' : i}</span><b>${t}</b><small>${esc(ferUnterzeile(n, k) || '')}</small></button>`).join('');
+const kal = Array.from({ length: FER_N }, (_, i) => { const d = i + 1, t = ferS().tage[d], frei = d <= max;
+return `<button class="fer-k${t && t.gold ? ' gold' : ''}${t && t.sticker ? ' st' : ''}${d === n ? ' sel' : ''}" data-act="fertag" data-n="${d}" ${frei ? '' : 'disabled'} aria-label="Ferientag ${d}">${t && t.sticker ? FER_STICKER[i] : frei ? d : '🔒'}</button>`; }).join('');
+const sticker = Object.values(ferS().tage).filter(t => t && t.sticker).length;
+setView(`<header class="pagehead"><div class="wrap">${backBtn('ferback')}
+      <div><h1>🏖️ Ferien-Training</h1><p>Jeden Tag ein bisschen, dann bleibt alles frisch. Ab drei Stationen gibt es einen Sticker.</p></div><div class="art">${ART.sach || ART.mathe || ''}</div></div></header>
+    <main class="wrap fer">
+      ${FER.neu ? `<p class="notice-box fer-neu">${esc(FER.neu)}</p>` : ''}
+      <section class="card fer-tag"><h2>${FER_STICKER[n - 1]} Ferientag ${n} <small>${z} von 5 Lern-Stationen${T.gold ? ' · Gold-Sticker!' : T.sticker ? ' · Sticker geschafft!' : ''}</small></h2>
+        <div class="fer-sts">${stationen}</div>
+        ${n !== heute ? `<p class="muted">Du schaust gerade Tag ${n} an. <button class="btn ghost sm" data-act="fertag" data-n="${heute}">Zu heute, Tag ${heute}</button></p>` : ''}</section>
+      <section class="card"><h2>📅 Sticker-Kalender <small>${sticker} von ${FER_N} Stickern</small></h2><div class="fer-kal">${kal}</div>
+        <p class="muted">Jeden Tag, an dem du das Ferien-Training öffnest, kommt ein neuer Ferientag dazu. Verpasste Stationen kannst du nachholen.</p></section>
+      <section class="card"><h2>🖨️ Ferienheft zum Ausdrucken</h2><p class="muted">Eine Seite pro Ferientag mit Rechnen, Zahlenmauern, Deutsch, Lesen und Englisch oder Spanisch. Gut für die Reise, wenn der Bildschirm Pause hat. Lösungen sind hinten dabei.</p>
+        <div class="eiz-leiste"><button class="btn" data-act="ferdruck" data-w="tag">📄 Seite für Tag ${n}</button><button class="btn ghost" data-act="ferdruck" data-w="alle">📚 Ganzes Heft (${FER_N} Tage)</button></div></section>
+    </main>`, 'sach');
+if (FER.neu) { try { confetti(); Sound.win(); } catch (e) { } FER.neu = ''; }
+}
+function ferStation(st) {
+const n = FER.tag || ferTagHeute(true);
+if (st === 'r' || st === 'd' || st === 's') {
+const pool = ferPool(n, st); if (!pool.length) { toast('Dafür gibt es in deiner Klasse noch keine Aufgaben.'); return; }
+Sound.unlock(); if (typeof lsAus === 'function') lsAus();
+G = newG('mix', 'mix', { g: { t: `Ferientag ${n}: ${FER_ST.find(x => x[0] === st)[2]}`, w: null }, n: pool.length, back: null, pool, fer: { n, st } });
+nextQuestion(); return;
+}
+if (st === 'l') { FER.lesen = { n, a: [], o: FER_LESEN[(n - 1) % FER_LESEN.length][3].map(([, a, f]) => R.shuffle([a].concat(f))) }; return showFERLesen(); }
+if (st === 'k') { const e = ferSpiel(n); if (!e) { toast('Hier gibt es noch kein Knobel-Spiel.'); return; } FER.spielTag = n; spkStart(e[0], e[1], e[2], ferSpielHeim); window.scrollTo(0, 0); return; }
+const a = ferAuftrag(n), T = ferT(n);
+setView(`<header class="pagehead"><div class="wrap">${backBtn('feropen')}<div><h1>☀️ Ferien-Auftrag</h1><p>Ferientag ${n}</p></div><div class="art">${ART.sach || ''}</div></div></header>
+    <main class="wrap fer"><section class="card fer-auftrag"><div class="fer-ai">${a[0]}</div><h2>${esc(a[1])}</h2><p>${esc(a[2])}</p>
+      ${T.st.a ? '<p class="fer-ok">✅ Geschafft!</p>' : `<div class="eiz-leiste"><button class="btn" data-act="ferauftrag">✅ Hab ich gemacht!</button><button class="btn ghost" data-act="feropen">Später</button></div>`}</section></main>`, 'sach');
+}
+function showFERLesen() {
+const L = FER.lesen, [e, t, text, F] = FER_LESEN[(L.n - 1) % FER_LESEN.length], fertig = L.a.filter(x => x != null).length === F.length;
+setView(`<header class="pagehead"><div class="wrap">${backBtn('feropen')}<div><h1>📖 Lesen</h1><p>Ferientag ${L.n}</p></div><div class="art">${ART.deutsch || ''}</div></div></header>
+    <main class="wrap fer"><section class="card fer-lesen"><h2>${e} ${esc(t)} <button class="btn ghost sm" data-act="mztsag" data-t="${esc(t + '. ' + text)}" data-l="de-DE">🔊 Vorlesen</button></h2><p class="fer-text">${esc(text)}</p></section>
+      ${F.map(([q, a], i) => { const w = L.a[i]; return `<section class="card fer-frage"><b>${i + 1}. ${esc(q)}</b><div class="fer-opts">${L.o[i].map((o, j) => `<button class="${w != null ? (o === a ? 'ok' : j === w ? 'nein' : '') : ''}" data-act="ferla" data-i="${i}" data-j="${j}" ${w != null ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div></section>`; }).join('')}
+      ${fertig ? `<section class="card"><p class="fer-ok">${L.a.filter((w, i) => L.o[i][w] === F[i][1]).length} von 3 richtig. Station geschafft!</p><div class="eiz-leiste"><button class="btn" data-act="feropen">🏖️ Zurück zum Ferien-Training</button></div></section>` : ''}
+    </main>`, 'deutsch');
+}
+function ferSpielHeim() {
+const S0 = MZT.sp;
+if (!S0) return showFER(FER.spielTag);
+if (S0.fertig && FER.spielTag) ferErledigt(FER.spielTag, 'k');
+const w = S0.wo === 'eiz' ? 'mathe' : ((MZT_Z[S0.wo] || {}).w || 'mathe');
+setView(`<header class="pagehead"><div class="wrap">${backBtn('spkende')}<div><h1>🧩 Knobeln</h1><p>Ferientag ${FER.spielTag}</p></div><div class="art">${ART[w] || ''}</div></div></header>
+    <main class="wrap eiz mzt fer" data-zw="${w}"><section class="eiz-bereich">${spkHTML()}</section></main>`, w);
+}
+
+
+function ferRng(seed) {
+let a = seed >>> 0;
+const f = () => { a = (a + 0x6D2B79F5) >>> 0; let t = a; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const int = (x, y) => x + Math.floor(f() * (y - x + 1));
+return { f, int, pick: L => L[Math.floor(f() * L.length)], shuffle: L => { const A = L.slice(); for (let i = A.length - 1; i > 0; i--) { const j = Math.floor(f() * (i + 1)); [A[i], A[j]] = [A[j], A[i]]; } return A; } };
+}
+const FER_MZ = [['das Haus', 'die Häuser'], ['der Baum', 'die Bäume'], ['die Maus', 'die Mäuse'], ['der Ball', 'die Bälle'], ['das Kind', 'die Kinder'], ['die Blume', 'die Blumen'], ['der Hund', 'die Hunde'], ['das Buch', 'die Bücher'], ['der Stuhl', 'die Stühle'], ['die Hand', 'die Hände'], ['das Schiff', 'die Schiffe'], ['die Muschel', 'die Muscheln'], ['das Boot', 'die Boote'], ['der Stern', 'die Sterne'], ['der Fisch', 'die Fische'], ['das Glas', 'die Gläser'], ['die Insel', 'die Inseln'], ['der Vogel', 'die Vögel'], ['das Ei', 'die Eier'], ['der Zug', 'die Züge']];
+const FER_IE = [['Sp_l', 'Spiel'], ['T_r', 'Tier'], ['Fl_ge', 'Fliege'], ['Pap_r', 'Papier'], ['Kn_', 'Knie'], ['Sp_gel', 'Spiegel'], ['D_b', 'Dieb'], ['s_ben', 'sieben'], ['Z_t', 'Zeit'], ['Kl_d', 'Kleid'], ['St_n', 'Stein'], ['Kr_s', 'Kreis'], ['Pf_l', 'Pfeil'], ['S_fe', 'Seife'], ['B_n', 'Bein'], ['Schw_n', 'Schwein'], ['Fl_sch', 'Fleisch'], ['kl_n', 'klein']];
+const FER_ABC = ['Apfel', 'Ball', 'Clown', 'Dose', 'Eis', 'Fisch', 'Gabel', 'Hut', 'Igel', 'Jacke', 'Katze', 'Löwe', 'Maus', 'Nase', 'Ofen', 'Puppe', 'Rose', 'Sonne', 'Tisch', 'Uhr', 'Vogel', 'Wolke', 'Zebra'];
+const FER_GT = [['groß', 'klein'], ['heiß', 'kalt'], ['laut', 'leise'], ['hell', 'dunkel'], ['schnell', 'langsam'], ['nass', 'trocken'], ['voll', 'leer'], ['hart', 'weich'], ['oben', 'unten'], ['lang', 'kurz'], ['dick', 'dünn'], ['früh', 'spät'], ['viel', 'wenig'], ['weit', 'nah'], ['schwer', 'leicht'], ['links', 'rechts']];
+const FER_SILBEN = () => (typeof MZT_SILBEN !== 'undefined' ? MZT_SILBEN : [['Ba-na-ne', 3], ['Son-ne', 2], ['Hund', 1], ['Ti-ger', 2]]);
+const ferL = (w = 16) => `<span class="fer-pl" style="width:${w}mm"></span>`;
+function ferRechnen(r, n) {
+const kl = klasse(), A = [], M = (a, b) => [`${a} · ${b} =`, a * b], P = (a, b) => [`${a} + ${b} =`, a + b], Mi = (a, b) => [`${a} − ${b} =`, a - b];
+if (kl === 1) { for (let i = 0; i < 12; i++) { const a = r.int(2, 12), b = r.int(1, Math.min(8, 20 - a)); A.push(i % 2 ? Mi(a + b, b) : P(a, b)); } return A; }
+if (kl === 2) {
+const reihen = (typeof eizS === 'function' ? eizS().reihen : [2, 5, 10]).filter(x => x >= 1 && x <= 10), Rh = reihen.length ? reihen : [2, 5, 10];
+for (let i = 0; i < 6; i++) { const x = r.pick(Rh), k = r.int(1, 10); A.push(r.f() < .5 ? M(k, x) : M(x, k)); }
+for (let i = 0; i < 6; i++) { const t = i % 3;
+if (t === 0) { const a = r.int(2, 8) * 10 + r.int(1, 8), b = r.int(2, 9); A.push(P(a, b)); }
+else if (t === 1) { const a = r.int(3, 9) * 10 + r.int(0, 9), b = r.int(1, Math.floor(a / 10) - 1) * 10 + r.int(0, 9); A.push(b < a ? Mi(a, b) : P(b, a)); }
+else { const a = r.int(11, 59), b = r.int(11, 99 - a); A.push(P(a, b)); } }
+return A;
+}
+if (kl === 3) {
+for (let i = 0; i < 4; i++) { const x = r.int(3, 9), k = r.int(2, 10); A.push(i % 2 ? [`${x * k} : ${x} =`, k] : M(k, x)); }
+for (let i = 0; i < 4; i++) { const a = r.int(2, 8) * 100 + r.int(1, 9) * 10, b = r.int(1, 9) * 10 + r.int(0, 1) * 100; A.push(i % 2 && b < a ? Mi(a, b) : a + b <= 1000 ? P(a, b) : Mi(a, b)); }
+for (let i = 0; i < 4; i++) { const a = r.int(120, 650), b = r.int(105, 999 - a); A.push(i % 2 ? Mi(a + b, b) : P(a, b)); }
+return A;
+}
+for (let i = 0; i < 4; i++) { const x = r.int(3, 9), k = r.int(2, 9) * 10; A.push(i % 2 ? [`${x * k} : ${x} =`, k] : M(k, x)); }
+for (let i = 0; i < 4; i++) { const a = r.int(1200, 6000), b = r.int(150, 3000); A.push(i % 2 ? Mi(a + b, b) : P(a, b)); }
+for (let i = 0; i < 4; i++) { const a = r.int(12, 49), b = r.int(3, 9); A.push(M(a, b)); }
+return A;
+}
+function ferMauer(r, basis, max, leicht) {
+for (let t = 0; t < 200; t++) {
+const B = Array.from({ length: basis }, () => r.int(1, max)), Z = [B]; while (Z[0].length > 1) Z.unshift(Z[0].slice(1).map((x, i) => x + Z[0][i]));
+if (basis === 3 && Z[0][0] > (klasse() <= 2 ? 100 : 1000)) continue;
+if (basis === 4 && Z[0][0] > 1000) continue;
+const flach = Z.flat(), alle = flach.map((_, i) => i);
+if (leicht) return { Z, geg: new Set(alle.slice(-basis)) };
+for (let v = 0; v < 60; v++) {
+const geg = new Set(r.shuffle(alle).slice(0, basis));
+if (ferMauerLoesbar(Z, geg)) return { Z, geg };
+}
+}
+const Z = [[16], [7, 9], [3, 4, 5]]; return { Z, geg: new Set([3, 4, 5]) };
+}
+function ferMauerLoesbar(Z, geg) {
+const pos = []; Z.forEach((row, y) => row.forEach((_, x) => pos.push([y, x]))); const k = new Set(geg), id = (y, x) => pos.findIndex(p => p[0] === y && p[1] === x);
+let weiter = true;
+while (weiter) { weiter = false;
+for (let y = 0; y < Z.length - 1; y++) for (let x = 0; x < Z[y].length; x++) { const o = id(y, x), a = id(y + 1, x), b = id(y + 1, x + 1), n = [o, a, b].filter(i => k.has(i)).length; if (n === 2) { [o, a, b].forEach(i => k.add(i)); weiter = true; } } }
+return k.size === pos.length;
+}
+function ferMauerHTML({ Z, geg }, loes) {
+let i = 0; return `<div class="fer-mauer">${Z.map(row => `<div>${row.map(v => { const g = geg.has(i++); return `<span class="${g ? 'g' : ''}">${g || loes ? v : ''}</span>`; }).join('')}</div>`).join('')}</div>`;
+}
+function ferSeiteDaten(n) {
+const r = ferRng(7919 * n + 104729 * klasse() + 17), kl = klasse(), tag = (n - 1) % 5;
+const rechnen = ferRechnen(r, n), basis = kl >= 3 ? 4 : 3, max = kl <= 1 ? 5 : kl === 2 ? 20 : kl === 3 ? 120 : 200;
+const mauern = [ferMauer(r, basis, max, true), ferMauer(r, basis, max, false)];
+let deutsch;
+if (tag === 0) deutsch = { t: 'Schreib die Mehrzahl auf.', L: r.shuffle(FER_MZ).slice(0, 4).map(([a, b]) => [`${a} → ${b.split(' ')[0]} ${ferL(24)}`, b]) };
+else if (tag === 1) deutsch = { t: 'ie oder ei? Schreib das Wort richtig auf.', L: r.shuffle(FER_IE).slice(0, 4).map(([a, b]) => [`${a.replace('_', '<span class="fer-gap"></span>')} → ${ferL(22)}`, b]) };
+else if (tag === 2) { const W = r.shuffle(FER_ABC).slice(0, 5), S2 = W.slice().sort((a, b) => a.localeCompare(b, 'de')); deutsch = { t: 'Nummeriere die Wörter nach dem ABC.', L: W.map(w => [`<span class="fer-pbox"></span> ${w}`, `${S2.indexOf(w) + 1} ${w}`]) }; }
+else if (tag === 3) deutsch = { t: 'Sprich, klatsche und zähle die Silben.', L: r.shuffle(FER_SILBEN()).slice(0, 4).map(([w, z]) => [`${w.replace(/-/g, '')}: <span class="fer-pbox"></span> Silben`, `${w}: ${z}`]) };
+else deutsch = { t: 'Schreib das Gegenteil auf.', L: r.shuffle(FER_GT).slice(0, 4).map(([a, b]) => [`${a} ↔ ${ferL(24)}`, b]) };
+const [le, lt, ltext, LF] = FER_LESEN[(n - 1) % FER_LESEN.length], lesen = LF.map(([q, a, f]) => { const o = r.shuffle([a].concat(f)); return [q, o, o.indexOf(a)]; });
+const en = n % 2 === 1, V = typeof MZT_EN_VOK !== 'undefined' ? (en ? MZT_EN_VOK : MZT_ES_VOK) : null;
+let sprache = null;
+const TH = V ? Object.values(V).filter(th => th.w.filter(x => !/️⃣|🔟/.test(x[0])).length >= 4) : [];
+if (TH.length) { const th = TH[(n * 3) % TH.length], W = r.shuffle(th.w.filter(x => !/️⃣|🔟/.test(x[0]))).slice(0, 4); sprache = { t: en ? 'Englisch: Schreib das Wort auf.' : 'Spanisch: Schreib das Wort auf.', th: th.t, L: W }; }
+return { n, rechnen, mauern, deutsch, lesen: { e: le, t: lt, text: ltext, F: lesen }, sprache };
+}
+function ferSeite(n) {
+const D = ferSeiteDaten(n), abc = 'ABC';
+const kopf = `<header class="eiz-pk fer-pk"><h1>${FER_STICKER[n - 1]} Ferientag ${n}</h1><div class="eiz-pn">Name: <span></span> Datum: <span></span></div></header>`;
+const teil = (b, t, inhalt) => `<div class="fer-ps"><h2><span>${b}</span> ${t}</h2>${inhalt}</div>`;
+return `<section class="eiz-seite fer-seite">${kopf}
+    ${teil('A', 'Rechnen', `<div class="fer-pg">${D.rechnen.map(([t]) => `<div>${t} ${ferL(14)}</div>`).join('')}</div>`)}
+    ${teil('B', 'Zahlenmauern: Jeder Stein ist die Summe der zwei Steine darunter.', `<div class="fer-mauern">${D.mauern.map(m => ferMauerHTML(m, false)).join('')}</div>`)}
+    ${teil('C', esc(D.deutsch.t), `<div class="fer-pg zwei">${D.deutsch.L.map(([a]) => `<div>${a}</div>`).join('')}</div>`)}
+    ${teil('D', `Lesen: ${D.lesen.e} ${esc(D.lesen.t)}`, `<p class="fer-ptext">${esc(D.lesen.text)}</p>${D.lesen.F.map(([q, o], i) => `<p class="fer-pq"><b>${i + 1}. ${esc(q)}</b> ${o.map((x, j) => `<span>◯ ${abc[j]}) ${esc(x)}</span>`).join('')}</p>`).join('')}`)}
+    ${D.sprache ? teil('E', `${esc(D.sprache.t)} <small>${esc(D.sprache.th)}</small>`, `<div class="fer-pv">${D.sprache.L.map(x => `<div><span class="fer-pe">${x[0]}</span>${ferL(26)}</div>`).join('')}</div>`) : ''}
+    ${teil(D.sprache ? 'F' : 'E', 'Mein Ferientag: Das war heute schön', `<div class="fer-pmein"><div>${ferL(110)}<br>${ferL(110)}</div><div class="fer-pbild"></div></div>`)}
+    <footer class="eiz-pf">Ferienheft · Ferientag ${n} · Lösungen hinten im Heft</footer></section>`;
+}
+function ferLoesung(n) {
+const D = ferSeiteDaten(n), abc = 'ABC';
+return `<div class="fer-plos"><h3>${FER_STICKER[n - 1]} Ferientag ${n}</h3>
+    <p><b>A</b> ${D.rechnen.map(([t, l]) => `${t.replace(' =', '')} = ${l}`).join(' · ')}</p>
+    <div class="fer-plm"><b>B</b> ${D.mauern.map(m => ferMauerHTML(m, true)).join('')}</div>
+    <p><b>C</b> ${D.deutsch.L.map(x => x[1]).join(' · ')}</p>
+    <p><b>D</b> ${D.lesen.F.map(([, o, k], i) => `${i + 1}. ${abc[k]}) ${esc(o[k])}`).join(' · ')}</p>
+    ${D.sprache ? `<p><b>E</b> ${D.sprache.L.map(x => `${x[0]} ${esc(x[1])}`).join(' · ')}</p>` : ''}</div>`;
+}
+function ferHeft(tage) {
+const L = tage.map(ferSeite), los = [];
+for (let i = 0; i < tage.length; i += 4) los.push(`<section class="eiz-seite fer-seite los"><header class="eiz-pk fer-pk"><h1>Lösungen</h1></header>${tage.slice(i, i + 4).map(ferLoesung).join('')}<footer class="eiz-pf">Ferienheft · Lösungen</footer></section>`);
+return L.join('') + los.join('');
+}
+
+
+function ferParentsHTML() {
+const m = ferModus(), s = ferS(), st = Object.values(s.tage).filter(t => t && t.sticker).length;
+const opt = (v, t) => `<button class="${m === v ? 'on' : ''}" data-act="fermodus" data-v="${v}">${t}</button>`;
+return `<section class="card" id="fersec"><h2>🏖️ Ferien-Training</h2>
+    <p class="muted">20 Ferientage mit je fünf kurzen Lern-Stationen und einem Ferien-Auftrag. Die Karte auf der Startseite erscheint in den Ferien${typeof tfrNr === 'function' ? ' und an den Reisetagen' : ''}. Bisher: ${st} von ${FER_N} Stickern.</p>
+    <div class="row"><span class="lab">Karte auf der Startseite</span><div class="seg">${opt('auto', 'In den Ferien')}${opt('immer', 'Immer')}${opt('aus', 'Aus')}</div></div>
+    <div class="eiz-leiste"><button class="btn sm" data-act="feropen">Ferien-Training öffnen</button><button class="btn ghost sm" data-act="ferdruck" data-w="alle">🖨️ Ferienheft drucken</button><button class="btn ghost sm" data-act="ferreset">Von vorn beginnen</button></div>
+  </section>`;
+}
+
+
+Object.assign(ACT, {
+feropen: () => { Sound.tap(); FER.tag = 0; showFER(); window.scrollTo(0, 0); },
+ferback: () => { Sound.tap(); showHome(); },
+ferst: t => { Sound.tap(); ferStation(t.dataset.st); },
+fertag: t => { Sound.tap(); FER.tag = +t.dataset.n; showFER(FER.tag); },
+ferla: t => { const L = FER.lesen; if (!L) return; const i = +t.dataset.i, j = +t.dataset.j; if (L.a[i] != null) return; L.a[i] = j;
+const F = FER_LESEN[(L.n - 1) % FER_LESEN.length][3]; if (L.o[i][j] === F[i][1]) Sound.good(); else Sound.bad();
+if (L.a.filter(x => x != null).length === F.length) ferErledigt(L.n, 'l');
+const y = window.scrollY; showFERLesen(); window.scrollTo(0, y); },
+ferauftrag: () => { Sound.good(); ferErledigt(FER.tag || ferTagHeute(true), 'a'); showFER(FER.tag); },
+ferdruck: t => { Sound.tap(); const n = FER.tag || ferTagHeute(false); mztDrucken(ferHeft(t.dataset.w === 'alle' ? Array.from({ length: FER_N }, (_, i) => i + 1) : [n])); },
+fermodus: t => { S.settings.fer = t.dataset.v; save(); document.querySelectorAll('#fersec [data-act="fermodus"]').forEach(b => b.classList.toggle('on', b.dataset.v === t.dataset.v)); toast(t.dataset.v === 'aus' ? 'Ferien-Karte: aus' : 'Gespeichert'); },
+ferreset: () => overlay('<div style="font-size:56px;line-height:1">🏖️</div><h2>Von vorn beginnen?</h2><p class="muted">Alle Ferien-Sticker werden gelöscht, das Training beginnt wieder bei Tag 1.</p><div class="acts"><button class="btn" data-act="ferresetja">Ja, von vorn</button><button class="btn ghost" data-act="closeov">Nein</button></div>'),
+ferresetja: () => { closeOverlay(); S.fer = {}; FER.tag = 0; save(); toast('Das Ferien-Training beginnt wieder bei Tag 1.'); }
+});
+(() => {
+if (typeof finishRound === 'function') { const f = finishRound; finishRound = function () { try { if (G && G.fer) ferErledigt(G.fer.n, G.fer.st); } catch (e) { } return f.apply(this, arguments); }; }
+if (typeof showResult === 'function') { const f = showResult; showResult = function () { const fer = G && G.fer, out = f.apply(this, arguments);
+try { if (fer) { const a = document.querySelector('.res-actions'); if (a) a.insertAdjacentHTML('afterbegin', `<button class="btn" data-act="fertag" data-n="${fer.n}">🏖️ Weiter im Ferien-Training</button>`); } } catch (e) { } return out; }; }
+if (typeof offSectionHTML === 'function') { const f = offSectionHTML; offSectionHTML = function () { return f.apply(this, arguments) + ferParentsHTML(); }; }
+})();
 
 /*@@src funkel7560_kern.js@@*/
 
