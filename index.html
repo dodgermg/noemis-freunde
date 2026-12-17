@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-uJay58qiln4X3L3gHzluEq7Er7sDR4QNXyTk8dTu22M=' 'sha256-kS9ccgmY2QuRxF9IMUt9QeIM+fr7OtbNNOnpsfbpTQw=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-U42bUqpFNJ0MJRuYzmAaT3oBea4CKZxXYwr1FneGofs=' 'sha256-LuHpgiMKArekntdLOz2Zk4o6OsHv/7eXJB6CpxwYNss=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -10126,6 +10126,117 @@ box-shadow: inset -4px -4px 0 #1a2147, inset 4px 4px 0 #4a5a9a; }
 .r76w-t { width: 52px; height: 58px; font-size: 28px; }
 .r76w-b { width: 48px; height: 54px; font-size: 24px; }
 }
+.spk { width: 100%; box-sizing: border-box; max-width: 720px; margin: 0 auto; color: var(--ink); }
+.spk-kopf { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 4px 0 8px; font-weight: 800; font-size: 17px; }
+.spk-ruf { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; min-height: 64px; margin: 8px 0 12px; padding: 10px; border-radius: 16px; border: 3px solid var(--mathe); background: var(--surface); font-family: var(--f-display); font-size: clamp(26px, 6vw, 38px); font-weight: 900; text-align: center; }
+.spk-ruf .spk-em { font-size: 44px; }
+.spk-uhr svg { width: 120px; height: 120px; }
+.spk-ruf .mzt-geld { margin: 0; }
+.spk-em { font-size: 34px; line-height: 1; }
+.spk-bingo { display: grid; grid-template-columns: repeat(var(--s), minmax(0, 1fr)); gap: 6px; max-width: 460px; margin: 0 auto; }
+.spk-bingo button { aspect-ratio: 1 / 1; min-height: 56px; padding: 4px; border-radius: 14px; border: 3px solid var(--line); background: var(--surface); color: var(--ink); font-family: var(--f-display); font-weight: 900; font-size: clamp(16px, 4.4vw, 24px); cursor: pointer; touch-action: manipulation; overflow-wrap: anywhere; }
+.spk-bingo button.auf { background: #DDF3D6; border-color: #3FA66B; color: #1C5A2E; position: relative; }
+.spk-bingo button.auf::after { content: '✓'; position: absolute; top: 2px; right: 6px; font-size: 16px; color: #2F8A3A; }
+.spk-bingo button.falsch, .spk-lab button.falsch { animation: spk-wackel .35s; border-color: #E53935; }
+@keyframes spk-wackel { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+@media (prefers-reduced-motion: reduce) { .spk-bingo button.falsch, .spk-lab button.falsch { animation: none; } }
+.spk-gitter { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 3px; max-width: 430px; margin: 8px auto; padding: 8px; border-radius: 14px; background: var(--mzt-papier, #FFFDF7); }
+.spk-gitter button { aspect-ratio: 1 / 1; min-height: 30px; padding: 0; border-radius: 8px; border: 1px solid #C9D3E0; background: #FFFFFF; color: #1D2533; font-family: var(--f-display); font-weight: 800; font-size: clamp(14px, 4vw, 21px); cursor: pointer; touch-action: manipulation; }
+.spk-gitter button.gef { background: #FFE2B8; border-color: #E07A1F; }
+.spk-gitter button.sel { background: var(--mathe); color: #FFFFFF; border-color: var(--mathe-deep); }
+.spk-wl { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 8px 0; }
+.spk-wl > span { padding: 4px 10px; border-radius: 99px; border: 2px solid var(--line); background: var(--surface); font-weight: 800; letter-spacing: .04em; }
+.spk-wl > span.ok { background: #DDF3D6; border-color: #3FA66B; color: #1C5A2E; }
+.spk-hinweis { text-align: center; margin: 6px 0; font-size: 18px; font-weight: 700; }
+.spk-hinweis .gross { font-size: 64px; }
+.spk-ballons { text-align: center; font-size: 30px; letter-spacing: 2px; margin: 4px 0 10px; }
+.spk-wort { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 8px 0 14px; }
+.spk-wort > span { display: flex; align-items: flex-end; justify-content: center; width: 34px; height: 44px; border-bottom: 4px solid var(--ink); font-family: var(--f-display); font-weight: 900; font-size: 28px; }
+.spk-tasten { display: grid; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: 5px; max-width: 560px; margin: 0 auto; }
+.spk-tasten button { height: 46px; border-radius: 10px; border: 2px solid var(--line); background: var(--surface); color: var(--ink); font-family: var(--f-display); font-weight: 800; font-size: 19px; cursor: pointer; touch-action: manipulation; }
+.spk-tasten button.ja { background: #DDF3D6; border-color: #3FA66B; color: #1C5A2E; }
+.spk-tasten button.nein { background: #F3D9D9; border-color: #C62828; color: #7A1C1C; opacity: .7; }
+.spk-lab { display: grid; grid-template-columns: repeat(var(--sp), minmax(0, 1fr)); gap: 5px; max-width: 560px; margin: 8px auto; }
+.spk-lab button { position: relative; display: grid; place-items: center; min-height: 58px; padding: 2px; border-radius: 12px; border: 3px solid var(--line); background: var(--surface); color: var(--ink); font-family: var(--f-display); font-weight: 800; font-size: clamp(12px, 3.4vw, 18px); cursor: pointer; touch-action: manipulation; }
+.spk-lab button.war { background: #DDF3D6; border-color: #3FA66B; }
+.spk-lab button.hier { border-color: var(--mathe-deep); box-shadow: 0 0 0 3px var(--gold); font-size: 13px; }
+.spk-lab button i { position: absolute; top: 1px; right: 3px; font-style: normal; font-size: 16px; }
+.spk-in { width: 64px; height: 46px; padding: 0 4px; border-radius: 10px; border: 3px solid var(--mathe); background: #FFFFFF; color: #1D2533; font-family: var(--f-display); font-weight: 900; font-size: 22px; text-align: center; }
+.spk-in.falsch { border-color: #E53935; background: #FDECEC; }
+.spk-in.richtig { border-color: #3FA66B; background: #E6F6E1; }
+.spk-zahl { display: inline-flex; align-items: center; justify-content: center; min-width: 54px; height: 46px; padding: 0 6px; border-radius: 10px; background: var(--mathe-soft); color: var(--ink); font-family: var(--f-display); font-weight: 900; font-size: 22px; }
+.spk-dreieck { position: relative; width: 300px; height: 300px; margin: 8px auto; }
+.spk-dreieck svg { position: absolute; left: 0; top: 0; width: 300px; height: 260px; }
+.spk-dreieck .p { position: absolute; transform: translate(-50%, -50%); }
+.spk-dreieck .a { left: 150px; top: 95px; } .spk-dreieck .b { left: 88px; top: 200px; } .spk-dreieck .c { left: 212px; top: 200px; }
+.spk-dreieck .ab { left: 42px; top: 118px; } .spk-dreieck .ac { left: 258px; top: 118px; } .spk-dreieck .bc { left: 150px; top: 270px; }
+.spk-haus { display: grid; justify-items: center; gap: 4px; max-width: 220px; margin: 8px auto; }
+.spk-haus .dach { width: 220px; padding: 30px 0 8px; text-align: center; background: linear-gradient(to top right, transparent 49%, var(--mathe-soft) 50%) left / 50% 100% no-repeat, linear-gradient(to top left, transparent 49%, var(--mathe-soft) 50%) right / 50% 100% no-repeat; }
+.spk-haus .stock { display: flex; gap: 8px; justify-content: center; width: 200px; padding: 6px; border: 3px solid var(--mathe); border-top: 0; background: var(--surface); }
+.spk-haus .stock:first-of-type { border-top: 3px solid var(--mathe); }
+.spk-zauber { display: grid; grid-template-columns: repeat(3, 76px); gap: 6px; justify-content: center; margin: 10px auto; }
+.spk-zauber > div { display: grid; place-items: center; height: 70px; border-radius: 12px; border: 3px solid var(--mathe); background: var(--surface); }
+.spk-kette { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; margin: 10px 0; }
+.spk-kette .op { font-family: var(--f-display); font-weight: 900; font-size: 20px; color: var(--mathe-deep); white-space: nowrap; }
+.spk-malkreuz { display: grid; justify-items: center; margin: 10px 0; }
+.spk-malkreuz table { border-collapse: collapse; }
+.spk-malkreuz th, .spk-malkreuz td { padding: 6px; border: 3px solid var(--mathe); text-align: center; font-family: var(--f-display); font-size: 22px; }
+.spk-malkreuz th { background: var(--mathe-soft); }
+.spk-malkreuz p { font-family: var(--f-display); font-size: 24px; font-weight: 900; }
+.spk-mauer { display: grid; justify-items: center; gap: 2px; margin: 10px 0; }
+.spk-mauer > div { display: flex; gap: 2px; }
+.spk-mauer .spk-in, .spk-mauer .spk-zahl { width: 72px; border-radius: 4px; }
+.spk-beweg { display: grid; justify-items: center; gap: 6px; margin: 8px auto 12px; max-width: 520px; padding: 14px; border-radius: 20px; border: 4px solid var(--mathe); background: var(--surface); text-align: center; }
+.spk-beweg > span { font-size: 64px; line-height: 1; }
+.spk-beweg b { font-size: 20px; line-height: 1.35; }
+.spk-sternw { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr); gap: 14px; align-items: start; }
+@media (max-width: 640px) { .spk-sternw { grid-template-columns: minmax(0, 1fr); } }
+.spk-stern { width: 100%; max-width: 260px; height: auto; background: #FFFDF7; border-radius: 16px; }
+.spk-sternw .mzt-palette { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.spk-sternw .mzt-lk { min-height: 46px; }
+.spk-hoerknopf { font-size: 22px; padding: 14px 22px; }
+.spk-hbild { display: flex; justify-content: center; gap: 8px; margin-bottom: 8px; font-size: 48px; }
+.spk-hbild svg { width: 140px; height: 140px; }
+.lty-typen { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.lty-typ { display: grid; justify-items: center; gap: 2px; padding: 10px 8px; border-radius: 18px; border: 3px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; text-align: center; cursor: pointer; touch-action: manipulation; }
+.lty-typ > span { font-size: 34px; line-height: 1.1; }
+.lty-typ b { font-family: var(--f-display); font-size: 17px; }
+.lty-typ small { color: var(--ink-soft); font-size: 13px; line-height: 1.25; }
+.lty-typ.sel { border-color: var(--mathe); box-shadow: 0 0 0 3px var(--gold); }
+.lty-typ.fav::after { content: '⭐'; font-size: 14px; }
+.lty-z { margin: 16px 0 6px; font-family: var(--f-display); font-size: 18px; color: var(--ink); }
+.lty-liste { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 6px; }
+.lty-a { display: flex; align-items: center; gap: 8px; min-height: 52px; padding: 8px 12px; border-radius: 14px; border: 2px solid var(--line); background: var(--surface); color: var(--ink); font: inherit; text-align: left; cursor: pointer; touch-action: manipulation; }
+.lty-a > span { font-size: 24px; }
+.lty-a b { font-size: 15px; line-height: 1.25; }
+.lty-arten { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; }
+.lty-art { padding: 12px; border-radius: 16px; border: 2px solid var(--line); background: var(--surface); color: var(--ink); }
+.lty-art b { font-family: var(--f-display); font-size: 17px; }
+.lty-art p { margin: 4px 0 8px; font-size: 15px; }
+.lty-eltern { margin: 16px 0; padding: 10px 14px; border-radius: 14px; border: 2px dashed var(--line); color: var(--ink); }
+.lty-eltern summary { font-weight: 800; cursor: pointer; }
+.lty-kachel { border-style: dashed; }
+.mzt-ztn { min-width: 90px; text-align: center; font-family: var(--f-display); font-size: 40px; color: var(--ink); }
+.mzt-ztb { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 4px; justify-content: center; margin: 8px 0; padding: 8px; border-radius: 12px; background: var(--mzt-papier, #FFFDF7); }
+.mzt-ztb i { display: inline-block; background: #E07A1F; border: 1px solid #8A4310; }
+.mzt-ztb i.h { width: 50px; height: 50px; background: repeating-linear-gradient(0deg, #E07A1F 0 4px, #F6A55A 4px 5px), #E07A1F; }
+.mzt-ztb i.z { width: 6px; height: 50px; background: #2F74A8; border-color: #1B4766; }
+.mzt-ztb i.e { width: 6px; height: 6px; background: #43A047; border-color: #1C5A2E; }
+.mzt-karte { position: relative; max-width: 380px; margin: 10px auto; padding: 26px; border-radius: 18px; background: #F3E6C4; border: 3px solid #B5893B; }
+.mzt-karte > span { position: absolute; font-family: var(--f-display); font-weight: 900; font-size: 18px; color: #6B4A12; }
+.mzt-karte .n { top: 3px; left: 50%; transform: translateX(-50%); } .mzt-karte .s { bottom: 3px; left: 50%; transform: translateX(-50%); }
+.mzt-karte .w { left: 6px; top: 50%; transform: translateY(-50%); } .mzt-karte .o { right: 6px; top: 50%; transform: translateY(-50%); }
+.mzt-kgrid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 3px; }
+.mzt-kgrid button { aspect-ratio: 1 / 1; padding: 0; border-radius: 6px; border: 1px solid #C9A86A; background: #FBF4E2; font-size: 22px; cursor: pointer; touch-action: manipulation; }
+.mzt-kgrid button.start { background: #FFE2B8; }
+.mzt-kgrid button.gut { background: #DDF3D6; border-color: #3FA66B; }
+.mzt-kgrid button.falsch { background: #F8D7D7; border-color: #C62828; }
+.mzt-pschrift { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8mm 6mm; }
+.mzt-pschrift table { border-collapse: collapse; margin: 0 auto; }
+.mzt-pschrift td { width: 9mm; height: 9mm; border: .3mm solid #B8C0CC; text-align: center; font-size: 14pt; font-weight: 700; }
+.mzt-pschrift tr.erg td { border-top: .8mm solid #1D2533; }
+.spk-t-bewegen .mzt-bwahl button { font-size: 40px; min-height: 76px; line-height: 1; }
+.mzt-baut .mzt-lk { min-height: 58px; } .mzt-baut .mzt-lk b { font-size: 18px; }
 .spz-ic { font-size: 60px; line-height: 1; }
 .spz-box { margin: 0 0 14px; padding: 12px 16px; border-radius: 16px; background: var(--surface); box-shadow: inset 0 0 0 2px var(--gold, #f5b700); font-weight: 600; color: var(--ink); }
 .spz-box.on { box-shadow: inset 0 0 0 2px var(--good, #2f8f46); }
@@ -11645,8 +11756,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.64.0';
-var MAP = {"probe":0,"files":[[11635,"fehler_kern.js"],[11925,null],[11927,"data.js"],[12736,"data_more.js"],[13115,"data_su2.js"],[13345,"data_es.js"],[13718,"data_wissen.js"],[13920,"data_v21.js"],[14609,"data_v24.js"],[15106,"data_v25.js"],[15597,"data_v26.js"],[15696,"data_v29.js"],[16008,"data_v30.js"],[16369,"data_v31.js"],[16675,"data_kunst.js"],[16872,"data_v214.js"],[16975,"data_v216.js"],[17268,"schrift.js"],[17572,"eingabe.js"],[17783,"data_k34m.js"],[18306,"data_k34d.js"],[18660,"data_k34s.js"],[19118,"data_v224.js"],[19993,"data_v225w.js"],[20362,"data_v225k.js"],[20806,"data_herz.js"],[21160,"data_fb226.js"],[21303,"data_tf226.js"],[21510,"data_v227a.js"],[22618,"data_v227b.js"],[23572,"data_h28b.js"],[23612,"data_l28a.js"],[24478,"data_l28b.js"],[25658,"data_schaetz.js"],[26140,"data_party8.js"],[26190,"data_alce.js"],[26865,"data_alce2.js"],[27114,"data_alce3.js"],[27531,"data_alce4.js"],[28357,"registry.js"],[28871,"app.js"],[30238,"fun.js"],[30839,"fun2.js"],[31155,"atelier.js"],[31529,"kunst225.js"],[31719,"herz.js"],[32083,"reise.js"],[32385,"iglu.js"],[32551,"offline.js"],[32733,"party.js"],[33217,"meine.js"],[33573,"loeffel.js"],[33744,"trend.js"],[34286,"fun228a.js"],[35148,"fun228b.js"],[35825,"kueche.js"],[36864,"stimme.js"],[36919,"klassen.js"],[37072,"freunde_vorab.js"],[37093,"mut.js"],[37515,"schule.js"],[38004,"fussball226.js"],[38326,"schaetzen.js"],[38757,"party8.js"],[39376,"tiere.js"],[39835,"fussball232.js"],[40050,"party8b.js"],[40352,"weg.js"],[40573,"px.js"],[41029,"px_fein.js"],[41106,"px_data.js"],[41363,"pxwelt.js"],[41447,"px_abenteuer.js"],[42280,"px_abenteuer2.js"],[43035,"px_abenteuer3.js"],[43426,"px_abenteuer4.js"],[43636,"px_baukasten.js"],[43763,"px_abenteuer_fein.js"],[43992,"px_abenteuer_fein2.js"],[44344,"px_abenteuer5.js"],[44751,"px_abenteuer6.js"],[45028,"px_abenteuer7.js"],[45384,"px_level300.js"],[45935,"px_schwach300.js"],[46009,"px_zwei300.js"],[46123,"px_abenteuer8.js"],[46480,"px_abenteuer9.js"],[46834,"px_level660.js"],[47175,"px_abenteuer10.js"],[47324,"px_level730.js"],[47413,"px_abenteuer11.js"],[47567,"px_level740.js"],[47656,"px_geist740.js"],[47752,"px_abenteuer12.js"],[47898,"px_level760.js"],[47987,"px_abenteuer13.js"],[48123,"px_level770.js"],[48212,"px_abenteuer14.js"],[48336,"px_level7130.js"],[48425,"px_abenteuer15.js"],[48592,"px_level7180.js"],[48858,"px_abenteuer16.js"],[49089,"px_level7270.js"],[49263,"px_abenteuer17.js"],[49463,"px_level7440.js"],[49552,"px_abenteuer18.js"],[49718,"px_level7460.js"],[49807,"lumicheckt300.js"],[50000,"schreiben300.js"],[50214,"rechenkarte300.js"],[50334,"einmaleins730.js"],[50511,"lerncheck300.js"],[50734,"material300.js"],[51064,"lernweg300.js"],[51588,"px_ski.js"],[52230,"px_wurf.js"],[52759,"px_insel.js"],[53960,"px_kicker.js"],[54895,"px_eis.js"],[55881,"px_run.js"],[57197,"px_brk.js"],[58159,"px_pol.js"],[59510,"px_frog.js"],[60770,"px_angel.js"],[62085,"px_golf.js"],[63119,"px_tauch.js"],[64384,"px_hockey.js"],[65340,"px_lab.js"],[66675,"px_plopp.js"],[67881,"px_stadion.js"],[69392,"px_stadion2.js"],[69444,"px_training.js"],[69813,"cm.js"],[70303,"cmwelt.js"],[70359,"cm_baeck.js"],[71152,"cm_bahn.js"],[71916,"cm_detek.js"],[72633,"cm_markt.js"],[73346,"ff.js"],[73503,"ff_mathe.js"],[75493,"ff_deutsch.js"],[77085,"ff_sach_a.js"],[79345,"ff_sach_b.js"],[81575,"ff_sprachen.js"],[83987,"zm.js"],[84900,"tt.js"],[85113,"data_tagebuch.js"],[85156,"data_hoerspiel.js"],[85315,"leseecke.js"],[85642,"kt.js"],[85945,"comicbuch.js"],[86223,"alce.js"],[86386,"alce_aufg.js"],[86577,"formen.js"],[87028,"data_formen.js"],[87269,"data_formen2.js"],[87491,"spielzeit.js"],[87713,"data_faktmeinung.js"],[87832,"data_es248.js"],[88119,"data_en249.js"],[88358,"data_wissen249.js"],[88789,"data_kunst249.js"],[89072,"data_fussball250.js"],[89197,"data_werte252.js"],[89450,"data_lesen252.js"],[89511,"data_k34_252.js"],[89597,"art254.js"],[89715,"data_werte255.js"],[89853,"data_lesen255.js"],[89989,"forscher255.js"],[90137,"zufall250.js"],[90183,"stufe259.js"],[90193,"advent.js"],[90456,"wdh.js"],[90554,"eswarm288.js"],[90605,"abwechslung294.js"],[90680,"bilder293a.js"],[90770,"bilder293b.js"],[90900,"bilder293c.js"],[90998,"bilder293d.js"],[91120,"bilder293e.js"],[91284,"bilder293f.js"],[91365,"bilder292.js"],[91811,"denk.js"],[91848,"data_viaje265.js"],[91991,"klassenarbeit.js"],[92124,"quizduell.js"],[92247,"neu267.js"],[92512,"prog.js"],[92617,"lernstand.js"],[92684,"blatt.js"],[92786,"uebung295.js"],[93108,"schuh296.js"],[93316,"uebung297.js"],[93703,"minus298.js"],[93944,"schrift299.js"],[94072,"data_es271.js"],[94186,"plus269.js"],[94280,"schach.js"],[94512,"schachtaktik.js"],[94764,"schachreise740.js"],[94849,"fun270.js"],[95012,"data_neu274.js"],[95229,"plus272.js"],[95283,"spiele274.js"],[95406,"kasten.js"],[95510,"erklaer.js"],[95623,"apa.js"],[95704,"neu276.js"],[95845,"spiele276.js"],[95895,"neu277.js"],[96074,"spiele277.js"],[96329,"lernen278.js"],[96600,"spiele278.js"],[96943,"lernen279.js"],[97269,"lernen279b.js"],[97678,"spanisch280.js"],[97970,"spanisch283.js"],[98203,"mehr281.js"],[98349,"grafik280.js"],[98728,"tiefsee280.js"],[99006,"abenteuer280.js"],[99218,"abenteuer281.js"],[99330,"design281.js"],[99462,"party281.js"],[99593,"grafik281.js"],[99810,"traumtor292.js"],[100017,"kart293.js"],[100294,"lumi_live.js"],[100410,"sicher.js"],[100594,"stil.js"],[100648,"zurueck287.js"],[100691,"nfbilder300.js"],[100854,"formen300.js"],[101465,"musik300.js"],[101677,"lernweg300b.js"],[101800,"lernweg300c.js"],[101960,"espanol300.js"],[102066,"fabel310_bild.js"],[102317,"fabel310.js"],[102708,"eisbude310.js"],[102934,"turbo310.js"],[103139,"sumo310.js"],[103274,"beifahrer310.js"],[103349,"dreier310.js"],[103465,"ring310.js"],[103574,"loch330.js"],[103924,"reise340.js"],[103994,"fisch340.js"],[104550,"rutsche340.js"],[104961,"knobel340.js"],[105199,"frucht350.js"],[105563,"vulkan350.js"],[105806,"delfin350.js"],[106001,"musik350.js"],[106171,"arcade360.js"],[106287,"strasse360.js"],[106583,"blasen360.js"],[106791,"meer360.js"],[106960,"spirale360.js"],[107124,"sterne360.js"],[107331,"alt360a.js"],[107601,"alt360b.js"],[107794,"alt360c.js"],[108048,"alt360d.js"],[108211,"alt370a.js"],[108408,"alt370b.js"],[108612,"alt370c.js"],[108750,"gl390.js"],[108993,"lauf390.js"],[109502,"ab3_level.js"],[109847,"abenteuer400.js"],[110341,"figuren410.js"],[110436,"kart410.js"],[110789,"show410.js"],[111104,"ball410.js"],[111417,"fussball420.js"],[111842,"farbe420.js"],[112123,"flug430.js"],[112313,"sport430.js"],[112684,"insel440.js"],[112964,"buddel440.js"],[113323,"party450.js"],[113731,"tiere450.js"],[114143,"malbuch460a.js"],[114466,"malbuch460b.js"],[114725,"malbuch460c.js"],[114830,"malkunst590.js"],[115372,"malweihn7180.js"],[115783,"malweihn7230.js"],[116114,"malweich7240.js"],[116658,"malweich7250.js"],[116988,"malszene7260.js"],[117798,"malprofi7590.js"],[118575,"airhockey470.js"],[118852,"zwei480.js"],[118886,"minigolf480.js"],[119163,"schneeball480.js"],[119461,"billard480.js"],[119686,"kissen490.js"],[120032,"gleiter490.js"],[120406,"koch490.js"],[120840,"pxzwei501.js"],[120863,"belohnung311.js"],[121024,"belohnung480.js"],[121107,"einst502.js"],[121148,"pixmal510_bilder.js"],[121460,"pixmal530_bilder.js"],[121582,"pixmal7180_bilder.js"],[121622,"pixmal510.js"],[122224,"druck311.js"],[122406,"zwei580.js"],[122593,"gym550.js"],[122917,"gym550_mathe5.js"],[123185,"gym550_deutsch5.js"],[123389,"gym550_englisch5.js"],[123500,"gym550_nawi5.js"],[123763,"gym550_gesell5.js"],[123997,"gym550_mehr5.js"],[124151,"gym600_mathe6.js"],[124397,"gym600_deutsch6.js"],[124559,"gym600_englisch6.js"],[124712,"gym600_nawi6.js"],[125000,"gym600_gesell6.js"],[125205,"gym630_mathe7.js"],[125486,"gym630_mathe8.js"],[125705,"gym630_deutsch.js"],[125977,"gym630_englisch.js"],[126197,"gym630_nawi7.js"],[126445,"gym630_nawi8.js"],[126685,"gym630_gesell.js"],[127061,"gym630_mehr.js"],[127429,"gym700_5.js"],[127964,"gym700_6a.js"],[128355,"gym700_6b.js"],[128715,"gym720_7a.js"],[129020,"gym720_7b.js"],[129409,"gym720_8a.js"],[129692,"gym720_8b.js"],[130207,"gym730_56.js"],[130424,"gym740_mehr.js"],[130593,"gym740_9.js"],[130979,"gym750_d5.js"],[131108,"gym750_e5.js"],[131314,"gym750_e67.js"],[131409,"gym750_nawi.js"],[131554,"gym750_gesell.js"],[131707,"gym750_mathe.js"],[131978,"gym790_9m.js"],[132290,"gym790_9de.js"],[132729,"gym790_9n.js"],[133142,"gym790_9g.js"],[133529,"gym790_tief.js"],[133823,"gym7100_9.js"],[134001,"gym7130_10m.js"],[134440,"gym7130_10g.js"],[134822,"gym7130_10s.js"],[135041,"k2_610.js"],[135120,"k2_sach610a.js"],[135369,"k2_sach610b.js"],[135864,"k2_deutsch610.js"],[136198,"k2_englisch610.js"],[136363,"k34_650.js"],[136640,"k34_sach650b.js"],[136949,"k34_sach650c.js"],[137378,"k34_deutsch650.js"],[137757,"k34_mehr650.js"],[138429,"lern670.js"],[138505,"werte680.js"],[138927,"kunst680.js"],[139333,"englisch680.js"],[139553,"englisch750.js"],[139751,"kunst690.js"],[139845,"hoeren690.js"],[139987,"werte700.js"],[140257,"kunst700.js"],[140589,"es710.js"],[141044,"mehr710.js"],[141401,"es720.js"],[141913,"mehr730.js"],[142180,"mehr730d.js"],[142284,"mathe740.js"],[142565,"es740.js"],[142649,"es750.js"],[142797,"deutsch740.js"],[142968,"deutsch750.js"],[143184,"spiele760.js"],[143414,"lernen770.js"],[143641,"m4_7100.js"],[143888,"k4_7100.js"],[144251,"musport_7110.js"],[144932,"fit_7130.js"],[145068,"es7130.js"],[145188,"kunst7140.js"],[145232,"lehrplan7140.js"],[145420,"merkblatt7140.js"],[145709,"ratebremse770.js"],[145765,"pixel611.js"],[145801,"px620.js"],[145988,"px_arena.js"],[146381,"px_billard.js"],[146642,"px_koch.js"],[147041,"px_kart.js"],[147401,"px640.js"],[147424,"px_kissen.js"],[147805,"px_autoball.js"],[148100,"px_buddel.js"],[148332,"px_inselab.js"],[148564,"px720.js"],[148683,"px_tennis.js"],[149076,"px_natur.js"],[149640,"px_zweiweg.js"],[150018,"px_takt.js"],[150363,"px_buch.js"],[150738,"px_dorf.js"],[151148,"px_turm770.js"],[151440,"px_schlange770.js"],[151643,"px_bloecke770.js"],[151865,"px_kraft7180.js"],[152316,"px_karriere7180.js"],[152631,"px_tierfreunde7180.js"],[152903,"px_geschichte7180.js"],[153170,"lg800_basis.js"],[153334,"lg800_garten.js"],[153559,"lg800_bahnhof.js"],[153783,"lg800_karte.js"],[154072,"gym800_koord.js"],[154222,"lg810_kombi.js"],[154457,"lg810_buecherei.js"],[154674,"uebung7190.js"],[154960,"uebung7200.js"],[155230,"uebung7210.js"],[155358,"uebung7220.js"],[155660,"uebung7280.js"],[156220,"uebung7281.js"],[156558,"klasse7320.js"],[157076,"klasse7321.js"],[157532,"klasse7322.js"],[157848,"klasse7330.js"],[158146,"klasse7331.js"],[158396,"klasse7332.js"],[158633,"aufg7340.js"],[159067,"neu7340a.js"],[159281,"neu7340b.js"],[159388,"neu7340c.js"],[159530,"lernweg7350.js"],[159626,"lernweg7351.js"],[159780,"lernweg7360.js"],[159939,"kurs7370.js"],[160343,"schreiben7380.js"],[160727,"verkehr7380.js"],[160958,"kl34_7380.js"],[161422,"dicht7390.js"],[161635,"gym7280.js"],[162008,"gym7340.js"],[162155,"gym7341.js"],[162332,"schlitten7280.js"],[162669,"px_comic7290.js"],[162806,"px_comicfig7300.js"],[163115,"px_comicfig7310.js"],[163905,"px_comicfig7320.js"],[164591,"px_kulisse7410.js"],[164804,"px_kulisse7430.js"],[164891,"data_vokabel7420.js"],[165492,"data_vokabel7430.js"],[165737,"vokabel7420.js"],[165975,"reisetag7440.js"],[166089,"bordbuch7440.js"],[166280,"auftrag7440.js"],[166408,"seil7470.js"],[166738,"farbe7470.js"],[166980,"px_party7480.js"],[167965,"frucht7480.js"],[168036,"px_rallye7490.js"],[168521,"px_leucht7490.js"],[168889,"px_turbo7500.js"],[169305,"px_jetpack7500.js"],[169669,"px_flipper7500.js"],[169931,"px_suw7510_kern.js"],[170816,"px_suw7510_gegner.js"],[171193,"px_suw7510_figuren.js"],[171537,"px_suw7510_bild.js"],[172040,"px_suw7510_musik.js"],[172158,"px_suw7510_karte.js"],[172552,"px_suw7520_extra.js"],[172701,"px_suw7510_level.js"],[172842,"px_leg7520_welt.js"],[172902,"px_leg7520_figuren.js"],[173261,"px_leg7520_gegner.js"],[173463,"px_leg7520_kern.js"],[174098,"px_leg7520_bild.js"],[174533,"formen7530.js"],[174714,"lern7530_mathe.js"],[174955,"lern7530_deutsch.js"],[175142,"lern7530_englisch.js"],[175224,"lern7530_sach.js"],[175368,"lern7530_gym5.js"],[175448,"lern7530.js"],[175745,"kv7600_mathe.js"],[176145,"kv7600_deutsch.js"],[176376,"kv7600_englisch.js"],[176486,"kv7600_sach.js"],[176602,"malstart7610.js"],[176770,"einmaleins7620.js"],[177083,"einmaleins7620_aufg.js"],[177305,"einmaleins7620_druck.js"],[177440,"zentrum7630.js"],[177696,"zentrum7630_pm.js"],[177809,"zentrum7630_za.js"],[177903,"zentrum7630_uz.js"],[178001,"zentrum7630_ge.js"],[178084,"zentrum7630_lf.js"],[178182,"mathe7630_mix.js"],[178389,"einmaleins7630.js"],[178528,"zentrum7640.js"],[178717,"zentrum7640_deutsch.js"],[179106,"zentrum7640_sprachen.js"],[179404,"zentrum7640_sach.js"],[179693,"zentrum7640_mehr.js"],[179955,"funkel7560_kern.js"],[180375,"funkel7560_level.js"],[180717,"funkel7560_bild.js"],[181130,"funkel7570_motive.js"],[181393,"funkel7560.js"],[181914,"druck7360.js"],[182027,"freunde.js"],[182164,"start.js"],[182174,null],[182184,null]]};
+var VER = '7.65.0';
+var MAP = {"probe":0,"files":[[11746,"fehler_kern.js"],[12036,null],[12038,"data.js"],[12847,"data_more.js"],[13226,"data_su2.js"],[13456,"data_es.js"],[13829,"data_wissen.js"],[14031,"data_v21.js"],[14720,"data_v24.js"],[15217,"data_v25.js"],[15708,"data_v26.js"],[15807,"data_v29.js"],[16119,"data_v30.js"],[16480,"data_v31.js"],[16786,"data_kunst.js"],[16983,"data_v214.js"],[17086,"data_v216.js"],[17379,"schrift.js"],[17683,"eingabe.js"],[17894,"data_k34m.js"],[18417,"data_k34d.js"],[18771,"data_k34s.js"],[19229,"data_v224.js"],[20104,"data_v225w.js"],[20473,"data_v225k.js"],[20917,"data_herz.js"],[21271,"data_fb226.js"],[21414,"data_tf226.js"],[21621,"data_v227a.js"],[22729,"data_v227b.js"],[23683,"data_h28b.js"],[23723,"data_l28a.js"],[24589,"data_l28b.js"],[25769,"data_schaetz.js"],[26251,"data_party8.js"],[26301,"data_alce.js"],[26976,"data_alce2.js"],[27225,"data_alce3.js"],[27642,"data_alce4.js"],[28468,"registry.js"],[28982,"app.js"],[30350,"fun.js"],[30951,"fun2.js"],[31267,"atelier.js"],[31641,"kunst225.js"],[31831,"herz.js"],[32195,"reise.js"],[32497,"iglu.js"],[32663,"offline.js"],[32845,"party.js"],[33329,"meine.js"],[33685,"loeffel.js"],[33856,"trend.js"],[34398,"fun228a.js"],[35260,"fun228b.js"],[35937,"kueche.js"],[36976,"stimme.js"],[37031,"klassen.js"],[37184,"freunde_vorab.js"],[37205,"mut.js"],[37627,"schule.js"],[38116,"fussball226.js"],[38438,"schaetzen.js"],[38869,"party8.js"],[39488,"tiere.js"],[39947,"fussball232.js"],[40162,"party8b.js"],[40464,"weg.js"],[40685,"px.js"],[41141,"px_fein.js"],[41218,"px_data.js"],[41475,"pxwelt.js"],[41559,"px_abenteuer.js"],[42392,"px_abenteuer2.js"],[43147,"px_abenteuer3.js"],[43538,"px_abenteuer4.js"],[43748,"px_baukasten.js"],[43875,"px_abenteuer_fein.js"],[44104,"px_abenteuer_fein2.js"],[44456,"px_abenteuer5.js"],[44863,"px_abenteuer6.js"],[45140,"px_abenteuer7.js"],[45496,"px_level300.js"],[46047,"px_schwach300.js"],[46121,"px_zwei300.js"],[46235,"px_abenteuer8.js"],[46592,"px_abenteuer9.js"],[46946,"px_level660.js"],[47287,"px_abenteuer10.js"],[47436,"px_level730.js"],[47525,"px_abenteuer11.js"],[47679,"px_level740.js"],[47768,"px_geist740.js"],[47864,"px_abenteuer12.js"],[48010,"px_level760.js"],[48099,"px_abenteuer13.js"],[48235,"px_level770.js"],[48324,"px_abenteuer14.js"],[48448,"px_level7130.js"],[48537,"px_abenteuer15.js"],[48704,"px_level7180.js"],[48970,"px_abenteuer16.js"],[49201,"px_level7270.js"],[49375,"px_abenteuer17.js"],[49575,"px_level7440.js"],[49664,"px_abenteuer18.js"],[49830,"px_level7460.js"],[49919,"lumicheckt300.js"],[50112,"schreiben300.js"],[50326,"rechenkarte300.js"],[50446,"einmaleins730.js"],[50623,"lerncheck300.js"],[50846,"material300.js"],[51176,"lernweg300.js"],[51700,"px_ski.js"],[52342,"px_wurf.js"],[52871,"px_insel.js"],[54072,"px_kicker.js"],[55007,"px_eis.js"],[55993,"px_run.js"],[57309,"px_brk.js"],[58271,"px_pol.js"],[59622,"px_frog.js"],[60882,"px_angel.js"],[62197,"px_golf.js"],[63231,"px_tauch.js"],[64496,"px_hockey.js"],[65452,"px_lab.js"],[66787,"px_plopp.js"],[67993,"px_stadion.js"],[69504,"px_stadion2.js"],[69556,"px_training.js"],[69925,"cm.js"],[70415,"cmwelt.js"],[70471,"cm_baeck.js"],[71264,"cm_bahn.js"],[72028,"cm_detek.js"],[72745,"cm_markt.js"],[73458,"ff.js"],[73615,"ff_mathe.js"],[75605,"ff_deutsch.js"],[77197,"ff_sach_a.js"],[79457,"ff_sach_b.js"],[81687,"ff_sprachen.js"],[84099,"zm.js"],[85012,"tt.js"],[85225,"data_tagebuch.js"],[85268,"data_hoerspiel.js"],[85427,"leseecke.js"],[85754,"kt.js"],[86057,"comicbuch.js"],[86335,"alce.js"],[86498,"alce_aufg.js"],[86689,"formen.js"],[87140,"data_formen.js"],[87381,"data_formen2.js"],[87603,"spielzeit.js"],[87825,"data_faktmeinung.js"],[87944,"data_es248.js"],[88231,"data_en249.js"],[88470,"data_wissen249.js"],[88901,"data_kunst249.js"],[89184,"data_fussball250.js"],[89309,"data_werte252.js"],[89562,"data_lesen252.js"],[89623,"data_k34_252.js"],[89709,"art254.js"],[89827,"data_werte255.js"],[89965,"data_lesen255.js"],[90101,"forscher255.js"],[90249,"zufall250.js"],[90295,"stufe259.js"],[90305,"advent.js"],[90568,"wdh.js"],[90666,"eswarm288.js"],[90717,"abwechslung294.js"],[90792,"bilder293a.js"],[90882,"bilder293b.js"],[91012,"bilder293c.js"],[91110,"bilder293d.js"],[91232,"bilder293e.js"],[91396,"bilder293f.js"],[91477,"bilder292.js"],[91923,"denk.js"],[91960,"data_viaje265.js"],[92103,"klassenarbeit.js"],[92236,"quizduell.js"],[92359,"neu267.js"],[92624,"prog.js"],[92729,"lernstand.js"],[92796,"blatt.js"],[92898,"uebung295.js"],[93220,"schuh296.js"],[93428,"uebung297.js"],[93815,"minus298.js"],[94056,"schrift299.js"],[94184,"data_es271.js"],[94298,"plus269.js"],[94392,"schach.js"],[94624,"schachtaktik.js"],[94876,"schachreise740.js"],[94961,"fun270.js"],[95124,"data_neu274.js"],[95341,"plus272.js"],[95395,"spiele274.js"],[95518,"kasten.js"],[95622,"erklaer.js"],[95735,"apa.js"],[95816,"neu276.js"],[95957,"spiele276.js"],[96007,"neu277.js"],[96186,"spiele277.js"],[96441,"lernen278.js"],[96712,"spiele278.js"],[97055,"lernen279.js"],[97381,"lernen279b.js"],[97790,"spanisch280.js"],[98082,"spanisch283.js"],[98315,"mehr281.js"],[98461,"grafik280.js"],[98840,"tiefsee280.js"],[99118,"abenteuer280.js"],[99330,"abenteuer281.js"],[99442,"design281.js"],[99574,"party281.js"],[99705,"grafik281.js"],[99922,"traumtor292.js"],[100129,"kart293.js"],[100406,"lumi_live.js"],[100522,"sicher.js"],[100706,"stil.js"],[100760,"zurueck287.js"],[100803,"nfbilder300.js"],[100966,"formen300.js"],[101577,"musik300.js"],[101789,"lernweg300b.js"],[101912,"lernweg300c.js"],[102072,"espanol300.js"],[102178,"fabel310_bild.js"],[102429,"fabel310.js"],[102820,"eisbude310.js"],[103046,"turbo310.js"],[103251,"sumo310.js"],[103386,"beifahrer310.js"],[103461,"dreier310.js"],[103577,"ring310.js"],[103686,"loch330.js"],[104036,"reise340.js"],[104106,"fisch340.js"],[104662,"rutsche340.js"],[105073,"knobel340.js"],[105311,"frucht350.js"],[105675,"vulkan350.js"],[105918,"delfin350.js"],[106113,"musik350.js"],[106283,"arcade360.js"],[106399,"strasse360.js"],[106695,"blasen360.js"],[106903,"meer360.js"],[107072,"spirale360.js"],[107236,"sterne360.js"],[107443,"alt360a.js"],[107713,"alt360b.js"],[107906,"alt360c.js"],[108160,"alt360d.js"],[108323,"alt370a.js"],[108520,"alt370b.js"],[108724,"alt370c.js"],[108862,"gl390.js"],[109105,"lauf390.js"],[109614,"ab3_level.js"],[109959,"abenteuer400.js"],[110453,"figuren410.js"],[110548,"kart410.js"],[110901,"show410.js"],[111216,"ball410.js"],[111529,"fussball420.js"],[111954,"farbe420.js"],[112235,"flug430.js"],[112425,"sport430.js"],[112796,"insel440.js"],[113076,"buddel440.js"],[113435,"party450.js"],[113843,"tiere450.js"],[114255,"malbuch460a.js"],[114578,"malbuch460b.js"],[114837,"malbuch460c.js"],[114942,"malkunst590.js"],[115484,"malweihn7180.js"],[115895,"malweihn7230.js"],[116226,"malweich7240.js"],[116770,"malweich7250.js"],[117100,"malszene7260.js"],[117910,"malprofi7590.js"],[118687,"airhockey470.js"],[118964,"zwei480.js"],[118998,"minigolf480.js"],[119275,"schneeball480.js"],[119573,"billard480.js"],[119798,"kissen490.js"],[120144,"gleiter490.js"],[120518,"koch490.js"],[120952,"pxzwei501.js"],[120975,"belohnung311.js"],[121136,"belohnung480.js"],[121219,"einst502.js"],[121260,"pixmal510_bilder.js"],[121572,"pixmal530_bilder.js"],[121694,"pixmal7180_bilder.js"],[121734,"pixmal510.js"],[122336,"druck311.js"],[122518,"zwei580.js"],[122705,"gym550.js"],[123029,"gym550_mathe5.js"],[123297,"gym550_deutsch5.js"],[123501,"gym550_englisch5.js"],[123612,"gym550_nawi5.js"],[123875,"gym550_gesell5.js"],[124109,"gym550_mehr5.js"],[124263,"gym600_mathe6.js"],[124509,"gym600_deutsch6.js"],[124671,"gym600_englisch6.js"],[124824,"gym600_nawi6.js"],[125112,"gym600_gesell6.js"],[125317,"gym630_mathe7.js"],[125598,"gym630_mathe8.js"],[125817,"gym630_deutsch.js"],[126089,"gym630_englisch.js"],[126309,"gym630_nawi7.js"],[126557,"gym630_nawi8.js"],[126797,"gym630_gesell.js"],[127173,"gym630_mehr.js"],[127541,"gym700_5.js"],[128076,"gym700_6a.js"],[128467,"gym700_6b.js"],[128827,"gym720_7a.js"],[129132,"gym720_7b.js"],[129521,"gym720_8a.js"],[129804,"gym720_8b.js"],[130319,"gym730_56.js"],[130536,"gym740_mehr.js"],[130705,"gym740_9.js"],[131091,"gym750_d5.js"],[131220,"gym750_e5.js"],[131426,"gym750_e67.js"],[131521,"gym750_nawi.js"],[131666,"gym750_gesell.js"],[131819,"gym750_mathe.js"],[132090,"gym790_9m.js"],[132402,"gym790_9de.js"],[132841,"gym790_9n.js"],[133254,"gym790_9g.js"],[133641,"gym790_tief.js"],[133935,"gym7100_9.js"],[134113,"gym7130_10m.js"],[134552,"gym7130_10g.js"],[134934,"gym7130_10s.js"],[135153,"k2_610.js"],[135232,"k2_sach610a.js"],[135481,"k2_sach610b.js"],[135976,"k2_deutsch610.js"],[136310,"k2_englisch610.js"],[136475,"k34_650.js"],[136752,"k34_sach650b.js"],[137061,"k34_sach650c.js"],[137490,"k34_deutsch650.js"],[137869,"k34_mehr650.js"],[138541,"lern670.js"],[138617,"werte680.js"],[139039,"kunst680.js"],[139445,"englisch680.js"],[139665,"englisch750.js"],[139863,"kunst690.js"],[139957,"hoeren690.js"],[140099,"werte700.js"],[140369,"kunst700.js"],[140701,"es710.js"],[141156,"mehr710.js"],[141513,"es720.js"],[142025,"mehr730.js"],[142292,"mehr730d.js"],[142396,"mathe740.js"],[142677,"es740.js"],[142761,"es750.js"],[142909,"deutsch740.js"],[143080,"deutsch750.js"],[143296,"spiele760.js"],[143526,"lernen770.js"],[143753,"m4_7100.js"],[144000,"k4_7100.js"],[144363,"musport_7110.js"],[145044,"fit_7130.js"],[145180,"es7130.js"],[145300,"kunst7140.js"],[145344,"lehrplan7140.js"],[145532,"merkblatt7140.js"],[145821,"ratebremse770.js"],[145877,"pixel611.js"],[145913,"px620.js"],[146100,"px_arena.js"],[146493,"px_billard.js"],[146754,"px_koch.js"],[147153,"px_kart.js"],[147513,"px640.js"],[147536,"px_kissen.js"],[147917,"px_autoball.js"],[148212,"px_buddel.js"],[148444,"px_inselab.js"],[148676,"px720.js"],[148795,"px_tennis.js"],[149188,"px_natur.js"],[149752,"px_zweiweg.js"],[150130,"px_takt.js"],[150475,"px_buch.js"],[150850,"px_dorf.js"],[151260,"px_turm770.js"],[151552,"px_schlange770.js"],[151755,"px_bloecke770.js"],[151977,"px_kraft7180.js"],[152428,"px_karriere7180.js"],[152743,"px_tierfreunde7180.js"],[153015,"px_geschichte7180.js"],[153282,"lg800_basis.js"],[153446,"lg800_garten.js"],[153671,"lg800_bahnhof.js"],[153895,"lg800_karte.js"],[154184,"gym800_koord.js"],[154334,"lg810_kombi.js"],[154569,"lg810_buecherei.js"],[154786,"uebung7190.js"],[155072,"uebung7200.js"],[155342,"uebung7210.js"],[155470,"uebung7220.js"],[155772,"uebung7280.js"],[156332,"uebung7281.js"],[156670,"klasse7320.js"],[157188,"klasse7321.js"],[157644,"klasse7322.js"],[157960,"klasse7330.js"],[158258,"klasse7331.js"],[158508,"klasse7332.js"],[158745,"aufg7340.js"],[159179,"neu7340a.js"],[159393,"neu7340b.js"],[159500,"neu7340c.js"],[159642,"lernweg7350.js"],[159738,"lernweg7351.js"],[159892,"lernweg7360.js"],[160051,"kurs7370.js"],[160455,"schreiben7380.js"],[160839,"verkehr7380.js"],[161070,"kl34_7380.js"],[161534,"dicht7390.js"],[161747,"gym7280.js"],[162120,"gym7340.js"],[162267,"gym7341.js"],[162444,"schlitten7280.js"],[162781,"px_comic7290.js"],[162918,"px_comicfig7300.js"],[163227,"px_comicfig7310.js"],[164017,"px_comicfig7320.js"],[164703,"px_kulisse7410.js"],[164916,"px_kulisse7430.js"],[165003,"data_vokabel7420.js"],[165604,"data_vokabel7430.js"],[165849,"vokabel7420.js"],[166087,"reisetag7440.js"],[166201,"bordbuch7440.js"],[166392,"auftrag7440.js"],[166520,"seil7470.js"],[166850,"farbe7470.js"],[167092,"px_party7480.js"],[168077,"frucht7480.js"],[168148,"px_rallye7490.js"],[168633,"px_leucht7490.js"],[169001,"px_turbo7500.js"],[169417,"px_jetpack7500.js"],[169781,"px_flipper7500.js"],[170043,"px_suw7510_kern.js"],[170928,"px_suw7510_gegner.js"],[171305,"px_suw7510_figuren.js"],[171649,"px_suw7510_bild.js"],[172152,"px_suw7510_musik.js"],[172270,"px_suw7510_karte.js"],[172664,"px_suw7520_extra.js"],[172813,"px_suw7510_level.js"],[172954,"px_leg7520_welt.js"],[173014,"px_leg7520_figuren.js"],[173373,"px_leg7520_gegner.js"],[173575,"px_leg7520_kern.js"],[174210,"px_leg7520_bild.js"],[174645,"formen7530.js"],[174826,"lern7530_mathe.js"],[175067,"lern7530_deutsch.js"],[175254,"lern7530_englisch.js"],[175336,"lern7530_sach.js"],[175480,"lern7530_gym5.js"],[175560,"lern7530.js"],[175857,"kv7600_mathe.js"],[176257,"kv7600_deutsch.js"],[176488,"kv7600_englisch.js"],[176598,"kv7600_sach.js"],[176714,"malstart7610.js"],[176882,"einmaleins7620.js"],[177195,"einmaleins7620_aufg.js"],[177417,"einmaleins7620_druck.js"],[177552,"zentrum7630.js"],[177808,"zentrum7630_pm.js"],[177921,"zentrum7630_za.js"],[178015,"zentrum7630_uz.js"],[178113,"zentrum7630_ge.js"],[178196,"zentrum7630_lf.js"],[178294,"mathe7630_mix.js"],[178501,"einmaleins7630.js"],[178640,"zentrum7640.js"],[178829,"zentrum7640_deutsch.js"],[179218,"zentrum7640_sprachen.js"],[179516,"zentrum7640_sach.js"],[179805,"zentrum7640_mehr.js"],[180067,"zentrum7650.js"],[180315,"spiele7650.js"],[180691,"lerntyp7650.js"],[180780,"funkel7560_kern.js"],[181200,"funkel7560_level.js"],[181542,"funkel7560_bild.js"],[181955,"funkel7570_motive.js"],[182218,"funkel7560.js"],[182739,"druck7360.js"],[182852,"freunde.js"],[182989,"start.js"],[182999,null],[183009,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -28872,9 +28983,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.64.0';
+const APP_VERSION = '7.65.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.65.0", d: "17.12.2026", t: ["Neu: die Spielekiste. In jedem Zentrum gibt es im Bereich Spiele neue Spielformen: Bingo, Wortgitter, Buchstaben-Ballons, Zahlen-Labyrinth, Knobel-Figuren, Beweg-Spiele und den Hör-Blitz, bei dem die Aufgaben nur vorgelesen werden. Der Bereich Blitz und Memory heißt jetzt Spiele.", "Einmaleins: Einmaleins-Bingo, Hör-Bingo, Hör-Einmaleins, Reihen-Labyrinth und Aufgaben-Labyrinth, Malkreuz und Mal-Mauer zum Ausfüllen, Rechenketten mit mal und geteilt, Klatsch-Reihen zum Mitmachen und der Einmaleins-Stern, mit dem man die Muster der Endziffern entdeckt.", "Rechnen: Knobel-Figuren mit Rechendreiecken, Zahlenhäusern, Zauberquadraten und Rechenketten, auch als Profi-Stufe, dazu Plus-Minus-Bingo, Ergebnis-Labyrinth, Beweg-Rechnen, Zahlen-Hör-Bingo, Uhren-Bingo und Geld-Bingo. Die bekannten Zahlenmauern und Knobel-Spiele stehen jetzt gesammelt unter Auf deine Art, Knobeln.", "Sprachen: Listening Bingo, Simon says, Word Search und Guess the Word in Englisch, Bingo de escuchar, Simón dice, Sopa de letras und Adivina la palabra in Spanisch. Deutsch: Silben-Hüpfen. Sachunterricht: Körper-Befehle. Jedes Zentrum hat außerdem Paare-Bingo, Wortgitter, Buchstaben-Ballons und Hör-Blitz.", "Neu: Lernen auf deine Art. In jeder Welt gibt es in der Zentren-Leiste die Kachel Auf deine Art. Dort sind alle Angebote nach Sehen, Hören, Bewegen, Lesen und Schreiben, Knobeln und Spielen geordnet, dazu die fünf Lernarten Entdecken, Üben, Wiederholen, Prüfen und Erklären und ein kleiner Test mit fünf Fragen.", "Drei neue Zentren für Klasse 2 und 3 mit 24 Erklärseiten und 14 Druckvorlagen: Zahlen bis 1000 mit Stellenwert-Werkstatt und schriftlichem Rechnen, Wörter und Wortschatz mit Wort-Baukasten, Orientierung und Zeit mit Schatzkarte. Dazu drei neue Werkstatt-Spiele, deren Aufgaben sich auch in passende bekannte Spiele mischen."] },
 { v: "7.64.0", d: "16.12.2026", t: ["Neu in jedem Fach: Lern-Zentren, wie in Mathe. Oben in jeder Welt gibt es jetzt die Leiste Lern-Zentren, insgesamt 16 neue Zentren. Jedes hat Lernen, Ausprobieren, Blitz und Memory, Üben und Drucken.", "Deutsch: Rechtschreib-Tricks (Trick-Finder), Wortarten und Sätze (Satz-Färber zeigt Wortarten in Farbe), ABC, Silben und Laute (ABC-Leiste zum Anhören), Lesen und Schreiben (Geschichten-Würfel mit Schreibplan).", "Englisch: Words mit Picture Dictionary zum Anhören und Sentences mit Sentence Builder. Spanisch: Vocabulario mit Diccionario und Frases y gramática mit Verbtabelle. Wörter und Sätze werden vorgelesen.", "Sachunterricht: Körper und Gesundheit (Körper-Lexikon), Tiere und Pflanzen (Tier-Lexikon), Wasser, Wetter und Technik (Stromkreis-Labor). Allgemeinwissen: Welt-Entdecker mit Länder-Lexikon.", "Kunst: Farben und Kunst mit Farb-Mischer. Musik: Klavier zum Spielen mit zwei alten Kinderliedern. Sport: Bewegungs-Würfel für Pausen. Werte und Normen: Gefühle und Miteinander mit Gefühle-Lexikon.", "Lernen: 129 neue Erklärseiten mit Bildern, Tabellen und Vorlesen. Blitz: eine Minute mit Antwortknöpfen, in Englisch und Spanisch mit Aussprache. Memory mit passenden Paaren.", "Drucken: 75 neue Vorlagen, zum Beispiel Merkblätter, Lückensätze, Sortier-Tabellen, Bilder beschriften, Memory zum Ausschneiden, Verbinden, ABC mit Lücken, Lies genau, Geschichten-Plan und ein Farbkreis zum Anmalen. Aufgabenblätter haben eine Lösungsseite.", "16 neue Werkstatt-Spiele, eines je Zentrum, mit je vier Stufen für Klasse 2 bis 4. Dazu mischen sich die neuen Aufgaben in 133 bekannte Spiele aller Fächer, immer passend zum Thema des Spiels."] },
 { v: "7.63.0", d: "16.12.2026", t: ["Neu in der Mathe-Welt: die Mathe-Zentren. Neben dem Einmaleins gibt es jetzt fünf weitere Zentren: Plus und Minus bis 100, Zahlen bis 100, Uhr und Zeit, Geld sowie Längen und Formen. Jedes hat die Bereiche Lernen, Ausprobieren, Blitz und Memory, Üben und Drucken.", "Lernen: 53 neue Erklärseiten mit Bildern, zum Beispiel Rechenwege am Rechenstrich, über den Zehner, Hilfsaufgaben, die Hundertertafel, Zehner und Einer, halb und Viertel auf der Uhr, Zeitspannen, Münzen und Scheine, Rückgeld, Messen mit dem Lineal, Körper und Flächen. Jede Seite kann vorlesen, und jedes Zentrum hat eine Seite für Eltern.", "Ausprobieren: Rechenwege-Rechner (zeigt zu jeder Aufgabe bis 100 mehrere Wege), Hundertertafel zum Antippen, Uhr zum Stellen, eine Kasse mit Münzen und Scheinen und ein Formen-Lexikon mit Ecken, Kanten und Flächen.", "Blitz und Memory: In jedem Zentrum eine Minute Blitzrechnen mit Rekord und ein Memory mit passenden Paaren, zum Beispiel Uhr und Uhrzeit oder Zahl und Zahlwort.", "Drucken: 25 neue Vorlagen, zum Beispiel Rechenstrich, Zahlenmauern, Hundertertafel mit Lücken, Uhren zum Ablesen und Einzeichnen, eine Bastel-Uhr, Spielgeld, Einkaufen, Würfel- und Quadernetz zum Basteln, Strecken messen und Symmetrie. Aufgabenblätter haben eine Lösungsseite.", "Einmaleins-Zentrum: neuer Bereich Blitz und Memory mit Mal-Blitz, Geteilt-Blitz und Gemischt-Blitz für die eigenen Reihen. Neues Spiel Teilen verstehen: verteilen und aufteilen mit Bildern, Geteiltaufgaben mit Probe, ab Stufe 4 auch Teilen mit Rest.", "Mehr Abwechslung in den Mathe-Spielen: 28 neue Aufgabenformen für Plus und Minus, Zahlen bis 100, Uhr, Geld und Längen, zum Beispiel den passenden Rechenstrich wählen, Rechenwege prüfen, Ausschnitte der Hundertertafel ausfüllen, die Uhr im 24-Stunden-Format, Rückgeld und Längen schätzen. Sie mischen sich in Klasse 2 in die bekannten Spiele.", "Zwei neue Spiele: die Plus-Minus-Werkstatt und die Zahlen-Werkstatt mit allen neuen Aufgabenformen."] },
 { v: "7.62.0", d: "16.12.2026", t: ["Neu: das Einmaleins-Zentrum, ganz oben in der Mathe-Welt. Alles zum kleinen Einmaleins an einem Ort: Lernen, Tafel, Üben, Kartei und Drucken.", "Lernen: 26 Erklärseiten mit Bildern, zum Beispiel was mal heißt, Tauschaufgaben, Kernaufgaben, Nachbaraufgaben, Verdoppeln, Quadratzahlen, Umkehraufgaben, Muster, jede Reihe mit Tricks, die schweren Brocken, der 9er-Fingertrick zum Antippen und eine Seite für Eltern. Jede Seite kann vorlesen.", "Tafel: die Einmaleins-Tafel zum Antippen mit Punktefeld, Rechenweg, Tausch- und Umkehraufgaben. Mit Abdecken zum Selbst-Abfragen und „Mein Stand“, der zeigt, welche Aufgaben schon sitzen.", "Kartei: eine Einmaleins-Kartei mit fünf Fächern wie in der Schule. Die Reihen kann man selbst auswählen.", "Vier neue Übungen mit vielen Aufgabenarten: Einmaleins-Tafel, Tausch und Umkehr, Einmaleins-Werkstatt (Platzhalter, vergleichen, Nachbaraufgaben, Fehler finden, ordnen, sortieren, Rätsel) und Einmaleins-Geschichten.", "Drucken: farbige Einmaleins-Tafel, alle Reihen, Merkblatt mit Regeln und Tricks, leere Tafel, Tafel mit Lücken, Arbeitsblätter (Grundlagen und Profi, mit Lösung), Faltkarten, Reihen-Poster, Hunderterfeld und ein Einmaleins-Pass mit Urkunde."] },
@@ -176918,7 +177030,7 @@ const sterne = typeof emmSterne === 'function' ? [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 const K = eizS().k, f5 = Object.values(K).filter(v => v[0] >= 5).length;
 return { sitzt, sterne, f5 };
 }
-const EIZ_TABS = [['lernen', '📖 Lernen'], ['tafel', '🔢 Tafel'], ['spiele', '⚡ Blitz und Memory'], ['ueben', '🎮 Üben'], ['kartei', '🗂️ Kartei'], ['drucken', '🖨️ Drucken']];
+const EIZ_TABS = [['lernen', '📖 Lernen'], ['tafel', '🔢 Tafel'], ['spiele', '🎲 Spiele'], ['ueben', '🎮 Üben'], ['kartei', '🗂️ Kartei'], ['drucken', '🖨️ Drucken']];
 function showEIZ(tab) {
 stopTimers(); G = null; if (typeof Speech === 'object' && Speech.stop) try { Speech.stop(); } catch (e) { }
 if (tab) EIZ.tab = tab; EIZ.seite = '';
@@ -177519,7 +177631,7 @@ return eizBaustein(b);
 let mztSeitenText = s => s.b.map(b => b[0] === 'liste' ? b[1].map(eizPlain).join(' ') : ['p', 'bsp', 'tipp'].includes(b[0]) ? eizPlain(b[1]) : '').filter(Boolean).join(' ');
 
 
-const MZT_TABS = z => [['lernen', '📖 Lernen'], ['werkzeug', z.werkzeug ? z.werkzeug.t : '🧰 Ausprobieren'], ['spiele', '⚡ Blitz und Memory'], ['ueben', '🎮 Üben'], ['drucken', '🖨️ Drucken']];
+const MZT_TABS = z => [['lernen', '📖 Lernen'], ['werkzeug', z.werkzeug ? z.werkzeug.t : '🧰 Ausprobieren'], ['spiele', '🎲 Spiele'], ['ueben', '🎮 Üben'], ['drucken', '🖨️ Drucken']];
 function mztSterne(z) { let s = 0, n = 0; (z.ueben || []).forEach(([, ids]) => ids.forEach(id => { if (GAMES[id]) { n++; s += ((S.games || {})[id] || {}).best || 0; } })); return [s, n * 3]; }
 function showMZT(id, tab) {
 const z = MZT_Z[id]; if (!z) { showWorld(MZT_Z[MZT.z] ? MZT_Z[MZT.z].w : 'mathe'); return; }
@@ -177612,7 +177724,7 @@ const ok = wahl ? B.q.o[+d.slice(1)] === B.q.a : +B.ein === B.q.a, ms = Date.now
 if (B.q.fakt && typeof emMerke === 'function') try { emMerke(B.q.fakt[0], B.q.fakt[1], B.q.fakt[2], ok, ms); } catch (e) { }
 if (ok) { B.ok++; try { Sound.good(); } catch (e) { } } else { B.nein++; try { Sound.bad ? Sound.bad() : Sound.tap(); } catch (e) { } const tt = String(B.q.t).replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim(); toast(/= ?\?/.test(tt) && tt.length < 30 ? tt.replace('?', B.q.a) : `Die Lösung ist ${B.q.a}.`); }
 B.q = B.quelle(); B.ein = ''; B.t0 = Date.now();
-if (wahl || B.q.o) { B.zurueck(); mztBlitzSag(); return; }
+if (wahl || B.q.o || B.q.hoer) { B.zurueck(); mztBlitzSag(); return; }
 } else if (B.ein.length < 4) B.ein += d;
 const q = document.querySelector('.mzt-bq'), e = document.querySelector('.mzt-bein'), k = document.querySelector('.mzt-bkopf span');
 if (q && e && k) { q.innerHTML = B.q.t; q.classList.toggle('lang', mztBqLang(B.q)); e.innerHTML = B.ein || '&nbsp;'; k.textContent = '✅ ' + B.ok; } else B.zurueck();
@@ -178937,7 +179049,7 @@ lueckenTitel: 'Artikel, Verben und mehr', lueckenAuf: 'Diese Wörter und Zeichen
 const MZT_ABC = [['A', '🐒', 'Affe'], ['B', '🍌', 'Banane'], ['C', '🤡', 'Clown'], ['D', '🦖', 'Dino'], ['E', '🐘', 'Elefant'], ['F', '🐟', 'Fisch'], ['G', '🎸', 'Gitarre'], ['H', '🐇', 'Hase'], ['I', '🦔', 'Igel'], ['J', '🧥', 'Jacke'], ['K', '🐈', 'Katze'], ['L', '🦁', 'Löwe'], ['M', '🐭', 'Maus'], ['N', '👃', 'Nase'], ['O', '👂', 'Ohr'], ['P', '🐧', 'Pinguin'], ['Q', '🟧', 'Quadrat'], ['R', '🚀', 'Rakete'], ['S', '☀️', 'Sonne'], ['T', '🍅', 'Tomate'], ['U', '⏰', 'Uhr'], ['V', '🐦', 'Vogel'], ['W', '🐋', 'Wal'], ['X', '🎹', 'Xylofon'], ['Y', '🧘', 'Yoga'], ['Z', '🦓', 'Zebra']];
 const MZT_SELBST = 'AEIOU';
 const MZT_ABC_LEX = MZT_ABC.map(([b, e, w], i) => [b, e, `${b} ${b.toLowerCase()}`, [['Wort', `${b} wie ${w}`], ['Art', MZT_SELBST.includes(b) ? 'Selbstlaut (Vokal)' : 'Mitlaut (Konsonant)'], ['Platz im ABC', `${i + 1}. Buchstabe`], ['Nachbarn', `${i ? MZT_ABC[i - 1][0] : 'keiner'} und ${i < 25 ? MZT_ABC[i + 1][0] : 'keiner'}`]], `${b} wie ${w}`]);
-const MZT_SILBEN = [['Ba-na-ne', 3], ['Son-ne', 2], ['Hund', 1], ['Schmet-ter-ling', 3], ['Ti-ger', 2], ['Ele-fant', 3], ['Ball', 1], ['Scho-ko-la-de', 4], ['Ro-se', 2], ['Kro-ko-dil', 3], ['Baum', 1], ['Ma-me-la-de', 4], ['Lö-we', 2], ['Kat-ze', 2], ['Tisch', 1], ['A-pri-ko-se', 4]];
+const MZT_SILBEN = [['Ba-na-ne', 3], ['Son-ne', 2], ['Hund', 1], ['Schmet-ter-ling', 3], ['Ti-ger', 2], ['E-le-fant', 3], ['Ball', 1], ['Scho-ko-la-de', 4], ['Ro-se', 2], ['Kro-ko-dil', 3], ['Baum', 1], ['Ma-me-la-de', 4], ['Lö-we', 2], ['Kat-ze', 2], ['Tisch', 1], ['A-pri-ko-se', 4]];
 const mztAbcFrage = () => { const i = R.int(0, 24), j = R.int(1, 25); return R.chance(.5) ? ['Was kommt nach ' + MZT_ABC[i][0] + '?', MZT_ABC[i + 1][0], R.sample(MZT_ABC.map(x => x[0]).filter(x => x !== MZT_ABC[i + 1][0] && x !== MZT_ABC[i][0]), 3)] : ['Was kommt vor ' + MZT_ABC[j][0] + '?', MZT_ABC[j - 1][0], R.sample(MZT_ABC.map(x => x[0]).filter(x => x !== MZT_ABC[j - 1][0] && x !== MZT_ABC[j][0]), 3)]; };
 const mztSilbenFrage = () => { const [w, n] = R.pick(MZT_SILBEN); return ['Silben in ' + w.replace(/-/g, '') + '?', String(n), ['1', '2', '3', '4'].filter(x => x !== String(n))]; };
 const mztAbcOrdnen = () => { const W = R.sample(['Apfel', 'Ball', 'Dose', 'Esel', 'Fisch', 'Hund', 'Igel', 'Kuh', 'Löwe', 'Maus', 'Nase', 'Ohr', 'Pilz', 'Rose', 'Sonne', 'Tisch', 'Uhr', 'Wal', 'Zebra'], 4); return ['o', 'Ordne nach dem ABC.', W.slice().sort((a, b) => a.localeCompare(b, 'de')), 'Schau auf den ersten Buchstaben.', true]; };
@@ -179951,6 +180063,719 @@ ueben: [['Ich und meine Gefühle', ['wngefuehle', 'wngesichter', 'wnich', 'wnmut
 druck: ['sortieren', 'zuordnen', 'memory', 'merk'],
 sortieren: ['Fair oder unfair?', [['fair', ['abwechseln', 'teilen', 'sich entschuldigen', 'zuhören', 'helfen', 'Regeln einhalten']], ['unfair', ['vordrängeln', 'mogeln', 'ausschließen', 'auslachen', 'schubsen', 'wegnehmen']]]]
 });
+
+/*@@src zentrum7650.js@@*/
+
+
+
+
+
+
+
+
+const MZT_ZT = { n: 347 };
+const mztHZE = n => [Math.floor(n / 100), Math.floor(n / 10) % 10, n % 10];
+const mztZTBloecke = n => { const [h, z, e] = mztHZE(n); return `<div class="mzt-ztb">${'<i class="h"></i>'.repeat(h)}${'<i class="z"></i>'.repeat(z)}${'<i class="e"></i>'.repeat(e)}</div>`; };
+const MZT_ZT_WERKZEUG = {
+t: '🧱 Stellenwert-Werkstatt',
+html() {
+const n = MZT_ZT.n, [h, z, e] = mztHZE(n), knopf = (d, t) => `<button class="btn ghost" data-act="mztw" data-k="d" data-n="${d}"${n + d < 0 || n + d > 999 ? ' disabled' : ''}>${t}</button>`;
+return `<p class="eiz-p">Baue Zahlen bis 999 mit Hundertern, Zehnern und Einern.</p>
+      <div class="mzt-rw">${knopf(-100, '− 100')}${knopf(-10, '− 10')}${knopf(-1, '− 1')}<b class="mzt-ztn">${n}</b>${knopf(1, '+ 1')}${knopf(10, '+ 10')}${knopf(100, '+ 100')}</div>
+      <div class="mzt-tw"><table class="mzt-swt"><tr><th>H</th><th>Z</th><th>E</th></tr><tr><td>${h}</td><td>${z}</td><td>${e}</td></tr></table></div>
+      ${mztZTBloecke(n)}
+      <div class="eiz-info"><p><b>Zahlwort:</b> ${esc(typeof numDEgross === 'function' ? numDEgross(n) : String(n))}</p>
+        <p><b>Nachbarzahlen:</b> ${n ? n - 1 : 'keine'} und ${n + 1}</p><p><b>Nachbarzehner:</b> ${Math.floor(n / 10) * 10} und ${Math.floor(n / 10) * 10 + 10}</p>
+        <p><b>Nachbarhunderter:</b> ${Math.floor(n / 100) * 100} und ${Math.floor(n / 100) * 100 + 100}</p><p><b>Gerundet:</b> auf Zehner ${Math.round(n / 10) * 10}, auf Hunderter ${Math.round(n / 100) * 100}</p>
+        <div class="mzt-ubtn"><button class="btn" data-act="mztw" data-k="zufall">🎲 Zufall</button></div></div>`;
+},
+act(d) { if (d.k === 'd') MZT_ZT.n = Math.max(0, Math.min(999, MZT_ZT.n + +d.n)); if (d.k === 'zufall') MZT_ZT.n = R.int(100, 999); }
+};
+const mztDreistellig = () => R.int(101, 989);
+const mztSchriftAufg = minus => { for (let i = 0; i < 50; i++) { const a = R.int(120, 880), b = R.int(105, minus ? a - 10 : 980 - a); if (b < 100) continue; const r = minus ? a - b : a + b; if (r >= 10 && r <= 999) return [a, b, r]; } return [345, 123, minus ? 222 : 468]; };
+const mztSchriftTab = minus => { const [a, b, r] = mztSchriftAufg(minus), d = x => String(x).padStart(3, ' ').split('');
+return mkTabelle({ prompt: `Rechne schriftlich: ${a} ${minus ? '−' : '+'} ${b}. Beginne bei den Einern.`, head: ['', 'H', 'Z', 'E'], rows: [[''].concat(d(a)), [minus ? '−' : '+'].concat(d(b)), ['='].concat(d(r).map(x => x === ' ' ? '' : [x]))],
+explain: `${a} ${minus ? '−' : '+'} ${b} = ${r}.`, key: `zts|${a}|${b}|${minus}` }); };
+const MZT_ZT_THEMEN = {
+stellen: { t: 'Stellenwerte', b: [
+() => { const n = mztDreistellig(), [h, z, e] = mztHZE(n); return mkNumber({ prompt: `Welche Zahl hat ${h} Hunderter, ${z} Zehner und ${e} Einer?`, visual: mztZTBloecke(n), answer: n, explain: `${h} H, ${z} Z, ${e} E sind ${n}.`, key: 'zt1|' + n }); },
+() => { const n = mztDreistellig(), s = R.int(0, 2), ziff = String(n)[s], wert = +ziff * [100, 10, 1][s]; if (ziff === '0') return mkNumber({ prompt: `Wie viele Zehner hat ${n} insgesamt?`, answer: Math.floor(n / 10), explain: `${n} hat ${Math.floor(n / 10)} Zehner.`, key: 'zt2z|' + n });
+return mkChoice({ prompt: `Welchen Wert hat die ${ziff} in ${n}?`, answer: String(wert), wrong: [...new Set([+ziff, +ziff * 10, +ziff * 100].filter(x => x !== wert).map(String))], explain: `Die ${ziff} steht bei den ${['Hundertern', 'Zehnern', 'Einern'][s]}. Sie bedeutet ${wert}.`, key: 'zt2|' + n + '|' + s }); }],
+p: [() => { const n = mztDreistellig(), [h, z, e] = mztHZE(n); return mkTabelle({ prompt: `Trage ${n} in die Stellenwerttafel ein.`, head: ['H', 'Z', 'E'], rows: [[[String(h)], [String(z)], [String(e)]]], explain: `${n} = ${h} H, ${z} Z, ${e} E.`, key: 'zt3|' + n }); }] },
+nachbar: { t: 'Nachbarn', b: [
+() => { const n = R.int(101, 989), h = Math.floor(n / 100) * 100; if (n % 100 === 0) return mkNumber({ prompt: `Welche Zahl kommt nach ${n}?`, answer: n + 1, explain: `${n} + 1 = ${n + 1}.`, key: 'zt4|' + n });
+return mkChoice({ prompt: `Zwischen welchen Nachbarhundertern liegt ${n}?`, answer: `${h} und ${h + 100}`, wrong: [`${h - 100} und ${h}`, `${h + 100} und ${h + 200}`].filter(x => !x.startsWith('-')), explain: `${n} liegt zwischen ${h} und ${h + 100}.`, key: 'zt4|' + n }); },
+() => { const n = R.int(101, 998); return mkNumber({ prompt: `Wie heißt der Nachbarzehner von ${n}, der größer ist?`, answer: Math.floor(n / 10) * 10 + 10, explain: `${n} liegt zwischen ${Math.floor(n / 10) * 10} und ${Math.floor(n / 10) * 10 + 10}.`, key: 'zt5|' + n }); }] },
+vergleich: { t: 'Vergleichen und ordnen', b: [
+() => { const a = mztDreistellig(), b = R.chance(.2) ? a : R.chance(.5) ? a + R.pick([-100, -10, -1, 1, 10, 100, 90, -90]) : mztDreistellig(), z = a < b ? '<' : a > b ? '>' : '='; return mkChoice({ prompt: `Setze das richtige Zeichen ein: ${a} … ${b}`, answer: z, wrong: ['<', '>', '='].filter(x => x !== z), fixed: true, order: ['<', '>', '='], layout: 'row3', explain: `${a} ${z} ${b}. Vergleiche zuerst die Hunderter, dann die Zehner, dann die Einer.`, key: 'zt6|' + a + '|' + b }); }],
+p: [() => { const Z = R.sample([...Array(899).keys()].map(x => x + 100), 4); return u8Row(['o', 'Ordne von klein nach groß.', Z.slice().sort((a, b) => a - b).map(String), 'Vergleiche die Hunderter, dann die Zehner, dann die Einer.', true]); }] },
+runden: { t: 'Runden', b: [
+() => { const n = R.int(101, 994); return mkNumber({ prompt: `Runde ${n} auf Zehner.`, answer: Math.round(n / 10) * 10, explain: `Die Einerziffer ist ${n % 10}. ${n % 10 >= 5 ? 'Bei 5 bis 9 rundest du auf.' : 'Bei 0 bis 4 rundest du ab.'}`, key: 'zt7|' + n }); }],
+p: [() => { const n = R.int(101, 949); return mkNumber({ prompt: `Runde ${n} auf Hunderter.`, answer: Math.round(n / 100) * 100, explain: `Die Zehnerziffer ist ${Math.floor(n / 10) % 10}. ${Math.floor(n / 10) % 10 >= 5 ? 'Bei 5 bis 9 rundest du auf.' : 'Bei 0 bis 4 rundest du ab.'}`, key: 'zt8|' + n }); }] },
+rechnen: { t: 'Rechnen bis 1000', b: [
+() => { const a = R.int(1, 8) * 100, b = R.int(1, 9 - a / 100) * 100; return mkNumber({ prompt: 'Rechne mit Hundertern.', visual: mathLine([a, '+', b, '=', '?']), answer: a + b, explain: `${a / 100} + ${b / 100} = ${(a + b) / 100}, also ${a} + ${b} = ${a + b}.`, key: 'zt9|' + a + '|' + b }); },
+() => { const a = R.int(120, 860), b = R.int(1, 9) * 10, plus = R.chance(.5) || a < b + 100; return mkNumber({ prompt: 'Rechne im Kopf.', visual: mathLine([a, plus ? '+' : '−', b, '=', '?']), answer: plus ? a + b : a - b, explain: `Nur die Zehner ändern sich: ${a} ${plus ? '+' : '−'} ${b} = ${plus ? a + b : a - b}.`, key: 'zt10|' + a + '|' + b + plus }); }],
+p: [() => { const a = R.int(150, 600), b = R.int(110, 380); return mkNumber({ prompt: 'Rechne halbschriftlich: erst die Hunderter, dann die Zehner, dann die Einer.', visual: mathLine([a, '+', b, '=', '?']), answer: a + b, explain: `${a} + ${Math.floor(b / 100) * 100} = ${a + Math.floor(b / 100) * 100}, + ${b % 100} = ${a + b}.`, key: 'zt11|' + a + '|' + b }); },
+() => mztSchriftTab(false), () => mztSchriftTab(true),
+() => { const a = R.int(210, 690), b = R.int(110, 290), s = Math.round(a / 100) * 100 + Math.round(b / 100) * 100; return mkChoice({ prompt: `Überschlage: ${a} + ${b} ist ungefähr …`, answer: String(s), wrong: [String(s - 100), String(s + 100), String(s + 200)], explain: `Runde auf Hunderter: ${Math.round(a / 100) * 100} + ${Math.round(b / 100) * 100} = ${s}.`, key: 'zt12|' + a + '|' + b }); }] }
+};
+const mztZTBlitz = [
+() => { const n = mztDreistellig(), [h, z, e] = mztHZE(n); return [`${h} H ${z} Z ${e} E`, String(n), [...new Set([h * 100 + e * 10 + z, z * 100 + h * 10 + e, e * 100 + z * 10 + h].filter(x => x !== n && x >= 0).map(String))].slice(0, 3).concat([String(n + 10)]).slice(0, 3)]; },
+() => { const n = R.int(101, 949), A = Math.round(n / 100) * 100; return [`${n} auf Hunderter gerundet?`, String(A), [...new Set([A + 100, A - 100, Math.round(n / 10) * 10].filter(x => x >= 0 && x !== A).map(String))]]; },
+() => { const a = mztDreistellig(), b = mztDreistellig(); return a === b ? ['Was ist größer: 500 oder 499?', '500', ['499']] : [`Was ist größer: ${a} oder ${b}?`, String(Math.max(a, b)), [String(Math.min(a, b))]]; },
+() => { const a = R.int(1, 8) * 100, b = R.int(1, 9 - a / 100) * 100; return [`${a} + ${b}`, String(a + b), [String(a + b - 100), String(a + b + 100)]]; },
+() => { const a = R.int(2, 9) * 100, b = R.int(1, a / 100 - 1) * 100; return [`${a} − ${b}`, String(a - b), [String(a - b + 100), String(a - b - 100)].filter(x => +x >= 0 && x !== String(a - b))]; }
+];
+function mztZTDruck(m) {
+if (m !== 'schrift') return '';
+const A = Array.from({ length: 12 }, (_, i) => { const minus = i >= 6, [a, b, r] = mztSchriftAufg(minus); return [a, b, r, minus]; });
+const s = los => `<div class="mzt-pschrift">${A.map(([a, b, r, mi]) => `<table><tr><td></td><td>${String(a).split('').join('</td><td>')}</td></tr><tr><td>${mi ? '−' : '+'}</td><td>${String(b).padStart(3, ' ').split('').join('</td><td>')}</td></tr><tr class="erg"><td></td>${los ? `<td>${String(r).padStart(3, ' ').split('').join('</td><td>')}</td>` : '<td></td><td></td><td></td>'}</tr></table>`).join('')}</div>`;
+return eizSeite(eizPKopf('Schriftlich rechnen', true) + '<p class="eiz-pauf">Rechne schriftlich. Beginne immer bei den Einern. Denk an den Übertrag.</p>' + s(false)) + eizSeite(eizPKopf('Schriftlich rechnen · Lösung', false) + s(true), 'los');
+}
+mztFach('zt', {
+w: 'mathe', t: 'Zahlen bis 1000', kurz: 'Zahlen bis 1000', i: '🔢', d: 'Hunderter, Zehner, Einer, runden, rechnen und schriftlich rechnen für Klasse 3', kl: [2, 4],
+seiten: [
+{ id: 'stellen', g: 'Zahlen', i: '🧱', t: 'Hunderter, Zehner, Einer', b: [['p', '*10 Einer* sind 1 Zehner. *10 Zehner* sind 1 Hunderter. *10 Hunderter* sind 1 Tausender.'], ['tabelle', ['H', 'Z', 'E', 'Zahl'], [['3', '4', '7', '347'], ['5', '0', '8', '508'], ['9', '9', '9', '999']]], ['tipp', 'Eine Null zeigt: Diese Stelle ist leer. 508 hat keine Zehner.']] },
+{ id: 'strahl', g: 'Zahlen', i: '📏', t: 'Der Zahlenstrahl bis 1000', b: [['strahl', [0, 1000, 100]], ['p', 'Die großen Striche sind die *Hunderter*. Dazwischen liegen die Zehner.']] },
+{ id: 'nachbarn', g: 'Zahlen', i: '🏘️', t: 'Nachbarn', b: [['tabelle', ['Zahl', 'Nachbarzahlen', 'Nachbarzehner', 'Nachbarhunderter'], [['347', '346 und 348', '340 und 350', '300 und 400'], ['602', '601 und 603', '600 und 610', '600 und 700']]]] },
+{ id: 'vergleichen', g: 'Zahlen', i: '⚖️', t: 'Vergleichen und runden', b: [['p', 'Vergleiche zuerst die *Hunderter*. Sind sie gleich, vergleiche die Zehner, dann die Einer.'], ['bsp', '472 > 427 · 305 < 350 · 600 = 600'], ['p', '*Runden:* Bei 0, 1, 2, 3, 4 rundest du ab. Bei 5, 6, 7, 8, 9 rundest du auf.'], ['bsp', '347 ≈ 350 (auf Zehner) · 347 ≈ 300 (auf Hunderter)']] },
+{ id: 'halb', g: 'Rechnen', i: '🪜', t: 'Halbschriftlich rechnen', b: [['p', 'Zerlege die zweite Zahl und rechne in Schritten.'], ['bsp', '346 + 235 = 346 + 200 + 30 + 5 = 581'], ['bsp', '572 − 140 = 572 − 100 − 40 = 432'], ['tipp', 'Schreibe die Zwischenergebnisse auf.']] },
+{ id: 'schriftadd', g: 'Rechnen', i: '✏️', t: 'Schriftlich addieren', b: [['liste', ['Schreibe die Zahlen genau *untereinander*: Einer unter Einer, Zehner unter Zehner.', 'Beginne *rechts* bei den Einern.', 'Ist das Ergebnis 10 oder mehr, schreibst du die Einer hin und den *Übertrag* klein in die nächste Spalte.']], ['tabelle', ['', 'H', 'Z', 'E'], [['', '3', '4', '6'], ['+', '2', '3', '5'], ['Übertrag', '', '1', ''], ['=', '5', '8', '1']]]] },
+{ id: 'schriftsub', g: 'Rechnen', i: '➖', t: 'Schriftlich subtrahieren', b: [['liste', ['Zahlen genau untereinander schreiben, bei den Einern beginnen.', 'Reicht eine Stelle nicht, *entbündelst* du: Du holst dir einen Zehner und machst 10 Einer daraus.']], ['tabelle', ['', 'H', 'Z', 'E'], [['', '5', '7', '2'], ['−', '1', '4', '8'], ['=', '4', '2', '4']]], ['tipp', 'Es gibt verschiedene Wege, schriftlich zu subtrahieren. Rechne so, wie ihr es in der Schule lernt.']] },
+{ id: 'ueberschlag', g: 'Rechnen', i: '🎯', t: 'Überschlagen und prüfen', b: [['p', 'Vor dem Rechnen *überschlägst* du: Runde die Zahlen und rechne im Kopf. So merkst du, ob dein Ergebnis stimmen kann.'], ['bsp', '398 + 203 ≈ 400 + 200 = 600'], ['tipp', 'Die Probe bei Minusaufgaben: Ergebnis plus die abgezogene Zahl muss die erste Zahl ergeben.']] },
+{ id: 'eltern', g: 'Für Eltern', i: '👪', t: 'Für Eltern', b: [['p', 'Der Zahlenraum bis 1000 und die schriftliche Addition sind Stoff der 3. Klasse, die Subtraktion folgt je nach Schule in Klasse 3 oder 4. Kinder in Klasse 2 können hier schon einmal hineinschnuppern.'], ['liste', ['Die Stellenwert-Werkstatt zeigt jede Zahl mit Hundertern, Zehnern und Einern.', 'Das Blatt Schriftlich rechnen hat zwölf Aufgaben mit Lösung.']]] }
+],
+werkzeug: MZT_ZT_WERKZEUG,
+blitz: mztZTBlitz.concat(mztZTBlitz),
+blitzText: 'Eine Minute: Stellenwerte, runden, vergleichen und Hunderter rechnen.',
+paare: [['3 H 2 Z 7 E', '327'], ['4 H 7 E', '407'], ['6 H 5 Z', '650'], ['2 H 4 Z 9 E', '249'], ['5 H 3 E', '503'], ['8 H 1 Z', '810'], ['9 H 9 Z 9 E', '999'], ['tausend', '1000'], ['sechshundert', '600'], ['zweihundertfünfzig', '250'], ['449 auf Hunderter', '400'], ['386 auf Zehner', '390'], ['300 + 400', '700'], ['900 − 350', '550'], ['250 + 250', '500'], ['1000 − 10', '990']],
+memoryText: 'Finde Zahl und Stellenwerte, Rechnung und Ergebnis.',
+themen: MZT_ZT_THEMEN,
+spiel: { id: 'ztwerk', g: 'm-zahlen', t: 'Tausender-Werkstatt', d: 'Stellenwerte, Nachbarn, runden und rechnen bis 1000', i: '🔢' },
+mix: { tausend: 'rechnen', runden: 'runden', ueberschlag: 'rechnen', schriftlich: 'rechnen' },
+ueben: [['Zahlen bis 1000', ['tausend', 'stellen', 'runden', 'ueberschlag', 'zdet34', 'blitzblick']], ['Rechnen', ['schriftlich', 'rechenwege', 'ergaenzen', 'probe4', 'rgitter34', 'mwerkstatt']]],
+druck: [['schrift', '✏️', 'Schriftlich rechnen', 'Zwölf Aufgaben plus und minus. Mit Lösung.'], 'zuordnen', 'memory', 'merk'],
+drucke: mztZTDruck
+});
+
+
+const MZT_DWW_B = [['Haus', 'Haus'], ['Schule', 'Schul'], ['Sonne', 'Sonnen'], ['Apfel', 'Apfel'], ['Fuß', 'Fuß'], ['Schnee', 'Schnee'], ['Kind', 'Kinder'], ['Hand', 'Hand']];
+const MZT_DWW_G = [['Tür', 'die'], ['Tasche', 'die'], ['Blume', 'die'], ['Baum', 'der'], ['Ball', 'der'], ['Mann', 'der'], ['Zimmer', 'das'], ['Schuh', 'der']];
+const MZT_DWW_OK = new Set(['Haus+Tür', 'Haus+Schuh', 'Haus+Mann', 'Schule+Tasche', 'Sonne+Blume', 'Apfel+Baum', 'Fuß+Ball', 'Schnee+Mann', 'Schnee+Ball', 'Schnee+Schuh', 'Kind+Zimmer', 'Kind+Schuh', 'Hand+Schuh', 'Hand+Ball', 'Hand+Tasche', 'Apfel+Tasche', 'Schule+Tür']);
+const MZT_DWW = { b: 0, g: 0 };
+const MZT_DWW_WERKZEUG = {
+t: '🧩 Wort-Baukasten',
+html() {
+const [b, bf] = MZT_DWW_B[MZT_DWW.b], [g, art] = MZT_DWW_G[MZT_DWW.g], ok = MZT_DWW_OK.has(b + '+' + g), wort = bf + g.toLowerCase();
+return `<p class="eiz-p">Setze zwei Nomen zu einem neuen Wort zusammen. Das zweite Wort bestimmt den Artikel.</p>
+      <h2 class="eiz-h">Bestimmungswort</h2><div class="mzt-baut">${MZT_DWW_B.map(([w], i) => `<button class="mzt-lk${i === MZT_DWW.b ? ' sel' : ''}" data-act="mztw" data-k="b" data-n="${i}"><b>${esc(w)}</b></button>`).join('')}</div>
+      <h2 class="eiz-h">Grundwort</h2><div class="mzt-baut">${MZT_DWW_G.map(([w, a], i) => `<button class="mzt-lk${i === MZT_DWW.g ? ' sel' : ''}" data-act="mztw" data-k="g" data-n="${i}"><b>${a} ${esc(w)}</b></button>`).join('')}</div>
+      <div class="eiz-bsp">${esc(b)} + ${esc(g)} = ${ok ? `<b>${art} ${esc(wort)}</b> ${mztSagKnopf(art + ' ' + wort, 'de-DE')}` : '🤔'}</div>
+      <p class="eiz-p" style="text-align:center">${ok ? `Der Artikel kommt vom Grundwort: ${art} ${esc(g)}, also ${art} ${esc(wort)}.` : 'Dieses Wort gibt es nicht. Probier eine andere Kombination!'}</p>
+      <p class="eiz-p eiz-klein">Gefunden: ${[...MZT_DWW_OK].length} Wörter sind möglich. ${MZT_DWW.gef ? MZT_DWW.gef.size : 0} hast du schon gebaut.</p>`;
+},
+act(d) { if (d.k === 'b' || d.k === 'g') MZT_DWW[d.k] = +d.n; const k = MZT_DWW_B[MZT_DWW.b][0] + '+' + MZT_DWW_G[MZT_DWW.g][0]; if (MZT_DWW_OK.has(k)) (MZT_DWW.gef = MZT_DWW.gef || new Set()).add(k); }
+};
+const MZT_DWW_THEMEN = {
+familie: { t: 'Wortfamilien', b: [
+['mx', 'Welche Wörter gehören zur Wortfamilie fahren? Tippe alle an.', ['Fahrrad', 'Abfahrt', 'Fahrer'], ['Farbe', 'Faden', 'Fass'], 'In allen steckt der Wortstamm fahr.'],
+['w', 'Welches Wort gehört zur Wortfamilie spielen?', 'Spielplatz', ['Spiegel', 'Spitze'], 'Im Spielplatz steckt spiel.', '🛝'],
+['k', 'Sortiere nach Wortfamilien.', [['lesen', ['Leser', 'Lesebuch', 'vorlesen']], ['fahren', ['Fahrer', 'Fähre', 'Fahrkarte']]], 'Wörter einer Familie haben denselben Wortstamm.']],
+p: [['mx', 'Welche Wörter gehören zur Wortfamilie wohnen? Tippe alle an.', ['Wohnung', 'Bewohner', 'wohnlich'], ['Wolke', 'Wolle'], 'Der Wortstamm ist wohn.']] },
+wortfeld: { t: 'Wortfelder', b: [
+['z', 'Wie sagt man es genauer?', [['leise sagen', 'flüstern'], ['laut sagen', 'rufen'], ['schnell gehen', 'rennen'], ['leise gehen', 'schleichen']], 'Wörter aus einem Wortfeld haben eine ähnliche Bedeutung.'],
+['l', 'Setze passende Wörter aus dem Wortfeld sagen ein.', 'Mia {flüstert|isst} ein Geheimnis. Der Lehrer {fragt|schwimmt}: „Wer weiß es?“', 'flüstern und fragen gehören zum Wortfeld sagen.']],
+p: [['k', 'Welches Wortfeld?', [['sagen', ['murmeln', 'erzählen', 'antworten']], ['gehen', ['spazieren', 'hüpfen', 'stolpern']], ['sehen', ['beobachten', 'gucken', 'staunen']]], 'Wortfelder helfen, abwechslungsreich zu schreiben.']] },
+zusammen: { t: 'Zusammengesetzte Nomen', b: [
+['w', 'Haus + Tür = …', 'die Haustür', ['das Haustür', 'der Haustür'], 'Das Grundwort Tür bestimmt den Artikel: die Tür.', '🚪'],
+['w', 'Schnee + Mann = …', 'der Schneemann', ['die Schneemann', 'das Schneemann'], 'der Mann, also der Schneemann.', '⛄'],
+['z', 'Was gehört zusammen?', [['Fuß + Ball', 'Fußball'], ['Hand + Schuh', 'Handschuh'], ['Apfel + Baum', 'Apfelbaum'], ['Sonne + Blume', 'Sonnenblume']], 'Aus zwei Nomen wird ein neues.']],
+p: [['w', 'Welches ist das Grundwort in Kinderzimmer?', 'Zimmer', ['Kinder', 'Kind'], 'Das Grundwort steht hinten und bestimmt den Artikel: das Zimmer.', '🛏️']] },
+bausteine: { t: 'Wortbausteine', b: [
+['w', 'Welche Vorsilbe steckt in verlaufen?', 'ver', ['lauf', 'en'], 'ver ist eine Vorsilbe. Sie ändert die Bedeutung.', '🧩'],
+['w', 'Welche Nachsilbe macht aus frei ein Nomen?', 'heit', ['ung', 'lich'], 'frei, die Freiheit.', '🧩']],
+p: [['z', 'Welche Nachsilbe passt?', [['heiz', 'ung'], ['freund', 'lich'], ['dank', 'bar'], ['sauber', 'keit']], 'Heizung, freundlich, dankbar, Sauberkeit.'],
+['mx', 'Welche Wörter sind mit einer Vorsilbe gebaut? Tippe alle an.', ['abfahren', 'vorlesen', 'mitspielen'], ['Ball', 'Hund'], 'ab, vor und mit sind Vorsilben.']] },
+oberbegriff: { t: 'Oberbegriffe', b: [
+['z', 'Welcher Oberbegriff passt?', [['Apfel, Birne, Kirsche', 'Obst'], ['Hammer, Säge, Zange', 'Werkzeug'], ['Rose, Tulpe, Nelke', 'Blumen'], ['Hund, Katze, Hamster', 'Haustiere']], 'Ein Oberbegriff fasst Wörter zusammen.'],
+['w', 'Welches Wort passt nicht zum Oberbegriff Gemüse?', 'Banane', ['Möhre', 'Gurke'], 'Die Banane ist Obst.', '🥕']] },
+satzglieder: { t: 'Satzglieder', b: [
+['w', 'Wer oder was bellt? Der Hund bellt laut.', 'Der Hund', ['bellt', 'laut'], 'Das Subjekt antwortet auf Wer oder was?', '🐕'],
+['w', 'Was tut Mia? Mia singt ein Lied.', 'singt', ['Mia', 'ein Lied'], 'Das Prädikat sagt, was jemand tut.', '🎤']],
+p: [['o', 'Stell den Satz um. Beginne mit Heute.', ['Heute', 'spielt', 'Tom', 'Fußball', '.'], 'Bei der Umstellprobe bleiben die Satzglieder zusammen. Das Prädikat steht an zweiter Stelle.', true],
+['m', 'Tippe das Subjekt an.', 'Am Morgen frühstückt *die* *Familie*.', 'Wer frühstückt? Die Familie.']] }
+};
+mztFach('dww', {
+w: 'deutsch', t: 'Wörter und Wortschatz', kurz: 'Wortschatz', i: '🧩', d: 'Wortfamilien, Wortfelder, zusammengesetzte Nomen, Wortbausteine, Oberbegriffe, Satzglieder', kl: [2, 4],
+seiten: [
+{ id: 'familie', g: 'Wörter', i: '👨‍👩‍👧', t: 'Wortfamilien', b: [['p', 'Wörter mit dem gleichen *Wortstamm* gehören zu einer Wortfamilie.'], ['bsp', 'fahren: Fahrer, Fahrrad, Abfahrt, Fähre, gefährlich'], ['tipp', 'Die Wortfamilie hilft auch beim Schreiben: Fähre kommt von fahren, darum ä.']] },
+{ id: 'wortfeld', g: 'Wörter', i: '🌈', t: 'Wortfelder', b: [['p', 'Wörter mit *ähnlicher Bedeutung* bilden ein Wortfeld. So schreibst du abwechslungsreich.'], ['tabelle', ['Wortfeld', 'Wörter'], [['sagen', 'flüstern, rufen, fragen, antworten, erzählen, murmeln'], ['gehen', 'laufen, rennen, schleichen, hüpfen, spazieren'], ['sehen', 'gucken, beobachten, entdecken, staunen']]]] },
+{ id: 'zusammen', g: 'Wörter', i: '🔗', t: 'Zusammengesetzte Nomen', b: [['p', 'Aus zwei Nomen wird ein neues: Das *Bestimmungswort* steht vorn, das *Grundwort* hinten. Das Grundwort bestimmt den Artikel.'], ['bsp', 'das Haus + die Tür = die Haustür'], ['bsp', 'der Schnee + der Mann = der Schneemann']] },
+{ id: 'bausteine', g: 'Wörter', i: '🧱', t: 'Vorsilben und Nachsilben', b: [['p', '*Vorsilben* stehen vor dem Wortstamm, *Nachsilben* dahinter. Sie ändern die Bedeutung oder die Wortart.'], ['liste', ['Vorsilben: ver, vor, ab, an, aus, mit, ent, zer', 'Nachsilben für Nomen: ung, heit, keit, schaft', 'Nachsilben für Adjektive: lich, ig, bar']], ['bsp', 'lesen, vorlesen · frei, Freiheit · Freund, freundlich']] },
+{ id: 'oberbegriff', g: 'Wörter', i: '🗂️', t: 'Oberbegriffe', b: [['p', 'Ein *Oberbegriff* fasst viele Wörter zusammen.'], ['tabelle', ['Oberbegriff', 'Unterbegriffe'], [['Obst', 'Apfel, Birne, Kirsche'], ['Möbel', 'Tisch, Stuhl, Schrank'], ['Werkzeug', 'Hammer, Säge, Zange']]]] },
+{ id: 'satzglieder', g: 'Sätze', i: '🧩', t: 'Satzglieder', b: [['p', 'Mit der *Umstellprobe* findest du Satzglieder: Wörter, die beim Umstellen zusammenbleiben.'], ['bsp', 'Tom spielt heute Fußball. Heute spielt Tom Fußball.'], ['liste', ['*Subjekt:* Wer oder was? Tom', '*Prädikat:* Was tut jemand? spielt. Es steht im Aussagesatz an zweiter Stelle.']]] },
+{ id: 'eltern', g: 'Für Eltern', i: '👪', t: 'Für Eltern', b: [['p', 'Wortfamilien, Wortfelder und zusammengesetzte Nomen werden in Klasse 2 und 3 geübt, Satzglieder ab Klasse 3. Der Wort-Baukasten zeigt, wie der Artikel vom Grundwort kommt.'], ['liste', ['Beim Vorlesen Wortfamilien sammeln: Wer findet mehr Wörter mit spiel?', 'Das Lückenblatt übt Wortfelder.']]] }
+],
+werkzeug: MZT_DWW_WERKZEUG,
+blitz: [['Familie fahren?', 'Fahrrad', ['Farbe', 'Faden']], ['Familie spielen?', 'Spielplatz', ['Spiegel', 'Spitze']], ['leise sagen?', 'flüstern', ['schreien', 'rufen']], ['laut sagen?', 'rufen', ['flüstern', 'murmeln']], ['leise gehen?', 'schleichen', ['rennen', 'stampfen']], ['Haus + Tür?', 'die Haustür', ['das Haustür', 'der Haustür']], ['Schnee + Ball?', 'der Schneeball', ['die Schneeball', 'das Schneeball']], ['Vorsilbe in verlaufen?', 'ver', ['lauf', 'en']], ['Nachsilbe in Freiheit?', 'heit', ['frei', 'eit']], ['Apfel, Birne?', 'Obst', ['Gemüse', 'Tiere']], ['Hammer, Säge?', 'Werkzeug', ['Möbel', 'Spielzeug']], ['Subjekt: Der Hund bellt.', 'Der Hund', ['bellt']], ['Prädikat: Mia singt.', 'singt', ['Mia']]],
+blitzText: 'Eine Minute: Wortfamilien, Wortfelder, Bausteine und Satzglieder.',
+paare: [['Haus + Tür', 'Haustür'], ['Hand + Schuh', 'Handschuh'], ['Schnee + Mann', 'Schneemann'], ['Fuß + Ball', 'Fußball'], ['Apfel + Baum', 'Apfelbaum'], ['Sonne + Blume', 'Sonnenblume'], ['Apfel, Birne', 'Obst'], ['Hammer, Säge', 'Werkzeug'], ['Rose, Tulpe', 'Blumen'], ['Hund, Katze', 'Haustiere'], ['leise sagen', 'flüstern'], ['laut sagen', 'rufen'], ['schnell gehen', 'rennen'], ['leise gehen', 'schleichen']],
+memoryText: 'Finde das zusammengesetzte Wort, den Oberbegriff oder das genauere Wort.', paarFrage: 'Was passt zu {x}?',
+themen: MZT_DWW_THEMEN,
+spiel: { id: 'dwwwerk', g: 'd-woerter', t: 'Wortschatz-Werkstatt', d: 'Wortfamilien, Wortfelder, Bausteine, Oberbegriffe und Satzglieder', i: '🧩' },
+mix: { wortfamilie: 'familie', wortfeld: 'wortfeld', komposita: 'zusammen', wortbausteine: 'bausteine', oberbegriff: 'oberbegriff', satzglieder: 'satzglieder', subjekt: 'satzglieder' },
+ueben: [['Wörter bauen', ['wortfamilie', 'wortfeld', 'komposita', 'wortbausteine', 'oberbegriff']], ['Sätze untersuchen', ['satzglieder', 'subjekt', 'satzbau']]],
+druck: ['sortieren', 'luecken', 'zuordnen', 'memory', 'merk'],
+sortieren: ['Welche Wortfamilie?', [['fahren', ['Fahrrad', 'Abfahrt', 'Fahrer', 'Fähre', 'Fahrkarte', 'gefährlich']], ['spielen', ['Spielplatz', 'Spieler', 'verspielt', 'Spielzeug', 'Spielregel', 'mitspielen']], ['lesen', ['Leser', 'Lesebuch', 'vorlesen', 'Lesezeichen', 'Leseratte', 'lesbar']]]],
+luecken: ['Tom {flüstert} leise ein Geheimnis.', 'Die Lehrerin {fragt}: „Wer weiß es?“', 'Mia {ruft} laut nach ihrem Hund.', 'Ben {antwortet} auf die Frage.', 'Oma {erzählt} eine Geschichte.', 'Die Katze {schleicht} durch das Gras.', 'Der Hase {hoppelt} über die Wiese.', 'Wir {rennen} zum Bus.', 'Opa {spaziert} durch den Park.', 'Das Kind {hüpft} auf einem Bein.'],
+lueckenTitel: 'Wortfelder sagen und gehen'
+});
+
+
+const MZT_SOZ_ORTE = ['🌳', '🏠', '⛪', '🏫', '🌊', '⛰️', '🌉', '🏰', '🌲', '🚉'];
+const MZT_SOZ = { n: 0 };
+const MZT_SOZ_RI = { Norden: [0, -1], Osten: [1, 0], Süden: [0, 1], Westen: [-1, 0] };
+function mztSozRunde() {
+for (let t = 0; t < 100; t++) {
+const sx = R.int(0, 5), sy = R.int(0, 5), S1 = R.sample(Object.keys(MZT_SOZ_RI), 2), n1 = R.int(1, 3), n2 = R.int(1, 3);
+const zx = sx + MZT_SOZ_RI[S1[0]][0] * n1 + MZT_SOZ_RI[S1[1]][0] * n2, zy = sy + MZT_SOZ_RI[S1[0]][1] * n1 + MZT_SOZ_RI[S1[1]][1] * n2;
+const mx = sx + MZT_SOZ_RI[S1[0]][0] * n1, my = sy + MZT_SOZ_RI[S1[0]][1] * n1;
+if (mx < 0 || mx > 5 || my < 0 || my > 5 || zx < 0 || zx > 5 || zy < 0 || zy > 5 || (zx === sx && zy === sy)) continue;
+return { s: sy * 6 + sx, z: zy * 6 + zx, t: `Geh ${n1} ${n1 === 1 ? 'Feld' : 'Felder'} nach ${S1[0]} und dann ${n2} ${n2 === 1 ? 'Feld' : 'Felder'} nach ${S1[1]}.`, orte: Array.from({ length: 36 }, () => R.chance(.3) ? R.pick(MZT_SOZ_ORTE) : '') };
+}
+return { s: 0, z: 7, t: 'Geh 1 Feld nach Osten und dann 1 Feld nach Süden.', orte: Array(36).fill('') };
+}
+const MZT_SOZ_WERKZEUG = {
+t: '🗺️ Schatzkarte',
+html() {
+const r = MZT_SOZ.r = MZT_SOZ.r || mztSozRunde();
+return `<p class="eiz-p">Oben ist Norden. Starte beim Piraten 🏴‍☠️ und folge der Wegbeschreibung. Tippe das Feld an, auf dem der Schatz liegt.</p>
+      <div class="eiz-bsp">${esc(r.t)} ${mztSagKnopf(r.t, 'de-DE')}</div>
+      <div class="mzt-karte"><span class="n">N</span><span class="o">O</span><span class="s">S</span><span class="w">W</span>
+        <div class="mzt-kgrid">${r.orte.map((o, i) => `<button class="${i === r.s ? 'start' : ''}${MZT_SOZ.fb && MZT_SOZ.fb.i === i ? (MZT_SOZ.fb.ok ? ' gut' : ' falsch') : ''}" data-act="mztw" data-k="feld" data-n="${i}">${i === r.s ? '🏴‍☠️' : MZT_SOZ.fb && MZT_SOZ.fb.ok && i === r.z ? '💰' : o}</button>`).join('')}</div></div>
+      <p class="eiz-p" style="text-align:center">${MZT_SOZ.fb ? (MZT_SOZ.fb.ok ? '🎉 Schatz gefunden!' : '❌ Da ist kein Schatz. Zähl die Felder noch einmal.') : ''} Gefunden: <b>${MZT_SOZ.n}</b></p>
+      <div class="mzt-ubtn"><button class="btn" data-act="mztw" data-k="neu">🗺️ Neue Karte</button></div>
+      <div class="eiz-tipp">💡 Merksatz für die Himmelsrichtungen im Uhrzeigersinn: <b>N</b>ie <b>O</b>hne <b>S</b>eife <b>W</b>aschen.</div>`;
+},
+act(d) { const r = MZT_SOZ.r; if (d.k === 'neu') { MZT_SOZ.r = mztSozRunde(); MZT_SOZ.fb = null; } if (d.k === 'feld' && r) { const ok = +d.n === r.z; MZT_SOZ.fb = { i: +d.n, ok }; if (ok) MZT_SOZ.n++; } }
+};
+const MZT_SOZ_THEMEN = {
+richtung: { t: 'Himmelsrichtungen', b: [
+['w', 'Wo geht die Sonne auf?', 'im Osten', ['im Westen', 'im Norden'], 'Die Sonne geht im Osten auf und im Westen unter.', '🌅'],
+['w', 'Welche Himmelsrichtung liegt Norden gegenüber?', 'Süden', ['Osten', 'Westen'], 'Norden und Süden liegen sich gegenüber.', '🧭'],
+['o', 'Ordne die Himmelsrichtungen im Uhrzeigersinn, beginne bei Norden.', ['Norden', 'Osten', 'Süden', 'Westen'], 'Nie Ohne Seife Waschen.', true]],
+p: [['w', 'Wohin zeigt die Kompassnadel?', 'nach Norden', ['nach Süden', 'zur Sonne'], 'Die Nadel ist ein kleiner Magnet und zeigt nach Norden.', '🧭']] },
+karte: { t: 'Karten lesen', b: [
+['w', 'Was erklärt die Zeichen auf einer Karte?', 'die Legende', ['der Kompass', 'die Überschrift'], 'In der Legende steht, was jedes Zeichen bedeutet.', '🗺️'],
+['rf', 'Eine Karte zeigt die Welt von oben.', true, 'Karten zeichnen Orte von oben gesehen und verkleinert.', '🛰️']],
+p: [['w', 'Auf einer Karte ist 1 cm so lang wie 100 m in echt. Wie weit sind 3 cm?', '300 m', ['3 m', '30 m'], '3 mal 100 m = 300 m. Das sagt der Maßstab.', '📏']] },
+kalender: { t: 'Kalender', b: [
+['w', 'Wie viele Monate hat ein Jahr?', '12', ['10', '52'], 'Ein Jahr hat 12 Monate und 52 Wochen.', '📅'],
+['o', 'Ordne die Jahreszeiten, beginne mit dem Frühling.', ['Frühling', 'Sommer', 'Herbst', 'Winter'], 'Frühling, Sommer, Herbst, Winter.', true],
+['w', 'Wie viele Tage hat der April?', '30', ['31', '28'], 'Knöchelregel: Knöchel 31 Tage, Lücke 30 Tage. Der April liegt in einer Lücke.', '✊']],
+p: [['mx', 'Welche Monate haben 31 Tage? Tippe alle an.', ['Januar', 'März', 'Juli', 'August'], ['April', 'Juni', 'Februar'], 'Juli und August haben beide 31 Tage.']] },
+frueher: { t: 'Früher und heute', b: [
+['z', 'Was gab es früher, was heute?', [['Kerze', 'Glühbirne'], ['Waschbrett', 'Waschmaschine'], ['Schiefertafel', 'Heft'], ['Pferdekutsche', 'Auto']], 'Viele Dinge haben sich in den letzten hundert Jahren verändert.']],
+p: [['k', 'Früher oder heute?', [['früher', ['Petroleumlampe', 'Brunnen im Hof', 'Griffel']], ['heute', ['Tablet', 'Wasserhahn', 'Füller']]], 'Früher holte man Wasser am Brunnen, heute kommt es aus dem Hahn.']] },
+fahrrad: { t: 'Das sichere Fahrrad', b: [
+['mx', 'Was braucht ein verkehrssicheres Fahrrad? Tippe alle an.', ['zwei Bremsen', 'Klingel', 'Licht vorn und hinten', 'Reflektoren'], ['Fahnenstange', 'Hupe'], 'Bremsen, Klingel, Licht und Reflektoren machen das Rad sicher.'],
+['w', 'Welche Farbe hat das Rücklicht?', 'rot', ['weiß', 'grün'], 'Hinten rot, vorne weiß.', '🚲']],
+p: [['w', 'Warum trägst du einen Helm?', 'Er schützt den Kopf bei einem Sturz.', ['Er hält warm.', 'Er macht schneller.'], 'Der Helm kann den Kopf vor schweren Verletzungen schützen.', '⛑️']] },
+zeichen: { t: 'Verkehrszeichen', b: [
+['w', 'Welches Schild ist achteckig und rot?', 'Stopp', ['Radweg', 'Fußgängerüberweg'], 'Am Stoppschild musst du anhalten.', '🛑'],
+['z', 'Was bedeutet das Zeichen?', [['Stoppschild', 'anhalten'], ['Zebrastreifen', 'Fußgänger dürfen über die Straße'], ['blaues Rad-Schild', 'Radweg'], ['Spielstraße', 'Kinder dürfen hier spielen']], 'Verkehrszeichen regeln, wer was darf.']] }
+};
+mztFach('soz', {
+w: 'sach', t: 'Orientierung und Zeit', kurz: 'Orientierung und Zeit', i: '🧭', d: 'Himmelsrichtungen, Karten, Kalender, früher und heute, Fahrrad und Verkehrszeichen', kl: [2, 4],
+seiten: [
+{ id: 'richtung', g: 'Orientierung', i: '🧭', t: 'Himmelsrichtungen', b: [['p', 'Es gibt vier Himmelsrichtungen: *Norden*, *Osten*, *Süden* und *Westen*. Auf Karten ist Norden oben.'], ['tipp', 'Merksatz im Uhrzeigersinn: Nie Ohne Seife Waschen.'], ['liste', ['Im *Osten* geht die Sonne auf.', 'Im *Süden* steht sie mittags.', 'Im *Westen* geht sie unter.']]] },
+{ id: 'kompass', g: 'Orientierung', i: '🧲', t: 'Der Kompass', b: [['p', 'Die Nadel im Kompass ist ein kleiner Magnet. Sie zeigt immer nach *Norden*.'], ['p', 'Zum *Einnorden* drehst du die Karte so, dass ihr Norden in die gleiche Richtung zeigt wie die Kompassnadel.']] },
+{ id: 'karte', g: 'Orientierung', i: '🗺️', t: 'Karten und Pläne', b: [['liste', ['Eine Karte zeigt die Welt *von oben* und verkleinert.', 'Die *Legende* erklärt, was die Zeichen und Farben bedeuten.', 'Der *Maßstab* sagt, wie stark verkleinert wurde, zum Beispiel 1 cm auf der Karte sind 100 m in echt.']], ['tipp', 'Probiere die Schatzkarte im Werkzeug aus.']] },
+{ id: 'kalender', g: 'Zeit', i: '📅', t: 'Der Kalender', b: [['liste', ['Ein Jahr hat *12 Monate*, *52 Wochen* und 365 Tage, im Schaltjahr 366.', 'Eine Woche hat *7 Tage*.', 'Knöchelregel: Zähle die Monate auf deinen Knöcheln und Lücken. Knöchel haben 31 Tage, Lücken 30, der Februar 28 oder 29.']], ['tabelle', ['Jahreszeit', 'Monate'], [['Frühling', 'März, April, Mai'], ['Sommer', 'Juni, Juli, August'], ['Herbst', 'September, Oktober, November'], ['Winter', 'Dezember, Januar, Februar']]]] },
+{ id: 'frueher', g: 'Zeit', i: '🕯️', t: 'Früher und heute', b: [['tabelle', ['Früher', 'Heute'], [['Kerze, Petroleumlampe', 'elektrisches Licht'], ['Waschbrett', 'Waschmaschine'], ['Schiefertafel und Griffel', 'Heft und Füller'], ['Brunnen im Hof', 'Wasserhahn'], ['Kutsche', 'Auto und Bahn']]], ['tipp', 'Frag deine Großeltern, wie es war, als sie Kinder waren.']] },
+{ id: 'fahrrad', g: 'Verkehr', i: '🚲', t: 'Das sichere Fahrrad', b: [['liste', ['*zwei Bremsen*, die unabhängig voneinander funktionieren', '*Klingel*', '*Licht*: vorn weiß, hinten rot', '*Reflektoren*: vorn weiß, hinten rot, gelb an den Pedalen und in den Speichen']], ['tipp', 'Trage immer einen Helm.']] },
+{ id: 'zeichen', g: 'Verkehr', i: '🛑', t: 'Verkehrszeichen', b: [['tabelle', ['Zeichen', 'Bedeutung'], [['rotes Achteck: Stopp', 'Anhalten und Vorfahrt gewähren'], ['Dreieck mit Spitze nach unten', 'Vorfahrt achten'], ['blaues Schild mit Fahrrad', 'Radweg'], ['Zebrastreifen', 'Fußgängerüberweg'], ['blaues Schild mit spielenden Kindern', 'Spielstraße: Schritttempo']]]] },
+{ id: 'eltern', g: 'Für Eltern', i: '👪', t: 'Für Eltern', b: [['p', 'Orientierung im Raum, Karten, Zeit und Verkehrserziehung sind Themen im Sachunterricht der Klassen 2 bis 4, die Fahrradausbildung folgt meist in Klasse 4. Die Schatzkarte im Werkzeug übt Himmelsrichtungen mit Wegbeschreibungen.'], ['liste', ['Auf Spaziergängen gemeinsam die Himmelsrichtung nach dem Sonnenstand bestimmen.', 'Das Fahrrad zusammen auf Verkehrssicherheit prüfen.']]] }
+],
+werkzeug: MZT_SOZ_WERKZEUG,
+blitz: [['Gegenüber von Norden?', 'Süden', ['Osten', 'Westen']], ['Sonnenaufgang im …', 'Osten', ['Westen', 'Norden']], ['Sonnenuntergang im …', 'Westen', ['Osten', 'Süden']], ['Mittagssonne im …', 'Süden', ['Norden', 'Osten']], ['Monate im Jahr?', '12', ['10', '52']], ['Tage pro Woche?', '7', ['5', '10']], ['Tage im Januar?', '31', ['30', '28']], ['Tage im April?', '30', ['31', '28']], ['Rücklicht?', 'rot', ['weiß', 'gelb']], ['Scheinwerfer vorn?', 'weiß', ['rot', 'grün']], ['Rotes Achteck?', 'Stopp', ['Vorfahrt achten', 'Radweg']], ['Licht früher?', 'Kerze', ['Glühbirne', 'Taschenlampe']], ['Erklärt die Zeichen einer Karte?', 'Legende', ['Kompass', 'Maßstab']], ['Zeigt nach Norden?', 'Kompassnadel', ['Uhrzeiger', 'Wetterhahn']]],
+blitzText: 'Eine Minute: Himmelsrichtungen, Kalender, Fahrrad und Verkehrszeichen.',
+paare: [['Osten', 'Sonnenaufgang'], ['Westen', 'Sonnenuntergang'], ['Süden', 'Mittagssonne'], ['Norden', 'Kompassnadel'], ['Frühling', 'März, April, Mai'], ['Sommer', 'Juni, Juli, August'], ['Herbst', 'September, Oktober, November'], ['Winter', 'Dezember, Januar, Februar'], ['Rücklicht', 'rot'], ['Scheinwerfer', 'weiß'], ['Klingel', 'warnen'], ['Helm', 'schützt den Kopf'], ['Legende', 'erklärt die Zeichen'], ['Kerze', 'Licht von früher']],
+memoryText: 'Finde Himmelsrichtung und Sonne, Jahreszeit und Monate und mehr.',
+themen: MZT_SOZ_THEMEN,
+spiel: { id: 'sozwerk', g: 'su-heimat', t: 'Orientierungs-Werkstatt', d: 'Himmelsrichtungen, Karten, Kalender, früher und heute, Fahrrad und Verkehr', i: '🧭' },
+mix: { himmel: 'richtung', karte: 'karte', kartenprofi: 'karte', lxkarte: 'karte', kalender: 'kalender', frueher: 'frueher', fahrrad: 'fahrrad', radpruefung: 'fahrrad', verkehrszeichen: 'zeichen', verkehr: 'zeichen' },
+ueben: [['Orientierung', ['himmel', 'karte', 'kartenprofi', 'lxkarte', 'kompassrallye']], ['Zeit und Verkehr', ['kalender', 'frueher', 'fahrrad', 'verkehrszeichen', 'verkehr', 'radpruefung']]],
+druck: ['luecken', 'sortieren', 'zuordnen', 'memory', 'merk'],
+luecken: ['Die Sonne geht im {Osten} auf.', 'Mittags steht die Sonne im {Süden}.', 'Im {Westen} geht die Sonne unter.', 'Die Kompassnadel zeigt nach {Norden}.', 'Die {Legende} erklärt die Zeichen einer Karte.', 'Ein Jahr hat zwölf {Monate}.', 'Eine Woche hat sieben {Tage}.', 'Das Rücklicht am Fahrrad ist {rot}.', 'Am Stoppschild musst du {anhalten}.', 'Früher gab es Licht von einer {Kerze}.'],
+lueckenTitel: 'Orientierung und Zeit',
+sortieren: ['Früher oder heute?', [['früher', ['Kerze', 'Waschbrett', 'Griffel', 'Kutsche', 'Brunnen', 'Petroleumlampe']], ['heute', ['Glühbirne', 'Waschmaschine', 'Füller', 'Auto', 'Wasserhahn', 'Tablet']]]]
+});
+
+/*@@src spiele7650.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+const SPK_LT = { bingo: ['hoeren', 'spielen'], gitter: ['sehen', 'schreiben'], ballons: ['schreiben', 'spielen'], labyrinth: ['sehen', 'knobeln'], knobel: ['knobeln'], bewegen: ['bewegen', 'hoeren'], stern: ['sehen', 'knobeln'], hoer: ['hoeren'], blitz: ['spielen'], memory: ['sehen', 'spielen'] };
+const spkSprich = t => String(t).replace(/<svg[\s\S]*?<\/svg>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/[\p{Extended_Pictographic}\uFE0F\u20E3]/gu, ' ').replace(/·/g, ' mal ').replace(/ : /g, ' geteilt durch ').replace(/\+/g, ' plus ').replace(/−/g, ' minus ').replace(/= ?\?/g, '').replace(/\?/g, '').replace(/\s+/g, ' ').trim();
+const spkNurBuchst = w => /^[A-Za-zÄÖÜäöüÁÉÍÓÚÑáéíóúñ]{3,10}$/.test(w);
+function spkSag(text, lang) { try { Speech.say(text, lang || 'de-DE'); } catch (e) { } }
+
+
+function spkStart(wo, nr, eintrag, heim) {
+const [typ, titel, , , cfg] = eintrag;
+mztBlitzStop(); MZT.bl = null; MZT.me = null;
+MZT.sp = { wo, nr, typ, titel, cfg: typeof cfg === 'function' ? cfg() : (cfg || {}), heim, fehler: 0, ok: 0, fertig: false, t0: Date.now() };
+SPK_TYP[typ].neu(MZT.sp); heim(); spkAuto();
+}
+function spkAuto() { const S0 = MZT.sp; if (S0 && !S0.fertig && SPK_TYP[S0.typ].sag) { const s = SPK_TYP[S0.typ].sag(S0); if (s) spkSag(s[0], s[1]); } }
+function spkFertig(S0, text, wert, weniger = true) {
+S0.fertig = true; S0.text = text; const rk = mztS().rek, key = `${S0.wo}|${S0.typ}|${S0.titel}`;
+if (wert != null) { const alt = rk[key]; S0.rekord = alt == null || (weniger ? wert < alt : wert > alt); if (S0.rekord) rk[key] = wert; S0.wert = wert; }
+S.points = (S.points || 0) + Math.max(1, S0.ok); save(); try { Sound.good(); } catch (e) { }
+}
+function spkHTML() {
+const S0 = MZT.sp, T = SPK_TYP[S0.typ];
+if (S0.fertig) return `<div class="spk"><div class="eiz-kfertig"><b>${S0.rekord ? '🏆 Neuer Rekord!' : '🎉 Geschafft!'}</b><p>${S0.text}</p>
+    <div class="eiz-leiste"><button class="btn" data-act="spknochmal">🔁 Noch einmal</button><button class="btn ghost" data-act="spkende">Fertig</button></div></div></div>`;
+return `<div class="spk spk-t-${S0.typ}"><div class="spk-kopf"><b>${esc(S0.titel)}</b><span>✅ ${S0.ok} · ❌ ${S0.fehler}</span></div>${T.html(S0)}
+    <div class="eiz-leiste"><button class="btn ghost" data-act="spkende">Aufhören</button></div></div>`;
+}
+function spkKarten(wo, liste) {
+if (!liste || !liste.length) return '';
+const rk = mztS().rek;
+return `<h2 class="eiz-h">🎲 Spielekiste</h2><div class="mzt-sp">${liste.map(([typ, t, i, d], n) => { const r = rk[`${wo}|${typ}|${t}`];
+return `<button class="mzt-spk" data-act="spkstart" data-wo="${wo}" data-n="${n}"><span class="mzt-spi">${i}</span><b>${esc(t)}</b><span>${esc(d)}</span>${r != null ? `<em>Rekord: ${r}</em>` : ''}</button>`; }).join('')}</div>`;
+}
+const spkListe = wo => wo === 'eiz' ? (typeof EIZ_SPIELEKISTE !== 'undefined' ? EIZ_SPIELEKISTE : []) : ((MZT_Z[wo] && MZT_Z[wo].spielekiste) || []);
+const spkHeim = wo => wo === 'eiz' ? () => showEIZ('spiele') : () => showMZT(wo, 'spiele');
+const spkLaeuft = wo => (MZT.bl && mztWo(MZT.bl) === wo) || (MZT.me && mztWo(MZT.me) === wo);
+mztSpieleHTML = (function (alt) { return z => MZT.sp && MZT.sp.wo === z.id ? spkHTML() : spkLaeuft(z.id) ? alt(z) : alt(z) + spkKarten(z.id, z.spielekiste); })(mztSpieleHTML);
+if (typeof eizSpieleHTML === 'function') eizSpieleHTML = (function (alt) { return () => MZT.sp && MZT.sp.wo === 'eiz' ? spkHTML() : spkLaeuft('eiz') ? alt() : alt() + spkKarten('eiz', spkListe('eiz')); })(eizSpieleHTML);
+['mzttab', 'mztback', 'mztopen', 'eiztab', 'eizback', 'eizopen', 'mztblitz', 'mztmemory', 'eizblitz', 'eizblitzg', 'eizblitzx', 'eizmemory'].forEach(k => { const f = ACT[k]; if (f) ACT[k] = function () { MZT.sp = null; return f.apply(this, arguments); }; });
+Object.assign(ACT, {
+spkstart: t => { Sound.tap(); const wo = t.dataset.wo, n = +t.dataset.n, e = spkListe(wo)[n]; if (!e) return; if (e[0] === 'hoer') { MZT.sp = null; spkHoerStart(wo, e); return; } spkStart(wo, n, e, spkHeim(wo)); window.scrollTo(0, 0); },
+spk: t => { const S0 = MZT.sp; if (!S0 || S0.fertig) return; const y = window.scrollY, vorher = S0.ok; SPK_TYP[S0.typ].act(S0, t.dataset); S0.heim(); window.scrollTo(0, y); if (!S0.fertig && S0.ok > vorher) spkAuto(); },
+spksag: () => spkAuto(),
+spknochmal: () => { const S0 = MZT.sp; if (!S0) return; Sound.tap(); spkStart(S0.wo, S0.nr, spkListe(S0.wo)[S0.nr], S0.heim); },
+spkende: () => { const S0 = MZT.sp; Sound.tap(); MZT.sp = null; if (S0) S0.heim(); }
+});
+
+function spkHoerStart(wo, e) {
+const quelle = e[4], heim = spkHeim(wo);
+MZT.heim = heim; MZT.nochmal = () => spkHoerStart(wo, e);
+mztBlitzStart(() => { const q = Object.assign({}, quelle()); q.hoer = true; q.sag = q.sag || [spkSprich(q.t), 'de-DE']; q.auto = true; return q; }, heim, wo + '|hoer');
+}
+mztBlitzHTML = (function (alt) {
+return function () { const B = MZT.bl; if (!B || !B.q || !B.q.hoer || B.fertig) return alt();
+const t0 = B.q.t, bilder = (String(t0).match(/<svg[\s\S]*?<\/svg>/g) || []).join('') + (String(t0).replace(/<svg[\s\S]*?<\/svg>/g, '').match(/[\p{Extended_Pictographic}]\uFE0F?/gu) || []).join(' ');
+B.q.t = (bilder ? `<div class="spk-hbild">${bilder}</div>` : '') + `<button class="btn spk-hoerknopf" data-act="mztsag" data-t="${esc(B.q.sag[0])}" data-l="${B.q.sag[1]}">🔊 Noch einmal hören</button>`;
+const h = alt(); B.q.t = t0; return h.replace(/<button class="btn ghost mzt-bsag"[^>]*>🔊<\/button>/, ''); };
+})(mztBlitzHTML);
+
+
+const SPK_TYP = {};
+SPK_TYP.bingo = {
+neu(S0) {
+
+const C = S0.cfg, alle = [], passt = new Set(), k = q => (q.t || '') + '\u0001' + JSON.stringify(q.sag || '');
+for (let i = 0; i < 600; i++) { const q = C.quelle(); if (q && q.a != null) { alle.push(q); passt.add(k(q) + '\u0002' + q.a); } }
+const wahl = [];
+for (const q of R.shuffle(alle)) { if (wahl.length >= 16) break;
+if (!wahl.some(e => String(e.a) === String(q.a) || k(e) === k(q) || passt.has(k(q) + '\u0002' + e.a) || passt.has(k(e) + '\u0002' + q.a))) wahl.push(q); }
+const n = wahl.length >= 16 ? 16 : wahl.length >= 9 ? 9 : 4, Q = wahl.slice(0, n);
+S0.n = n; S0.feld = Q; S0.reihe = R.shuffle(Q.map((_, i) => i)); S0.pos = 0; S0.auf = [];
+},
+ruf: S0 => S0.feld[S0.reihe[S0.pos]],
+sag(S0) { const q = SPK_TYP.bingo.ruf(S0); return q && (S0.cfg.hoer || q.sag) ? (q.sag || [spkSprich(q.t), 'de-DE']) : null; },
+html(S0) {
+const q = SPK_TYP.bingo.ruf(S0), s = Math.sqrt(S0.n), sag = q.sag || [spkSprich(q.t), 'de-DE'];
+return `<p class="eiz-p">${esc(S0.cfg.text || 'Löse die Aufgabe und tippe das Ergebnis auf deiner Karte an. Vier in einer Reihe, Spalte oder schräg ist Bingo!').replace('Vier', s === 3 ? 'Drei' : 'Vier')}</p>
+      <div class="spk-ruf">${S0.cfg.hoer ? '👂 Hör genau hin!' : q.t} <button class="mzt-sag" data-act="mztsag" data-t="${esc(sag[0])}" data-l="${sag[1]}" aria-label="Anhören">🔊</button></div>
+      <div class="spk-bingo" style="--s:${s}">${S0.feld.map((f, i) => `<button class="${S0.auf.includes(i) ? 'auf' : ''}${S0.blink === i ? ' falsch' : ''}" data-act="spk" data-k="feld" data-i="${i}">${f.ah || esc(f.a)}</button>`).join('')}</div>`;
+},
+act(S0, d) {
+const i = +d.i; S0.blink = null; if (S0.auf.includes(i)) return;
+if (i === S0.reihe[S0.pos]) {
+S0.auf.push(i); S0.ok++; try { Sound.good(); } catch (e) { }
+const s = Math.sqrt(S0.n), L = []; for (let r = 0; r < s; r++) { L.push([...Array(s)].map((_, c) => r * s + c)); L.push([...Array(s)].map((_, c) => c * s + r)); }
+L.push([...Array(s)].map((_, c) => c * s + c)); L.push([...Array(s)].map((_, c) => c * s + (s - 1 - c)));
+if (L.some(l => l.every(x => S0.auf.includes(x)))) { spkFertig(S0, `BINGO nach ${S0.ok} Aufgaben, mit ${S0.fehler} ${S0.fehler === 1 ? 'Fehler' : 'Fehlern'}.`, S0.ok + S0.fehler); return; }
+S0.pos++;
+} else { S0.fehler++; S0.blink = i; try { Sound.tap(); } catch (e) { } toast('Schau noch einmal genau.'); }
+}
+};
+
+
+const SPK_ABC = 'ABCDEFGHIJKLMNOPRSTUVWZ';
+SPK_TYP.gitter = {
+neu(S0) {
+const W = R.shuffle(S0.cfg.woerter().filter(w => spkNurBuchst(w[0]) && !/ß/.test(w[0]))), n = 9, G = Array(n * n).fill(''), plaziert = [], seen = new Set();
+for (const [w0, h] of W) {
+if (plaziert.length >= 6) break; const w = w0.toUpperCase(); if (seen.has(w) || w.length > n || plaziert.some(p => p.w.includes(w) || w.includes(p.w))) continue;
+for (let t = 0; t < 120; t++) {
+const dir = R.chance(.5) ? [1, 0] : [0, 1], x = R.int(0, n - (dir[0] ? w.length : 1)), y = R.int(0, n - (dir[1] ? w.length : 1));
+const zellen = [...w].map((_, i) => (y + dir[1] * i) * n + x + dir[0] * i);
+if (zellen.every((z, i) => !G[z] || G[z] === w[i])) { zellen.forEach((z, i) => { G[z] = w[i]; }); plaziert.push({ w, h, a: zellen[0], b: zellen[zellen.length - 1], z: zellen, ok: false }); seen.add(w); break; }
+}
+}
+S0.G = G.map(c => c || SPK_ABC[R.int(0, SPK_ABC.length - 1)]); S0.W = plaziert; S0.sel = null; S0.n = n;
+},
+html(S0) {
+const gef = new Set(S0.W.filter(w => w.ok).flatMap(w => w.z));
+return `<p class="eiz-p">Finde die versteckten Wörter. Sie stehen von links nach rechts oder von oben nach unten. Tippe den ersten und dann den letzten Buchstaben an.</p>
+      <div class="spk-gitter" style="--n:${S0.n}">${S0.G.map((c, i) => `<button class="${gef.has(i) ? 'gef' : ''}${S0.sel === i ? ' sel' : ''}" data-act="spk" data-k="z" data-i="${i}">${c}</button>`).join('')}</div>
+      <div class="spk-wl">${S0.W.map(w => `<span class="${w.ok ? 'ok' : ''}">${w.h && mztNurBild(w.h) ? w.h + ' ' : ''}${w.ok ? '✅ ' : ''}${S0.cfg.zeigen === false && !w.ok ? '?'.repeat(w.w.length) : w.w}</span>`).join('')}</div>`;
+},
+act(S0, d) {
+const i = +d.i;
+if (S0.sel == null) { S0.sel = i; return; }
+if (S0.sel === i) { S0.sel = null; return; }
+const a = S0.sel; S0.sel = null;
+
+const n = S0.n, [p, q] = a < i ? [a, i] : [i, a], schritt = Math.floor(p / n) === Math.floor(q / n) ? 1 : p % n === q % n ? n : 0;
+const zellen = schritt ? Array.from({ length: (q - p) / schritt + 1 }, (_, k) => p + k * schritt) : [], wort = zellen.map(z => S0.G[z]).join('');
+const w = S0.W.find(x => !x.ok && x.w === wort);
+if (w) { w.ok = true; w.z = zellen; w.a = p; w.b = q; S0.ok++; try { Sound.good(); } catch (e) { } if (S0.W.every(x => x.ok)) spkFertig(S0, `Alle ${S0.W.length} Wörter gefunden, mit ${S0.fehler} ${S0.fehler === 1 ? 'Fehlversuch' : 'Fehlversuchen'}.`, S0.fehler); }
+else { S0.fehler++; toast('Das ist kein gesuchtes Wort. Tippe den ersten und den letzten Buchstaben an.'); }
+}
+};
+
+
+const spkBasis = c => c === 'Ñ' ? 'Ñ' : c.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+SPK_TYP.ballons = {
+neu(S0) {
+const L = S0.cfg.woerter().filter(w => spkNurBuchst(w[0]) && !/ß/.test(w[0]));
+const [w, h] = R.pick(L.length ? L : [['Ballon', '🎈']]); S0.w = w.toUpperCase(); S0.h = h; S0.rat = []; S0.leben = 8;
+const de = (S0.cfg.lang || 'de').startsWith('de'), es = (S0.cfg.lang || '').startsWith('es');
+S0.tasten = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').concat(de ? ['Ä', 'Ö', 'Ü'] : es ? ['Ñ'] : []);
+if (de) S0.basis = c => c; else S0.basis = spkBasis;
+},
+html(S0) {
+const zeig = [...S0.w].map(c => S0.rat.includes(S0.basis(c)) ? c : '_');
+return `<p class="eiz-p">Errate das Wort. Tippe Buchstaben an. Für jeden falschen Buchstaben platzt ein Ballon.</p>
+      <div class="spk-hinweis">${mztNurBild(S0.h) ? `<span class="gross">${S0.h}</span>` : `<span>Tipp: ${esc(S0.h)}</span>`}</div>
+      <div class="spk-ballons" aria-label="${S0.leben} Ballons">${'🎈'.repeat(S0.leben)}${'💥'.repeat(8 - S0.leben)}</div>
+      <div class="spk-wort">${zeig.map(c => `<span>${c === '_' ? '&nbsp;' : c}</span>`).join('')}</div>
+      <div class="spk-tasten">${S0.tasten.map(c => { const u = S0.rat.includes(c), drin = [...S0.w].some(x => S0.basis(x) === c); return `<button class="${u ? (drin ? 'ja' : 'nein') : ''}" data-act="spk" data-k="b" data-c="${c}"${u ? ' disabled' : ''}>${c}</button>`; }).join('')}</div>`;
+},
+act(S0, d) {
+const c = d.c; if (S0.rat.includes(c)) return; S0.rat.push(c);
+if ([...S0.w].some(x => S0.basis(x) === c)) { S0.ok++; if ([...S0.w].every(x => S0.rat.includes(S0.basis(x)))) spkFertig(S0, `Das Wort war <b>${esc(S0.w)}</b>. ${S0.leben} ${S0.leben === 1 ? 'Ballon ist' : 'Ballons sind'} noch ganz.`, S0.fehler); }
+else { S0.fehler++; S0.leben--; try { Sound.tap(); } catch (e) { } if (S0.leben <= 0) { S0.fertig = true; S0.rekord = false; S0.text = `Alle Ballons sind geplatzt. Das Wort war <b>${esc(S0.w)}</b>. Probier ein neues Wort!`; } }
+}
+};
+
+
+SPK_TYP.labyrinth = {
+neu(S0) {
+const C = S0.cfg, sp = 6, ze = 5, weg = [[0, 0]];
+while (weg.length < sp + ze - 1) { const [x, y] = weg[weg.length - 1]; const rechts = x < sp - 1 && (y === ze - 1 || R.chance(.55)); weg.push(rechts ? [x + 1, y] : [x, y + 1]); }
+const W = new Set(weg.map(([x, y]) => y * sp + x)), regel = C.regel();
+S0.regel = regel; S0.sp = sp; S0.ze = ze; S0.weg = weg.map(([x, y]) => y * sp + x); S0.pos = 0; S0.blink = null;
+S0.feld = Array.from({ length: sp * ze }, (_, i) => W.has(i) ? regel.gut() : regel.schlecht());
+},
+html(S0) {
+const hier = S0.weg[S0.pos];
+return `<p class="eiz-p">${esc(S0.regel.t)} Du startest oben links bei 🐢 und willst unten rechts zum Ziel 🏁. Tippe immer ein Nachbarfeld an.</p>
+      <div class="spk-lab" style="--sp:${S0.sp}">${S0.feld.map((f, i) => { const war = S0.weg.slice(0, S0.pos + 1).includes(i);
+return `<button class="${war ? 'war' : ''}${i === hier ? ' hier' : ''}${S0.blink === i ? ' falsch' : ''}" data-act="spk" data-k="f" data-i="${i}">${i === hier ? '🐢' : ''}<span>${f}</span>${i === S0.sp * S0.ze - 1 && i !== hier ? '<i>🏁</i>' : ''}</button>`; }).join('')}</div>`;
+},
+act(S0, d) {
+const i = +d.i, hier = S0.weg[S0.pos], dx = Math.abs(i % S0.sp - hier % S0.sp), dy = Math.abs(Math.floor(i / S0.sp) - Math.floor(hier / S0.sp)); S0.blink = null;
+if (dx + dy !== 1) { if (i !== hier) toast('Tippe ein Feld direkt neben der Schildkröte an.'); return; }
+if (i === S0.weg[S0.pos + 1]) { S0.pos++; S0.ok++; if (S0.pos === S0.weg.length - 1) spkFertig(S0, `Ziel erreicht mit ${S0.fehler} ${S0.fehler === 1 ? 'Fehler' : 'Fehlern'}!`, S0.fehler); }
+else if (S0.weg.slice(0, S0.pos).includes(i)) toast('Da warst du schon. Geh weiter Richtung Ziel.');
+else { S0.fehler++; S0.blink = i; toast('Das Feld passt nicht zur Regel.'); }
+}
+};
+
+
+const spkIn = (S0, i) => S0.gegeben[i] ? `<b class="spk-zahl">${S0.wert[i]}</b>` : `<input class="spk-in${S0.markiert && S0.markiert[i] === false ? ' falsch' : ''}${S0.markiert && S0.markiert[i] === true ? ' richtig' : ''}" inputmode="numeric" autocomplete="off" data-i="${i}" value="${S0.ein[i] != null ? esc(S0.ein[i]) : ''}" aria-label="Zahl">`;
+const SPK_FORM = {
+dreieck(st) { const m = st === 2 ? 50 : 20, z = () => st === 4 ? R.int(10, 45) * 10 + R.pick([0, 0, 0, 5]) : R.int(1, m), a = z(), b = z(), c = z(), w = [a, b, c, a + b, b + c, a + c], innen = R.chance(.5) || st === 1;
+return { art: 'dreieck', t: innen ? 'Rechendreieck: Außen steht die Summe der beiden Zahlen innen daneben.' : 'Rechendreieck: Knobel die Zahlen innen aus. Außen steht immer die Summe.', wert: w, gegeben: innen ? [1, 1, 1, 0, 0, 0] : [R.chance(.5) ? 1 : 0, 0, 0, 1, 1, 1] }; },
+haus(st) { const N = st === 4 ? R.pick([1000, 500, 800, 600, 900]) : st === 2 ? R.pick([100, 60, 80, 50]) : R.int(8, 20), Z = R.sample([...Array(N + 1).keys()].filter(x => st !== 4 || x % 10 === 0), 5).sort((a, b) => a - b), w = [N].concat(Z.flatMap(a => [a, N - a]));
+return { art: 'haus', t: `Zahlenhaus: In jedem Stockwerk ergeben die beiden Zahlen zusammen ${N}.`, wert: w, gegeben: [1].concat(Z.flatMap(() => R.chance(.65) ? [1, 0] : [0, 1])) }; },
+zauber(st) { const B = [[2, 7, 6], [9, 5, 1], [4, 3, 8]]; let M = B; const dreh = M => M[0].map((_, i) => M.map(r => r[i]).reverse()); for (let i = R.int(0, 3); i > 0; i--) M = dreh(M); if (R.chance(.5)) M = M.map(r => r.slice().reverse());
+const k = st === 2 ? R.int(2, 9) * 5 : R.int(0, 4), w = M.flat().map(x => x + k), sp = R.shuffle([0, 1, 2]), offen = sp.map((c, r) => r * 3 + c);
+return { art: 'zauber', t: `Zauberquadrat: In jeder Zeile, jeder Spalte und beiden Diagonalen ergibt die Summe ${15 + 3 * k}.`, wert: w, gegeben: w.map((_, i) => offen.includes(i) ? 0 : 1) }; },
+kette(st) { const ops = [], max = st === 4 ? 999 : 100; let x = st === 4 ? R.int(10, 60) * 10 : st === 2 ? R.int(20, 60) : R.int(5, 30); const w = [x];
+for (let i = 0; i < 4; i++) { let o; for (let t = 0; t < 30; t++) { const art = st === 3 ? R.pick(['·', ':', '+', '−']) : R.pick(['+', '−']), z = art === '·' ? R.int(2, 5) : art === ':' ? R.int(2, 5) : st === 4 ? R.int(2, 40) * 10 + R.pick([0, 0, 5]) : R.int(2, st === 2 ? 40 : 12);
+const y = art === '+' ? x + z : art === '−' ? x - z : art === '·' ? x * z : x / z; if (Number.isInteger(y) && y >= 0 && y <= max) { o = [art, z, y]; break; } } if (!o) o = ['+', 1, x + 1]; ops.push(o.slice(0, 2)); x = o[2]; w.push(x); }
+return { art: 'kette', t: 'Rechenkette: Rechne Schritt für Schritt und schreib jedes Ergebnis in das nächste Feld.', wert: w, ops, gegeben: w.map((_, i) => i === 0 ? 1 : 0) }; },
+malkreuz() { const b = R.int(3, 9), x = R.int(6, 9), a1 = 5, a2 = x - 5, w = [a1, a2, b, a1 * b, a2 * b, x * b];
+return { art: 'malkreuz', t: `Malkreuz: ${x} · ${b} ist schwer? Zerlege ${x} in ${a1} und ${a2}. Rechne beide Teile und addiere.`, wert: w, gegeben: [1, 1, 1, 0, 0, 0], x }; },
+malmauer() { const u = [R.int(1, 4), R.int(2, 4), R.int(1, 3)], m = [u[0] * u[1], u[1] * u[2]], w = u.concat(m, [m[0] * m[1]]);
+return { art: 'malmauer', t: 'Mal-Mauer: Jeder Stein ist das Produkt der beiden Steine darunter.', wert: w, gegeben: R.pick([[1, 1, 1, 0, 0, 0], [1, 1, 0, 0, 1, 0], [0, 1, 1, 0, 0, 1]]) }; }
+};
+function spkFigurHTML(S0) {
+const f = S0.f, I = i => spkIn(S0, i);
+if (f.art === 'dreieck') return `<div class="spk-dreieck"><svg viewBox="0 0 300 260" aria-hidden="true"><polygon points="150,30 30,230 270,230" fill="#fff3dc" stroke="#b5530b" stroke-width="4"/><line x1="90" y1="130" x2="210" y2="130" stroke="#b5530b" stroke-width="2" stroke-dasharray="6 5"/><line x1="90" y1="130" x2="150" y2="230" stroke="#b5530b" stroke-width="2" stroke-dasharray="6 5"/><line x1="210" y1="130" x2="150" y2="230" stroke="#b5530b" stroke-width="2" stroke-dasharray="6 5"/></svg>
+    <div class="p a">${I(0)}</div><div class="p b">${I(1)}</div><div class="p c">${I(2)}</div><div class="p ab">${I(3)}</div><div class="p bc">${I(4)}</div><div class="p ac">${I(5)}</div></div>`;
+if (f.art === 'haus') return `<div class="spk-haus"><div class="dach">${I(0)}</div>${[0, 1, 2, 3, 4].map(r => `<div class="stock">${I(1 + 2 * r)}${I(2 + 2 * r)}</div>`).join('')}</div>`;
+if (f.art === 'zauber') return `<div class="spk-zauber">${f.wert.map((_, i) => `<div>${I(i)}</div>`).join('')}</div>`;
+if (f.art === 'kette') return `<div class="spk-kette">${f.wert.map((_, i) => `${i ? `<span class="op">${f.ops[i - 1][0]} ${f.ops[i - 1][1]} ➜</span>` : ''}<div>${I(i)}</div>`).join('')}</div>`;
+if (f.art === 'malkreuz') return `<div class="spk-malkreuz"><table><tr><th>·</th><th>${I(0)}</th><th>${I(1)}</th></tr><tr><th>${I(2)}</th><td>${I(3)}</td><td>${I(4)}</td></tr></table><p>${f.x} · ${f.wert[2]} = ${I(5)}</p></div>`;
+if (f.art === 'malmauer') return `<div class="spk-mauer"><div>${I(5)}</div><div>${I(3)}${I(4)}</div><div>${I(0)}${I(1)}${I(2)}</div></div>`;
+return '';
+}
+SPK_TYP.knobel = {
+neu(S0) { S0.i = 0; S0.runden = S0.cfg.runden || 5; SPK_TYP.knobel.naechste(S0); },
+naechste(S0) { const art = R.pick(S0.cfg.formen); S0.f = SPK_FORM[art](S0.cfg.stufe || 1); S0.wert = S0.f.wert; S0.gegeben = S0.f.gegeben; S0.ein = {}; S0.markiert = null; S0.tipp = false; },
+html(S0) {
+return `<p class="eiz-p"><b>Rätsel ${S0.i + 1} von ${S0.runden}.</b> ${esc(S0.f.t)}</p>${spkFigurHTML(S0)}
+      <div class="eiz-leiste"><button class="btn" data-act="spk" data-k="pruefen">✔️ Prüfen</button><button class="btn ghost" data-act="spk" data-k="tipp">💡 Tipp</button></div>
+      ${S0.tipp ? `<div class="eiz-tipp">${esc(SPK_TYP.knobel.tippText(S0))}</div>` : ''}`;
+},
+tippText(S0) { const f = S0.f, i = f.gegeben.findIndex(g => !g); return `Ein Feld: ${f.wert[i]}. Damit kannst du die anderen ausrechnen.`; },
+act(S0, d) {
+if (d.k === 'tipp') { S0.tipp = true; return; }
+document.querySelectorAll('.spk-in').forEach(el => { S0.ein[+el.dataset.i] = el.value.trim(); });
+S0.markiert = S0.wert.map((w, i) => S0.gegeben[i] ? null : String(w) === String(S0.ein[i] || '').replace(/\s/g, ''));
+if (S0.markiert.every(m => m !== false)) {
+S0.ok++; try { Sound.good(); } catch (e) { }
+if (++S0.i >= S0.runden) spkFertig(S0, `${S0.runden} Rätsel gelöst mit ${S0.fehler} ${S0.fehler === 1 ? 'Fehlversuch' : 'Fehlversuchen'}.`, S0.fehler);
+else { SPK_TYP.knobel.naechste(S0); toast('Richtig! Nächstes Rätsel.'); }
+} else { S0.fehler++; toast('Die rot markierten Felder stimmen noch nicht.'); }
+}
+};
+
+
+SPK_TYP.bewegen = {
+neu(S0) { S0.i = 0; S0.n = 6; S0.ein = ''; S0.summe = 0; S0.r = S0.cfg.runde(); },
+sag: S0 => S0.r.sag || null,
+html(S0) {
+const r = S0.r;
+return `<p class="eiz-p"><b>Runde ${S0.i + 1} von ${S0.n}.</b> ${esc(S0.cfg.text || 'Erst bewegen, dann antworten.')}</p>
+      <div class="spk-beweg"><span>${r.e}</span><b>${r.t}</b>${r.sag ? `<button class="mzt-sag" data-act="spksag" aria-label="Noch einmal hören">🔊</button>` : ''}</div>
+      ${r.o ? `<div class="mzt-bwahl">${r.o.map((x, i) => `<button data-act="spk" data-k="w" data-i="${i}">${x}</button>`).join('')}</div>`
+: `<div class="mzt-bein">${S0.ein || '&nbsp;'}</div><div class="mzt-bpad">${[1, 2, 3, 4, 5, 6, 7, 8, 9].map(n => `<button data-act="spk" data-k="d" data-n="${n}">${n}</button>`).join('')}<button data-act="spk" data-k="d" data-n="weg">⌫</button><button data-act="spk" data-k="d" data-n="0">0</button><button class="ok" data-act="spk" data-k="d" data-n="ok">OK</button></div>`}`;
+},
+act(S0, d) {
+let ok = null;
+if (d.k === 'w') ok = S0.r.o[+d.i] === S0.r.a;
+else if (d.n === 'weg') S0.ein = S0.ein.slice(0, -1);
+else if (d.n === 'ok') { if (!S0.ein) return; ok = +S0.ein === S0.r.a; }
+else if (S0.ein.length < 3) S0.ein += d.n;
+if (ok === null) return;
+if (ok) { S0.ok++; S0.summe += typeof S0.r.a === 'number' ? S0.r.a : 1; S0.ein = ''; try { Sound.good(); } catch (e) { }
+if (++S0.i >= S0.n) spkFertig(S0, `Super bewegt! ${S0.cfg.zaehlen ? `Du hast ${S0.summe} Bewegungen gemacht. ` : ''}Fehler: ${S0.fehler}.`, S0.fehler);
+else S0.r = S0.cfg.runde(); }
+else { S0.fehler++; S0.ein = ''; toast(S0.r.hilfe || 'Noch einmal: Zähl laut mit!'); }
+}
+};
+
+
+function spkSternSVG(r) {
+const P = d => { const a = (-90 + d * 36) * Math.PI / 180; return [110 + 85 * Math.cos(a), 110 + 85 * Math.sin(a)]; };
+const pts = [0].concat([...Array(10)].map((_, k) => ((k + 1) * r) % 10)).map(P);
+return `<svg class="spk-stern" viewBox="0 0 220 220" role="img" aria-label="Endziffern der ${r}er-Reihe"><circle cx="110" cy="110" r="85" fill="none" stroke="#c9d3e0" stroke-width="2"/>
+    <polyline points="${pts.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ')}" fill="rgba(255,184,102,.25)" stroke="#e07a1f" stroke-width="3" stroke-linejoin="round"/>
+    ${[...Array(10)].map((_, dd) => { const [x, y] = P(dd), [lx, ly] = [110 + 102 * Math.cos((-90 + dd * 36) * Math.PI / 180), 110 + 102 * Math.sin((-90 + dd * 36) * Math.PI / 180)]; return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5" fill="#34405a"/><text x="${lx.toFixed(1)}" y="${(ly + 5).toFixed(1)}" text-anchor="middle" font-size="15" font-weight="800" fill="#1d2533">${dd}</text>`; }).join('')}</svg>`;
+}
+const SPK_STERN_FRAGEN = [['Welche Reihe zeichnet den gleichen Stern wie die 2er-Reihe?', 8], ['Welche Reihe zeichnet den gleichen Stern wie die 3er-Reihe?', 7], ['Welche Reihe zeichnet den gleichen Stern wie die 4er-Reihe?', 6], ['Welche Reihe zeichnet den gleichen Stern wie die 1er-Reihe?', 9], ['Welche Reihe springt nur zwischen 0 und 5 hin und her?', 5], ['Bei welcher Reihe bleibt der Stift immer auf der 0?', 10]];
+SPK_TYP.stern = {
+neu(S0) { S0.r = 3; S0.F = R.sample(SPK_STERN_FRAGEN, 4); S0.i = 0; },
+html(S0) {
+const [f, a] = S0.F[S0.i], opts = SPK_TYP.stern.opts(S0);
+return `<p class="eiz-p">Die letzte Ziffer jeder Zahl der Reihe wird auf dem Kreis verbunden: ${S0.r}, ${2 * S0.r}, ${3 * S0.r} … So entsteht ein Muster. Wähle eine Reihe und schau genau hin.</p>
+      <div class="spk-sternw"><div>${spkSternSVG(S0.r)}<p class="eiz-p" style="text-align:center"><b>${S0.r}er-Reihe:</b> ${[...Array(10)].map((_, k) => (k + 1) * S0.r).join(', ')}</p></div>
+      <div><div class="mzt-palette">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(r => `<button class="mzt-lk${r === S0.r ? ' sel' : ''}" data-act="spk" data-k="r" data-n="${r}"><b>${r}er</b></button>`).join('')}</div>
+        <div class="eiz-info"><b>Frage ${S0.i + 1} von 4:</b> ${esc(f)}<div class="mzt-bwahl">${opts.map(o => `<button data-act="spk" data-k="a" data-n="${o}">${o}er-Reihe</button>`).join('')}</div></div></div></div>`;
+},
+opts(S0) { if (!S0.o || S0.oi !== S0.i) { const a = S0.F[S0.i][1]; S0.o = R.shuffle([a].concat(R.sample([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].filter(x => x !== a && !(a === 8 && x === 2) && !(a === 7 && x === 3) && !(a === 6 && x === 4) && !(a === 9 && x === 1)), 3))); S0.oi = S0.i; } return S0.o; },
+act(S0, d) {
+if (d.k === 'r') { S0.r = +d.n; return; }
+if (+d.n === S0.F[S0.i][1]) { S0.ok++; S0.r = +d.n; try { Sound.good(); } catch (e) { } if (++S0.i >= 4) spkFertig(S0, `Alle vier Muster entdeckt, mit ${S0.fehler} ${S0.fehler === 1 ? 'Fehler' : 'Fehlern'}.`, S0.fehler); }
+else { S0.fehler++; toast('Vergleiche die Sterne: Probier die Reihen mit den Knöpfen aus.'); }
+}
+};
+
+
+const SPK_BEWEGUNG = [['🤸', 'Hampelmänner'], ['🦘', 'Hopser'], ['👏', 'Klatscher'], ['🦵', 'Kniebeugen'], ['🐸', 'Froschsprünge'], ['🙌', 'Armstrecker']];
+const spkBewegRechnen = (art) => () => { const [e, b] = R.pick(SPK_BEWEGUNG);
+if (art === 'mal') { const r = R.int(2, 4), k = R.int(2, 5); return { e, t: `Mach ${k} Mal hintereinander je ${r} ${b}. Wie viele ${b} sind es zusammen?`, sag: [`Mach ${k} Mal hintereinander je ${r} ${b}. Wie viele ${b} sind es zusammen?`, 'de-DE'], a: k * r, hilfe: `${k} mal ${r}: zähl in ${r}er-Schritten.` }; }
+if (art === 'reihe') { const r = R.int(2, 5), k = R.int(3, 6); return { e: '👏', t: `Klatsche die ${r}er-Reihe und sag laut mit: ${r}, ${2 * r}, … bis zur ${k}. Zahl. Welche Zahl sagst du zuletzt?`, sag: [`Klatsche die ${r}er-Reihe bis zur ${k}. Zahl. Welche Zahl sagst du zuletzt?`, 'de-DE'], a: k * r, hilfe: `${k} mal ${r} ist die ${k}. Zahl der ${r}er-Reihe.` }; }
+const a = R.int(2, 9), c = R.int(1, 9), plus = R.chance(.6) || a <= c, x = plus ? a + c : a - c;
+return { e, t: `Mach so viele ${b}, wie ${a} ${plus ? '+' : '−'} ${c} ergibt. Zähl laut mit! Wie viele waren es?`, sag: [`Mach so viele ${b}, wie ${a} ${plus ? 'plus' : 'minus'} ${c} ergibt.`, 'de-DE'], a: x, hilfe: `${a} ${plus ? '+' : '−'} ${c} = ?` }; };
+const SPK_SIMON = { en: [['🦘', 'Jump!'], ['👏', 'Clap your hands!'], ['👃', 'Touch your nose!'], ['🔄', 'Turn around!'], ['🪑', 'Sit down!'], ['🧍', 'Stand up!'], ['👋', 'Wave!'], ['🦶', 'Stamp your feet!'], ['🙌', 'Hands up!'], ['🏃', 'Run on the spot!']],
+es: [['🦘', '¡Salta!'], ['👏', '¡Aplaude!'], ['👃', '¡Tócate la nariz!'], ['🔄', '¡Da una vuelta!'], ['🪑', '¡Siéntate!'], ['🧍', '¡Levántate!'], ['👋', '¡Saluda!'], ['🦶', '¡Pisa fuerte!'], ['🙌', '¡Manos arriba!'], ['🏃', '¡Corre en el sitio!']],
+de: [['👃', 'Berühre deine Nase!'], ['👂', 'Zeig auf dein Ohr!'], ['🦵', 'Fass an dein Knie!'], ['✋', 'Heb eine Hand!'], ['🦶', 'Stampf mit dem Fuß!'], ['👁️', 'Schließ die Augen!'], ['💪', 'Zeig deine Muskeln!'], ['👄', 'Mach einen Kussmund!']] };
+const spkSimon = sp => () => { const L = SPK_SIMON[sp], x = R.pick(L), lang = sp === 'en' ? 'en-GB' : sp === 'es' ? 'es-ES' : 'de-DE';
+return { e: '👂', t: sp === 'de' ? 'Hör zu und mach es nach! Was hast du gemacht? Tippe das Bild an.' : sp === 'en' ? 'Listen and do it! Was hast du gemacht? Tippe das Bild an.' : '¡Escucha y hazlo! Was hast du gemacht? Tippe das Bild an.', sag: [x[1], lang], o: R.shuffle([x[0]].concat(R.sample(L.filter(y => y !== x).map(y => y[0]), 3))), a: x[0], hilfe: `Es hieß: ${x[1]}` }; };
+const spkSilbenHuepfen = () => { const [w, n] = R.pick(MZT_SILBEN), wort = w.replace(/-/g, ''); return { e: '🦘', t: `Hüpfe bei jeder Silbe einmal: <b>${wort}</b>. Wie oft bist du gehüpft?`, sag: [wort, 'de-DE'], a: n, hilfe: `${w}: ${n} ${n === 1 ? 'Silbe' : 'Silben'}.` }; };
+const spkWoerterAus = z => { const D = z.daten || {}, L = [];
+(D.lex && D.lex.items || []).forEach(it => { if (spkNurBuchst(it[2])) L.push([it[2], it[1]]); });
+(D.paare || []).forEach(([a, b]) => { if (spkNurBuchst(a) && !mztNurBild(a)) L.push([a, mztNurBild(b) ? b : 'gehört zu ' + b]); if (spkNurBuchst(b) && !mztNurBild(b)) L.push([b, mztNurBild(a) ? a : 'gehört zu ' + a]); });
+(D.bildwoerter || []).forEach(([e, w]) => { const x = w.replace(/^(el|la|los|las) /, ''); if (spkNurBuchst(x)) L.push([x, e]); });
+if (D.sortieren) D.sortieren[1].forEach(([g, W]) => W.forEach(w => { if (spkNurBuchst(w)) L.push([w, g]); }));
+const seen = new Set(); return L.filter(([w]) => { const k = w.toUpperCase(); if (seen.has(k)) return false; seen.add(k); return true; }); };
+const spkVok = (V, sp) => () => Object.values(V).flatMap(v => v.w.map(x => [x[1].replace(/^(el|la|los|las) /, ''), x[0]])).filter(([w]) => spkNurBuchst(w));
+const spkHoerBingoVok = (V, lang) => () => { const v = R.pick(Object.values(V)), x = R.pick(v.w); return { t: '', sag: [x[1], lang], a: x[0], ah: `<span class="spk-em">${x[0]}</span>` }; };
+const spkPaarBingo = z => () => { const [a, b] = R.pick(z.daten.paare); return { t: mztNurBild(a) ? `<span class="spk-em">${a}</span>` : esc(a), sag: mztNurBild(a) ? null : [a, z.lang || 'de-DE'], a: b, ah: mztNurBild(b) ? `<span class="spk-em">${b}</span>` : null }; };
+function spkStandard(z) {
+const L = [], W = spkWoerterAus(z);
+if (z.daten && (z.daten.paare || []).length >= 9) L.push(['bingo', 'Paare-Bingo', '🎱', 'Lies die Karte oben und finde den Partner auf deinem Bingo-Feld.', () => ({ quelle: spkPaarBingo(z), text: 'Oben steht ein Wort oder Bild. Tippe auf deiner Karte an, was dazu gehört. Eine volle Reihe ist Bingo!' })]);
+if (W.length >= 6) { L.push(['gitter', 'Wortgitter', '🔎', 'Finde sechs versteckte Wörter im Buchstabengitter.', () => ({ woerter: () => W })]); L.push(['ballons', 'Buchstaben-Ballons', '🎈', 'Errate das Wort, bevor alle Ballons platzen.', () => ({ woerter: () => W, lang: z.lang || 'de' })]); }
+L.push(['hoer', 'Hör-Blitz', '👂', 'Eine Minute: Die Fragen werden nur vorgelesen.', z.blitz]);
+return L;
+}
+
+
+function spkEinbau() {
+const Z = id => MZT_Z[id];
+const pm = Z('pm'), za = Z('za'), uz = Z('uz'), ge = Z('ge'), lf = Z('lf');
+if (pm) pm.spielekiste = [
+['bingo', 'Plus-Minus-Bingo', '🎱', 'Aufgaben bis 100 rechnen und das Ergebnis auf der Karte finden.', () => ({ quelle: () => { const a = R.int(10, 80), b = R.int(2, 19), p = R.chance(.5) && a + b <= 100; return p ? { t: `${a} + ${b}`, sag: [`${a} plus ${b}`, 'de-DE'], a: a + b } : { t: `${a} − ${Math.min(b, a - 1)}`, sag: [`${a} minus ${Math.min(b, a - 1)}`, 'de-DE'], a: a - Math.min(b, a - 1) }; } })],
+['labyrinth', 'Ergebnis-Labyrinth', '🧭', 'Geh nur über Aufgaben mit dem richtigen Ergebnis.', () => { const Zl = R.pick([20, 30, 50, 100]); return { regel: () => ({ t: `Geh nur über Aufgaben mit dem Ergebnis ${Zl}.`, gut: () => { const a = R.int(1, Zl - 1); return R.chance(.7) || Zl + a > 100 ? `${a} + ${Zl - a}` : `${Zl + a} − ${a}`; }, schlecht: () => { const z = Zl + R.pick([-10, -2, -1, 1, 2, 10]), a = R.int(1, Math.max(1, z - 1)); return `${a} + ${z - a}`; } }) }; }],
+['knobel', 'Knobel-Figuren', '🧩', 'Rechendreiecke, Zahlenhäuser, Zauberquadrate und Rechenketten.', () => ({ formen: ['dreieck', 'haus', 'zauber', 'kette'], stufe: 1 })],
+['knobel', 'Knobel-Figuren Profi', '🧠', 'Größere Zahlen bis 100 für Klasse 3.', () => ({ formen: ['dreieck', 'haus', 'zauber', 'kette'], stufe: 2 })],
+['bewegen', 'Beweg-Rechnen', '🤸', 'Rechne und mach so viele Bewegungen, wie das Ergebnis zeigt.', () => ({ runde: spkBewegRechnen('plus'), zaehlen: true, text: 'Mach die Bewegungen und zähl laut mit. Tippe dann die Zahl ein.' })],
+['hoer', 'Hör-Rechnen', '👂', 'Eine Minute: Die Aufgabe wird nur vorgelesen.', pm.blitz]];
+if (za) za.spielekiste = [
+['bingo', 'Zahlen-Hör-Bingo', '🎱', 'Hör die Zahl und tippe sie auf deiner Karte an.', () => ({ hoer: true, quelle: () => { const n = R.int(11, 99); return { t: numDE(n), sag: [numDE(n), 'de-DE'], a: n }; }, text: 'Die Zahl wird vorgelesen. Tippe sie auf deiner Karte an. Achtung bei Zahlendrehern!' })],
+['labyrinth', 'Zahlen-Labyrinth', '🧭', 'Gerade Zahlen, Zehnerzahlen oder große Zahlen: Folge der Regel.', () => { const v = R.int(0, 2); return { regel: () => v === 0 ? { t: 'Geh nur über gerade Zahlen.', gut: () => R.int(1, 49) * 2, schlecht: () => R.int(0, 49) * 2 + 1 } : v === 1 ? { t: 'Geh nur über Zehnerzahlen.', gut: () => R.int(1, 10) * 10, schlecht: () => R.int(1, 9) * 10 + R.int(1, 9) } : { t: 'Geh nur über Zahlen, die größer als 50 sind.', gut: () => R.int(51, 99), schlecht: () => R.int(10, 50) } }; }],
+['gitter', 'Zahlwort-Gitter', '🔎', 'Finde Zahlwörter im Buchstabengitter.', () => ({ woerter: () => ['eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn', 'elf', 'zwölf', 'zwanzig', 'dreißig', 'hundert'].filter(w => !/ß/.test(w)).map(w => [w, '']) })],
+['hoer', 'Hör-Blitz', '👂', 'Eine Minute: Die Fragen werden nur vorgelesen.', za.blitz]];
+if (uz) uz.spielekiste = [
+['bingo', 'Uhren-Bingo', '🎱', 'Lies die Uhr und finde die Uhrzeit auf deiner Karte.', () => ({ quelle: () => { const h = R.int(1, 12), m = R.pick([0, 15, 30, 45]); return { t: `<span class="spk-uhr">${clockSVG(h, m)}</span>`, sag: null, a: `${h}:${String(m).padStart(2, '0')}` }; }, text: 'Lies die Uhr oben. Tippe die passende Uhrzeit auf deiner Karte an.' })],
+['gitter', 'Zeit-Wörter-Gitter', '🔎', 'Finde Wörter rund um die Uhr.', () => ({ woerter: () => ['Minute', 'Stunde', 'Sekunde', 'Viertel', 'halb', 'Mittag', 'Abend', 'Morgen', 'Woche', 'Monat', 'Kalender', 'Uhr'].map(w => [w, '']) })],
+['hoer', 'Hör-Blitz', '👂', 'Eine Minute: Die Fragen werden nur vorgelesen.', uz.blitz]];
+if (ge) ge.spielekiste = [
+['bingo', 'Geld-Bingo', '🎱', 'Zähle das Geld und finde den Betrag auf deiner Karte.', () => ({ quelle: () => { const W = R.sample([1, 2, 5, 10, 20, 50, 100, 200], R.int(2, 3)); return { t: mztGeld(W), sag: null, a: mztBetrag(W.reduce((s, x) => s + x, 0)) }; }, text: 'Zähle das Geld oben. Tippe den Betrag auf deiner Karte an.' })],
+['hoer', 'Hör-Blitz', '👂', 'Eine Minute: Die Fragen werden nur vorgelesen.', ge.blitz]];
+if (lf) lf.spielekiste = [
+['gitter', 'Formen-Gitter', '🔎', 'Finde die Namen der Formen und Körper.', () => ({ woerter: () => ['Würfel', 'Quader', 'Kugel', 'Kegel', 'Zylinder', 'Pyramide', 'Kreis', 'Dreieck', 'Quadrat', 'Rechteck', 'Ecke', 'Kante', 'Meter'].map(w => [w, '']) })],
+['ballons', 'Formen-Ballons', '🎈', 'Errate den Namen der Form.', () => ({ woerter: () => [['Würfel', '🎲'], ['Kugel', '⚽'], ['Kegel', '🍦'], ['Zylinder', '🥫'], ['Pyramide', '🔺'], ['Kreis', '⭕'], ['Dreieck', '🔺'], ['Quadrat', '🟦']], lang: 'de' })],
+['hoer', 'Hör-Blitz', '👂', 'Eine Minute: Die Fragen werden nur vorgelesen.', lf.blitz]];
+const zt = Z('zt'); if (zt) zt.spielekiste = [
+['labyrinth', 'Tausender-Labyrinth', '🧭', 'Folge der Regel durch die großen Zahlen.', () => { const h = R.int(1, 8) * 100; return { regel: () => ({ t: `Geh nur über Zahlen zwischen ${h} und ${h + 100}.`, gut: () => R.int(h + 1, h + 99), schlecht: () => R.chance(.5) ? R.int(Math.max(1, h - 99), h - 1) : R.int(h + 101, h + 199) }) }; }],
+['knobel', 'Knobel-Figuren bis 1000', '🧩', 'Rechendreiecke, Zahlenhäuser und Rechenketten mit großen Zahlen.', () => ({ formen: ['dreieck', 'kette', 'haus'], stufe: 4 })]];
+
+Object.values(MZT_Z).filter(z => z.daten).forEach(z => { z.spielekiste = (z.spielekiste || []).concat(spkStandard(z)); });
+const vor = (id, ...E) => { if (Z(id)) Z(id).spielekiste = E.concat(Z(id).spielekiste.filter(e => !(['ewo', 'svo'].includes(id) && ['gitter', 'ballons'].includes(e[0])))); };
+if (typeof MZT_EN_VOK !== 'undefined') vor('ewo', ['bingo', 'Listening Bingo', '🎱', 'Hör das englische Wort und tippe das Bild an.', () => ({ hoer: true, quelle: spkHoerBingoVok(MZT_EN_VOK, 'en-GB'), text: 'Listen! Das Wort wird auf Englisch vorgelesen. Tippe das passende Bild an.' })],
+['bewegen', 'Simon says', '🤸', 'Hör den Befehl auf Englisch, mach ihn nach und tippe das Bild an.', () => ({ runde: spkSimon('en'), text: 'Hör genau hin, mach die Bewegung und tippe dann das passende Bild an.' })],
+['gitter', 'Word Search', '🔎', 'Find the English words.', () => ({ woerter: spkVok(MZT_EN_VOK) })], ['ballons', 'Guess the Word', '🎈', 'Errate das englische Wort zum Bild.', () => ({ woerter: spkVok(MZT_EN_VOK), lang: 'en' })]);
+if (typeof MZT_ES_VOK !== 'undefined') vor('svo', ['bingo', 'Bingo de escuchar', '🎱', 'Hör das spanische Wort und tippe das Bild an.', () => ({ hoer: true, quelle: spkHoerBingoVok(MZT_ES_VOK, 'es-ES'), text: '¡Escucha! Das Wort wird auf Spanisch vorgelesen. Tippe das passende Bild an.' })],
+['bewegen', 'Simón dice', '🤸', 'Hör den Befehl auf Spanisch, mach ihn nach und tippe das Bild an.', () => ({ runde: spkSimon('es'), text: 'Hör genau hin, mach die Bewegung und tippe dann das passende Bild an.' })],
+['gitter', 'Sopa de letras', '🔎', 'Encuentra las palabras.', () => ({ woerter: spkVok(MZT_ES_VOK) })], ['ballons', 'Adivina la palabra', '🎈', 'Errate das spanische Wort zum Bild.', () => ({ woerter: spkVok(MZT_ES_VOK), lang: 'es' })]);
+vor('dab', ['bewegen', 'Silben-Hüpfen', '🦘', 'Hüpfe bei jeder Silbe und zähle mit.', () => ({ runde: spkSilbenHuepfen, zaehlen: true, text: 'Das Wort wird vorgelesen. Hüpfe bei jeder Silbe einmal und tippe dann ein, wie oft du gehüpft bist.' })]);
+vor('sko', ['bewegen', 'Körper-Befehle', '🤸', 'Hör zu, mach es nach und tippe das Bild an.', () => ({ runde: spkSimon('de'), text: 'Hör genau hin, mach es nach und tippe dann das passende Bild an.' })]);
+vor('spo', ['bewegen', 'Beweg-Rechnen', '🤸', 'Rechnen und dabei turnen.', () => ({ runde: spkBewegRechnen('plus'), zaehlen: true })]);
+}
+const EIZ_SPIELEKISTE = [
+['bingo', 'Einmaleins-Bingo', '🎱', 'Rechne die Malaufgabe und finde das Ergebnis auf deiner Karte.', () => ({ quelle: () => { const R0 = eizS().reihen, r = R.pick(R0), k = R.int(1, 10); return { t: `${k} · ${r}`, sag: [`${k} mal ${r}`, 'de-DE'], a: k * r }; } })],
+['bingo', 'Hör-Bingo', '👂', 'Die Malaufgabe wird nur vorgelesen.', () => ({ hoer: true, quelle: () => { const R0 = eizS().reihen, r = R.pick(R0), k = R.int(1, 10); return { t: `${k} · ${r}`, sag: [`${k} mal ${r}`, 'de-DE'], a: k * r }; }, text: 'Hör genau hin: Die Aufgabe wird vorgelesen. Tippe das Ergebnis auf deiner Karte an.' })],
+['hoer', 'Hör-Einmaleins', '👂', 'Eine Minute: Malaufgaben nur hören und rechnen.', () => eizBlitzAufg('')],
+['labyrinth', 'Reihen-Labyrinth', '🧭', 'Geh nur über Zahlen deiner Einmaleins-Reihe.', () => { const r = R.pick(eizS().reihen.filter(x => x > 1).concat([2, 5])); return { regel: () => ({ t: `Geh nur über Zahlen der ${r}er-Reihe.`, gut: () => R.int(1, 10) * r, schlecht: () => { let n; do n = R.int(1, 10 * r); while (n % r === 0); return n; } }) }; }],
+['labyrinth', 'Aufgaben-Labyrinth', '🧩', 'Geh nur über Malaufgaben mit großem Ergebnis.', () => ({ regel: () => ({ t: 'Geh nur über Malaufgaben mit einem Ergebnis größer als 30.', gut: () => { let k, r; do { k = R.int(3, 10); r = R.int(3, 10); } while (k * r <= 30); return `${k} · ${r}`; }, schlecht: () => { let k, r; do { k = R.int(1, 6); r = R.int(1, 6); } while (k * r > 30); return `${k} · ${r}`; } }) })],
+['knobel', 'Malkreuz und Mal-Mauer', '🧱', 'Zerlegen mit dem Malkreuz, rechnen in der Mal-Mauer.', () => ({ formen: ['malkreuz', 'malmauer'] })],
+['knobel', 'Rechenketten mal und geteilt', '🔗', 'Rechenketten mit Mal- und Geteiltaufgaben.', () => ({ formen: ['kette'], stufe: 3 })],
+['bewegen', 'Klatsch-Reihen', '👏', 'Klatsche die Reihen und rechne mit Bewegung.', () => ({ runde: () => R.chance(.5) ? spkBewegRechnen('reihe')() : spkBewegRechnen('mal')(), text: 'Mach die Bewegung, sprich laut mit und tippe dann die Zahl ein.' })],
+['stern', 'Einmaleins-Stern', '⭐', 'Entdecke die Muster der Endziffern.', () => ({})]
+];
+spkEinbau();
+
+/*@@src lerntyp7650.js@@*/
+
+
+
+
+
+
+const LTY_TYPEN = [['sehen', '👀', 'Sehen', 'Bilder, Farben, Muster und Werkzeuge zum Anschauen'], ['hoeren', '👂', 'Hören', 'Vorlesen, Hör-Spiele und Aussprache'], ['bewegen', '🤸', 'Bewegen', 'Lernen mit dem ganzen Körper'],
+['schreiben', '✍️', 'Lesen und Schreiben', 'Lesen, Wörter schreiben, Blätter zum Ausdrucken'], ['knobeln', '🧩', 'Knobeln', 'Rätsel, Muster und Figuren'], ['spielen', '🎲', 'Spielen', 'Spiele mit Punkten und Rekorden']];
+const LTY_SPIELE = {
+mathe: { knobeln: ['zahlenmauern', 'mauer', 'rechendreieck', 'zauberquadrat', 'zahlenhaus', 'rechenkette', 'malkreuz', 'rgitter2', 'lxkette', 'zehnerpyramide', 'kombiwerkstatt'], sehen: ['mwlegen', 'mwbuendeln', 'mwstrich', 'malgarten', 'punktefeld', 'blitzblick'], spielen: ['schatzinsel', 'fischbude', 'eisbude', 'rechenrutsche', 'dsmathe', 'rtmathe', 'pixelrechnen', 'fwk_mathe'] },
+deutsch: { hoeren: ['swdiktat', 'swsatz', 'loeffelhoeren', 'zuhoeren', 'vorleseminute'], schreiben: ['wraten2', 'spellde', 'schreibwerkstatt', 'woerterraten'], spielen: ['buecherburg', 'woerterbahnhof', 'abcbuecherei', 'dsdeutsch', 'rtdeutsch', 'wortkacheln', 'fwk_deutsch'], knobeln: ['wortdetektiv', 'satzzauber'] },
+englisch: { hoeren: ['hoer'], spielen: ['london', 'treasuremap', 'dsenglisch', 'fwk_englisch'], schreiben: ['spellen'] },
+spanisch: { hoeren: ['escucha'], spielen: ['aventura', 'vokabelmahjong', 'dsspanisch', 'fwk_spanisch'] },
+sach: { spielen: ['forscherreise', 'fwk_sach'], bewegen: ['kompassrallye'] },
+wissen: { knobeln: ['schaetzprofi', 'schaetztag'], spielen: ['fwk_mix'] },
+sport: { bewegen: ['spwuerfel'] }
+};
+const LTY = { w: 'mathe', typ: 'sehen', test: null };
+const ltyS = () => (S.lty = S.lty || { p: {} });
+const ltyZentren = w => (w === 'mathe' ? ['eiz'] : []).concat((MZT_WELT[w] || []).filter(id => { const k = MZT_Z[id].kl || [1, 4]; return klasse() >= k[0] && klasse() <= k[1]; }));
+function ltyAngebote(id) {
+const A = [], ist = id === 'eiz', z = ist ? { i: '🧮', kurz: 'Einmaleins', werkzeug: null } : MZT_Z[id];
+A.push([['schreiben', 'hoeren'], '📖', 'Lernseiten lesen und vorlesen lassen', 'ltyzentrum', { z: id, tab: 'lernen' }]);
+if (ist) A.push([['sehen', 'knobeln'], '🔢', 'Einmaleins-Tafel entdecken', 'ltyzentrum', { z: id, tab: 'tafel' }], [['schreiben'], '🗂️', 'Lernkartei: Aufgaben wiederholen', 'ltyzentrum', { z: id, tab: 'kartei' }]);
+else if (z.werkzeug) A.push([['sehen', 'knobeln'], '🧰', z.werkzeug.t.replace(/^\S+\s/, '') + ' ausprobieren', 'ltyzentrum', { z: id, tab: 'werkzeug' }]);
+A.push([['spielen'], '⚡', 'Blitz: eine Minute auf Zeit', 'ltyzentrum', { z: id, tab: 'spiele' }], [['sehen', 'spielen'], '🃏', 'Memory', 'ltyzentrum', { z: id, tab: 'spiele' }]);
+(spkListe(id) || []).forEach(([typ, t, i], n) => A.push([SPK_LT[typ] || ['spielen'], i, t, 'ltyspiel', { wo: id, n }]));
+A.push([['schreiben'], '🖨️', 'Blätter zum Ausdrucken', 'ltyzentrum', { z: id, tab: 'drucken' }]);
+return A;
+}
+const ltyKnopf = (i, t, act, d) => `<button class="lty-a" data-act="${act}" ${Object.entries(d).map(([k, v]) => `data-${k}="${esc(String(v))}"`).join(' ')}><span aria-hidden="true">${i}</span><b>${esc(t)}</b></button>`;
+const LTY_FRAGEN = [
+['Du lernst ein neues Wort. Was hilft dir am meisten?', [['sehen', 'Ein Bild dazu'], ['hoeren', 'Es laut hören'], ['bewegen', 'Es mit einer Bewegung verbinden'], ['schreiben', 'Es aufschreiben']]],
+['Was machst du in der Pause am liebsten?', [['bewegen', 'Rennen und toben'], ['spielen', 'Ein Spiel spielen'], ['knobeln', 'Rätsel lösen'], ['sehen', 'Malen oder Bücher anschauen']]],
+['Wie merkst du dir eine Telefonnummer?', [['hoeren', 'Ich sage sie mir immer wieder vor'], ['sehen', 'Ich sehe die Zahlen vor mir'], ['schreiben', 'Ich schreibe sie auf'], ['knobeln', 'Ich suche ein Muster darin']]],
+['Jemand erklärt dir ein Spiel. Was hilft dir?', [['hoeren', 'Gut zuhören'], ['sehen', 'Zuschauen, wie es geht'], ['bewegen', 'Gleich selbst ausprobieren'], ['schreiben', 'Die Regeln lesen']]],
+['Was macht dir beim Üben am meisten Spaß?', [['spielen', 'Punkte und Rekorde'], ['knobeln', 'Knifflige Aufgaben'], ['bewegen', 'Wenn ich mich bewegen darf'], ['sehen', 'Bunte Bilder']]]
+];
+function showLTY(w, typ) {
+LTY.w = w || LTY.w; if (typ) LTY.typ = typ;
+const welt = (WORLDS.find(x => x.id === LTY.w) || { name: 'Lernen' }), P = ltyS().p, top = Object.entries(P).sort((a, b) => b[1] - a[1]).filter(([, v]) => v > 0).slice(0, 2).map(([k]) => k);
+let test = '';
+if (LTY.test) { const T = LTY.test, F = LTY_FRAGEN[T.i];
+test = T.i < LTY_FRAGEN.length ? `<div class="eiz-info lty-test"><b>Frage ${T.i + 1} von ${LTY_FRAGEN.length}:</b> ${esc(F[0])}<div class="mzt-bwahl breit">${R.shuffle(F[1].slice()).map(([k, t]) => `<button data-act="ltyantwort" data-t="${k}">${esc(t)}</button>`).join('')}</div></div>`
+: `<div class="eiz-info lty-test"><b>🎉 Fertig!</b> ${top.length ? `Du lernst gern so: ${top.map(k => LTY_TYPEN.find(x => x[0] === k)).map(x => x[1] + ' ' + x[2]).join(' und ')}.` : ''} Probier trotzdem alle Wege aus: Wer mit vielen Sinnen lernt, merkt sich am meisten.</div>`; }
+const liste = ltyZentren(LTY.w).map(id => { const A = ltyAngebote(id).filter(a => a[0].includes(LTY.typ)); if (!A.length) return ''; const z = id === 'eiz' ? { i: '🧮', t: 'Einmaleins' } : MZT_Z[id];
+return `<h3 class="lty-z">${z.i} ${esc(z.kurz || z.t)}</h3><div class="lty-liste">${A.map(([, i, t, act, d]) => ltyKnopf(i, t, act, d)).join('')}</div>`; }).join('');
+const spiele = ((LTY_SPIELE[LTY.w] || {})[LTY.typ] || []).filter(id => GAMES[id]);
+const ersteZ = ltyZentren(LTY.w)[0];
+const art = (i, t, txt, tab) => `<div class="lty-art"><b>${i} ${t}</b><p>${txt}</p>${ersteZ ? ltyKnopf('➜', 'Los geht es', 'ltyzentrum', { z: ersteZ, tab }) : ''}</div>`;
+setView(`<header class="pagehead"><div class="wrap">${backBtn('ltyback')}
+      <div><h1>🧭 Lernen auf deine Art</h1><p>${esc(welt.t || welt.name || '')}: Jeder lernt anders. Probier alle Wege aus!</p></div><div class="art">${ART[LTY.w] || ART.mathe || ''}</div></div></header>
+    <main class="wrap eiz mzt lty" data-zw="${LTY.w}">
+      <section class="eiz-bereich">
+      <h2 class="eiz-h">Wie lernst du heute?</h2>
+      <div class="lty-typen">${LTY_TYPEN.map(([k, i, t, d]) => `<button class="lty-typ${k === LTY.typ ? ' sel' : ''}${top.includes(k) ? ' fav' : ''}" data-act="ltytyp" data-t="${k}"><span>${i}</span><b>${t}</b><small>${d}</small></button>`).join('')}</div>
+      ${liste || '<p class="eiz-p">Hier gibt es dafür noch nichts. Probier einen anderen Weg!</p>'}
+      ${spiele.length ? `<h3 class="lty-z">🎮 Passende Spiele</h3><div class="games eiz-games">${spiele.map(id => gameCard(id)).join('')}</div>` : ''}
+      <h2 class="eiz-h">Fünf Lernarten</h2>
+      <div class="lty-arten">${art('🔍', 'Entdecken', 'Lies eine Lernseite oder probier das Werkzeug aus. Was fällt dir auf?', 'lernen')}${art('🏋️', 'Üben', 'Übe mit den Werkstatt-Spielen, bis es leicht geht.', 'ueben')}${art('🔁', 'Wiederholen', 'Spiel Memory oder druck das Merkblatt aus. Wiederhole morgen noch einmal.', 'spiele')}${art('✅', 'Prüfen', 'Mach den Blitz. Wie viele schaffst du in einer Minute?', 'spiele')}
+        <div class="lty-art"><b>🗣️ Erklären</b><p>Erkläre jemandem aus deiner Familie, was du gelernt hast. Wer etwas erklären kann, hat es wirklich verstanden.</p></div></div>
+      <h2 class="eiz-h">Wie lernst du am liebsten?</h2>
+      ${test || `<p class="eiz-p">Ein kleiner Test mit ${LTY_FRAGEN.length} Fragen. Es gibt kein Richtig oder Falsch.</p><div class="eiz-leiste"><button class="btn" data-act="ltytest">🧭 Test starten</button></div>`}
+      <details class="lty-eltern"><summary>👪 Für Eltern</summary><p>Die Seite ordnet die Angebote nach Sinnen und Tätigkeiten. Die Vorstellung fester Lerntypen, bei denen ein Kind nur über einen Sinn gut lernt, ist wissenschaftlich nicht belegt. Gut belegt ist dagegen: Wer denselben Stoff auf mehreren Wegen übt, also sehen, hören, sprechen, schreiben und bewegen, und ihn verteilt wiederholt, behält ihn besser. Der kleine Test zeigt Vorlieben und soll Lust machen, alle Wege auszuprobieren.</p></details>
+      </section></main>`, LTY.w);
+}
+Object.assign(ACT, {
+ltyopen: t => { Sound.tap(); LTY.test = null; showLTY(t.dataset.w); window.scrollTo(0, 0); },
+ltyback: () => { Sound.tap(); showWorld(LTY.w); },
+ltytyp: t => { Sound.tap(); const y = window.scrollY; showLTY(LTY.w, t.dataset.t); window.scrollTo(0, y); },
+ltytest: () => { Sound.tap(); LTY.test = { i: 0 }; ltyS().p = {}; showLTY(); },
+ltyantwort: t => { Sound.tap(); const P = ltyS().p; P[t.dataset.t] = (P[t.dataset.t] || 0) + 1; LTY.test.i++; if (LTY.test.i >= LTY_FRAGEN.length) { const top = Object.entries(P).sort((a, b) => b[1] - a[1])[0]; if (top) LTY.typ = top[0]; save(); } const y = window.scrollY; showLTY(); window.scrollTo(0, y); },
+ltyzentrum: t => { Sound.tap(); const id = t.dataset.z, tab = t.dataset.tab; MZT.sp = null; if (id === 'eiz') { showEIZ(tab === 'werkzeug' ? 'tafel' : tab); } else { MZT.z = id; showMZT(id, tab); } window.scrollTo(0, 0); },
+ltyspiel: t => { Sound.tap(); const wo = t.dataset.wo, n = +t.dataset.n, e = spkListe(wo)[n]; if (!e) return; if (wo !== 'eiz') MZT.z = wo;
+if (e[0] === 'hoer') { MZT.sp = null; spkHoerStart(wo, e); } else spkStart(wo, n, e, spkHeim(wo)); window.scrollTo(0, 0); }
+});
+
+mztWorldBtn = (function (alt) {
+return function (w) {
+let h = alt(w);
+if (w === 'mathe' && h) { const extra = (MZT_WELT.mathe || []).filter(id => !MZT_REIHE.includes(id) && klasse() >= (MZT_Z[id].kl || [1, 4])[0] && klasse() <= (MZT_Z[id].kl || [1, 4])[1]);
+h = h.replace('</div></section>', extra.map(id => `<button class="mzt-kachel" data-act="mztopen" data-z="${id}"><span aria-hidden="true">${MZT_Z[id].i}</span><b>${esc(MZT_Z[id].kurz || MZT_Z[id].t)}</b></button>`).join('') + '</div></section>'); }
+if (!h) return h;
+return h.replace(/<\/div><\/section>$/, `<button class="mzt-kachel lty-kachel" data-act="ltyopen" data-w="${w}"><span aria-hidden="true">🧭</span><b>Auf deine Art</b></button></div></section>`);
+};
+})(mztWorldBtn);
+if (typeof eizWorldBtn === 'function') eizWorldBtn = mztWorldBtn;
 
 /*@@src funkel7560_kern.js@@*/
 
