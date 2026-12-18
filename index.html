@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-S3Z/7qb/4wFB84xlThv3aIB9JYQfPqvQfuSXZUFsEUE=' 'sha256-/M4mty2jLsJnQjoya8MV3q/qa/3UkdkZIdiVv8syKhU=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Q5rJt7Wwy+T26b7lYw/oQTDzMnxnD3CJRy6myDyP/Tc=' 'sha256-oS/ErnnNbQbFh/18s3u5PUxAlwO0QV0L0ZFOjvx/bRM=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -6609,6 +6609,10 @@ background: radial-gradient(circle at 34% 30%, rgba(255, 255, 255, .7) 0 14%, va
 .h27-liste { text-align: left; margin: 8px 0 0; padding-left: 20px; font-size: 15px; line-height: 1.4; }
 .h27-liste li { margin-bottom: 6px; }
 .h27-pech .h26-neu > p { font-size: 16px; line-height: 1.45; }
+.h26-l3.h27-fzahl { font-family: var(--f-display); font-size: clamp(22px, 3.6vw, 34px); line-height: 1.1; padding: 4px 14px; border-radius: 14px; background: #FFFFFF; border: 3px solid #E2453A; color: #1E2A40; box-shadow: 0 3px 10px rgba(0, 0, 0, .3); pointer-events: none; }
+.h27-frucht3d, .h27-block3d { cursor: crosshair; }
+.h27-warn { color: #C8281E; animation: h27Blink .5s steps(2) infinite; }
+@keyframes h27Blink { 50% { opacity: .35; } }
 .ka-entry { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; margin: 0 0 34px; border: 2px dashed var(--line-deep); cursor: pointer; font: inherit; color: inherit; background: var(--surface); }
 .topics + .ka-entry { margin-top: -18px; }
 .ka-ei { font-size: 40px; line-height: 1; }
@@ -12335,8 +12339,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.70.0';
-var MAP = {"probe":0,"files":[[12325,"fehler_kern.js"],[12615,null],[12617,"data.js"],[13426,"data_more.js"],[13805,"data_su2.js"],[14035,"data_es.js"],[14408,"data_wissen.js"],[14610,"data_v21.js"],[15299,"data_v24.js"],[15796,"data_v25.js"],[16287,"data_v26.js"],[16386,"data_v29.js"],[16698,"data_v30.js"],[17059,"data_v31.js"],[17365,"data_kunst.js"],[17562,"data_v214.js"],[17665,"data_v216.js"],[17958,"schrift.js"],[18262,"eingabe.js"],[18473,"data_k34m.js"],[18996,"data_k34d.js"],[19350,"data_k34s.js"],[19808,"data_v224.js"],[20683,"data_v225w.js"],[21052,"data_v225k.js"],[21496,"data_herz.js"],[21850,"data_fb226.js"],[21993,"data_tf226.js"],[22200,"data_v227a.js"],[23308,"data_v227b.js"],[24262,"data_h28b.js"],[24302,"data_l28a.js"],[25168,"data_l28b.js"],[26348,"data_schaetz.js"],[26830,"data_party8.js"],[26880,"data_alce.js"],[27555,"data_alce2.js"],[27804,"data_alce3.js"],[28221,"data_alce4.js"],[29047,"registry.js"],[29561,"app.js"],[30945,"fun.js"],[31546,"fun2.js"],[31862,"atelier.js"],[32236,"kunst225.js"],[32426,"herz.js"],[32790,"reise.js"],[33092,"iglu.js"],[33258,"offline.js"],[33440,"party.js"],[33924,"meine.js"],[34280,"loeffel.js"],[34451,"trend.js"],[34993,"fun228a.js"],[35855,"fun228b.js"],[36532,"kueche.js"],[37571,"stimme.js"],[37626,"klassen.js"],[37779,"freunde_vorab.js"],[37800,"mut.js"],[38222,"schule.js"],[38711,"fussball226.js"],[39033,"schaetzen.js"],[39464,"party8.js"],[40083,"tiere.js"],[40542,"fussball232.js"],[40757,"party8b.js"],[41059,"weg.js"],[41280,"px.js"],[41736,"px_fein.js"],[41813,"px_data.js"],[42070,"pxwelt.js"],[42154,"px_abenteuer.js"],[42987,"px_abenteuer2.js"],[43742,"px_abenteuer3.js"],[44133,"px_abenteuer4.js"],[44343,"px_baukasten.js"],[44470,"px_abenteuer_fein.js"],[44699,"px_abenteuer_fein2.js"],[45051,"px_abenteuer5.js"],[45458,"px_abenteuer6.js"],[45735,"px_abenteuer7.js"],[46091,"px_level300.js"],[46642,"px_schwach300.js"],[46716,"px_zwei300.js"],[46830,"px_abenteuer8.js"],[47187,"px_abenteuer9.js"],[47541,"px_level660.js"],[47882,"px_abenteuer10.js"],[48031,"px_level730.js"],[48120,"px_abenteuer11.js"],[48274,"px_level740.js"],[48363,"px_geist740.js"],[48459,"px_abenteuer12.js"],[48605,"px_level760.js"],[48694,"px_abenteuer13.js"],[48830,"px_level770.js"],[48919,"px_abenteuer14.js"],[49043,"px_level7130.js"],[49132,"px_abenteuer15.js"],[49299,"px_level7180.js"],[49565,"px_abenteuer16.js"],[49796,"px_level7270.js"],[49970,"px_abenteuer17.js"],[50170,"px_level7440.js"],[50259,"px_abenteuer18.js"],[50425,"px_level7460.js"],[50514,"lumicheckt300.js"],[50707,"schreiben300.js"],[50921,"rechenkarte300.js"],[51041,"einmaleins730.js"],[51218,"lerncheck300.js"],[51441,"material300.js"],[51771,"lernweg300.js"],[52295,"px_ski.js"],[52937,"px_wurf.js"],[53466,"px_insel.js"],[54667,"px_kicker.js"],[55602,"px_eis.js"],[56588,"px_run.js"],[57904,"px_brk.js"],[58866,"px_pol.js"],[60217,"px_frog.js"],[61477,"px_angel.js"],[62792,"px_golf.js"],[63826,"px_tauch.js"],[65091,"px_hockey.js"],[66047,"px_lab.js"],[67382,"px_plopp.js"],[68588,"px_stadion.js"],[70099,"px_stadion2.js"],[70151,"px_training.js"],[70520,"cm.js"],[71010,"cmwelt.js"],[71066,"cm_baeck.js"],[71859,"cm_bahn.js"],[72623,"cm_detek.js"],[73340,"cm_markt.js"],[74053,"ff.js"],[74210,"ff_mathe.js"],[76200,"ff_deutsch.js"],[77792,"ff_sach_a.js"],[80052,"ff_sach_b.js"],[82282,"ff_sprachen.js"],[84694,"zm.js"],[85607,"tt.js"],[85820,"data_tagebuch.js"],[85863,"data_hoerspiel.js"],[86022,"leseecke.js"],[86349,"kt.js"],[86652,"comicbuch.js"],[86930,"alce.js"],[87093,"alce_aufg.js"],[87284,"formen.js"],[87735,"data_formen.js"],[87976,"data_formen2.js"],[88198,"spielzeit.js"],[88420,"data_faktmeinung.js"],[88539,"data_es248.js"],[88826,"data_en249.js"],[89065,"data_wissen249.js"],[89496,"data_kunst249.js"],[89779,"data_fussball250.js"],[89904,"data_werte252.js"],[90157,"data_lesen252.js"],[90218,"data_k34_252.js"],[90304,"art254.js"],[90422,"data_werte255.js"],[90560,"data_lesen255.js"],[90696,"forscher255.js"],[90844,"zufall250.js"],[90890,"stufe259.js"],[90900,"advent.js"],[91163,"wdh.js"],[91261,"eswarm288.js"],[91312,"abwechslung294.js"],[91387,"bilder293a.js"],[91477,"bilder293b.js"],[91607,"bilder293c.js"],[91705,"bilder293d.js"],[91827,"bilder293e.js"],[91991,"bilder293f.js"],[92072,"bilder292.js"],[92518,"denk.js"],[92555,"data_viaje265.js"],[92698,"klassenarbeit.js"],[92831,"quizduell.js"],[92954,"neu267.js"],[93219,"prog.js"],[93324,"lernstand.js"],[93391,"blatt.js"],[93493,"uebung295.js"],[93815,"schuh296.js"],[94023,"uebung297.js"],[94410,"minus298.js"],[94651,"schrift299.js"],[94779,"data_es271.js"],[94893,"plus269.js"],[94987,"schach.js"],[95219,"schachtaktik.js"],[95471,"schachreise740.js"],[95556,"fun270.js"],[95719,"data_neu274.js"],[95936,"plus272.js"],[95990,"spiele274.js"],[96113,"kasten.js"],[96217,"erklaer.js"],[96330,"apa.js"],[96411,"neu276.js"],[96552,"spiele276.js"],[96602,"neu277.js"],[96781,"spiele277.js"],[97036,"lernen278.js"],[97307,"spiele278.js"],[97650,"lernen279.js"],[97976,"lernen279b.js"],[98385,"spanisch280.js"],[98677,"spanisch283.js"],[98910,"mehr281.js"],[99056,"grafik280.js"],[99435,"tiefsee280.js"],[99713,"abenteuer280.js"],[99925,"abenteuer281.js"],[100037,"design281.js"],[100169,"party281.js"],[100300,"grafik281.js"],[100517,"traumtor292.js"],[100724,"kart293.js"],[101001,"lumi_live.js"],[101117,"sicher.js"],[101301,"stil.js"],[101355,"zurueck287.js"],[101398,"nfbilder300.js"],[101561,"formen300.js"],[102172,"musik300.js"],[102384,"lernweg300b.js"],[102507,"lernweg300c.js"],[102667,"espanol300.js"],[102773,"fabel310_bild.js"],[103024,"fabel310.js"],[103415,"eisbude310.js"],[103641,"turbo310.js"],[103846,"sumo310.js"],[103981,"beifahrer310.js"],[104056,"dreier310.js"],[104172,"ring310.js"],[104281,"loch330.js"],[104631,"reise340.js"],[104701,"fisch340.js"],[105257,"rutsche340.js"],[105668,"knobel340.js"],[105906,"frucht350.js"],[106270,"vulkan350.js"],[106513,"delfin350.js"],[106708,"musik350.js"],[106878,"arcade360.js"],[106994,"strasse360.js"],[107290,"blasen360.js"],[107498,"meer360.js"],[107667,"spirale360.js"],[107831,"sterne360.js"],[108038,"alt360a.js"],[108308,"alt360b.js"],[108501,"alt360c.js"],[108755,"alt360d.js"],[108918,"alt370a.js"],[109115,"alt370b.js"],[109319,"alt370c.js"],[109457,"gl390.js"],[109700,"lauf390.js"],[110209,"ab3_level.js"],[110554,"abenteuer400.js"],[111048,"figuren410.js"],[111143,"kart410.js"],[111496,"show410.js"],[111811,"ball410.js"],[112124,"fussball420.js"],[112549,"farbe420.js"],[112830,"flug430.js"],[113020,"sport430.js"],[113391,"insel440.js"],[113671,"buddel440.js"],[114030,"party450.js"],[114438,"tiere450.js"],[114850,"malbuch460a.js"],[115173,"malbuch460b.js"],[115432,"malbuch460c.js"],[115537,"malkunst590.js"],[116079,"malweihn7180.js"],[116490,"malweihn7230.js"],[116821,"malweich7240.js"],[117365,"malweich7250.js"],[117695,"malszene7260.js"],[118505,"malprofi7590.js"],[119282,"airhockey470.js"],[119559,"zwei480.js"],[119593,"minigolf480.js"],[119870,"schneeball480.js"],[120168,"billard480.js"],[120393,"kissen490.js"],[120739,"gleiter490.js"],[121113,"koch490.js"],[121547,"pxzwei501.js"],[121570,"belohnung311.js"],[121731,"belohnung480.js"],[121814,"einst502.js"],[121855,"pixmal510_bilder.js"],[122167,"pixmal530_bilder.js"],[122289,"pixmal7180_bilder.js"],[122329,"pixmal510.js"],[122931,"druck311.js"],[123113,"zwei580.js"],[123300,"gym550.js"],[123624,"gym550_mathe5.js"],[123892,"gym550_deutsch5.js"],[124096,"gym550_englisch5.js"],[124207,"gym550_nawi5.js"],[124470,"gym550_gesell5.js"],[124704,"gym550_mehr5.js"],[124858,"gym600_mathe6.js"],[125104,"gym600_deutsch6.js"],[125266,"gym600_englisch6.js"],[125419,"gym600_nawi6.js"],[125707,"gym600_gesell6.js"],[125912,"gym630_mathe7.js"],[126193,"gym630_mathe8.js"],[126412,"gym630_deutsch.js"],[126684,"gym630_englisch.js"],[126904,"gym630_nawi7.js"],[127152,"gym630_nawi8.js"],[127392,"gym630_gesell.js"],[127768,"gym630_mehr.js"],[128136,"gym700_5.js"],[128671,"gym700_6a.js"],[129062,"gym700_6b.js"],[129422,"gym720_7a.js"],[129727,"gym720_7b.js"],[130116,"gym720_8a.js"],[130399,"gym720_8b.js"],[130914,"gym730_56.js"],[131131,"gym740_mehr.js"],[131300,"gym740_9.js"],[131686,"gym750_d5.js"],[131815,"gym750_e5.js"],[132021,"gym750_e67.js"],[132116,"gym750_nawi.js"],[132261,"gym750_gesell.js"],[132414,"gym750_mathe.js"],[132685,"gym790_9m.js"],[132997,"gym790_9de.js"],[133436,"gym790_9n.js"],[133849,"gym790_9g.js"],[134236,"gym790_tief.js"],[134530,"gym7100_9.js"],[134708,"gym7130_10m.js"],[135147,"gym7130_10g.js"],[135529,"gym7130_10s.js"],[135748,"k2_610.js"],[135827,"k2_sach610a.js"],[136076,"k2_sach610b.js"],[136571,"k2_deutsch610.js"],[136905,"k2_englisch610.js"],[137070,"k34_650.js"],[137347,"k34_sach650b.js"],[137656,"k34_sach650c.js"],[138085,"k34_deutsch650.js"],[138464,"k34_mehr650.js"],[139136,"lern670.js"],[139212,"werte680.js"],[139634,"kunst680.js"],[140040,"englisch680.js"],[140260,"englisch750.js"],[140458,"kunst690.js"],[140552,"hoeren690.js"],[140694,"werte700.js"],[140964,"kunst700.js"],[141296,"es710.js"],[141751,"mehr710.js"],[142108,"es720.js"],[142620,"mehr730.js"],[142887,"mehr730d.js"],[142991,"mathe740.js"],[143272,"es740.js"],[143356,"es750.js"],[143504,"deutsch740.js"],[143675,"deutsch750.js"],[143891,"spiele760.js"],[144121,"lernen770.js"],[144348,"m4_7100.js"],[144595,"k4_7100.js"],[144958,"musport_7110.js"],[145639,"fit_7130.js"],[145775,"es7130.js"],[145895,"kunst7140.js"],[145939,"lehrplan7140.js"],[146127,"merkblatt7140.js"],[146416,"ratebremse770.js"],[146472,"pixel611.js"],[146508,"px620.js"],[146695,"px_arena.js"],[147088,"px_billard.js"],[147349,"px_koch.js"],[147748,"px_kart.js"],[148108,"px640.js"],[148131,"px_kissen.js"],[148512,"px_autoball.js"],[148807,"px_buddel.js"],[149039,"px_inselab.js"],[149271,"px720.js"],[149390,"px_tennis.js"],[149783,"px_natur.js"],[150347,"px_zweiweg.js"],[150725,"px_takt.js"],[151070,"px_buch.js"],[151445,"px_dorf.js"],[151855,"px_turm770.js"],[152147,"px_schlange770.js"],[152350,"px_bloecke770.js"],[152572,"px_kraft7180.js"],[153023,"px_karriere7180.js"],[153338,"px_tierfreunde7180.js"],[153610,"px_geschichte7180.js"],[153877,"lg800_basis.js"],[154041,"lg800_garten.js"],[154266,"lg800_bahnhof.js"],[154490,"lg800_karte.js"],[154779,"gym800_koord.js"],[154929,"lg810_kombi.js"],[155164,"lg810_buecherei.js"],[155381,"uebung7190.js"],[155667,"uebung7200.js"],[155937,"uebung7210.js"],[156065,"uebung7220.js"],[156367,"uebung7280.js"],[156927,"uebung7281.js"],[157265,"klasse7320.js"],[157783,"klasse7321.js"],[158239,"klasse7322.js"],[158555,"klasse7330.js"],[158853,"klasse7331.js"],[159103,"klasse7332.js"],[159340,"aufg7340.js"],[159774,"neu7340a.js"],[159988,"neu7340b.js"],[160095,"neu7340c.js"],[160237,"lernweg7350.js"],[160333,"lernweg7351.js"],[160487,"lernweg7360.js"],[160646,"kurs7370.js"],[161050,"schreiben7380.js"],[161434,"verkehr7380.js"],[161665,"kl34_7380.js"],[162129,"dicht7390.js"],[162342,"gym7280.js"],[162715,"gym7340.js"],[162862,"gym7341.js"],[163039,"schlitten7280.js"],[163376,"px_comic7290.js"],[163513,"px_comicfig7300.js"],[163822,"px_comicfig7310.js"],[164612,"px_comicfig7320.js"],[165298,"px_kulisse7410.js"],[165511,"px_kulisse7430.js"],[165598,"data_vokabel7420.js"],[166199,"data_vokabel7430.js"],[166444,"vokabel7420.js"],[166682,"reisetag7440.js"],[166796,"bordbuch7440.js"],[166987,"auftrag7440.js"],[167115,"seil7470.js"],[167445,"farbe7470.js"],[167687,"px_party7480.js"],[168672,"frucht7480.js"],[168743,"px_rallye7490.js"],[169228,"px_leucht7490.js"],[169596,"px_turbo7500.js"],[170012,"px_jetpack7500.js"],[170376,"px_flipper7500.js"],[170638,"px_suw7510_kern.js"],[171523,"px_suw7510_gegner.js"],[171900,"px_suw7510_figuren.js"],[172244,"px_suw7510_bild.js"],[172747,"px_suw7510_musik.js"],[172865,"px_suw7510_karte.js"],[173259,"px_suw7520_extra.js"],[173408,"px_suw7510_level.js"],[173549,"px_leg7520_welt.js"],[173609,"px_leg7520_figuren.js"],[173968,"px_leg7520_gegner.js"],[174170,"px_leg7520_kern.js"],[174805,"px_leg7520_bild.js"],[175240,"formen7530.js"],[175421,"lern7530_mathe.js"],[175662,"lern7530_deutsch.js"],[175849,"lern7530_englisch.js"],[175931,"lern7530_sach.js"],[176075,"lern7530_gym5.js"],[176155,"lern7530.js"],[176452,"kv7600_mathe.js"],[176852,"kv7600_deutsch.js"],[177083,"kv7600_englisch.js"],[177193,"kv7600_sach.js"],[177309,"malstart7610.js"],[177477,"einmaleins7620.js"],[177790,"einmaleins7620_aufg.js"],[178012,"einmaleins7620_druck.js"],[178147,"zentrum7630.js"],[178403,"zentrum7630_pm.js"],[178516,"zentrum7630_za.js"],[178610,"zentrum7630_uz.js"],[178708,"zentrum7630_ge.js"],[178791,"zentrum7630_lf.js"],[178889,"mathe7630_mix.js"],[179096,"einmaleins7630.js"],[179235,"zentrum7640.js"],[179424,"zentrum7640_deutsch.js"],[179813,"zentrum7640_sprachen.js"],[180111,"zentrum7640_sach.js"],[180400,"zentrum7640_mehr.js"],[180662,"zentrum7650.js"],[180910,"zentrum7670.js"],[181175,"spiele7650.js"],[181551,"lerntyp7650.js"],[181640,"reise7660.js"],[182113,"flug7660.js"],[182175,"ferien7660.js"],[182530,"schnell7670.js"],[182546,"reise7670.js"],[182806,"hits7680a.js"],[183434,"hits7680b.js"],[183898,"hits7680c.js"],[184251,"hits7680d.js"],[184545,"hits7690a.js"],[184773,"hits7690b.js"],[184976,"hits7690c.js"],[185150,"hits7690d.js"],[185263,"hype7700a.js"],[185621,"hype7700b.js"],[185866,"hype7700c.js"],[186131,"funkel7560_kern.js"],[186551,"funkel7560_level.js"],[186893,"funkel7560_bild.js"],[187306,"funkel7570_motive.js"],[187569,"funkel7560.js"],[188090,"druck7360.js"],[188203,"freunde.js"],[188340,"start.js"],[188350,null],[188360,null]]};
+var VER = '7.71.0';
+var MAP = {"probe":0,"files":[[12329,"fehler_kern.js"],[12619,null],[12621,"data.js"],[13430,"data_more.js"],[13809,"data_su2.js"],[14039,"data_es.js"],[14412,"data_wissen.js"],[14614,"data_v21.js"],[15303,"data_v24.js"],[15800,"data_v25.js"],[16291,"data_v26.js"],[16390,"data_v29.js"],[16702,"data_v30.js"],[17063,"data_v31.js"],[17369,"data_kunst.js"],[17566,"data_v214.js"],[17669,"data_v216.js"],[17962,"schrift.js"],[18266,"eingabe.js"],[18477,"data_k34m.js"],[19000,"data_k34d.js"],[19354,"data_k34s.js"],[19812,"data_v224.js"],[20687,"data_v225w.js"],[21056,"data_v225k.js"],[21500,"data_herz.js"],[21854,"data_fb226.js"],[21997,"data_tf226.js"],[22204,"data_v227a.js"],[23312,"data_v227b.js"],[24266,"data_h28b.js"],[24306,"data_l28a.js"],[25172,"data_l28b.js"],[26352,"data_schaetz.js"],[26834,"data_party8.js"],[26884,"data_alce.js"],[27559,"data_alce2.js"],[27808,"data_alce3.js"],[28225,"data_alce4.js"],[29051,"registry.js"],[29565,"app.js"],[30950,"fun.js"],[31551,"fun2.js"],[31867,"atelier.js"],[32241,"kunst225.js"],[32431,"herz.js"],[32795,"reise.js"],[33097,"iglu.js"],[33263,"offline.js"],[33445,"party.js"],[33929,"meine.js"],[34285,"loeffel.js"],[34456,"trend.js"],[34998,"fun228a.js"],[35860,"fun228b.js"],[36537,"kueche.js"],[37576,"stimme.js"],[37631,"klassen.js"],[37784,"freunde_vorab.js"],[37805,"mut.js"],[38227,"schule.js"],[38716,"fussball226.js"],[39038,"schaetzen.js"],[39469,"party8.js"],[40088,"tiere.js"],[40547,"fussball232.js"],[40762,"party8b.js"],[41064,"weg.js"],[41285,"px.js"],[41741,"px_fein.js"],[41818,"px_data.js"],[42075,"pxwelt.js"],[42159,"px_abenteuer.js"],[42992,"px_abenteuer2.js"],[43747,"px_abenteuer3.js"],[44138,"px_abenteuer4.js"],[44348,"px_baukasten.js"],[44475,"px_abenteuer_fein.js"],[44704,"px_abenteuer_fein2.js"],[45056,"px_abenteuer5.js"],[45463,"px_abenteuer6.js"],[45740,"px_abenteuer7.js"],[46096,"px_level300.js"],[46647,"px_schwach300.js"],[46721,"px_zwei300.js"],[46835,"px_abenteuer8.js"],[47192,"px_abenteuer9.js"],[47546,"px_level660.js"],[47887,"px_abenteuer10.js"],[48036,"px_level730.js"],[48125,"px_abenteuer11.js"],[48279,"px_level740.js"],[48368,"px_geist740.js"],[48464,"px_abenteuer12.js"],[48610,"px_level760.js"],[48699,"px_abenteuer13.js"],[48835,"px_level770.js"],[48924,"px_abenteuer14.js"],[49048,"px_level7130.js"],[49137,"px_abenteuer15.js"],[49304,"px_level7180.js"],[49570,"px_abenteuer16.js"],[49801,"px_level7270.js"],[49975,"px_abenteuer17.js"],[50175,"px_level7440.js"],[50264,"px_abenteuer18.js"],[50430,"px_level7460.js"],[50519,"lumicheckt300.js"],[50712,"schreiben300.js"],[50926,"rechenkarte300.js"],[51046,"einmaleins730.js"],[51223,"lerncheck300.js"],[51446,"material300.js"],[51776,"lernweg300.js"],[52300,"px_ski.js"],[52942,"px_wurf.js"],[53471,"px_insel.js"],[54672,"px_kicker.js"],[55607,"px_eis.js"],[56593,"px_run.js"],[57909,"px_brk.js"],[58871,"px_pol.js"],[60222,"px_frog.js"],[61482,"px_angel.js"],[62797,"px_golf.js"],[63831,"px_tauch.js"],[65096,"px_hockey.js"],[66052,"px_lab.js"],[67387,"px_plopp.js"],[68593,"px_stadion.js"],[70104,"px_stadion2.js"],[70156,"px_training.js"],[70525,"cm.js"],[71015,"cmwelt.js"],[71071,"cm_baeck.js"],[71864,"cm_bahn.js"],[72628,"cm_detek.js"],[73345,"cm_markt.js"],[74058,"ff.js"],[74215,"ff_mathe.js"],[76205,"ff_deutsch.js"],[77797,"ff_sach_a.js"],[80057,"ff_sach_b.js"],[82287,"ff_sprachen.js"],[84699,"zm.js"],[85612,"tt.js"],[85825,"data_tagebuch.js"],[85868,"data_hoerspiel.js"],[86027,"leseecke.js"],[86354,"kt.js"],[86657,"comicbuch.js"],[86935,"alce.js"],[87098,"alce_aufg.js"],[87289,"formen.js"],[87740,"data_formen.js"],[87981,"data_formen2.js"],[88203,"spielzeit.js"],[88425,"data_faktmeinung.js"],[88544,"data_es248.js"],[88831,"data_en249.js"],[89070,"data_wissen249.js"],[89501,"data_kunst249.js"],[89784,"data_fussball250.js"],[89909,"data_werte252.js"],[90162,"data_lesen252.js"],[90223,"data_k34_252.js"],[90309,"art254.js"],[90427,"data_werte255.js"],[90565,"data_lesen255.js"],[90701,"forscher255.js"],[90849,"zufall250.js"],[90895,"stufe259.js"],[90905,"advent.js"],[91168,"wdh.js"],[91266,"eswarm288.js"],[91317,"abwechslung294.js"],[91392,"bilder293a.js"],[91482,"bilder293b.js"],[91612,"bilder293c.js"],[91710,"bilder293d.js"],[91832,"bilder293e.js"],[91996,"bilder293f.js"],[92077,"bilder292.js"],[92523,"denk.js"],[92560,"data_viaje265.js"],[92703,"klassenarbeit.js"],[92836,"quizduell.js"],[92959,"neu267.js"],[93224,"prog.js"],[93329,"lernstand.js"],[93396,"blatt.js"],[93498,"uebung295.js"],[93820,"schuh296.js"],[94028,"uebung297.js"],[94415,"minus298.js"],[94656,"schrift299.js"],[94784,"data_es271.js"],[94898,"plus269.js"],[94992,"schach.js"],[95224,"schachtaktik.js"],[95476,"schachreise740.js"],[95561,"fun270.js"],[95724,"data_neu274.js"],[95941,"plus272.js"],[95995,"spiele274.js"],[96118,"kasten.js"],[96222,"erklaer.js"],[96335,"apa.js"],[96416,"neu276.js"],[96557,"spiele276.js"],[96607,"neu277.js"],[96786,"spiele277.js"],[97041,"lernen278.js"],[97312,"spiele278.js"],[97655,"lernen279.js"],[97981,"lernen279b.js"],[98390,"spanisch280.js"],[98682,"spanisch283.js"],[98915,"mehr281.js"],[99061,"grafik280.js"],[99440,"tiefsee280.js"],[99718,"abenteuer280.js"],[99930,"abenteuer281.js"],[100042,"design281.js"],[100174,"party281.js"],[100305,"grafik281.js"],[100522,"traumtor292.js"],[100729,"kart293.js"],[101006,"lumi_live.js"],[101122,"sicher.js"],[101306,"stil.js"],[101360,"zurueck287.js"],[101403,"nfbilder300.js"],[101566,"formen300.js"],[102177,"musik300.js"],[102389,"lernweg300b.js"],[102512,"lernweg300c.js"],[102672,"espanol300.js"],[102778,"fabel310_bild.js"],[103029,"fabel310.js"],[103420,"eisbude310.js"],[103646,"turbo310.js"],[103851,"sumo310.js"],[103986,"beifahrer310.js"],[104061,"dreier310.js"],[104177,"ring310.js"],[104286,"loch330.js"],[104636,"reise340.js"],[104706,"fisch340.js"],[105262,"rutsche340.js"],[105673,"knobel340.js"],[105911,"frucht350.js"],[106275,"vulkan350.js"],[106518,"delfin350.js"],[106713,"musik350.js"],[106883,"arcade360.js"],[106999,"strasse360.js"],[107295,"blasen360.js"],[107503,"meer360.js"],[107672,"spirale360.js"],[107836,"sterne360.js"],[108043,"alt360a.js"],[108313,"alt360b.js"],[108506,"alt360c.js"],[108760,"alt360d.js"],[108923,"alt370a.js"],[109120,"alt370b.js"],[109324,"alt370c.js"],[109462,"gl390.js"],[109705,"lauf390.js"],[110214,"ab3_level.js"],[110559,"abenteuer400.js"],[111053,"figuren410.js"],[111148,"kart410.js"],[111501,"show410.js"],[111816,"ball410.js"],[112129,"fussball420.js"],[112554,"farbe420.js"],[112835,"flug430.js"],[113025,"sport430.js"],[113396,"insel440.js"],[113676,"buddel440.js"],[114035,"party450.js"],[114443,"tiere450.js"],[114855,"malbuch460a.js"],[115178,"malbuch460b.js"],[115437,"malbuch460c.js"],[115542,"malkunst590.js"],[116084,"malweihn7180.js"],[116495,"malweihn7230.js"],[116826,"malweich7240.js"],[117370,"malweich7250.js"],[117700,"malszene7260.js"],[118510,"malprofi7590.js"],[119287,"airhockey470.js"],[119564,"zwei480.js"],[119598,"minigolf480.js"],[119875,"schneeball480.js"],[120173,"billard480.js"],[120398,"kissen490.js"],[120744,"gleiter490.js"],[121118,"koch490.js"],[121552,"pxzwei501.js"],[121575,"belohnung311.js"],[121736,"belohnung480.js"],[121819,"einst502.js"],[121860,"pixmal510_bilder.js"],[122172,"pixmal530_bilder.js"],[122294,"pixmal7180_bilder.js"],[122334,"pixmal510.js"],[122936,"druck311.js"],[123118,"zwei580.js"],[123305,"gym550.js"],[123629,"gym550_mathe5.js"],[123897,"gym550_deutsch5.js"],[124101,"gym550_englisch5.js"],[124212,"gym550_nawi5.js"],[124475,"gym550_gesell5.js"],[124709,"gym550_mehr5.js"],[124863,"gym600_mathe6.js"],[125109,"gym600_deutsch6.js"],[125271,"gym600_englisch6.js"],[125424,"gym600_nawi6.js"],[125712,"gym600_gesell6.js"],[125917,"gym630_mathe7.js"],[126198,"gym630_mathe8.js"],[126417,"gym630_deutsch.js"],[126689,"gym630_englisch.js"],[126909,"gym630_nawi7.js"],[127157,"gym630_nawi8.js"],[127397,"gym630_gesell.js"],[127773,"gym630_mehr.js"],[128141,"gym700_5.js"],[128676,"gym700_6a.js"],[129067,"gym700_6b.js"],[129427,"gym720_7a.js"],[129732,"gym720_7b.js"],[130121,"gym720_8a.js"],[130404,"gym720_8b.js"],[130919,"gym730_56.js"],[131136,"gym740_mehr.js"],[131305,"gym740_9.js"],[131691,"gym750_d5.js"],[131820,"gym750_e5.js"],[132026,"gym750_e67.js"],[132121,"gym750_nawi.js"],[132266,"gym750_gesell.js"],[132419,"gym750_mathe.js"],[132690,"gym790_9m.js"],[133002,"gym790_9de.js"],[133441,"gym790_9n.js"],[133854,"gym790_9g.js"],[134241,"gym790_tief.js"],[134535,"gym7100_9.js"],[134713,"gym7130_10m.js"],[135152,"gym7130_10g.js"],[135534,"gym7130_10s.js"],[135753,"k2_610.js"],[135832,"k2_sach610a.js"],[136081,"k2_sach610b.js"],[136576,"k2_deutsch610.js"],[136910,"k2_englisch610.js"],[137075,"k34_650.js"],[137352,"k34_sach650b.js"],[137661,"k34_sach650c.js"],[138090,"k34_deutsch650.js"],[138469,"k34_mehr650.js"],[139141,"lern670.js"],[139217,"werte680.js"],[139639,"kunst680.js"],[140045,"englisch680.js"],[140265,"englisch750.js"],[140463,"kunst690.js"],[140557,"hoeren690.js"],[140699,"werte700.js"],[140969,"kunst700.js"],[141301,"es710.js"],[141756,"mehr710.js"],[142113,"es720.js"],[142625,"mehr730.js"],[142892,"mehr730d.js"],[142996,"mathe740.js"],[143277,"es740.js"],[143361,"es750.js"],[143509,"deutsch740.js"],[143680,"deutsch750.js"],[143896,"spiele760.js"],[144126,"lernen770.js"],[144353,"m4_7100.js"],[144600,"k4_7100.js"],[144963,"musport_7110.js"],[145644,"fit_7130.js"],[145780,"es7130.js"],[145900,"kunst7140.js"],[145944,"lehrplan7140.js"],[146132,"merkblatt7140.js"],[146421,"ratebremse770.js"],[146477,"pixel611.js"],[146513,"px620.js"],[146700,"px_arena.js"],[147093,"px_billard.js"],[147354,"px_koch.js"],[147753,"px_kart.js"],[148113,"px640.js"],[148136,"px_kissen.js"],[148517,"px_autoball.js"],[148812,"px_buddel.js"],[149044,"px_inselab.js"],[149276,"px720.js"],[149395,"px_tennis.js"],[149788,"px_natur.js"],[150352,"px_zweiweg.js"],[150730,"px_takt.js"],[151075,"px_buch.js"],[151450,"px_dorf.js"],[151860,"px_turm770.js"],[152152,"px_schlange770.js"],[152355,"px_bloecke770.js"],[152577,"px_kraft7180.js"],[153028,"px_karriere7180.js"],[153343,"px_tierfreunde7180.js"],[153615,"px_geschichte7180.js"],[153882,"lg800_basis.js"],[154046,"lg800_garten.js"],[154271,"lg800_bahnhof.js"],[154495,"lg800_karte.js"],[154784,"gym800_koord.js"],[154934,"lg810_kombi.js"],[155169,"lg810_buecherei.js"],[155386,"uebung7190.js"],[155672,"uebung7200.js"],[155942,"uebung7210.js"],[156070,"uebung7220.js"],[156372,"uebung7280.js"],[156932,"uebung7281.js"],[157270,"klasse7320.js"],[157788,"klasse7321.js"],[158244,"klasse7322.js"],[158560,"klasse7330.js"],[158858,"klasse7331.js"],[159108,"klasse7332.js"],[159345,"aufg7340.js"],[159779,"neu7340a.js"],[159993,"neu7340b.js"],[160100,"neu7340c.js"],[160242,"lernweg7350.js"],[160338,"lernweg7351.js"],[160492,"lernweg7360.js"],[160651,"kurs7370.js"],[161055,"schreiben7380.js"],[161439,"verkehr7380.js"],[161670,"kl34_7380.js"],[162134,"dicht7390.js"],[162347,"gym7280.js"],[162720,"gym7340.js"],[162867,"gym7341.js"],[163044,"schlitten7280.js"],[163381,"px_comic7290.js"],[163518,"px_comicfig7300.js"],[163827,"px_comicfig7310.js"],[164617,"px_comicfig7320.js"],[165303,"px_kulisse7410.js"],[165516,"px_kulisse7430.js"],[165603,"data_vokabel7420.js"],[166204,"data_vokabel7430.js"],[166449,"vokabel7420.js"],[166687,"reisetag7440.js"],[166801,"bordbuch7440.js"],[166992,"auftrag7440.js"],[167120,"seil7470.js"],[167450,"farbe7470.js"],[167692,"px_party7480.js"],[168677,"frucht7480.js"],[168748,"px_rallye7490.js"],[169233,"px_leucht7490.js"],[169601,"px_turbo7500.js"],[170017,"px_jetpack7500.js"],[170381,"px_flipper7500.js"],[170643,"px_suw7510_kern.js"],[171528,"px_suw7510_gegner.js"],[171905,"px_suw7510_figuren.js"],[172249,"px_suw7510_bild.js"],[172752,"px_suw7510_musik.js"],[172870,"px_suw7510_karte.js"],[173264,"px_suw7520_extra.js"],[173413,"px_suw7510_level.js"],[173554,"px_leg7520_welt.js"],[173614,"px_leg7520_figuren.js"],[173973,"px_leg7520_gegner.js"],[174175,"px_leg7520_kern.js"],[174810,"px_leg7520_bild.js"],[175245,"formen7530.js"],[175426,"lern7530_mathe.js"],[175667,"lern7530_deutsch.js"],[175854,"lern7530_englisch.js"],[175936,"lern7530_sach.js"],[176080,"lern7530_gym5.js"],[176160,"lern7530.js"],[176457,"kv7600_mathe.js"],[176857,"kv7600_deutsch.js"],[177088,"kv7600_englisch.js"],[177198,"kv7600_sach.js"],[177314,"malstart7610.js"],[177482,"einmaleins7620.js"],[177795,"einmaleins7620_aufg.js"],[178017,"einmaleins7620_druck.js"],[178152,"zentrum7630.js"],[178408,"zentrum7630_pm.js"],[178521,"zentrum7630_za.js"],[178615,"zentrum7630_uz.js"],[178713,"zentrum7630_ge.js"],[178796,"zentrum7630_lf.js"],[178894,"mathe7630_mix.js"],[179101,"einmaleins7630.js"],[179240,"zentrum7640.js"],[179429,"zentrum7640_deutsch.js"],[179818,"zentrum7640_sprachen.js"],[180116,"zentrum7640_sach.js"],[180405,"zentrum7640_mehr.js"],[180667,"zentrum7650.js"],[180915,"zentrum7670.js"],[181180,"spiele7650.js"],[181556,"lerntyp7650.js"],[181645,"reise7660.js"],[182118,"flug7660.js"],[182180,"ferien7660.js"],[182535,"schnell7670.js"],[182551,"reise7670.js"],[182811,"hits7680a.js"],[183439,"hits7680b.js"],[183903,"hits7680c.js"],[184256,"hits7680d.js"],[184550,"hits7690a.js"],[184778,"hits7690b.js"],[184981,"hits7690c.js"],[185155,"hits7690d.js"],[185268,"hype7700a.js"],[185638,"hype7700b.js"],[185885,"hype7700c.js"],[186150,"hype7710a.js"],[186273,"hype7710b.js"],[186381,"hype7710c.js"],[186494,"hype7710d.js"],[186606,"hype7710e.js"],[186830,"funkel7560_kern.js"],[187250,"funkel7560_level.js"],[187592,"funkel7560_bild.js"],[188005,"funkel7570_motive.js"],[188268,"funkel7560.js"],[188789,"druck7360.js"],[188902,"freunde.js"],[189039,"start.js"],[189049,null],[189059,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -29562,9 +29566,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.70.0';
+const APP_VERSION = '7.71.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.71.0", d: "18.12.2026", t: ["Fünf weitere Hype-Spiele in echtem 3D, bei den Hits 2026 in der Spielhalle: Block-Puzzle 3D, Kugel-Bahn 3D, Würfel-Sprung 3D, Frucht-Schnitt 3D und Farb-Eroberung 3D. Zusammen 190 Level, alles ohne Internet.", "Block-Puzzle 3D: Zieh die bunten Steine auf das Brett. Volle Reihen und Spalten lösen sich auf, mehrere auf einmal zählen viel mehr. 40 Level mit immer neuen Formen und vorbelegten Brettern.", "Kugel-Bahn 3D: Lenk die rollende Kugel über schmale Bahnen, Rampen, Treppen und an Schiebern vorbei bis ins Ziel. Sammle drei Sterne, an den Fahnen geht es nach einem Sturz weiter. 40 Level in vier Welten.", "Würfel-Sprung 3D: Der Würfel rennt von selbst, du tippst zum Springen über Stacheln, Blöcke und Treppen. Nach einem Fehler geht es an der letzten Fahne weiter, nach fünf Fehlern am Stück hilft ein Schutzschild. 40 Level.", "Frucht-Schnitt 3D: Wisch durch fliegendes Obst, mach Kombis und lass die Stachel-Kugeln in Ruhe. In der Rechen-Runde wird nur die Melone mit der richtigen Antwort zerschnitten, passend zu Klasse 2 bis 5. 30 Level.", "Farb-Eroberung 3D: Lauf mit deinem Würfel über das Brett, zieh eine Spur und umrunde Land. Zurück im eigenen Land gehört dir alles darin. Das Ziel steht oben in Prozent. 40 Level in vier Welten. In allen fünf Spielen gibt es einmal je Level eine zweite Chance mit einer Lernfrage.", "Fehler behoben im Hungrigen Loch 3D: Wo sich Schatten überlappt haben, hat das Bild geflimmert. Schatten und Bodenschmuck werden jetzt in einem eigenen Durchgang gemalt, das Bild steht ruhig. Dasselbe gilt für die Tupfen in der Schlangen-Arena 3D."] },
 { v: "7.70.0", d: "18.12.2026", t: ["Fünf neue Hype-Spiele in echtem 3D, bei den Hits 2026 in der Spielhalle: Hungriges Loch 3D, Spiral-Turm 3D, Schlangen-Arena 3D, Zahlen-Tore 3D und Straßen-Hüpfer 3D. Zusammen 210 Level, alles ohne Internet.", "Hungriges Loch 3D: Schieb dein Loch durch Stadtpark, Bauernhof, Strand, Stadt und Zuckerland. Alles, was hineinpasst, fällt wirklich in das Loch hinein, und es wächst, bis ganze Häuser verschwinden. 60 Level mit Sternen, Wettrennen gegen andere Löcher und Rechen-Kisten, die Zeit schenken.", "Spiral-Turm 3D: Dreh den Turm, der Ball hüpft durch die Lücken nach unten. Rote Felder sind verboten, drei Etagen am Stück machen den Feuerball. 40 Level in vier Türmen mit Sternen zum Einsammeln.", "Schlangen-Arena 3D: Kugeln fressen, wachsen und den anderen Schlangen ausweichen. Rennt eine andere Schlange in dich hinein, zerfällt sie zu Futter. 30 Level auf der Wiese, im Eis und in der Neon-Nacht.", "Zahlen-Tore 3D: Deine Truppe rennt, und du wählst vor jedem Tor-Paar das bessere Tor, zum Beispiel plus 12 oder mal 2. Mit Plus, Minus, Mal und Geteilt passend zu Klasse 2 bis 5. Nach dem Level steht da, welches Tor besser gewesen wäre. 40 Level.", "Straßen-Hüpfer 3D: über Straßen, auf Baumstämmen über Flüsse und über Gleise bis zur Zielfahne, 40 Level in vier Welten. In allen fünf Spielen gibt es einmal je Level eine zweite Chance mit einer Lernfrage. Die flachen Spiele Loch-Reise, Spiral-Turm und Straßen-Hüpfer bleiben für Geräte ohne 3D-Grafik."] },
 { v: "7.69.0", d: "18.12.2026", t: ["Die acht Hits 2026 in der Spielhalle haben jetzt echte 3D-Grafik wie die anderen 3D-Spiele: mit Licht, Schatten, Himmel, Sternen und Teilchen. Auf Geräten ohne 3D-Grafik läuft weiter die flache Ansicht.", "Wunder-Garten in 3D: Beete mit wachsenden Pflanzen, 14 verschiedene Gewächse von der Karotte bis zur Regenbogenblume, Gießkanne, Regen, Regenbogen und Sternschnuppen-Nacht. Goldene und andere besondere Früchte sieht man jetzt schon vor der Ernte leuchten.", "Wunder-Eier in 3D: Die Eier liegen in Nestern auf der Wiese, wackeln und schlüpfen mit Funkenregen. Alle 30 Fantasie-Tiere sind neue 3D-Figuren, die eigenen Tiere hüpfen hinter den Nestern herum.", "Angel-Abenteuer in 3D: fünf Angelplätze mit Steg, Wellen, Leuchtturm, Vulkan und Polarlicht. Die Pose fliegt im Bogen, der Fisch zieht Kreise und springt beim Fang aus dem Wasser. Alle 29 Fische sind 3D-Modelle im Fischbuch.", "Lagerfeuer-Nächte in 3D: der Zauberwald von schräg oben mit Bäumen, Zelt, flackerndem Feuer, Sternenhimmel und Tierkindern, die hinterherlaufen. Katzen-Logik in 3D: ein Holzbrett mit Kissen und Katzen, die sich hinsetzen und bei der Lösung hüpfen.", "Pizza-Bude in 3D: Theke, Steinofen und Tier-Gäste, die Pizza wird genau dort belegt, wo man hintippt. Detektiv-Fälle: Die Verdächtigen sind 3D-Tiere mit Mütze, Brille, Schal und Rucksack. Dreier-Kacheln: dicke Spielsteine, die ins Fach fliegen und aufleuchten."] },
 { v: "7.68.0", d: "18.12.2026", t: ["Spielhalle: acht neue Hits 2026, ganz oben in einer eigenen Abteilung. Gebaut nach den Spiel-Arten, die Kinder 2026 am liebsten spielen, aber alles selbst gestaltet und ohne Internet.", "Wunder-Garten: säen, gießen, ernten und auf dem Markt verkaufen. Seltene Samen, Wetter mit Gold- und Regenbogen-Früchten und Rechenfragen der Händlerin. Wunder-Eier: Eier mit Lernfragen wärmen und 30 Fantasie-Tiere ausbrüten, pflegen und sammeln.", "Angel-Abenteuer: 29 Fische an fünf Angelplätzen mit echtem Wissen im Fischbuch und Fragen zum Messen und Wiegen. Lagerfeuer-Nächte: zehn Nächte im Zauberwald, Holz sammeln, vier Tierkinder retten und am Feuer Fragen beantworten.", "Dreier-Kacheln: Drei Kacheln, die zusammengehören, verschwinden, zum Beispiel 3 · 4, 4 · 3 und 12, oder Hund, dog und das Bild. Mit Einmaleins, Uhrzeit, Geld, Größen, Brüchen, Stellenwerten, Reimen, Wortfamilien und Englisch. Katzen-Logik: 40 Logik-Rätsel mit genau einer Lösung und jeden Tag ein neues.", "Pizza-Bude: Bestellungen lesen, mit Hälften, Vierteln und Achteln belegen, backen und Rückgeld rechnen. Detektiv-Fälle: Hinweise lesen, Verdächtige ausschließen und den Fall lösen, mit Vorlese-Knopf und ab Klasse 4 mit Uhrzeiten.", "In allen acht Spielen stecken Lernfragen für Klasse 2 bis 5 aus Mathe, Deutsch, Englisch und Sachunterricht. Klasse und Fach stellst du vor jedem Spiel ein. Klasse 5 nimmt die Aufgaben aus dem Gymnasium-Bereich."] },
@@ -185493,8 +185498,8 @@ const L = h27LochLevel(lv), W0 = L.W, W = Object.assign({}, W0, { boden: G3.hell
 const TS = L.T.map(t => duell ? Math.ceil(t / ((L.rivalen + 1) * 1.5)) : t);
 const X = h27Szene(stage, 'loch3d', lv, { hud: ['lv', 'zeit', 'pkt', 'aufg'], ersatz: 'Loch-Reise', nah: 2, drei: { st: H26_ST[W.st], fov: 42 } }); if (!X) return;
 const D = X.D, G = D.R, gl = G.gl, J = h27Stick(X.box), O = L.O, zf = h27Zufall(lv * 31 + 5), kl = h26Kl();
-const schatten = G3.hell(W.boden, .8);
-const netz = W.dinge.map((d, i) => D.bau(B => { B.scheibe(0, .035, 0, d[1] * 1.08, 14, schatten); d[3](B); }, 40 + i));
+const SCHATTEN = { tint: G3.hell(W.boden, .8) };
+const netz = W.dinge.map((d, i) => D.bau(B => d[3](B), 40 + i));
 const M = {
 scheibe: D.bau(B => B.scheibe(0, 0, 0, 1, 40, '#ffffff')),
 ring: D.bau(B => { for (let i = 0; i < 40; i++) { const a = i / 40 * 6.2832, b = (i + 1) / 40 * 6.2832; B.q([Math.cos(a), 0, Math.sin(a)], [Math.cos(b), 0, Math.sin(b)], [Math.cos(b) * 1.14, 0, Math.sin(b) * 1.14], [Math.cos(a) * 1.14, 0, Math.sin(a) * 1.14], '#ffffff'); } }),
@@ -185502,6 +185507,12 @@ rohr: D.bau(B => { const n = 40, p = (w, y) => [Math.cos(w), y, Math.sin(w)]; [[
 boden: D.bau(B => {
 const h = L.halb, a = h + 70; B.boden(-h, h, -h, h, 0, W.boden);
 [[-a, a, -a, -h], [-a, a, h, a], [-a, -h, -h, h], [h, a, -h, h]].forEach(([x0, x1, z0, z1]) => B.boden(x0, x1, z0, z1, 0, G3.hell(W.boden, .86)));
+}),
+
+
+abzieh: D.bau(B => {
+const h = L.halb, a = h + 70;
+if (L.wi === 2) { B.boden(-a, a, -a, -h - 5, .01, G3.hell('#3fa8dc', .8)); B.boden(-a, a, -h - 5.6, -h - 5, .016, '#ffffff'); }
 for (let i = 0; i < 26; i++) B.scheibe((zf() * 2 - 1) * h * .92, .012, (zf() * 2 - 1) * h * .92, 1.2 + zf() * 2.4, 10, G3.hell(W.boden, i % 2 ? 1.05 : .95));
 B.boden(-1.3, 1.3, -h, h, .022, W.weg); B.boden(-h, h, -1.3, 1.3, .022, W.weg); B.scheibe(0, .026, 0, 2.6, 20, W.weg);
 
@@ -185511,7 +185522,6 @@ if (L.wi === 1) for (let i = 0; i < 4; i++) { const fx = (zf() * 2 - 1) * h * .7
 if (L.wi === 2) for (let i = 0; i < 9; i++) { const fx = (zf() * 2 - 1) * h * .85, fz = (zf() * 2 - 1) * h * .85, f = ['#ff6a5a', '#3f8fe0', '#ffd83a', '#5cc85c'][i % 4]; B.boden(fx - .9, fx + .9, fz - .5, fz + .5, .014, G3.hell(f, .8)); B.boden(fx - .9, fx + .9, fz - .12, fz + .12, .018, G3.hell('#ffffff', .85)); }
 if (L.wi === 3) { for (let x = -h + 1; x < h - 1.6; x += 3) { B.boden(x, x + 1.5, -.1, .1, .03, '#e8e8f0'); B.boden(-.1, .1, x, x + 1.5, .03, '#e8e8f0'); } for (let k = 0; k < 5; k++) [3.2, -4.4].forEach(d => { B.boden(-1.2 + k * .52, -.96 + k * .52, d, d + 1.2, .03, '#e8e8f0'); B.boden(d, d + 1.2, -1.2 + k * .52, -.96 + k * .52, .03, '#e8e8f0'); }); }
 if (L.wi === 4) for (let i = 0; i < 70; i++) { const fx = (zf() * 2 - 1) * h * .95, fz = (zf() * 2 - 1) * h * .95, w = zf() * 3.14; B.q([fx - Math.cos(w) * .3, .014, fz - Math.sin(w) * .3], [fx + Math.cos(w) * .3, .014, fz + Math.sin(w) * .3], [fx + Math.cos(w) * .3 + Math.sin(w) * .09, .014, fz + Math.sin(w) * .3 - Math.cos(w) * .09], [fx - Math.cos(w) * .3 + Math.sin(w) * .09, .014, fz - Math.sin(w) * .3 - Math.cos(w) * .09], G3.hell(['#ff6aa8', '#5cc0f0', '#ffd83a', '#5cc85c', '#ffffff'][i % 5], .85), [fx, -3, fz]); }
-if (L.wi === 2) { B.boden(-a, a, -a, -h - 5, .01, G3.hell('#3fa8dc', .8)); B.boden(-a, a, -h - 5.6, -h - 5, .016, '#ffffff'); }
 }),
 
 kulisse: D.bau(B => {
@@ -185521,7 +185531,7 @@ for (let i = 0; i < 34; i++) { const s = i % 4, t = (zk() * 2 - 1) * (h + 8), ab
 for (let i = 0; i < 9; i++) { if (L.wi === 2) break; stell(gross[i % gross.length], (i - 4) * (h * .55) + zk() * 3, -h - 15 - zk() * 9); }
 }, 77),
 zaun: D.bau(B => { const h = L.halb; for (let i = -Math.floor(h / 2); i <= Math.floor(h / 2); i++) [[i * 2, -h], [i * 2, h], [-h, i * 2], [h, i * 2]].forEach(([x, z]) => B.kiste(x, 0, z, .22, 1, .22, W.zaun)); [[0, -h, 2 * h, .12], [0, h, 2 * h, .12], [-h, 0, .12, 2 * h], [h, 0, .12, 2 * h]].forEach(([x, z, w, t]) => { B.kiste(x, .34, z, w, .12, t, W.zaun); B.kiste(x, .72, z, w, .12, t, W.zaun); }); }),
-kiste: D.bau(B => { B.scheibe(0, .035, 0, .56, 12, schatten); B.kiste(0, 0, 0, .78, .7, .78, '#c9955a', '#e2b06a'); [[-.36, 0], [.36, 0], [0, -.36], [0, .36]].forEach(([x, z]) => B.kiste(x * 1.02, 0, z * 1.02, x ? .08 : .84, .74, x ? .84 : .08, '#a8743e')); B.kugel(0, .74, 0, .14, .1, .14, '#ffd83a', 0); })
+kiste: D.bau(B => { B.kiste(0, 0, 0, .78, .7, .78, '#c9955a', '#e2b06a'); [[-.36, 0], [.36, 0], [0, -.36], [0, .36]].forEach(([x, z]) => B.kiste(x * 1.02, 0, z * 1.02, x ? .08 : .84, .74, x ? .84 : .08, '#a8743e')); B.kugel(0, .74, 0, .14, .1, .14, '#ffd83a', 0); })
 };
 const neuLoch = (x, z, farbe, ich) => ({ x, z, r: H27_LOCH_R[0], rz: H27_LOCH_R[0], pkt: 0, st: 0, farbe, ich, ziel: -1, denk: 0 });
 const ich = neuLoch(0, 0, [.2, .52, .95], true), rivalen = Array.from({ length: L.rivalen }, (_, i) => neuLoch((i ? 1 : -1) * (L.halb - 4), -(L.halb - 4), i ? [.7, .42, 1] : [1, .36, .3], false)), loecher = [ich, ...rivalen];
@@ -185598,14 +185608,21 @@ loecher.forEach(q => { q.rz = g3Weich(q.rz, q.r, dt * 4); });
 const hoch = D.H > D.W * 1.05; kamD = g3Weich(kamD, (11 + ich.rz * 5.6) * (hoch ? 1.35 : 1), dt * 2.5);
 D.kam.ziel = [ich.x, 0, ich.z - ich.rz * .4]; D.kam.auge = [ich.x, kamD * .8, ich.z + kamD * .62];
 
+gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(-4, -4);
 gl.colorMask(false, false, false, false); loecher.forEach(q => D.mal(M.scheibe, q.x, .08, q.z, 0, q.rz)); gl.colorMask(true, true, true, true);
-D.mal(M.boden, 0, 0, 0);
+gl.disable(gl.POLYGON_OFFSET_FILL); D.mal(M.boden, 0, 0, 0);
+
+const sx = kamD * (hoch ? .75 : 1.25) + 5, sz0 = kamD * 1.9 + 6, sz1 = kamD * .9 + 5, sicht = o => !(Math.abs(o.x - ich.x) > sx + o.s || o.z < ich.z - sz0 - o.s || o.z > ich.z + sz1 + o.s);
+gl.depthMask(false); gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(-1, -1);
+D.mal(M.abzieh, 0, 0, 0);
+O.forEach(o => { if (o.f < 0 && sicht(o)) D.mal(M.scheibe, o.x, .03, o.z, 0, o.s * 1.08, SCHATTEN); });
+if (kisten) kisten.k.forEach(c => { if (c.f < 0) D.mal(M.scheibe, c.x, .03, c.z, 0, .56 * Math.max(.3, 1 - c.y / 9), SCHATTEN); });
+gl.disable(gl.POLYGON_OFFSET_FILL); gl.depthMask(true);
 gl.depthFunc(gl.ALWAYS); gl.depthRange(1, 1); loecher.forEach(q => D.mal(M.scheibe, q.x, .08, q.z, 0, q.rz, { tint: [.03, .02, .05], leucht: 1 })); gl.depthRange(0, 1); gl.depthFunc(gl.LEQUAL);
 loecher.forEach(q => { D.mal(M.rohr, q.x, 0, q.z, 0, q.rz, { leucht: 1 }); D.mal(M.ring, q.x, .09, q.z, 0, q.rz, { tint: q.farbe, leucht: .7 }); });
 D.mal(M.zaun, 0, 0, 0); D.mal(M.kulisse, 0, 0, 0);
-const sx = kamD * (hoch ? .75 : 1.25) + 5, sz0 = kamD * 1.9 + 6, sz1 = kamD * .9 + 5;
 O.forEach(o => {
-if (o.weg || Math.abs(o.x - ich.x) > sx + o.s || o.z < ich.z - sz0 - o.s || o.z > ich.z + sz1 + o.s) return;
+if (o.weg || !sicht(o)) return;
 let rx = 0, rz = 0, q = ich, d = 1e9; loecher.forEach(p => { const e = Math.hypot(o.x - p.x, o.z - p.z); if (e < d) { d = e; q = p; } });
 const fall = o.f >= 0, kipp = fall ? Math.min(.95, .3 + o.f * 3) : o.st <= q.st ? h27Klemm((q.r + o.s * .6 - d) / (o.s * .9), 0, 1) * .3 : 0;
 if (kipp > 0) { const ux = (q.x - o.x) / Math.max(d, .01), uz = (q.z - o.z) / Math.max(d, .01), c = Math.cos(o.ry), s = Math.sin(o.ry), lx = c * ux - s * uz, lz = s * ux + c * uz; rx = kipp * lz; rz = -kipp * lx; }
@@ -185759,8 +185776,9 @@ const M = {
 boden: D.bau(B => {
 const n = 56, p = (a, r) => [Math.cos(a) * r, 0, Math.sin(a) * r], ringe = Math.ceil(RA / 4);
 for (let k = 0; k <= ringe; k++) { const r0 = k === ringe ? RA : k * RA / ringe, r1 = k === ringe ? RA + 90 : (k + 1) * RA / ringe, f = k === ringe ? W.aussen : W.boden[k % 2]; for (let i = 0; i < n; i++) { const a = i / n * 6.2832, b = (i + 1) / n * 6.2832; B.q(p(a, r0), p(b, r0), p(b, r1), p(a, r1), f, [0, -5, 0]); } }
-const zb = h27Zufall(lv + 40); for (let i = 0; i < 150; i++) { const a = zb() * 6.2832, r = Math.sqrt(zb()) * (RA - 1); B.scheibe(Math.cos(a) * r, .014, Math.sin(a) * r, .25 + zb() * .5, 8, G3.hell(W.boden[i % 2], i % 3 ? .9 : 1.1)); }
 }),
+
+tupfen: D.bau(B => { const zb = h27Zufall(lv + 40); for (let i = 0; i < 150; i++) { const a = zb() * 6.2832, r = Math.sqrt(zb()) * (RA - 1); B.scheibe(Math.cos(a) * r, .014, Math.sin(a) * r, .25 + zb() * .5, 8, G3.hell(W.boden[i % 2], i % 3 ? .9 : 1.1)); } }),
 rand: D.bau(B => { for (let i = 0; i < 72; i++) { const a = i / 72 * 6.2832; B.mit(Math.cos(a) * (RA + .4), 0, Math.sin(a) * (RA + .4), -a, 0, 0, 1, 1, 1, () => B.kiste(0, 0, 0, .5, i % 2 ? .7 : .5, RA * .09, W.rand)); } for (let i = 0; i < 18; i++) { const a = i / 18 * 6.2832 + .2, r = RA + 4 + (i % 3) * 2.5, s = 1.2 + (i % 4) * .5; if (L.wi === 0) { B.zyl(Math.cos(a) * r, 0, Math.sin(a) * r, .3 * s, .2 * s, 1.4 * s, 7, '#8a5a2e'); B.kugel(Math.cos(a) * r, 2.2 * s, Math.sin(a) * r, 1.3 * s, 1.2 * s, 1.3 * s, '#4c9a50', 1); } else if (L.wi === 1) B.zyl(Math.cos(a) * r, 0, Math.sin(a) * r, 1.2 * s, 0, 2.6 * s, 5, '#e8f8ff'); else B.zyl(Math.cos(a) * r, 0, Math.sin(a) * r, .5 * s, 0, 3.2 * s, 5, ['#b57beb', '#7fe0f0', '#5cf2a8'][i % 3]); } }),
 kugel: D.bau(B => B.kugel(0, 0, 0, 1, 1, 1, '#ffffff', 1)),
 kopf: D.bau(B => B.kugel(0, 0, 0, 1, .92, 1.08, '#ffffff', 2)),
@@ -185847,7 +185865,8 @@ for (let rest = dt; rest > 1e-4; rest -= .025) sim(Math.min(.025, rest));
 hud();
 const hoch = D.H > D.W * 1.05, H = (20 + Math.min(9, ich.len * .07)) * (hoch ? 1.3 : 1);
 D.kam.ziel = [ich.x, 0, ich.z - 1]; D.kam.auge = [ich.x, H * .86, ich.z + H * .5];
-D.mal(M.boden, 0, 0, 0); D.mal(M.rand, 0, 0, 0, 0, 1, nacht ? { leucht: .7 } : undefined);
+D.mal(M.boden, 0, 0, 0); { const gl = D.R.gl; gl.depthMask(false); gl.enable(gl.POLYGON_OFFSET_FILL); gl.polygonOffset(-1, -1); D.mal(M.tupfen, 0, 0, 0); gl.disable(gl.POLYGON_OFFSET_FILL); gl.depthMask(true); }
+D.mal(M.rand, 0, 0, 0, 0, 1, nacht ? { leucht: .7 } : undefined);
 const sx = H * (hoch ? .62 : 1.05) + 2, sz0 = H * 1.25 + 2, sz1 = H * .7 + 2, drin = (x, z) => Math.abs(x - ich.x) < sx && z > ich.z - sz0 && z < ich.z + sz1;
 F.forEach(f => { if (drin(f.x, f.z)) D.mal(M.futter, f.x, .42 + Math.sin(t * 3 + f.ph) * .1, f.z, 0, f.g > 1 ? 1.35 : 1, { tint: H27_FUTTER[f.f], leucht: nacht ? .8 : .35, glanz: .8 }); });
 let chef = ich; alle.forEach(S => { if (!S.tot && S.len > chef.len) chef = S; });
@@ -186127,6 +186146,686 @@ FUN_IMPL.strasse3d = h27Strasse;
 
 
 if (typeof BLW_FUN_ID !== 'undefined') Object.assign(BLW_FUN_ID, { loch3d: 'geschick', spirale3d: 'geschick', schlange3d: 'geschick', tore3d: 'knobeln', strasse3d: 'geschick' });
+
+/*@@src hype7710a.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+const H27_BLOCK_MAX = 40;
+
+const H27_BLOCK_FORM = [
+[[[0, 0]], 1], [[[0, 0], [1, 0]], 1], [[[0, 0], [0, 1]], 1], [[[0, 0], [1, 0], [2, 0]], 1], [[[0, 0], [0, 1], [0, 2]], 1],
+[[[0, 0], [1, 0], [0, 1], [1, 1]], 1], [[[0, 0], [1, 0], [0, 1]], 1], [[[0, 0], [1, 0], [1, 1]], 1], [[[0, 0], [0, 1], [1, 1]], 1], [[[1, 0], [0, 1], [1, 1]], 1],
+[[[0, 0], [1, 0], [2, 0], [3, 0]], 3], [[[0, 0], [0, 1], [0, 2], [0, 3]], 3], [[[0, 0], [1, 0], [2, 0], [1, 1]], 3], [[[0, 0], [0, 1], [0, 2], [1, 2]], 3], [[[1, 0], [1, 1], [1, 2], [0, 2]], 3],
+[[[0, 0], [1, 0], [1, 1], [2, 1]], 6], [[[1, 0], [2, 0], [0, 1], [1, 1]], 6], [[[0, 0], [1, 0], [2, 0], [0, 1], [0, 2]], 9],
+[[[0, 0], [1, 0], [2, 0], [3, 0], [4, 0]], 12], [[[0, 0], [0, 1], [0, 2], [0, 3], [0, 4]], 12], [[[0, 0], [1, 0], [2, 0], [0, 1], [1, 1], [2, 1], [0, 2], [1, 2], [2, 2]], 16]
+];
+const H27_BLOCK_FARBE = [null, [1, .36, .32], [1, .62, .2], [1, .86, .25], [.4, .82, .42], [.3, .62, 1], [.72, .48, 1]];
+const H27_BLOCK_WELT = [
+{ n: 'Holz-Tisch', st: 'brett', feld: ['#b48e62', '#a88156'], rahmen: '#7a4a26' },
+{ n: 'Eis-Tisch', st: 'nordsee', feld: ['#4f86b4', '#5a92c0'], rahmen: '#dff2fa' },
+{ n: 'Nacht-Tisch', st: 'nacht', feld: ['#2a2f6a', '#32387a'], rahmen: '#5cf2a8' },
+{ n: 'Bonbon-Tisch', st: 'bogen', feld: ['#b8689a', '#c474a6'], rahmen: '#fff3c4' }
+];
+function h27BlockLevel(lv) {
+const z = h27Zufall(5100 + lv * 173), feld = Array(64).fill(0), n = Math.min(20, 3 + Math.floor(lv * .5));
+for (let i = 0, v = 0; i < n && v < 400; v++) {
+const c = z.int(0, 7), r = z.int(0, 7); if (feld[r * 8 + c]) continue;
+feld[r * 8 + c] = 9; let a = 0, b = 0; for (let k = 0; k < 8; k++) { if (feld[r * 8 + k]) a++; if (feld[k * 8 + c]) b++; }
+if (a > 5 || b > 5) feld[r * 8 + c] = 0; else i++;
+}
+const ziel = Math.min(300, 80 + lv * 8), p3 = Math.round(ziel / (lv < 3 ? 4.2 : lv < 12 ? 6 : 8));
+return { lv, wi: Math.floor((lv - 1) / 10) % 4, feld, ziel, p3, p2: Math.round(p3 * 1.35), formen: H27_BLOCK_FORM.map((f, i) => i).filter(i => H27_BLOCK_FORM[i][1] <= lv) };
+}
+const h27BlockPasst = (feld, f, c, r) => H27_BLOCK_FORM[f][0].every(([x, y]) => c + x >= 0 && c + x < 8 && r + y >= 0 && r + y < 8 && !feld[(r + y) * 8 + c + x]);
+function h27BlockPlatz(feld, f) { for (let r = 0; r < 8; r++) for (let c = 0; c < 8; c++) if (h27BlockPasst(feld, f, c, r)) return [c, r]; return null; }
+function h27Block(stage) {
+h27Start(stage, 'block3d', 'Unten liegen drei Teile. Zieh ein Teil mit dem Finger auf das Feld und lass los. Ist eine Reihe oder Spalte ganz voll, verschwindet sie und gibt viele Punkte. Zwei Reihen auf einmal zählen vierfach! Passt kein Teil mehr, bekommst du zweimal je Level neue Teile. Danach ist die Runde vorbei. Plane also vor, wo Platz bleiben soll.',
+H27_BLOCK_MAX, h27BlockSpiel, lv => H27_BLOCK_WELT[Math.floor((lv - 1) / 10) % 4].n);
+}
+function h27BlockSpiel(stage, lv) {
+if (!FUN) return;
+const L = h27BlockLevel(lv), W = H27_BLOCK_WELT[L.wi], FORM = H27_BLOCK_FORM;
+
+const X = h27Szene(stage, 'block3d', lv, { hud: ['lv', 'pkt', 'teile', 'tausch'], ersatz: 'Block-Puzzle', drei: { st: H26_ST[W.st], fov: 36, passen: D0 => { D0.quer = D0.W > D0.H * 1.15;
+if (D0.quer) D0.rahmen([1.6, 0, 0], [[-4.7, 0, -4.7], [-4.7, 0, 4.7], [8.9, 0, -4.7], [8.9, 0, 4.7]], luN(0, 1, .3), { x: .95, o: .76, u: .9 }); else D0.rahmen([0, 0, 2], [[-4.8, 0, -4.7], [4.8, 0, -4.7], [-6.3, 0, 8.7], [6.3, 0, 8.7]], luN(0, 1, .3), { x: .97, o: .8, u: .92 }); } } }); if (!X) return;
+const D = X.D, feld = L.feld.slice(), z = h27Zufall(lv * 91 + 7);
+const M = {
+brett: D.bau(B => {
+for (let r = 0; r < 8; r++) for (let c = 0; c < 8; c++) B.boden(c - 3.96, c - 3.04, r - 3.96, r - 3.04, 0, G3.hell(W.feld[(r + c) & 1], .8));
+B.boden(-4, 4, -4, 4, -.06, G3.hell(W.feld[0], .55));
+[[0, -4.25, 9, .5], [0, 4.25, 9, .5], [-4.25, 0, .5, 8], [4.25, 0, .5, 8]].forEach(([x, zz, w, t]) => B.kiste(x, -.3, zz, w, .5, t, G3.hell(W.rahmen, .8)));
+B.boden(-40, 40, -40, 40, -.3, G3.hell(W.feld[0], .5));
+}),
+block: D.bau(B => { B.kiste(0, 0, 0, .9, .42, .9, '#d0d0d0', '#ffffff'); B.kiste(0, .42, 0, .7, .06, .7, '#ffffff'); }),
+ablage: D.bau(B => B.kiste(0, -.3, 0, 3.6, .22, 3.6, G3.hell(W.rahmen, .62)))
+};
+let teile = [null, null, null], punkte = 0, gelegt = 0, ende = false, chance = true, zieh = null, weg = [], reihen = 0, tausch = 2;
+const platzT = i => D.quer ? [6.9, -3.5 + i * 3.5] : [(i - 1) * 4.2, 6.7];
+const mass = f => [Math.max(...FORM[f][0].map(q => q[0])) + 1, Math.max(...FORM[f][0].map(q => q[1])) + 1];
+
+const geht = t => [[0, 1, 2], [0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1], [2, 1, 0]].some(o => { const f = feld.slice(); return o.every(i => { const p = h27BlockPlatz(f, t[i].f); if (!p) return false; FORM[t[i].f][0].forEach(([x, y]) => { f[(p[1] + y) * 8 + p[0] + x] = 1; }); return true; }); });
+const neueTeile = () => { for (let v = 0; v < 70; v++) { const t = [0, 1, 2].map(() => ({ f: v >= 69 ? 0 : z.pick(v < 45 ? L.formen : L.formen.slice(0, 10)), farbe: z.int(1, 6) })); if (geht(t) || v === 69) { teile = t; return; } } };
+const hud = () => { X.hud('lv', `Level ${lv} · ${esc(W.n)}`); X.hud('pkt', `<i class="h27-bar"><b style="width:${Math.min(100, Math.round(punkte / L.ziel * 100))}%"></b></i> ${punkte} von ${L.ziel} Punkten`); X.hud('teile', `🧩 ${gelegt} Teile`); X.hud('tausch', `🔁 ${tausch}`); };
+const pruefe = () => {
+if (ende) return;
+if (punkte >= L.ziel) { ende = true; const sterne = gelegt <= L.p3 ? 3 : gelegt <= L.p2 ? 2 : 1; h26T(600, () => h27Ziel(X, H27_BLOCK_MAX, sterne, `${punkte} Punkte mit ${gelegt} Teilen und ${reihen} vollen Reihen!`, h27BlockSpiel, `<p class="h26-pinfo">Drei Sterne gibt es mit höchstens ${L.p3} Teilen, zwei mit höchstens ${L.p2}. Mehrere Reihen auf einmal sparen Teile.</p>`)); return; }
+if (teile.some(q => q && h27BlockPlatz(feld, q.f))) return;
+if (tausch > 0 && feld.some(v => !v)) { tausch--; neueTeile(); Sound.quick(); X.sag(`Kein Teil passte mehr: Du bekommst neue Teile! (noch ${tausch} Mal)`, 2200, 'gut'); if (teile.some(q => q && h27BlockPlatz(feld, q.f))) return; }
+ende = true;
+h27Pech(X, 'Kein Teil passt mehr!', `Du hast ${punkte} von ${L.ziel} Punkten. Tipp: Halte Platz für lange Teile frei und mach Reihen voll.`, h27BlockSpiel, chance ? () => {
+chance = false; for (let r = 2; r < 6; r++) for (let c = 2; c < 6; c++) { const q = r * 8 + c; if (feld[q]) { weg.push({ q, f: feld[q], t: 0 }); feld[q] = 0; } }
+if (!teile.some(q => q && h27BlockPlatz(feld, q.f))) neueTeile(); ende = false; X.sag('Die Mitte ist wieder frei!', 1400, 'gut');
+} : null);
+};
+const lege = (i, c, r) => {
+const t = teile[i]; if (ende || !t || !h27BlockPasst(feld, t.f, c, r)) return false;
+FORM[t.f][0].forEach(([x, y]) => { feld[(r + y) * 8 + c + x] = t.farbe; }); punkte += FORM[t.f][0].length; gelegt++; teile[i] = null; Sound.tone(360, 0, .06, 'triangle', .06);
+const voll = []; for (let k = 0; k < 8; k++) { let a = true, b = true; for (let j = 0; j < 8; j++) { if (!feld[k * 8 + j]) a = false; if (!feld[j * 8 + k]) b = false; } if (a) voll.push(['r', k]); if (b) voll.push(['c', k]); }
+if (voll.length) {
+const S0 = new Set(); voll.forEach(([a, k]) => { for (let j = 0; j < 8; j++) S0.add(a === 'r' ? k * 8 + j : j * 8 + k); });
+S0.forEach(q => { weg.push({ q, f: feld[q], t: 0 }); feld[q] = 0; D.funke((q % 8) - 3.5, .5, Math.floor(q / 8) - 3.5, ['#ffffff', '#ffd83a'], 3, 3, .5); });
+punkte += 10 * voll.length * voll.length; reihen += voll.length; Sound.good(); X.sag(voll.length > 1 ? `${voll.length} Reihen auf einmal! + ${10 * voll.length * voll.length}` : 'Reihe voll! + 10', 1100, 'gut');
+}
+if (teile.every(q => !q)) neueTeile();
+pruefe(); return true;
+};
+
+const HOCH = 1.8, zelle = () => { const [w, h] = mass(teile[zieh.i].f); return [Math.round(zieh.x - (w - 1) / 2 + 3.5), Math.round(zieh.z - HOCH - (h - 1) / 2 + 3.5)]; };
+X.box.addEventListener('pointerdown', e => {
+if (!FUN || ende || X.offen() || e.target.closest('button')) return; const [x, zz] = D.boden(e, 0);
+for (let i = 0; i < 3; i++) { const [tx, tz] = platzT(i); if (teile[i] && Math.abs(x - tx) < 2 && Math.abs(zz - tz) < 2) { zieh = { i, x, z: zz, id: e.pointerId }; try { X.box.setPointerCapture(e.pointerId); } catch (err) { } Sound.tap(); break; } }
+});
+X.box.addEventListener('pointermove', e => { if (zieh && e.pointerId === zieh.id) { const [x, zz] = D.boden(e, 0); zieh.x = x; zieh.z = zz; } });
+const los = e => { if (!zieh || (e.pointerId !== undefined && e.pointerId !== zieh.id)) return; const [c, r] = zelle(), i = zieh.i; zieh = null; if (!lege(i, c, r)) Sound.tone(200, 0, .05, 'sine', .05); };
+X.box.addEventListener('pointerup', los); X.box.addEventListener('pointercancel', los);
+neueTeile(); if (lv <= 2) X.sag('Zieh ein Teil auf das Feld!', 2200);
+FUN.h27 = () => ({ L, D, feld, teile, punkte, gelegt, reihen, ende, tausch, lege, platzT, passt: (f, c, r) => h27BlockPasst(feld, f, c, r) });
+D.lauf((dt, t) => {
+hud(); D.mal(M.brett, 0, 0, 0);
+for (let q = 0; q < 64; q++) if (feld[q]) D.mal(M.block, (q % 8) - 3.5, 0, Math.floor(q / 8) - 3.5, 0, 1, feld[q] === 9 ? { tint: [.62, .64, .7], glanz: .3 } : { tint: H27_BLOCK_FARBE[feld[q]], glanz: .7 });
+weg = weg.filter(w => (w.t += dt) < .28); weg.forEach(w => D.mal(M.block, (w.q % 8) - 3.5, w.t * 2, Math.floor(w.q / 8) - 3.5, w.t * 6, 1 - w.t / .28, { tint: [1.4, 1.4, 1.2], leucht: .7 }));
+teile.forEach((tl, i) => {
+const [tx, tz] = platzT(i); D.mal(M.ablage, tx, 0, tz); if (!tl || (zieh && zieh.i === i)) return;
+const [w, h] = mass(tl.f), s = Math.min(.66, 3 / Math.max(w, h)), kann = !!h27BlockPlatz(feld, tl.f);
+FORM[tl.f][0].forEach(([x, y]) => D.mal(M.block, tx + (x - (w - 1) / 2) * s, 0, tz + (y - (h - 1) / 2) * s, 0, s * .96, { tint: kann ? H27_BLOCK_FARBE[tl.farbe] : G3.hell(H27_BLOCK_FARBE[tl.farbe], .45), glanz: .7 }));
+});
+if (zieh && teile[zieh.i]) {
+const tl = teile[zieh.i], [w, h] = mass(tl.f), [c, r] = zelle(), ok = h27BlockPasst(feld, tl.f, c, r);
+if (ok) FORM[tl.f][0].forEach(([x, y]) => D.mal(M.block, c + x - 3.5, 0, r + y - 3.5, 0, 1, { tint: H27_BLOCK_FARBE[tl.farbe], alpha: .4 }));
+FORM[tl.f][0].forEach(([x, y]) => D.mal(M.block, zieh.x + x - (w - 1) / 2, 1, zieh.z - HOCH + y - (h - 1) / 2, 0, .96, { tint: H27_BLOCK_FARBE[tl.farbe], glanz: .9, leucht: ok ? .15 : 0 }));
+}
+});
+}
+FUN_GAMES.block3d = { c: 'hits26', vorn: 1, t: 'Block-Puzzle 3D', d: 'Neu in echtem 3D: Zieh die bunten Teile auf das Feld. Volle Reihen und Spalten verschwinden, mehrere auf einmal zählen vielfach. 40 Level auf vier Tischen, mit Sternen für kluges Planen.', i: '🧩' };
+FUN_IMPL.block3d = h27Block;
+
+/*@@src hype7710b.js@@*/
+
+
+
+
+
+const H27_KUGEL_MAX = 40;
+const H27_KUGEL_WELT = [
+{ n: 'Wolken-Bahn', st: 'tag', unten: '#bfe6ff', bahn: ['#ffd9a0', '#ffc878'], seite: '#d89a50', ball: '#3f8fe0', deko: '#ffffff' },
+{ n: 'Dschungel-Bahn', st: 'wald', unten: '#3f8a5a', bahn: ['#d8ec9a', '#c4de84'], seite: '#7a9a4a', ball: '#ffd23f', deko: '#4c9a50' },
+{ n: 'Eis-Bahn', st: 'nordsee', unten: '#9fd0ea', bahn: ['#f2fbff', '#d6eef8'], seite: '#8fc0dc', ball: '#e2453a', deko: '#e8f8ff' },
+{ n: 'Sternen-Bahn', st: 'nacht', unten: '#141a4a', bahn: ['#6a72d8', '#5a62c4'], seite: '#3a408a', ball: '#ff6aa8', deko: '#8090d0' }
+];
+function h27KugelLevel(lv) {
+const z = h27Zufall(4300 + lv * 257), wi = Math.floor((lv - 1) / 10) % 4, schwer = Math.min(1, lv / 34), P = [], H = [], S = [], CP = [];
+let zz = 0, x = 0, y = 0;
+const platte = (lang, breit, o) => { const p = Object.assign({ z0: zz, z1: zz - lang, x0: x - breit / 2, x1: x + breit / 2, y, st: 0 }, o || {}); P.push(p); zz -= lang; return p; };
+const merk = () => CP.push({ x, y, z: zz - 1.2 });
+merk(); platte(9, 5);
+const n = 6 + Math.floor(lv * .4), arten = lv < 3 ? ['gerade', 'schmal', 'versatz'] : lv < 8 ? ['schmal', 'versatz', 'sprung', 'hindernis', 'gerade'] : ['schmal', 'versatz', 'sprung', 'hindernis', 'schieber', 'treppe', 'sprung'];
+const sternBei = [Math.floor(n * .25), Math.floor(n * .5), Math.floor(n * .8)];
+for (let i = 0; i < n; i++) {
+merk(); platte(4, 5);
+const art = z.pick(arten); let sz = null, sx = 0, stx = null;
+if (art === 'gerade') { const p = platte(7, 5); sz = p.z0 - 3.5; sx = z.pick([-1.6, 1.6]); }
+else if (art === 'schmal') { x = h27Klemm(x + z.pick([-1.2, 0, 1.2]), -4, 4); const p = platte(6 + schwer * 4, 2.1 - schwer * .6); sz = (p.z0 + p.z1) / 2; }
+else if (art === 'versatz') { for (let k = 0; k < 3; k++) { x = h27Klemm(x + z.pick([-1, 1]) * (1.4 + schwer * .5), -5, 5); const p = platte(4.5, 3.4 - schwer * .7); if (k === 1) { sz = (p.z0 + p.z1) / 2; stx = x; } } }
+else if (art === 'sprung') { platte(3, 4.6, { st: .2, schanze: true }); y += .6; zz -= 2.4 + schwer * .8; y -= 1.1; const p = platte(7, 5.4); sz = p.z0 - 4; }
+else if (art === 'hindernis') { const p = platte(14, 5.4), bs = []; let alt = 9; for (let k = 0; k < 3; k++) { let b = z.pick([-1.5, 0, 1.5]); if (b === alt) b = b === 0 ? 1.5 : 0; alt = b; bs.push(b); H.push({ art: 'block', x: x + b, y, z: p.z0 - 3 - k * 4.2 }); } sz = p.z0 - 5.1; sx = [-1.5, 0, 1.5].find(v => v !== bs[0] && v !== bs[1]); }
+else if (art === 'schieber') { const p = platte(12, 5.4); for (let k = 0; k < 2; k++) H.push({ art: 'schieber', x, y, z: p.z0 - 3.5 - k * 5, ph: z() * 6.28, w: 1 + schwer * .8 }); sz = p.z0 - 6; }
+else if (art === 'treppe') { for (let k = 0; k < 3; k++) { y -= .8; const p = platte(3.6, 4.4); sz = (p.z0 + p.z1) / 2; } }
+if (sternBei.includes(i) && sz !== null) S.push({ x: (stx === null ? x : stx) + sx, y: y + .95, z: sz });
+}
+merk(); platte(8, 6, { ziel: true });
+return { lv, wi, W: H27_KUGEL_WELT[wi], P, H, S, CP, lang: -zz, tempo: 7 + schwer * 2.5 };
+}
+function h27Kugel(stage) {
+h27Start(stage, 'kugel3d', 'Die Kugel rollt von allein nach vorn. Wisch nach links oder rechts und lenke sie über die Bahn. Fall nicht von den schmalen Stegen, nimm die Sprungschanzen mit Schwung und weich den roten Hindernissen aus. Du hast drei Herzen. Sammle unterwegs die drei Sterne!',
+H27_KUGEL_MAX, h27KugelSpiel, lv => H27_KUGEL_WELT[Math.floor((lv - 1) / 10) % 4].n);
+}
+function h27KugelSpiel(stage, lv) {
+if (!FUN) return;
+const L = h27KugelLevel(lv), W0 = L.W, W = Object.assign({}, W0, { bahn: W0.bahn.map(f => G3.hell(f, .78)), seite: G3.hell(W0.seite, .78) }), P = L.P, RB = .45;
+const X = h27Szene(stage, 'kugel3d', lv, { hud: ['lv', 'herz', 'stern', 'weg'], drei: { st: Object.assign({}, H26_ST[W.st], { unten: W.unten }), fov: 46 } }); if (!X) return;
+const D = X.D, G = D.R, J = h27Stick(X.box, { sicht: false }), nacht = !!D.st.sterne;
+const M = {
+bahn: D.bau(B => P.forEach((p, i) => {
+const xc = (p.x0 + p.x1) / 2, zc = (p.z0 + p.z1) / 2, w = p.x1 - p.x0, l = p.z0 - p.z1, f = W.bahn[i & 1];
+B.kiste(xc, p.y - .5, zc, w, .5, l, W.seite, p.st ? W.seite : f);
+if (p.st) { B.keil(xc, p.y, zc, w, l, 0, p.st * l, '#ff9b26', '#ffd23f'); }
+if (p.ziel) { for (let a = 0; a < 6; a++) for (let b = 0; b < 2; b++) B.boden(p.x0 + a, p.x0 + a + 1, p.z0 - 3 - b, p.z0 - 2 - b, p.y + .04, (a + b) & 1 ? '#ffffff' : '#34405a'); [p.x0 + .2, p.x1 - .2].forEach(x => B.zyl(x, p.y, p.z0 - 2.5, .1, .1, 2.6, 6, '#e8e8f0')); B.kiste(xc, p.y + 2.3, p.z0 - 2.5, w - .2, .5, .08, '#e2453a'); }
+})),
+deko: D.bau(B => { const z = h27Zufall(lv + 60); for (let k = 0, d = 10; d < L.lang + 40; d += 6, k++) { const s = k % 2 ? 1 : -1, x = s * (9 + z() * 12), y = -3 + z() * 7, g = 1.2 + z() * 1.6;
+if (L.wi === 1) { B.zyl(x, y - 6, -d, .5 * g, .4 * g, 6, 7, '#8a5a2e'); B.kugel(x, y + 1, -d, 2.2 * g, 1.6 * g, 2.2 * g, W.deko, 1); }
+else if (L.wi === 2) B.zyl(x, y - 5, -d, 1.6 * g, 0, 6 * g, 5, W.deko);
+else { B.kugel(x, y, -d, 2.2 * g, .9 * g, 1.4 * g, W.deko, 1); B.kugel(x + 1.6 * g, y + .3, -d + .4, 1.4 * g, .7 * g, 1.1 * g, W.deko, 1); } } }),
+ball: D.bau(B => { B.kugel(0, 0, 0, RB, RB, RB, W.ball, 2); B.kugel(0, 0, 0, RB * 1.02, RB * 1.02, RB * .3, '#ffffff', 1); }),
+block: D.bau(B => { B.zitter = 0; B.kiste(0, 0, 0, 1.1, .9, 1.1, '#b8342a', '#e2453a'); B.zyl(0, .9, 0, .5, 0, .6, 4, '#ffd0c8'); }),
+schieber: D.bau(B => { B.kiste(0, .1, 0, 1.8, .7, .6, '#b8342a', '#e2453a'); [-.6, 0, .6].forEach(x => B.zyl(x, .8, 0, .2, 0, .4, 4, '#ffd0c8')); }),
+stern: D.bau(B => { B.zyl(0, 0, 0, .34, 0, .4, 5, '#ffd83a'); B.zyl(0, -.4, 0, 0, .34, .4, 5, '#ffc21f'); }),
+fahne: D.bau(B => { B.zyl(0, 0, 0, .05, .05, 1.5, 5, '#e8e8f0'); B.kiste(.3, 1.1, 0, .6, .36, .03, '#5cc85c'); })
+};
+let x = 0, y = RB, z = -1.5, vz = 0, vy = 0, luft = false, auf = P[0], herzen = 3, sterne = 0, ende = false, chance = true, T = 0, schutz = 0, roll = 0, camY = 0, zl = -1.5;
+const unter = () => P.find(p => z <= p.z0 + .3 && z >= p.z1 - .3 && x >= p.x0 - .28 && x <= p.x1 + .28);
+const hoehe = p => p.y + p.st * (p.z0 - z);
+const hud = () => { X.hud('lv', `Level ${lv} · ${esc(W.n)}`); X.hud('herz', '❤️'.repeat(herzen) + '🤍'.repeat(3 - herzen)); X.hud('stern', `⭐ ${sterne} von 3`); X.hud('weg', `${Math.min(100, Math.round(-z / L.lang * 100))} %`); };
+const zurueck = () => { const cp = L.CP.filter(c => c.z >= zl - .5).pop() || L.CP[0]; x = cp.x; y = cp.y + RB; z = cp.z; vz = 0; vy = 0; luft = false; schutz = 1.2; auf = unter() || P[0]; };
+const pech = text => {
+if (ende || schutz > 0) return; herzen--; Sound.bad(); D.funke(x, y, z, ['#ffffff', G3.f(W0.ball), '#ffd83a'], 18, 5, .7);
+if (herzen > 0) { X.sag(text, 1000); zurueck(); return; }
+ende = true; h27Pech(X, 'Alle Herzen weg!', `${text} Du warst bei ${Math.min(100, Math.round(-z / L.lang * 100))} % der Bahn.`, h27KugelSpiel, chance ? () => { chance = false; herzen = 3; zurueck(); ende = false; X.sag('Drei neue Herzen!', 1300, 'gut'); } : null);
+};
+const sim = h => {
+if (ende || X.offen()) return;
+T += h; schutz = Math.max(0, schutz - h); vz = Math.min(L.tempo, vz + 12 * h); z -= vz * h; roll += vz * h; x += J.kx * 6.5 * h;
+const p = unter(), yg = p ? hoehe(p) : -1e9;
+if (luft) {
+vy -= 22 * h; y += vy * h;
+if (p && vy <= 0 && y - RB <= yg && y - RB > yg - .45) { y = yg + RB; luft = false; vy = 0; auf = p; Sound.tone(240, 0, .05, 'sine', .05); D.funke(x, y - RB, z, ['#ffffff'], 4, 2, .3); }
+} else if (!p || y - RB > yg + .12) { luft = true; vy = auf && auf.schanze && z < auf.z1 ? 3.2 : 0; if (vy) { vz = Math.max(vz, L.tempo); Sound.tone(520, 0, .1, 'triangle', .06); } }
+else { y = yg + RB; auf = p; zl = z; }
+if (y < (auf ? auf.y : 0) - 7) { pech('Hinuntergefallen!'); return; }
+for (const o of L.H) {
+const ox = o.art === 'schieber' ? o.x + Math.sin(T * o.w + o.ph) * 1.7 : o.x;
+if (Math.abs(z - o.z) < (o.art === 'schieber' ? .75 : .95) && Math.abs(x - ox) < (o.art === 'schieber' ? 1.3 : .95) && y < o.y + 1.5) { pech('Autsch, ein rotes Hindernis!'); return; }
+}
+L.S.forEach(s => { if (!s.geholt && Math.hypot(s.x - x, s.z - z) < 1.1 && Math.abs(s.y - y) < 1.6) { s.geholt = true; sterne++; Sound.sparkle(); X.sag('⭐ Stern!', 800, 'gut'); D.funke(s.x, s.y, s.z, ['#ffd83a', '#ffffff'], 14, 4, .6); } });
+if (p && p.ziel && !luft && z < p.z0 - 2.5) { ende = true; D.funke(x, y + 1, z, ['#ffd83a', '#ffffff', '#e2453a'], 30, 6, 1.1); h26T(400, () => h27Ziel(X, H27_KUGEL_MAX, Math.max(1, sterne), `Im Ziel! Du hast ${sterne} von 3 Sternen und noch ${herzen} ${herzen === 1 ? 'Herz' : 'Herzen'}.`, h27KugelSpiel)); }
+};
+if (lv <= 2) X.sag('Wisch nach links oder rechts!', 2200);
+FUN.h27 = () => ({ L, D, J, x, y, z, vz, luft, herzen, sterne, ende, T, sim, lenk: v => { x = v; } });
+D.lauf((dt, t) => {
+if (!ende && J.dx) x += J.dx * 11 / Math.max(240, D.W); J.dx = 0;
+for (let rest = dt; rest > 1e-4; rest -= .016) sim(Math.min(.016, rest));
+hud();
+const hoch = D.H > D.W * 1.05; camY = g3Weich(camY, Math.max(y, (auf ? auf.y : 0) - 2), dt * 4);
+D.kam.ziel = [x * .55, camY + .4, z - 7]; D.kam.auge = [x * .55, camY + (hoch ? 8.4 : 5.6), z + (hoch ? 13 : 9)];
+D.mal(M.deko, 0, 0, 0, 0, 1, nacht ? { leucht: .3 } : undefined); D.mal(M.bahn, 0, 0, 0, 0, 1, nacht ? { leucht: .25 } : undefined);
+L.CP.forEach((c, i) => { if (i && c.z < z + 12 && c.z > z - 60) D.mal(M.fahne, c.x - 2.2, c.y, c.z); });
+L.H.forEach(o => { if (o.z > z + 12 || o.z < z - 70) return; if (o.art === 'schieber') D.mal(M.schieber, o.x + Math.sin(T * o.w + o.ph) * 1.7, o.y, o.z, 0, 1, { glanz: .6 }); else D.mal(M.block, o.x, o.y, o.z, 0, 1, { glanz: .6 }); });
+L.S.forEach((s, i) => { if (!s.geholt && s.z < z + 12 && s.z > z - 70) D.mal(M.stern, s.x, s.y + Math.sin(t * 3 + i) * .1, s.z, t * 2.5, 1, { leucht: .5, glanz: 1 }); });
+const p = unter(); if (p && y - RB - hoehe(p) < 5 && y - RB >= hoehe(p) - .2) G.schatten(x, hoehe(p), z, RB * h27Klemm(1.1 - (y - RB - hoehe(p)) * .12, .5, 1.1), .4);
+if (schutz <= 0 || Math.sin(t * 26) > 0) D.mal(M.ball, x, y, z, 0, 1, { glanz: 1 }, -roll / RB);
+});
+}
+FUN_GAMES.kugel3d = { c: 'hits26', vorn: 1, t: 'Kugel-Bahn 3D', d: 'Neu in echtem 3D: Lenke die rollende Kugel über schmale Stege, versetzte Platten und Sprungschanzen hoch über den Wolken. Rote Hindernisse umfahren, Sterne sammeln! 40 Level auf vier Bahnen.', i: '🔵' };
+FUN_IMPL.kugel3d = h27Kugel;
+
+/*@@src hype7710c.js@@*/
+
+
+
+
+
+const H27_WUERFEL_MAX = 40, H27_WJ = 11.2, H27_WG = 36;
+const H27_WUERFEL_WELT = [
+{ n: 'Neon-Stadt', st: 'nacht', boden: ['#2f3578', '#383f8a'], block: '#3f8fe0', spitze: '#ff6aa8', ich: '#ffd23f', fern: ['#3a408a', '#4a52a8', '#5cf2a8'] },
+{ n: 'Bonbon-Tal', st: 'bogen', boden: ['#ff9ccc', '#ffb0d8'], block: '#b57beb', spitze: '#e2453a', ich: '#3f8fe0', fern: ['#ff9cc4', '#ffd98a', '#ffffff'] },
+{ n: 'Lava-Höhle', st: 'insel', boden: ['#5a3428', '#6a4032'], block: '#8a5a4a', spitze: '#ffd23f', ich: '#5cc0f0', fern: ['#7a4a3a', '#5a3428', '#ff7a1f'] },
+{ n: 'Eis-Welt', st: 'nordsee', boden: ['#9fcfe8', '#b4dcf0'], block: '#3f8fe0', spitze: '#e2453a', ich: '#ff9b26', fern: ['#e8f8ff', '#cfeaf8', '#ffffff'] }
+];
+function h27WuerfelLevel(lv) {
+const z = h27Zufall(3700 + lv * 311), wi = Math.floor((lv - 1) / 10) % 4, schwer = Math.min(1, lv / 32), E = [], S = [], CP = [0];
+const n = 9 + Math.floor(lv * .7), muster = lv < 3 ? ['s1', 's1', 'b1'] : lv < 8 ? ['s1', 's2', 'b1', 'ss'] : lv < 16 ? ['s1', 's2', 'b1', 'ss', 'bs', 'tr'] : ['s2', 's2', 'b1', 'ss', 'bs', 'tr', 'bb'];
+const sternBei = [Math.floor(n * .2), Math.floor(n * .5), Math.floor(n * .8)];
+let x = 12;
+for (let i = 0; i < n; i++) {
+const m = z.pick(muster), st = sternBei.includes(i);
+if (i === Math.floor(n / 3) || i === Math.floor(n * 2 / 3)) CP.push(x - 3);
+if (m === 's1') { E.push({ a: 's', x, n: 1 }); if (st) S.push({ x: x + .35, y: 2.1 }); x += .7; }
+else if (m === 's2') { E.push({ a: 's', x, n: 2 }); if (st) S.push({ x: x + .7, y: 2.1 }); x += 1.4; }
+else if (m === 'b1') { E.push({ a: 'b', x, w: 3, h: 1 }); if (st) S.push({ x: x + 1.6, y: 2 }); x += 3; }
+else if (m === 'ss') { E.push({ a: 's', x, n: 1 }, { a: 's', x: x + 5.4, n: 1 }); if (st) S.push({ x: x + 5.75, y: 2.1 }); x += 6.1; }
+else if (m === 'bs') { E.push({ a: 'b', x, w: 3, h: 1 }, { a: 's', x: x + 7.6, n: 1 }); if (st) S.push({ x: x + 1.6, y: 2 }); x += 8.3; }
+else if (m === 'tr') { E.push({ a: 'b', x, w: 4.5, h: 1 }, { a: 'b', x: x + 4.5, w: 3, h: 2 }); if (st) S.push({ x: x + 6, y: 3 }); x += 7.5; }
+else if (m === 'bb') { E.push({ a: 'b', x, w: 3.6, h: 1 }, { a: 'b', x: x + 6, w: 3, h: 1 }); if (st) S.push({ x: x + 4.8, y: 2.6 }); x += 9; }
+x += 5 + z() * 2.2 - schwer * .8;
+}
+return { lv, wi, W: H27_WUERFEL_WELT[wi], E, S, CP, lang: x + 4, tempo: 6.6 + schwer * 1.4 };
+}
+
+function h27WuerfelSchritt(L, s, h, sprung) {
+if (s.boden && sprung) { s.vy = H27_WJ; s.boden = false; }
+s.x += L.tempo * h; if (!s.boden) { s.vy -= H27_WG * h; s.y += s.vy * h; }
+let grund = 0;
+for (const e of L.E) {
+if (e.a === 'b') { if (s.x + .4 > e.x && s.x - .4 < e.x + e.w) { if (s.y >= e.h - .3) grund = Math.max(grund, e.h); else return 1; } }
+else if (s.x + .4 > e.x + .1 && s.x - .4 < e.x + e.n * .7 - .1 && s.y < .55) return 1;
+}
+if (!s.boden && s.vy <= 0 && s.y <= grund) { s.y = grund; s.vy = 0; s.boden = true; }
+else if (s.boden && s.y > grund + 1e-6) s.boden = false;
+else if (s.boden) s.y = grund;
+return s.x >= L.lang ? 2 : 0;
+}
+function h27Wuerfel(stage) {
+h27Start(stage, 'wuerfel3d', 'Der Würfel saust von allein los. Tipp auf das Bild, dann springt er. Halte gedrückt, dann springt er immer wieder. Spring über die Stacheln und auf die Blöcke, aber stoß nirgends an! Die Fahnen merken sich, wie weit du schon bist. Je weniger Versuche du brauchst, desto mehr Sterne gibt es. Unterwegs warten drei Edelsteine.',
+H27_WUERFEL_MAX, h27WuerfelSpiel, lv => H27_WUERFEL_WELT[Math.floor((lv - 1) / 10) % 4].n);
+}
+function h27WuerfelSpiel(stage, lv) {
+if (!FUN) return;
+const L = h27WuerfelLevel(lv), W = L.W, nacht = W.st === 'nacht';
+const X = h27Szene(stage, 'wuerfel3d', lv, { hud: ['lv', 'weg', 'stern', 'versuch'], ersatz: 'Pinguin-Hüpfer', drei: { st: H26_ST[W.st], fov: 40 } }); if (!X) return;
+const D = X.D, G = D.R;
+const M = {
+welt: D.bau(B => {
+const f = W.boden.map(c => G3.hell(c, .8));
+for (let k = -8; k < L.lang / 2 + 12; k++) B.boden(k * 2, k * 2 + 2, -3.2, 3.2, 0, f[k & 1]);
+B.q([-16, 0, 3.2], [L.lang + 24, 0, 3.2], [L.lang + 24, -6, 3.2], [-16, -6, 3.2], G3.hell(W.boden[0], .5), [0, -3, 0]);
+L.E.forEach(e => {
+if (e.a === 'b') { B.kiste(e.x + e.w / 2, 0, 0, e.w, e.h, 2.6, G3.hell(W.block, .7), G3.hell(W.block, .95)); B.kiste(e.x + e.w / 2, e.h - .12, 1.31, e.w, .12, .02, '#ffffff'); }
+else for (let k = 0; k < e.n; k++) [-.8, 0, .8].forEach(zz => B.zyl(e.x + .35 + k * .7, 0, zz, .34, 0, .72, 4, W.spitze));
+});
+const z = h27Zufall(lv + 9);
+for (let x = -12; x < L.lang + 30; x += 3.4) { const h = 2 + z() * 7, t = z(); B.kiste(x, 0, -9 - t * 9, 2.4 + z() * 1.6, h, 2.4, G3.hell(W.fern[t < .5 ? 0 : 1], .7)); if (z() < .5) B.kiste(x + .4, h * .6, -7.7 - t * 9, .5, .5, .1, W.fern[2]); }
+[L.lang].forEach(x => { [-2.6, 2.6].forEach(zz => B.zyl(x, 0, zz, .16, .16, 4.4, 6, '#e8e8f0')); for (let k = 0; k < 6; k++) B.kiste(x, 4.4, -2.2 + k * .88, .1, .6, .88, k % 2 ? '#ffffff' : '#34405a'); });
+}),
+ich: D.bau(B => { B.kiste(0, -.4, 0, .8, .8, .8, G3.hell(W.ich, .78), W.ich); [-.18, .18].forEach(x => { B.kiste(x, 0, .41, .16, .22, .02, '#ffffff'); B.kiste(x + .03, .02, .425, .08, .12, .02, '#141a2a'); }); B.kiste(0, -.22, .41, .3, .06, .02, '#141a2a'); }),
+stern: D.bau(B => { B.zyl(0, 0, 0, .34, 0, .3, 6, '#7ff0e0'); B.zyl(0, -.42, 0, 0, .34, .42, 6, '#3fc8d8'); }),
+fahne: D.bau(B => { B.zyl(0, 0, -1.6, .06, .06, 1.8, 5, '#e8e8f0'); B.kiste(.34, 1.3, -1.6, .68, .44, .03, '#5cc85c'); }),
+schild: D.bau(B => B.kugel(0, 0, 0, .78, .78, .78, '#8fd8ff', 1))
+};
+const s = { x: 0, y: 0, vy: 0, boden: true };
+let druck = false, tipp = 0, cp = 0, sterne = 0, versuche = 1, reihe = 0, schild = false, frei = 0, pause = 0, ende = false, dreh = 0, T = 0;
+const hud = () => { X.hud('lv', `Level ${lv} · ${esc(W.n)}`); X.hud('weg', `${Math.min(100, Math.round(s.x / L.lang * 100))} %`); X.hud('stern', `💎 ${sterne} von 3`); X.hud('versuch', `Versuch ${versuche}${schild ? ' · 🛡️' : ''}`); };
+const sim = h => {
+if (ende || X.offen()) return; T += h;
+if (pause > 0) { pause -= h; if (pause <= 0) { Object.assign(s, { x: L.CP[cp], y: 0, vy: 0, boden: true }); dreh = 0; } return; }
+tipp = Math.max(0, tipp - h); frei = Math.max(0, frei - h);
+const sprung = s.boden && (druck || tipp > 0), alt = { x: s.x, y: s.y, vy: s.vy, boden: s.boden };
+if (sprung) { tipp = 0; Sound.tone(520, 0, .05, 'triangle', .05); }
+const war = s.boden, e = h27WuerfelSchritt(L, s, h, sprung);
+if (!s.boden) dreh += h * (Math.PI / 2) / .62; else if (!war) { dreh = Math.round(dreh / (Math.PI / 2)) * (Math.PI / 2); D.funke(s.x, s.y, 0, ['#ffffff'], 3, 1.6, .25); }
+while (cp + 1 < L.CP.length && s.x >= L.CP[cp + 1]) { cp++; reihe = 0; Sound.quick(); X.sag('🚩 Gemerkt!', 700, 'gut'); }
+L.S.forEach(q => { if (!q.geholt && Math.abs(q.x - s.x) < .85 && Math.abs(q.y - s.y - .4) < .95) { q.geholt = true; sterne++; Sound.sparkle(); D.funke(q.x, q.y, 0, ['#7ff0e0', '#ffffff'], 12, 4, .6); } });
+if (e === 1 && frei > 0) { Object.assign(s, alt); s.x += L.tempo * h; if (!s.boden || s.y > 0) { s.vy -= H27_WG * h; s.y = Math.max(0, s.y + s.vy * h); s.boden = s.y <= 0; if (s.boden) s.vy = 0; } }
+else if (e === 1 && schild) { schild = false; frei = .9; Object.assign(s, alt); Sound.unlock(); X.sag('🛡️ Der Schild hat dich gerettet!', 900, 'gut'); }
+else if (e === 1) { versuche++; reihe++; pause = .55; Sound.bad(); D.funke(s.x, s.y + .4, 0, [W.ich, '#ffffff', W.spitze], 22, 6, .6); if (reihe >= 5 && !schild) { schild = true; X.sag('🛡️ Du bekommst einen Schutzschild!', 1500, 'gut'); } }
+else if (e === 2) { ende = true; D.funke(s.x, 2, 0, ['#ffd83a', '#ffffff', W.spitze], 34, 7, 1.1); h26T(400, () => h27Ziel(X, H27_WUERFEL_MAX, versuche <= 2 ? 3 : versuche <= 6 ? 2 : 1, `Im Ziel nach ${versuche === 1 ? 'einem einzigen Versuch' : versuche + ' Versuchen'}! Du hast ${sterne} von 3 Edelsteinen.`, h27WuerfelSpiel, '<p class="h26-pinfo">Drei Sterne gibt es mit höchstens 2 Versuchen, zwei Sterne mit höchstens 6.</p>')); }
+};
+X.box.addEventListener('pointerdown', e => { if (!FUN || e.target.closest('button, .h26-panel, .h26-q')) return; druck = true; tipp = .12; });
+const los = () => { druck = false; }; X.box.addEventListener('pointerup', los); X.box.addEventListener('pointercancel', los); X.box.addEventListener('pointerleave', los);
+const taste = an => e => { if (!X.box.isConnected) { window.removeEventListener('keydown', runter); window.removeEventListener('keyup', hoch); return; } if (e.key !== ' ' && e.key !== 'ArrowUp') return; e.preventDefault(); druck = an; if (an) tipp = .12; };
+const runter = taste(true), hoch = taste(false); window.addEventListener('keydown', runter); window.addEventListener('keyup', hoch); h28aOnEnd(() => { window.removeEventListener('keydown', runter); window.removeEventListener('keyup', hoch); });
+if (lv <= 2) X.sag('Tipp zum Springen!', 2200);
+FUN.h27 = () => ({ L, D, s, cp, sterne, versuche, schild, ende, T, pause, sim, druck: v => { druck = v; }, tipp: () => { tipp = .12; } });
+D.lauf((dt, t) => {
+for (let rest = dt; rest > 1e-4; rest -= 1 / 120) sim(Math.min(1 / 120, rest));
+hud();
+const hoch = D.H > D.W * 1.05; D.kam.ziel = hoch ? [s.x + 6, .6, 0] : [s.x + 3.4, 2.5, 0]; D.kam.auge = hoch ? [s.x - 9, 6.6, 3.6] : [s.x + 2.6, 3.8, 15.5];
+D.mal(M.welt, 0, 0, 0, 0, 1, nacht ? { leucht: .45 } : undefined);
+L.CP.forEach((c, i) => { if (i && Math.abs(c - s.x) < 30) D.mal(M.fahne, c, 0, 0, 0, 1, i <= cp ? { leucht: .6 } : { tint: [.6, .6, .6] }); });
+L.S.forEach((q, i) => { if (!q.geholt && Math.abs(q.x - s.x) < 30) D.mal(M.stern, q.x, q.y + Math.sin(t * 3 + i) * .08, 0, t * 2.5, 1, { leucht: .5, glanz: 1 }); });
+if (pause <= 0 && !(ende && false)) { G.schatten(s.x, s.boden ? s.y : (() => { let g = 0; L.E.forEach(e => { if (e.a === 'b' && s.x > e.x - .3 && s.x < e.x + e.w + .3 && s.y >= e.h - .3) g = Math.max(g, e.h); }); return g; })(), 0, .5, .4);
+D.mal(M.ich, s.x, s.y + .4, 0, 0, 1, { glanz: .8, leucht: nacht ? .3 : 0 }, 0, -dreh);
+if (schild || frei > 0) D.mal(M.schild, s.x, s.y + .4, 0, t * 2, 1, { alpha: .3, leucht: 1 });
+if (Math.random() < dt * 30 && s.boden) D.teile.push({ x: s.x - .4, y: s.y + .1, z: (Math.random() - .5) * .6, vx: -1.5, vy: .8, vz: 0, s: .07, f: W.ich, t: .35 }); }
+});
+}
+FUN_GAMES.wuerfel3d = { c: 'hits26', vorn: 1, t: 'Würfel-Sprung 3D', d: 'Neu in echtem 3D: Der Würfel saust los, und du tippst im richtigen Moment. Über Stacheln, auf Blöcke und Treppen, mit Rücksetz-Fahnen, Edelsteinen und einem Schutzschild für knifflige Stellen. 40 Level in vier Welten.', i: '🟨' };
+FUN_IMPL.wuerfel3d = h27Wuerfel;
+
+/*@@src hype7710d.js@@*/
+
+
+
+
+
+const H27_FRUCHT_MAX = 30;
+const H27_FRUCHT = [['Apfel', .74, '#e2453a', '#fff3d6'], ['Orange', .72, '#ff9b26', '#ffc46a'], ['Melone', 1.05, '#3f9a4a', '#ff5a5a'], ['Kiwi', .6, '#8a6a3a', '#9ad06a'], ['Zitrone', .64, '#ffd83a', '#fff7b0'], ['Pflaume', .6, '#7a4ab0', '#ffd08a'], ['Kokosnuss', .78, '#7a5230', '#ffffff']];
+const H27_FRUCHT_WELT = [
+{ n: 'Strandbar', st: 'see', wand: ['#e8c890', '#d8b478'], brett: '#a8703a', deko: '#ff6aa8', dach: '#e2453a', grund: '#f3dc9c' },
+{ n: 'Dschungel-Markt', st: 'wald', wand: ['#c9955a', '#b98448'], brett: '#7a5230', deko: '#ffd83a', dach: '#3f9a4a', grund: '#63b356' },
+{ n: 'Vulkan-Nacht', st: 'insel', wand: ['#8a6272', '#765262'], brett: '#4a3640', deko: '#ff7a1f', dach: '#ff9b26', grund: '#3a2a3a' }
+];
+function h27FruchtLevel(lv) {
+const z = h27Zufall(2900 + lv * 199), wi = Math.floor((lv - 1) / 10) % 3, wellen = [], n = 8 + Math.floor(lv / 2.5);
+let t = 1.2, gesamt = 0;
+for (let i = 0; i < n; i++) {
+const rechen = lv >= 2 && (i === Math.floor(n * .35) || i === Math.floor(n * .7)), k = rechen ? 0 : z.int(1, Math.min(4, 2 + Math.floor(lv / 6)));
+const stachel = !rechen && lv >= 3 && z() < Math.min(.55, .15 + lv * .02) ? (lv > 15 && z() < .4 ? 2 : 1) : 0;
+wellen.push({ t, k, stachel, rechen, saat: z.int(1, 99999) }); gesamt += k; t += 1.9 - Math.min(.5, lv * .015) + (rechen ? 1.8 : 0);
+}
+return { lv, wi, W: H27_FRUCHT_WELT[wi], wellen, gesamt, dauer: t + 2.6 };
+}
+function h27Frucht(stage) {
+h27Start(stage, 'frucht3d', 'Das Obst fliegt von unten hoch. Wisch mit dem Finger hindurch und zerschneide es! Mehrere Früchte mit einem Wisch sind eine Kombi. Die dunklen Stachel-Kugeln darfst du nicht berühren, sie kosten ein Herz. In der Rechen-Runde tragen drei Melonen Zahlen: Zerschneide nur die richtige Antwort.',
+H27_FRUCHT_MAX, h27FruchtSpiel, lv => H27_FRUCHT_WELT[Math.floor((lv - 1) / 10) % 3].n);
+}
+function h27FruchtSpiel(stage, lv) {
+if (!FUN) return;
+const L = h27FruchtLevel(lv), W = L.W, HH = 17 * Math.tan(20 * Math.PI / 180), kl = h26Kl();
+const X = h27Szene(stage, 'frucht3d', lv, { hud: ['lv', 'obst', 'herz', 'aufg'], ersatz: 'Frucht-Schnitt', drei: { st: H26_ST[W.st], fov: 40 } }); if (!X) return;
+const D = X.D;
+const halb = (B, r, f) => { const n = 12, m = 5, p = (a, b) => [Math.cos(a) * r, Math.sin(a) * Math.cos(b) * r, Math.sin(a) * Math.sin(b) * r]; for (let i = 0; i < m; i++) for (let j = 0; j < n; j++) { const a0 = i / m * 1.5708, a1 = (i + 1) / m * 1.5708, b0 = j / n * 6.2832, b1 = (j + 1) / n * 6.2832; B.q(p(a0, b0), p(a0, b1), p(a1, b1), p(a1, b0), f, [0, 0, 0]); } };
+const M = {
+ganz: H27_FRUCHT.map(([, r, f, g], i) => D.bau(B => { B.kugel(0, 0, 0, r, r * (i === 4 ? .8 : .96), r, f, 2); if (i === 2) for (let k = 0; k < 6; k++) B.mit(0, 0, 0, k * .5236, 0, 0, 1, 1, 1, () => B.kugel(0, 0, 0, r * .07, r * .975, r * 1.012, '#2a6e36', 2)); if (i < 2 || i === 5) { B.zyl(0, r * .9, 0, .03, .03, .2, 5, '#7a5230'); B.kugel(.14, r + .1, 0, .16, .04, .09, '#4faf5a', 0); } if (i === 6) [[-.2, .2], [.2, .2], [0, -.1]].forEach(([x, y]) => B.kugel(x, y, r * .93, .07, .07, .05, '#3a2414', 0)); })),
+halb: H27_FRUCHT.map(([, r, f, g], i) => D.bau(B => { halb(B, r, f); const k = G3.f(g), kr = G3.mix(g, '#ffffff', .6), pk = (b, e) => [0, Math.cos(b) * r * e, Math.sin(b) * r * e]; for (let j = 0; j < 14; j++) { const b0 = j / 14 * 6.2832, b1 = (j + 1) / 14 * 6.2832; B.dr([0, 0, 0], pk(b0, .8), pk(b1, .8), k, [1, 0, 0]); B.dr(pk(b0, .8), pk(b0, .95), pk(b1, .95), kr, [1, 0, 0]); B.dr(pk(b0, .8), pk(b1, .95), pk(b1, .8), kr, [1, 0, 0]); } if (i === 2 || i === 3) for (let j = 0; j < 6; j++) B.kugel(-.02, Math.cos(j * 1.05) * r * .5, Math.sin(j * 1.05) * r * .5, .05, .05, .05, '#2a1a14', 0); })),
+stachel: D.bau(B => { B.kugel(0, 0, 0, .5, .5, .5, '#34405a', 2); for (let k = 0; k < 14; k++) { const a = k * 2.4, h = -1 + (k + .5) / 7, r = Math.sqrt(1 - h * h); B.mit(Math.cos(a) * r * .46, h * .46, Math.sin(a) * r * .46, -a + 1.571, Math.acos(h) - 1.571, 0, 1, 1, 1, () => B.mit(0, 0, 0, 0, 1.571, 0, 1, 1, 1, () => B.zyl(0, 0, 0, .1, 0, .34, 5, '#8a94b0'))); } }),
+wand: D.bau(B => {
+const br = G3.hell(W.brett, .8), zb = h27Zufall(70 + L.wi), gr = G3.hell(W.grund, .8);
+B.boden(-90, 90, -70, -3, -.5, gr);
+B.kiste(0, -3.4, -1, 70, 2.9, 5, br, G3.hell(W.brett, 1.05));
+
+for (let k = -14; k <= 14; k++) { const h = 2.3 + (k & 1) * .3; B.kiste(k * 2.2, -.5, -3.4 - (k & 1) * .08, 2.28, h, .3, G3.hell(W.wand[k & 1], .76)); B.zyl(k * 2.2, -.5 + h, -3.4 - (k & 1) * .08, 1.14, 0, .5, 4, G3.hell(W.wand[k & 1], .7)); }
+[-10.6, 10.6].forEach(x => B.kiste(x, -.5, -2.6, .5, 13.4, .5, br));
+
+for (let k = -7; k <= 7; k++) { const f = k & 1 ? '#f4f0e8' : G3.hell(W.dach, .86), x0 = k * 1.75 - .875, x1 = x0 + 1.75; B.q([x0, 12.9, -6], [x1, 12.9, -6], [x1, 10.95, -1.2], [x0, 10.95, -1.2], f, [0, 0, -3]); B.dr([x0, 10.95, -1.2], [x1, 10.95, -1.2], [(x0 + x1) / 2, 10.3, -1.2], G3.f(f), [0, 0, -9]); }
+for (let k = -4; k <= 4; k++) { B.zyl(k * 2.3, 9.9, -2.4, .02, .02, 1.1, 4, '#3a3a44'); B.kugel(k * 2.3, 9.7, -2.4, .24, .3, .24, ['#ff6a5a', '#ffd83a', '#5cc0f0', '#5cc85c'][(k + 8) % 4], 1); }
+[-8, 8, -4.2, 4.2].forEach((x, i) => { B.zyl(x, -.5, -2.4, .36, .46, .7, 8, '#b8553a', true); for (let j = 0; j < 6; j++) B.mit(x, .2, -2.4, j * 1.047 + i, 0, -.55, 1, 1, 1, () => B.kugel(.72, 0, 0, .8, .08, .26, i < 2 ? '#4faf5a' : W.deko, 1)); });
+
+for (let k = 0; k < 16; k++) {
+const x = (k - 7.5) * 6 + zb() * 3, z = -12 - zb() * 24, s = 1 + zb() * .8;
+if (L.wi === 2 && k === 7) continue;
+if (L.wi === 1) { B.zyl(x, -.5, z, .5 * s, .36 * s, 5 * s, 7, '#6a4a2a'); B.kugel(x, 6 * s, z, 3.2 * s, 2.4 * s, 3 * s, k % 2 ? '#2f8a3e' : '#3f9a4a', 1); B.kugel(x + 1.8 * s, 5 * s, z + .6, 2 * s, 1.6 * s, 2 * s, '#4faf5a', 1); }
+else B.mit(x, -.5, z, k, 0, .1, s, s, s, () => { B.zyl(0, 0, 0, .28, .18, 5.6, 6, L.wi ? '#3a2a32' : '#8a5a2e'); for (let j = 0; j < 6; j++) B.mit(0, 5.6, 0, j * 1.047, 0, -.45, 1, 1, 1, () => B.kugel(1.5, 0, 0, 1.7, .12, .5, L.wi ? '#2f4a3a' : '#3f9a4a', 1)); });
+}
+if (L.wi === 2) { B.zyl(0, -.5, -58, 26, 6, 19, 9, '#3a2a36', true); B.zyl(0, 18.4, -58, 6.2, 4.6, .5, 9, '#ff7a1f'); B.kugel(0, 19, -58, 3, 1.4, 3, '#ffd23f', 1); }
+})
+};
+const GLANZ = { glanz: .9 }, O = [], HA = [], etik = [0, 1, 2].map(() => { const e = D.schild('h27-kzahl h27-fzahl'); e.hidden = true; return e; });
+let T = 0, wi = 0, herzen = 3, schnitte = 0, verpasst = 0, bonus = 0, ende = false, chance = true, rechen = null, zug = 0, letzt = null, halbW = 8;
+const hud = () => { X.hud('lv', `Level ${lv} · ${esc(W.n)}`); X.hud('obst', `🍉 ${schnitte} von ${L.gesamt}`); X.hud('herz', '❤️'.repeat(herzen) + '🤍'.repeat(3 - herzen)); X.hud('aufg', rechen && !rechen.aus ? `🍉 Schneide die richtige Melone: <b>${rechen.a.t}</b>` : ''); };
+const wirf = w => {
+const z = h27Zufall(w.saat), breit = Math.min(7.5, halbW * .72);
+if (w.rechen) { const a = h27Rechne(kl, z), zahlen = [a.a, a.f[0], a.f[1]].sort(() => z() - .5); rechen = { a, aus: false }; zahlen.forEach((n, i) => { O.push({ art: 'r', typ: 2, zahl: n, nr: i, x: (i - 1) * Math.min(4.2, halbW * .66), y: -1.6, vx: 0, vy: 13.4 + i * .25, a: 0, w: .6, r: 1.05 }); etik[i].textContent = h26Zahl(n); etik[i].hidden = false; }); Sound.quick(); return; }
+for (let i = 0; i < w.k + w.stachel; i++) { const x = (z() * 2 - 1) * breit, st = i >= w.k, typ = z.int(0, 6); O.push({ art: st ? 's' : 'f', typ, x, y: -1.4 - i * .3, vx: -x * .22 + (z() - .5) * 1.6, vy: 12.6 + z() * 2.4, a: z() * 6, w: (z() - .5) * 5, r: st ? .6 : H27_FRUCHT[typ][1] }); }
+};
+const treffer = (o, nx, ny) => {
+if (o.art === 's') { o.weg = true; herzen--; Sound.bad(); D.funke(o.x, o.y, .5, ['#34405a', '#8a94b0', '#ffffff'], 20, 6, .6); X.sag('Autsch, eine Stachel-Kugel!', 900); if (herzen <= 0) { ende = true; h27Pech(X, 'Alle Herzen weg!', `Du hast ${schnitte} von ${L.gesamt} Früchten zerschnitten. Die dunklen Stachel-Kugeln besser fliegen lassen.`, h27FruchtSpiel, chance ? () => { chance = false; herzen = 2; ende = false; X.sag('Zwei neue Herzen!', 1300, 'gut'); } : null); } return; }
+const F = H27_FRUCHT[o.typ]; o.weg = true; [-1, 1].forEach(s => HA.push({ typ: o.typ, x: o.x, y: o.y, vx: o.vx + nx * s * 2.4, vy: o.vy * .5 + 1.5 + ny * s * 2.4, a: Math.atan2(ny, nx) + (s > 0 ? 0 : Math.PI), w: s * 5, t: 0 }));
+D.funke(o.x, o.y, .5, [F[3], F[3], '#ffffff'], 10, 4, .5); Sound.tone(440 + (zug % 6) * 60, 0, .07, 'triangle', .07);
+if (o.art === 'r') {
+if (!rechen || rechen.aus || o.zahl == null) return; rechen.aus = true; const ok = o.zahl === rechen.a.a, h = h26S(); h.stat.n++; if (ok) { h.stat.ok++; bonus++; Sound.good(); X.sag(`Richtig! ${rechen.a.t} = ${h26Zahl(rechen.a.a)}`, 1600, 'gut'); } else { Sound.bad(); X.sag(`${rechen.a.t} = ${h26Zahl(rechen.a.a)}`, 2000); }
+O.forEach(q => { if (q.art === 'r') q.zahl = null; }); etik.forEach(e => { e.hidden = true; }); return;
+}
+schnitte++; zug++; if (zug === 3 || zug === 5) X.sag(`Kombi mal ${zug}!`, 800, 'gut');
+};
+
+const schnitt = (x0, y0, x1, y1) => {
+if (ende || X.offen()) return; const dx = x1 - x0, dy = y1 - y0, l2 = dx * dx + dy * dy || 1e-6, l = Math.sqrt(l2);
+O.forEach(o => { if (o.weg || o.y < -.4) return; const u = h27Klemm(((o.x - x0) * dx + (o.y - y0) * dy) / l2, 0, 1), ex = x0 + dx * u - o.x, ey = y0 + dy * u - o.y; if (ex * ex + ey * ey < (o.r + .12) * (o.r + .12)) treffer(o, -dy / l, dx / l); });
+};
+const welt = e => { const r = X.box.getBoundingClientRect(), s = 2 * HH / Math.max(1, D.H); return [(e.clientX - r.left - D.W / 2) * s, 5 - (e.clientY - r.top - D.H / 2) * s]; };
+X.box.addEventListener('pointerdown', e => { if (!FUN || e.target.closest('button, .h26-panel, .h26-q')) return; letzt = welt(e); zug = 0; try { X.box.setPointerCapture(e.pointerId); } catch (err) { } });
+X.box.addEventListener('pointermove', e => { if (!letzt) return; const p = welt(e); if (Math.hypot(p[0] - letzt[0], p[1] - letzt[1]) < .12) return; schnitt(letzt[0], letzt[1], p[0], p[1]); D.teile.push({ x: p[0], y: p[1], z: .8, vx: 0, vy: 0, vz: 0, s: .1, f: '#ffffff', t: .16 }); letzt = p; });
+const los = () => { letzt = null; }; X.box.addEventListener('pointerup', los); X.box.addEventListener('pointercancel', los);
+const sim = h => {
+if (ende || X.offen()) return; T += h;
+while (wi < L.wellen.length && T >= L.wellen[wi].t) wirf(L.wellen[wi++]);
+O.forEach(o => { if (o.weg) return; o.vy -= 13 * h; o.x += o.vx * h; o.y += o.vy * h; o.a += o.w * h; if (o.y < -2.4 && o.vy < 0) { o.weg = true; if (o.art === 'f') verpasst++; } });
+HA.forEach(q => { q.t += h; q.vy -= 13 * h; q.x += q.vx * h; q.y += q.vy * h; q.a += q.w * h; });
+for (let i = O.length - 1; i >= 0; i--) if (O[i].weg) O.splice(i, 1);
+for (let i = HA.length - 1; i >= 0; i--) if (HA[i].y < -3) HA.splice(i, 1);
+if (rechen && !O.some(o => o.art === 'r')) { if (!rechen.aus) X.sag(`${rechen.a.t} = ${h26Zahl(rechen.a.a)}`, 1600); rechen = null; etik.forEach(e => { e.hidden = true; }); }
+if (T > L.dauer && !O.length) {
+ende = true; const p = Math.round(schnitte / Math.max(1, L.gesamt) * 100), sterne = p >= 95 ? 3 : p >= 80 ? 2 : p >= 60 ? 1 : 0;
+if (sterne) h26T(300, () => h27Ziel(X, H27_FRUCHT_MAX, sterne, `${schnitte} von ${L.gesamt} Früchten zerschnitten, das sind ${p} %.`, h27FruchtSpiel, bonus ? `<p class="h26-pinfo">🍉 Rechen-Melonen richtig: ${bonus}</p>` : ''));
+else h27Pech(X, 'Zu viel Obst verpasst!', `Du hast ${schnitte} von ${L.gesamt} Früchten zerschnitten. Für den ersten Stern brauchst du 60 %.`, h27FruchtSpiel, null);
+}
+};
+if (lv <= 2) X.sag('Wisch durch das Obst!', 2200);
+FUN.h27 = () => ({ L, D, O, HA, herzen, schnitte, verpasst, bonus, ende, T, rechen, sim, schnitt });
+D.lauf((dt, t) => {
+halbW = HH * D.W / Math.max(1, D.H); D.kam.ziel = [0, 5, 0]; D.kam.auge = [0, 5, 17];
+for (let rest = dt; rest > 1e-4; rest -= .02) sim(Math.min(.02, rest));
+hud(); D.mal(M.wand, 0, 0, 0);
+O.forEach(o => { if (o.art === 's') D.mal(M.stachel, o.x, o.y, 0, o.a, 1.2, GLANZ, o.a * .6); else D.mal(M.ganz[o.typ], o.x, o.y, 0, o.a, 1, GLANZ, o.a * .5); if (o.art === 'r' && o.zahl != null) D.setze(etik[o.nr], o.x, o.y, 1); });
+HA.forEach(q => D.R.mal(M.halb[q.typ], G3.mal(G3.pose(D.M, q.x, q.y, 0, 0, 0, q.a), G3.pose(D.M2, 0, 0, 0, .45 + Math.min(.4, q.t * .9), 0, 0), D.M3), GLANZ));
+});
+}
+FUN_GAMES.frucht3d = { c: 'hits26', vorn: 1, t: 'Frucht-Schnitt 3D', d: 'Neu in echtem 3D: Wisch durch fliegendes Obst, mach Kombis und lass die Stachel-Kugeln in Ruhe. In der Rechen-Runde wird nur die Melone mit der richtigen Antwort zerschnitten. 30 Level von der Strandbar bis zur Vulkan-Nacht.', i: '🍉' };
+FUN_IMPL.frucht3d = h27Frucht;
+
+/*@@src hype7710e.js@@*/
+
+
+
+
+
+
+const H27_FARBE_MAX = 40;
+const H27_FARBE_WELT = [
+{ n: 'Bunte Wiese', st: 'tag', feld: ['#eef4dc', '#e0ecc8'], platte: '#8a6a44', grund: '#63b356' },
+{ n: 'Sand-Insel', st: 'see', feld: ['#fbf0d2', '#f1e2ba'], platte: '#b98a52', grund: '#3f9ad0' },
+{ n: 'Eis-See', st: 'nordsee', feld: ['#f2f8ff', '#dfecf8'], platte: '#6f98bc', grund: '#b8d8ee' },
+{ n: 'Neon-Stadt', st: 'nacht', feld: ['#343c74', '#2c3366'], platte: '#161a3a', grund: '#141834' }
+];
+const H27_FARBE_SPIELER = ['#3f8fe0', '#e2453a', '#ff9b26', '#a46bff', '#2fb8a8'];
+const H27_FARBE_R = [[0, -1], [1, 0], [0, 1], [-1, 0]];
+function h27FarbeLevel(lv) {
+const wi = Math.floor((lv - 1) / 10) % 4, N = 20 + Math.min(10, Math.floor((lv - 1) / 3.5)), ziel = 30 + Math.min(20, Math.floor(lv * .5));
+return { lv, wi, W: H27_FARBE_WELT[wi], N, ziel, bots: lv < 5 ? 1 : lv < 16 ? 2 : lv < 34 ? 3 : 4, vBot: Math.min(4, 3.2 + lv * .02), weit: Math.min(5, 2 + Math.floor(lv / 9)), jagd: lv < 14 ? 0 : lv < 36 ? 2 : 3, zeit: Math.round(70 + N * N * ziel / 100 / 2.8) };
+}
+
+function h27FarbeFuell(G, N, id) {
+const aussen = new Uint8Array(N * N), q = []; let n = 0;
+const rein = i => { if (!aussen[i] && G[i] !== id) { aussen[i] = 1; q.push(i); } };
+for (let k = 0; k < N; k++) { rein(k); rein(k + (N - 1) * N); rein(k * N); rein(k * N + N - 1); }
+while (q.length) { const i = q.pop(), c = i % N, r = (i - c) / N; if (c > 0) rein(i - 1); if (c < N - 1) rein(i + 1); if (r > 0) rein(i - N); if (r < N - 1) rein(i + N); }
+for (let i = 0; i < N * N; i++) if (!aussen[i] && G[i] !== id) { G[i] = id; n++; }
+return n;
+}
+function h27Farbe(stage) {
+h27Start(stage, 'farbe3d', 'Zieh mit dem Finger, dein Würfel läuft in diese Richtung. Verlässt er sein Land, malt er eine Spur. Kommt er zurück in sein Land, gehört dir alles, was du umrundet hast! Pass auf: Läuft ein anderer über deine Spur, kostet das ein Herz. Läufst du über eine fremde Spur, gehört sein Land dir.',
+H27_FARBE_MAX, h27FarbeSpiel, lv => H27_FARBE_WELT[Math.floor((lv - 1) / 10) % 4].n);
+}
+function h27FarbeSpiel(stage, lv) {
+if (!FUN) return;
+const L = h27FarbeLevel(lv), W = L.W, N = L.N, NN = N * N, R4 = H27_FARBE_R, zf = h27Zufall(4100 + lv * 131), nacht = W.st === 'nacht';
+const X = h27Szene(stage, 'farbe3d', lv, { hud: ['lv', 'land', 'herz', 'zeit', 'warn'], ersatz: 'Farb-Eroberung', drei: { st: H26_ST[W.st], fov: 42 } }); if (!X) return;
+const D = X.D, J = h27Stick(X.box, { halten: true, taste: (x, z) => { J.x = x; J.z = z; } }), G = new Uint8Array(NN), Tr = new Uint8Array(NN), schmutz = new Uint8Array(N).fill(1), anz = [0, 0, 0, 0, 0, 0];
+const dunkel = nacht ? .95 : .8, FARB = H27_FARBE_SPIELER.map(f => G3.hell(f, dunkel)), FARB2 = FARB.map(f => G3.hell(f, .93)), SPUR = H27_FARBE_SPIELER.map(f => G3.hell(G3.mix(f, '#ffffff', .5), dunkel + .06)), FELD = W.feld.map(f => G3.hell(f, nacht ? 1 : .8));
+const HL = .3, HS = .1, hoch = i => (G[i] ? HL : 0) + (Tr[i] ? HS : 0), farbe = (i, c, r) => Tr[i] ? SPUR[Tr[i] - 1] : G[i] ? ((c + r) & 1 ? FARB2 : FARB)[G[i] - 1] : FELD[(c + r) & 1];
+const setz = (F, i, v) => { if (F[i] !== v) { F[i] = v; const r = (i / N) | 0; schmutz[r] = 1; if (r) schmutz[r - 1] = 1; } };
+
+const FL = 216, SEITE = [0, 0, 0], SEITE2 = [0, 0, 0];
+const quad = (d, o, ax, ay, az, bx, by, bz, cx, cy, cz, ex, ey, ez, nx, ny, nz, f) => {
+const P = [ax, ay, az, bx, by, bz, cx, cy, cz, ax, ay, az, cx, cy, cz, ex, ey, ez];
+for (let k = 0; k < 18; k += 3) { d[o] = P[k]; d[o + 1] = P[k + 1]; d[o + 2] = P[k + 2]; d[o + 3] = nx; d[o + 4] = ny; d[o + 5] = nz; d[o + 6] = f[0]; d[o + 7] = f[1]; d[o + 8] = f[2]; o += 9; }
+return o;
+};
+const zeile = r => {
+const m = M.reihe[r], d = m.daten; let o = 0;
+for (let c = 0; c < N; c++) {
+const i = c + r * N, h = hoch(i), f = farbe(i, c, r), x0 = c - N / 2, x1 = x0 + 1, z0 = r - N / 2, z1 = z0 + 1;
+const hs = Math.min(h, r + 1 < N ? hoch(i + N) : 0), he = Math.min(h, c + 1 < N ? hoch(i + 1) : 0), hw = Math.min(h, c > 0 ? hoch(i - 1) : 0);
+SEITE[0] = f[0] * .66; SEITE[1] = f[1] * .66; SEITE[2] = f[2] * .66; SEITE2[0] = f[0] * .8; SEITE2[1] = f[1] * .8; SEITE2[2] = f[2] * .8;
+o = quad(d, o, x0, h, z0, x1, h, z0, x1, h, z1, x0, h, z1, 0, 1, 0, f);
+o = quad(d, o, x0, h, z1, x1, h, z1, x1, hs, z1, x0, hs, z1, 0, 0, 1, SEITE);
+o = quad(d, o, x1, h, z0, x1, h, z1, x1, he, z1, x1, he, z0, 1, 0, 0, SEITE2);
+o = quad(d, o, x0, h, z1, x0, h, z0, x0, hw, z0, x0, hw, z1, -1, 0, 0, SEITE2);
+}
+D.R.auffrischen(m);
+};
+const M = {
+reihe: Array.from({ length: N }, () => D.netz(new Float32Array(N * FL))),
+welt: D.bau(B => {
+const zb = h27Zufall(lv * 7 + 5), a = N / 2, pl = G3.hell(W.platte, .8), gr = G3.hell(W.grund, nacht ? 1 : .8);
+B.boden(-140, 140, -140, 140, -.62, gr);
+B.kiste(0, -.6, 0, N + 1.2, .58, N + 1.2, pl, G3.hell(pl, 1.15));
+[[0, -a - .4, N + 1.2, .4], [0, a + .4, N + 1.2, .4], [-a - .4, 0, .4, N + .4], [a + .4, 0, .4, N + .4]].forEach(([x, z, w, t]) => B.kiste(x, -.02, z, w, .2, t, G3.hell(pl, 1.3)));
+for (let k = 0; k < 46; k++) {
+const w = zb() * 6.2832, e = a + 3 + zb() * 13, x = Math.cos(w) * e * 1.25, z = Math.sin(w) * e, s = .8 + zb() * .9;
+if (Math.abs(x) < a + 2 && Math.abs(z) < a + 2) continue;
+if (L.wi === 0) { B.zyl(x, -.62, z, .16 * s, .12 * s, 1.1 * s, 6, '#7a5230'); B.kugel(x, .9 * s, z, .9 * s, .8 * s, .9 * s, k % 3 ? '#3f9a4a' : '#57b35a', 1); if (k % 4 === 0) B.kugel(x + 1.2, -.5, z + .6, .22, .16, .22, ['#ff6aa8', '#ffd83a', '#ffffff'][k % 3], 0); }
+else if (L.wi === 1) { if (k % 3) { B.kugel(x, -.62, z, 1.6 * s, .28, 1.3 * s, '#f3dc9c', 1); B.mit(x, -.5, z, k, 0, .12, 1, 1, 1, () => { B.zyl(0, 0, 0, .13, .09, 1.9 * s, 6, '#8a5a2e'); for (let j = 0; j < 5; j++) B.mit(0, 1.9 * s, 0, j * 1.257, 0, -.5, 1, 1, 1, () => B.kugel(.6, 0, 0, .75, .07, .22, '#3f9a4a', 1)); }); } else B.kugel(x, -.62, z, .7 * s, .4 * s, .6 * s, '#8a8f98', 1); }
+else if (L.wi === 2) { B.mit(x, -.62, z, k, 0, 0, 1, 1, 1, () => B.kiste(0, 0, 0, 1.3 * s, .7 * s + (k % 3) * .5, 1.1 * s, k % 2 ? '#dff1ff' : '#bfe0f6', '#ffffff')); if (k % 5 === 0) { B.zyl(x + 1.6, -.62, z, .5, .3, 1.1, 8, '#ffffff', true); B.kugel(x + 1.6, .75, z, .32, .32, .32, '#ffffff', 1); } }
+else { const h = 2 + zb() * 5; B.kiste(x, -.62, z, 1.6 * s, h, 1.6 * s, k % 2 ? '#232a5c' : '#1a2048', '#2f3878'); B.kiste(x, -.62 + h, z, 1.7 * s, .12, 1.7 * s, ['#5cf2a8', '#ff6aa8', '#5cc0f0', '#ffd83a'][k % 4]); }
+}
+}),
+figur: D.bau(B => { B.kiste(0, .1, 0, .84, .62, .84, '#ffffff'); B.kiste(0, .72, 0, .64, .1, .64, '#ffffff'); }),
+augen: D.bau(B => { B.kiste(0, 0, 0, .98, .1, .98, '#ffffff'); B.kiste(0, .82, 0, .4, .07, .4, '#ffffff'); [-1, 1].forEach(s => { B.kugel(s * .2, .48, -.42, .15, .18, .07, '#ffffff', 1); B.kugel(s * .2, .47, -.47, .08, .1, .04, '#141a2a', 0); }); }),
+pfeil: D.bau(B => { B.mit(0, 0, 0, 0, Math.PI, 0, 1, 1, 1, () => B.zyl(0, -.42, 0, .26, 0, .42, 4, '#ffd83a')); })
+};
+
+const land = (P, c, r) => { for (let y = -1; y <= 1; y++) for (let x = -1; x <= 1; x++) setz(G, c + x + (r + y) * N, P.id); };
+const frei = (P, d) => { const c = P.c + R4[d][0], r = P.r + R4[d][1]; return c >= 0 && c < N && r >= 0 && r < N; };
+const raum = (P, d) => [P.r, N - 1 - P.c, N - 1 - P.r, P.c][d];
+const weit = P => [0, 1, 2, 3].reduce((b, d) => raum(P, d) > raum(P, b) ? d : b, 0);
+const reise = P => { P.modus = 'raus'; P.q = (P.d + zf.pick([0, 1, 3])) % 4; if (!frei(P, P.q)) P.q = weit(P); P.a = P.ich ? zf.int(2, 3) : zf.int(2, L.weit); P.b = P.ich ? zf.int(2, 4) : zf.int(2, L.weit + 1); P.n = 0; };
+const neu = (id, c, r, d) => { const P = { id, c, r, d, t: 0, ich: id === 1, spur: [], tot: 0, schutz: 0, v: id === 1 ? 5 : L.vBot }; land(P, c, r); reise(P); P.q = d; return P; };
+const mi = N >> 1, ich = neu(1, mi, N - 4, 0), bots = [[N - 4, 3, 2], [3, 3, 2], [N - 4, mi, 3], [3, mi, 1]].slice(0, L.bots).map(([c, r, d], k) => neu(k + 2, c, r, d)), alle = [ich, ...bots];
+let T = 0, zeit = L.zeit, herzen = 3, verloren = 0, fang = 0, ende = false, chance = true, pause = 1, auto = 0, warnte = false;
+const zaehl = () => { anz.fill(0); for (let i = 0; i < NN; i++) anz[G[i]]++; };
+const wx = P => P.c + R4[P.d][0] * P.t - N / 2 + .5, wz = P => P.r + R4[P.d][1] * P.t - N / 2 + .5;
+const proz = () => Math.floor(anz[1] * 100 / NN);
+const ziel = () => {
+if (ende || anz[1] * 100 < L.ziel * NN) return; ende = true;
+const sterne = 1 + (verloren === 0 ? 1 : 0) + (zeit >= L.zeit / 3 ? 1 : 0);
+h26T(500, () => h27Ziel(X, H27_FARBE_MAX, sterne, `Dir gehören ${proz()} % vom Brett, das sind ${anz[1]} von ${NN} Feldern.`, h27FarbeSpiel, `<p class="h26-pinfo">⭐ geschafft${verloren === 0 ? ' · ⭐ kein Herz verloren' : ''}${zeit >= L.zeit / 3 ? ' · ⭐ schnell fertig' : ''}${fang ? ` · 🎯 ${fang} Mal geschnappt` : ''}</p>`));
+};
+
+const heim = () => {
+let sc = 0, sr = 0, n = 0; for (let i = 0; i < NN; i++) if (G[i] === 1) { sc += i % N; sr += (i / N) | 0; n++; }
+if (!n) { ich.c = h27Klemm(ich.c, 1, N - 2); ich.r = h27Klemm(ich.r, 1, N - 2); land(ich, ich.c, ich.r); zaehl(); }
+else { sc /= n; sr /= n; let best = -1, bd = 1e9; for (let i = 0; i < NN; i++) if (G[i] === 1) { const e = Math.abs(i % N - sc) + Math.abs(((i / N) | 0) - sr); if (e < bd) { bd = e; best = i; } } ich.c = best % N; ich.r = (best / N) | 0; }
+ich.t = 0; ich.d = weit(ich); ich.schutz = 2.5; pause = .9; J.x = 0; J.z = 0; reise(ich);
+};
+const wieder = P => {
+for (let v = 0; v < 40; v++) {
+const c = zf.int(2, N - 3), r = zf.int(2, N - 3); if (Math.abs(c - ich.c) + Math.abs(r - ich.r) < 7) continue;
+let ok = true; for (let y = -1; y <= 1 && ok; y++) for (let x = -1; x <= 1; x++) { const i = c + x + (r + y) * N; if (G[i] || Tr[i]) { ok = false; break; } }
+if (!ok) continue; P.c = c; P.r = r; P.t = 0; P.tot = 0; P.d = weit(P); land(P, c, r); reise(P); zaehl(); return;
+}
+P.tot = 2;
+};
+const raus = (Q, von) => {
+Q.spur.forEach(i => setz(Tr, i, 0)); Q.spur = [];
+D.funke(wx(Q), .7, wz(Q), [H27_FARBE_SPIELER[Q.id - 1], '#ffffff'], 18, 5, .7);
+if (Q.ich) {
+herzen--; verloren++; Sound.bad(); X.sag('Deine Spur wurde erwischt!', 1400);
+if (herzen <= 0) { ende = true; h27Pech(X, 'Alle Herzen weg!', `Dir gehörten ${proz()} % vom Brett, das Ziel waren ${L.ziel} %. Mach lieber kleine Runden und komm schnell zurück in dein Land.`, h27FarbeSpiel, chance ? () => { chance = false; herzen = 2; ende = false; heim(); X.sag('Zwei neue Herzen!', 1300, 'gut'); } : null); return; }
+heim(); return;
+}
+const mein = !!(von && von.ich); for (let i = 0; i < NN; i++) if (G[i] === Q.id) G[i] = mein ? 1 : 0;
+schmutz.fill(1); Q.tot = 5; zaehl();
+if (mein) { fang++; Sound.good(); X.sag('Geschnappt! Sein Land gehört jetzt dir.', 1600, 'gut'); }
+};
+const schliess = P => {
+const n0 = P.spur.length; P.spur.forEach(i => { setz(Tr, i, 0); setz(G, i, P.id); }); P.spur = [];
+const n = n0 + h27FarbeFuell(G, N, P.id); schmutz.fill(1); zaehl();
+bots.forEach(Q => { if (Q !== P && !(Q.tot > 0) && !anz[Q.id]) raus(Q, null); });
+if (!anz[1]) { land(ich, h27Klemm(ich.c, 1, N - 2), h27Klemm(ich.r, 1, N - 2)); zaehl(); }
+if (P.ich) { Sound.good(); D.funke(wx(P), .8, wz(P), [H27_FARBE_SPIELER[0], '#ffffff', '#ffd83a'], 14, 4, .7); if (n >= 8) X.sag(`+ ${n} Felder!`, 800, 'gut'); }
+};
+const ankunft = P => {
+const i = P.c + P.r * N, s = Tr[i];
+if (s && s !== P.id) { const Q = alle[s - 1]; if (!(Q.schutz > 0) && !(Q.tot > 0)) raus(Q, P); }
+if (ende) return;
+if (G[i] === P.id) { if (P.spur.length) schliess(P); }
+else if (!Tr[i]) { setz(Tr, i, P.id); P.spur.push(i); }
+if (P.ich || anz[1] * 100 >= L.ziel * NN) ziel();
+};
+
+const weg = P => {
+const start = P.c + P.r * N;
+for (let streng = 1; streng >= 0; streng--) {
+const von = new Int8Array(NN).fill(-1), q = [start]; von[start] = 4;
+for (let k = 0; k < q.length; k++) {
+const i = q[k], c = i % N, r = (i - c) / N;
+if (k && G[i] === P.id) { let j = i; for (;;) { const d = von[j], v = j - R4[d][0] - R4[d][1] * N; if (v === start) return d; j = v; } }
+for (let d = 0; d < 4; d++) {
+if (!k && d === (P.d + 2) % 4) continue; const cc = c + R4[d][0], rr = r + R4[d][1]; if (cc < 0 || cc >= N || rr < 0 || rr >= N) continue;
+const j = cc + rr * N; if (von[j] >= 0 || (streng && Tr[j] === P.id)) continue; von[j] = d; q.push(j);
+}
+}
+}
+return P.d;
+};
+
+const denk = P => {
+const i = P.c + P.r * N, daheim = G[i] === P.id && !P.spur.length;
+if (L.jagd && !P.ich) {
+let best = null, bd = L.jagd + 1;
+alle.forEach(Q => { if (Q === P || Q.tot > 0 || Q.schutz > 0) return; Q.spur.forEach(j => { const dc = j % N - P.c, dr = ((j / N) | 0) - P.r, e = Math.abs(dc) + Math.abs(dr); if (e && e < bd) { bd = e; best = [dc, dr]; } }); });
+if (best) { const w = Math.abs(best[0]) >= Math.abs(best[1]) ? (best[0] > 0 ? 1 : 3) : (best[1] > 0 ? 2 : 0); if (w !== (P.d + 2) % 4 && frei(P, w)) { if (!daheim) P.modus = 'heim'; return w; } }
+}
+if (P.ich && auto === 2) {
+if (!daheim && gefahr(4)) { P.modus = 'heim'; return weg(P); }
+if (daheim && bots.some(Q => !(Q.tot > 0) && Math.abs(Q.c - P.c) + Math.abs(Q.r - P.r) < 7)) { const drin = [P.d, (P.d + 1) % 4, (P.d + 3) % 4].filter(d => frei(P, d) && G[P.c + R4[d][0] + (P.r + R4[d][1]) * N] === 1); if (drin.length) return drin[(P.c + P.r) % drin.length]; }
+}
+if (daheim && P.modus !== 'raus') reise(P);
+if (P.modus === 'heim') return weg(P);
+if (P.modus === 'raus') {
+if (daheim) { if (!frei(P, P.q) || ++P.n > N * 2) reise(P); if (P.q === (P.d + 2) % 4) P.q = P.d; return P.q; }
+if (G[i] === P.id) return P.d;
+if (P.n > 0) P.n = 0;
+if (--P.n <= -P.a || !frei(P, P.d)) { P.modus = 'quer'; P.n = 0; const li = (P.d + 3) % 4, re = (P.d + 1) % 4; P.q = !frei(P, li) ? re : !frei(P, re) ? li : zf() < .5 ? li : re; return P.q; }
+return P.d;
+}
+if (++P.n >= P.b || !frei(P, P.q)) { P.modus = 'heim'; return weg(P); }
+return P.q;
+};
+
+const gefahr = e => ich.spur.length > 0 && bots.some(Q => !(Q.tot > 0) && (Math.abs(Q.c - ich.c) + Math.abs(Q.r - ich.r) <= e || ich.spur.some(j => Math.abs(j % N - Q.c) + Math.abs(((j / N) | 0) - Q.r) <= e)));
+const stick = () => { const x = J.kx || J.x, z = J.kz || J.z; if (Math.hypot(x, z) < .3) return -1; return Math.abs(x) > Math.abs(z) ? (x > 0 ? 1 : 3) : (z > 0 ? 2 : 0); };
+const lenke = P => {
+let w = P.ich && !auto ? stick() : denk(P);
+if (w < 0 || w === (P.d + 2) % 4 || !frei(P, w)) w = P.d;
+if (!frei(P, w)) { const li = (P.d + 3) % 4, re = (P.d + 1) % 4, wl = frei(P, li), wr = frei(P, re); w = wl && wr ? (raum(P, li) >= raum(P, re) ? li : re) : wl ? li : re; }
+P.d = w;
+};
+const sim = h => {
+if (ende || X.offen()) return; T += h; zeit -= h; if (pause > 0) pause -= h;
+for (const P of alle) {
+if (P.tot > 0) { P.tot -= h; if (P.tot <= 0) wieder(P); continue; }
+if (P.schutz > 0) P.schutz -= h;
+if (P.ich && pause > 0) continue;
+P.t += P.v * h;
+while (P.t >= 1 && !ende && !(P.tot > 0)) { P.t -= 1; P.c += R4[P.d][0]; P.r += R4[P.d][1]; ankunft(P); if (ende || P.tot > 0 || (P.ich && pause > 0)) { P.t = 0; break; } lenke(P); }
+}
+if (zeit <= 0 && !ende) { ende = true; h27Pech(X, 'Die Zeit ist um!', `Dir gehören ${proz()} % vom Brett, das Ziel waren ${L.ziel} %.`, h27FarbeSpiel, chance ? () => { chance = false; zeit = 45; ende = false; X.sag('45 Sekunden dazu!', 1300, 'gut'); } : null); }
+};
+zaehl(); alle.forEach(lenke);
+X.sag(lv <= 2 ? 'Umrunde Land und komm zurück!' : 'Los!', lv <= 2 ? 2400 : 900);
+const hud = () => { X.hud('lv', `Level ${lv} · ${esc(W.n)}`); X.hud('land', `🎨 ${proz()} % von ${L.ziel} %`); X.hud('herz', '❤️'.repeat(Math.max(0, herzen)) + '🤍'.repeat(3 - Math.max(0, herzen))); X.hud('zeit', `⏱ ${h26Zeit(Math.max(0, Math.ceil(zeit)))}`); const w = !ende && gefahr(3); if (w && !warnte) Sound.tone(660, 0, .12, 'square', .05); warnte = w; X.hud('warn', w ? '<b class="h27-warn">⚠️ Schnell nach Hause!</b>' : ''); };
+FUN.h27 = () => ({ L, D, N, G, Tr, J, ich, bots, alle, anz, herzen, verloren, fang, zeit, ende, T, proz, sim, auto: v => { auto = +v; }, gefahr, richt: d => { J.x = R4[d][0]; J.z = R4[d][1]; }, setz: (k, v) => { if (k === 'zeit') zeit = v; } });
+const RY = [0, -1.5708, Math.PI, 1.5708], FIG = H27_FARBE_SPIELER.map(f => ({ tint: G3.hell(f, nacht ? .78 : .6), glanz: .5 }));
+D.lauf((dt, t) => {
+for (let rest = dt; rest > 1e-4; rest -= .02) sim(Math.min(.02, rest));
+for (let r = 0; r < N; r++) if (schmutz[r]) { zeile(r); schmutz[r] = 0; }
+const Hk = D.H > D.W ? 21 : 14.5, px = h27Klemm(wx(ich), -N / 2 + 2, N / 2 - 2), pz = h27Klemm(wz(ich), -N / 2 + 2, N / 2 - 1);
+D.kam.ziel = [px, 0, pz - .6]; D.kam.auge = [px, Hk * .88, pz + Hk * .5];
+hud(); D.mal(M.welt, 0, 0, 0); for (let r = 0; r < N; r++) D.mal(M.reihe[r], 0, 0, 0);
+alle.forEach(P => {
+if (P.tot > 0) return;
+const x = wx(P), z = wz(P), i = P.c + P.r * N, j = h27Klemm(P.c + R4[P.d][0], 0, N - 1) + h27Klemm(P.r + R4[P.d][1], 0, N - 1) * N, hb = hoch(i) + (hoch(j) - hoch(i)) * P.t, y = hb + Math.abs(Math.sin(P.t * Math.PI)) * .14;
+if (P.schutz > 0 && Math.floor(t * 9) % 2) return;
+D.R.schatten(x, hb, z, .5, .5); D.mal(M.figur, x, y, z, RY[P.d], 1, FIG[P.id - 1]); D.mal(M.augen, x, y, z, RY[P.d]);
+if (P.ich) D.mal(M.pfeil, x, y + 1.5 + Math.sin(t * 5) * .1, z, t * 2);
+});
+});
+}
+FUN_GAMES.farbe3d = { c: 'hits26', vorn: 1, t: 'Farb-Eroberung 3D', d: 'Neu in echtem 3D: Lauf mit deinem Würfel über das Brett, zieh eine Spur und umrunde Land. Zurück im eigenen Land gehört dir alles darin. Schnapp dir fremde Spuren und pass auf deine eigene auf! 40 Level von der bunten Wiese bis zur Neon-Stadt.', i: '🎨' };
+FUN_IMPL.farbe3d = h27Farbe;
+if (typeof BLW_FUN_ID !== 'undefined') Object.assign(BLW_FUN_ID, { block3d: 'knobeln', kugel3d: 'geschick', wuerfel3d: 'geschick', frucht3d: 'geschick', farbe3d: 'geschick' });
 
 /*@@src funkel7560_kern.js@@*/
 
