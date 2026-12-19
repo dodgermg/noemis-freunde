@@ -5,7 +5,7 @@
 <meta name="generator" content="lernwelt-freunde-app">
 <meta name="author" content="Martin Gl.">
 <meta name="copyright" content="© 2026 Martin Gl. Alle Rechte vorbehalten.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-i9Z8b3smCA7OJDK13kobeWj8ITqZAmHriHPhMCLt5Cs=' 'sha256-dLSX9VzRInk7gP4a6GUznA1Eeeb/qvibyevhT0onMBc=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-AJ29wb8+Karj2VGpFui5vvmO79Z6gADENcJQRWgyDHk=' 'sha256-GdkVT0EJiFz+DmWskdWQ3Yk5G4wJU4jztUMr2nInxtM=' 'sha256-3A7+i6yMmTGlAWRUl+8ULTk5E/vAGoR2BvaIcr3GFBk='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>Noemis Freunde</title><meta name="robots" content="noindex, nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -6613,6 +6613,12 @@ background: radial-gradient(circle at 34% 30%, rgba(255, 255, 255, .7) 0 14%, va
 .h27-frucht3d, .h27-block3d { cursor: crosshair; }
 .h27-warn { color: #C8281E; animation: h27Blink .5s steps(2) infinite; }
 @keyframes h27Blink { 50% { opacity: .35; } }
+.h27-reihe { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.h27 .h27-schild { min-width: 200px; }
+.h27 .h27-schild:disabled { opacity: .65; }
+.h27-rechen .h26-pk { flex-wrap: wrap; }
+.h27-mahjong3d { cursor: pointer; }
+.h27-reihe .btn.ghost { background: rgba(255, 255, 255, .92); }
 .ka-entry { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; margin: 0 0 34px; border: 2px dashed var(--line-deep); cursor: pointer; font: inherit; color: inherit; background: var(--surface); }
 .topics + .ka-entry { margin-top: -18px; }
 .ka-ei { font-size: 40px; line-height: 1; }
@@ -12339,8 +12345,8 @@ color: var(--ink);
 var LWF = (function () {
 'use strict';
 var KEY = 'lernwelt-fehler', CKEY = 'lernwelt-fehler-cfg', MAX = 120, DEF_ID = 'lernwelt-freunde-fehler';
-var VER = '7.72.0';
-var MAP = {"probe":0,"files":[[12329,"fehler_kern.js"],[12619,null],[12621,"data.js"],[13430,"data_more.js"],[13809,"data_su2.js"],[14039,"data_es.js"],[14412,"data_wissen.js"],[14614,"data_v21.js"],[15303,"data_v24.js"],[15800,"data_v25.js"],[16291,"data_v26.js"],[16390,"data_v29.js"],[16702,"data_v30.js"],[17063,"data_v31.js"],[17369,"data_kunst.js"],[17566,"data_v214.js"],[17669,"data_v216.js"],[17962,"schrift.js"],[18266,"eingabe.js"],[18477,"data_k34m.js"],[19000,"data_k34d.js"],[19354,"data_k34s.js"],[19812,"data_v224.js"],[20687,"data_v225w.js"],[21056,"data_v225k.js"],[21500,"data_herz.js"],[21854,"data_fb226.js"],[21997,"data_tf226.js"],[22204,"data_v227a.js"],[23312,"data_v227b.js"],[24266,"data_h28b.js"],[24306,"data_l28a.js"],[25172,"data_l28b.js"],[26352,"data_schaetz.js"],[26834,"data_party8.js"],[26884,"data_alce.js"],[27559,"data_alce2.js"],[27808,"data_alce3.js"],[28225,"data_alce4.js"],[29051,"registry.js"],[29565,"app.js"],[30951,"fun.js"],[31552,"fun2.js"],[31868,"atelier.js"],[32242,"kunst225.js"],[32432,"herz.js"],[32796,"reise.js"],[33098,"iglu.js"],[33264,"offline.js"],[33446,"party.js"],[33930,"meine.js"],[34286,"loeffel.js"],[34457,"trend.js"],[34999,"fun228a.js"],[35861,"fun228b.js"],[36538,"kueche.js"],[37577,"stimme.js"],[37632,"klassen.js"],[37785,"freunde_vorab.js"],[37806,"mut.js"],[38228,"schule.js"],[38717,"fussball226.js"],[39039,"schaetzen.js"],[39470,"party8.js"],[40089,"tiere.js"],[40548,"fussball232.js"],[40763,"party8b.js"],[41065,"weg.js"],[41286,"px.js"],[41742,"px_fein.js"],[41819,"px_data.js"],[42076,"pxwelt.js"],[42160,"px_abenteuer.js"],[42993,"px_abenteuer2.js"],[43748,"px_abenteuer3.js"],[44139,"px_abenteuer4.js"],[44349,"px_baukasten.js"],[44476,"px_abenteuer_fein.js"],[44705,"px_abenteuer_fein2.js"],[45057,"px_abenteuer5.js"],[45464,"px_abenteuer6.js"],[45741,"px_abenteuer7.js"],[46097,"px_level300.js"],[46648,"px_schwach300.js"],[46722,"px_zwei300.js"],[46836,"px_abenteuer8.js"],[47193,"px_abenteuer9.js"],[47547,"px_level660.js"],[47888,"px_abenteuer10.js"],[48037,"px_level730.js"],[48126,"px_abenteuer11.js"],[48280,"px_level740.js"],[48369,"px_geist740.js"],[48465,"px_abenteuer12.js"],[48611,"px_level760.js"],[48700,"px_abenteuer13.js"],[48836,"px_level770.js"],[48925,"px_abenteuer14.js"],[49049,"px_level7130.js"],[49138,"px_abenteuer15.js"],[49305,"px_level7180.js"],[49571,"px_abenteuer16.js"],[49802,"px_level7270.js"],[49976,"px_abenteuer17.js"],[50176,"px_level7440.js"],[50265,"px_abenteuer18.js"],[50431,"px_abenteuer19.js"],[50819,"px_level7460.js"],[50908,"px_level7720.js"],[51333,"lumicheckt300.js"],[51526,"schreiben300.js"],[51740,"rechenkarte300.js"],[51860,"einmaleins730.js"],[52037,"lerncheck300.js"],[52260,"material300.js"],[52590,"lernweg300.js"],[53114,"px_ski.js"],[53756,"px_wurf.js"],[54285,"px_insel.js"],[55486,"px_kicker.js"],[56421,"px_eis.js"],[57407,"px_run.js"],[58723,"px_brk.js"],[59685,"px_pol.js"],[61036,"px_frog.js"],[62296,"px_angel.js"],[63611,"px_golf.js"],[64645,"px_tauch.js"],[65910,"px_hockey.js"],[66866,"px_lab.js"],[68201,"px_plopp.js"],[69407,"px_stadion.js"],[70918,"px_stadion2.js"],[70970,"px_training.js"],[71339,"cm.js"],[71829,"cmwelt.js"],[71885,"cm_baeck.js"],[72678,"cm_bahn.js"],[73442,"cm_detek.js"],[74159,"cm_markt.js"],[74872,"ff.js"],[75029,"ff_mathe.js"],[77019,"ff_deutsch.js"],[78611,"ff_sach_a.js"],[80871,"ff_sach_b.js"],[83101,"ff_sprachen.js"],[85513,"zm.js"],[86426,"tt.js"],[86639,"data_tagebuch.js"],[86682,"data_hoerspiel.js"],[86841,"leseecke.js"],[87168,"kt.js"],[87471,"comicbuch.js"],[87749,"alce.js"],[87912,"alce_aufg.js"],[88103,"formen.js"],[88554,"data_formen.js"],[88795,"data_formen2.js"],[89017,"spielzeit.js"],[89239,"data_faktmeinung.js"],[89358,"data_es248.js"],[89645,"data_en249.js"],[89884,"data_wissen249.js"],[90315,"data_kunst249.js"],[90598,"data_fussball250.js"],[90723,"data_werte252.js"],[90976,"data_lesen252.js"],[91037,"data_k34_252.js"],[91123,"art254.js"],[91241,"data_werte255.js"],[91379,"data_lesen255.js"],[91515,"forscher255.js"],[91663,"zufall250.js"],[91709,"stufe259.js"],[91719,"advent.js"],[91982,"wdh.js"],[92080,"eswarm288.js"],[92131,"abwechslung294.js"],[92206,"bilder293a.js"],[92296,"bilder293b.js"],[92426,"bilder293c.js"],[92524,"bilder293d.js"],[92646,"bilder293e.js"],[92810,"bilder293f.js"],[92891,"bilder292.js"],[93337,"denk.js"],[93374,"data_viaje265.js"],[93517,"klassenarbeit.js"],[93650,"quizduell.js"],[93773,"neu267.js"],[94038,"prog.js"],[94143,"lernstand.js"],[94210,"blatt.js"],[94312,"uebung295.js"],[94634,"schuh296.js"],[94842,"uebung297.js"],[95229,"minus298.js"],[95470,"schrift299.js"],[95598,"data_es271.js"],[95712,"plus269.js"],[95806,"schach.js"],[96038,"schachtaktik.js"],[96290,"schachreise740.js"],[96375,"fun270.js"],[96538,"data_neu274.js"],[96755,"plus272.js"],[96809,"spiele274.js"],[96932,"kasten.js"],[97036,"erklaer.js"],[97149,"apa.js"],[97230,"neu276.js"],[97371,"spiele276.js"],[97421,"neu277.js"],[97600,"spiele277.js"],[97855,"lernen278.js"],[98126,"spiele278.js"],[98469,"lernen279.js"],[98795,"lernen279b.js"],[99204,"spanisch280.js"],[99496,"spanisch283.js"],[99729,"mehr281.js"],[99875,"grafik280.js"],[100254,"tiefsee280.js"],[100532,"abenteuer280.js"],[100744,"abenteuer281.js"],[100856,"design281.js"],[100988,"party281.js"],[101119,"grafik281.js"],[101336,"traumtor292.js"],[101543,"kart293.js"],[101820,"lumi_live.js"],[101936,"sicher.js"],[102120,"stil.js"],[102174,"zurueck287.js"],[102217,"nfbilder300.js"],[102380,"formen300.js"],[102991,"musik300.js"],[103203,"lernweg300b.js"],[103326,"lernweg300c.js"],[103486,"espanol300.js"],[103592,"fabel310_bild.js"],[103843,"fabel310.js"],[104234,"eisbude310.js"],[104460,"turbo310.js"],[104665,"sumo310.js"],[104800,"beifahrer310.js"],[104875,"dreier310.js"],[104991,"ring310.js"],[105100,"loch330.js"],[105450,"reise340.js"],[105528,"fisch340.js"],[106084,"rutsche340.js"],[106495,"knobel340.js"],[106733,"frucht350.js"],[107097,"vulkan350.js"],[107340,"delfin350.js"],[107535,"musik350.js"],[107705,"arcade360.js"],[107821,"strasse360.js"],[108117,"blasen360.js"],[108325,"meer360.js"],[108494,"spirale360.js"],[108658,"sterne360.js"],[108865,"alt360a.js"],[109135,"alt360b.js"],[109328,"alt360c.js"],[109582,"alt360d.js"],[109745,"alt370a.js"],[109942,"alt370b.js"],[110146,"alt370c.js"],[110284,"gl390.js"],[110527,"lauf390.js"],[111036,"ab3_level.js"],[111381,"ab3_level7720.js"],[111811,"abenteuer400.js"],[112322,"abenteuer7720.js"],[112398,"figuren410.js"],[112493,"kart410.js"],[112846,"show410.js"],[113161,"ball410.js"],[113474,"fussball420.js"],[113899,"farbe420.js"],[114180,"flug430.js"],[114370,"sport430.js"],[114741,"insel440.js"],[115021,"buddel440.js"],[115380,"party450.js"],[115788,"tiere450.js"],[116200,"malbuch460a.js"],[116523,"malbuch460b.js"],[116782,"malbuch460c.js"],[116887,"malkunst590.js"],[117429,"malweihn7180.js"],[117840,"malweihn7230.js"],[118171,"malweich7240.js"],[118715,"malweich7250.js"],[119045,"malszene7260.js"],[119855,"malprofi7590.js"],[120632,"airhockey470.js"],[120909,"zwei480.js"],[120943,"minigolf480.js"],[121220,"schneeball480.js"],[121518,"billard480.js"],[121743,"kissen490.js"],[122089,"gleiter490.js"],[122463,"koch490.js"],[122897,"pxzwei501.js"],[122920,"belohnung311.js"],[123081,"belohnung480.js"],[123164,"einst502.js"],[123205,"pixmal510_bilder.js"],[123517,"pixmal530_bilder.js"],[123639,"pixmal7180_bilder.js"],[123679,"pixmal510.js"],[124281,"druck311.js"],[124463,"zwei580.js"],[124650,"gym550.js"],[124974,"gym550_mathe5.js"],[125242,"gym550_deutsch5.js"],[125446,"gym550_englisch5.js"],[125557,"gym550_nawi5.js"],[125820,"gym550_gesell5.js"],[126054,"gym550_mehr5.js"],[126208,"gym600_mathe6.js"],[126454,"gym600_deutsch6.js"],[126616,"gym600_englisch6.js"],[126769,"gym600_nawi6.js"],[127057,"gym600_gesell6.js"],[127262,"gym630_mathe7.js"],[127543,"gym630_mathe8.js"],[127762,"gym630_deutsch.js"],[128034,"gym630_englisch.js"],[128254,"gym630_nawi7.js"],[128502,"gym630_nawi8.js"],[128742,"gym630_gesell.js"],[129118,"gym630_mehr.js"],[129486,"gym700_5.js"],[130021,"gym700_6a.js"],[130412,"gym700_6b.js"],[130772,"gym720_7a.js"],[131077,"gym720_7b.js"],[131466,"gym720_8a.js"],[131749,"gym720_8b.js"],[132264,"gym730_56.js"],[132481,"gym740_mehr.js"],[132650,"gym740_9.js"],[133036,"gym750_d5.js"],[133165,"gym750_e5.js"],[133371,"gym750_e67.js"],[133466,"gym750_nawi.js"],[133611,"gym750_gesell.js"],[133764,"gym750_mathe.js"],[134035,"gym790_9m.js"],[134347,"gym790_9de.js"],[134786,"gym790_9n.js"],[135199,"gym790_9g.js"],[135586,"gym790_tief.js"],[135880,"gym7100_9.js"],[136058,"gym7130_10m.js"],[136497,"gym7130_10g.js"],[136879,"gym7130_10s.js"],[137098,"k2_610.js"],[137177,"k2_sach610a.js"],[137426,"k2_sach610b.js"],[137921,"k2_deutsch610.js"],[138255,"k2_englisch610.js"],[138420,"k34_650.js"],[138697,"k34_sach650b.js"],[139006,"k34_sach650c.js"],[139435,"k34_deutsch650.js"],[139814,"k34_mehr650.js"],[140486,"lern670.js"],[140562,"werte680.js"],[140984,"kunst680.js"],[141390,"englisch680.js"],[141610,"englisch750.js"],[141808,"kunst690.js"],[141902,"hoeren690.js"],[142044,"werte700.js"],[142314,"kunst700.js"],[142646,"es710.js"],[143101,"mehr710.js"],[143458,"es720.js"],[143970,"mehr730.js"],[144237,"mehr730d.js"],[144341,"mathe740.js"],[144622,"es740.js"],[144706,"es750.js"],[144854,"deutsch740.js"],[145025,"deutsch750.js"],[145241,"spiele760.js"],[145471,"lernen770.js"],[145698,"m4_7100.js"],[145945,"k4_7100.js"],[146308,"musport_7110.js"],[146989,"fit_7130.js"],[147125,"es7130.js"],[147245,"kunst7140.js"],[147289,"lehrplan7140.js"],[147477,"merkblatt7140.js"],[147766,"ratebremse770.js"],[147822,"pixel611.js"],[147858,"px620.js"],[148045,"px_arena.js"],[148438,"px_billard.js"],[148699,"px_koch.js"],[149098,"px_kart.js"],[149458,"px640.js"],[149481,"px_kissen.js"],[149862,"px_autoball.js"],[150157,"px_buddel.js"],[150389,"px_inselab.js"],[150621,"px720.js"],[150740,"px_tennis.js"],[151133,"px_natur.js"],[151697,"px_zweiweg.js"],[152075,"px_takt.js"],[152420,"px_buch.js"],[152795,"px_dorf.js"],[153205,"px_turm770.js"],[153497,"px_schlange770.js"],[153700,"px_bloecke770.js"],[153922,"px_kraft7180.js"],[154373,"px_karriere7180.js"],[154688,"px_tierfreunde7180.js"],[154960,"px_geschichte7180.js"],[155227,"lg800_basis.js"],[155391,"lg800_garten.js"],[155616,"lg800_bahnhof.js"],[155840,"lg800_karte.js"],[156129,"gym800_koord.js"],[156279,"lg810_kombi.js"],[156514,"lg810_buecherei.js"],[156731,"uebung7190.js"],[157017,"uebung7200.js"],[157287,"uebung7210.js"],[157415,"uebung7220.js"],[157717,"uebung7280.js"],[158277,"uebung7281.js"],[158615,"klasse7320.js"],[159133,"klasse7321.js"],[159589,"klasse7322.js"],[159905,"klasse7330.js"],[160203,"klasse7331.js"],[160453,"klasse7332.js"],[160690,"aufg7340.js"],[161124,"neu7340a.js"],[161338,"neu7340b.js"],[161445,"neu7340c.js"],[161587,"lernweg7350.js"],[161683,"lernweg7351.js"],[161837,"lernweg7360.js"],[161996,"kurs7370.js"],[162400,"schreiben7380.js"],[162784,"verkehr7380.js"],[163015,"kl34_7380.js"],[163479,"dicht7390.js"],[163692,"gym7280.js"],[164065,"gym7340.js"],[164212,"gym7341.js"],[164389,"schlitten7280.js"],[164726,"px_comic7290.js"],[164863,"px_comicfig7300.js"],[165172,"px_comicfig7310.js"],[165962,"px_comicfig7320.js"],[166648,"px_kulisse7410.js"],[166861,"px_kulisse7430.js"],[166948,"data_vokabel7420.js"],[167549,"data_vokabel7430.js"],[167794,"vokabel7420.js"],[168032,"reisetag7440.js"],[168146,"bordbuch7440.js"],[168337,"auftrag7440.js"],[168465,"seil7470.js"],[168795,"farbe7470.js"],[169037,"px_party7480.js"],[170022,"frucht7480.js"],[170093,"px_rallye7490.js"],[170578,"px_leucht7490.js"],[170946,"px_turbo7500.js"],[171362,"px_jetpack7500.js"],[171726,"px_flipper7500.js"],[171988,"px_suw7510_kern.js"],[172873,"px_suw7510_gegner.js"],[173250,"px_suw7510_figuren.js"],[173594,"px_suw7510_bild.js"],[174097,"px_suw7510_musik.js"],[174215,"px_suw7510_karte.js"],[174609,"px_suw7520_extra.js"],[174758,"px_suw7510_level.js"],[174899,"px_leg7520_welt.js"],[174959,"px_leg7520_figuren.js"],[175318,"px_leg7520_gegner.js"],[175520,"px_leg7520_kern.js"],[176155,"px_leg7520_bild.js"],[176590,"formen7530.js"],[176771,"lern7530_mathe.js"],[177012,"lern7530_deutsch.js"],[177199,"lern7530_englisch.js"],[177281,"lern7530_sach.js"],[177425,"lern7530_gym5.js"],[177505,"lern7530.js"],[177802,"kv7600_mathe.js"],[178202,"kv7600_deutsch.js"],[178433,"kv7600_englisch.js"],[178543,"kv7600_sach.js"],[178659,"malstart7610.js"],[178827,"einmaleins7620.js"],[179140,"einmaleins7620_aufg.js"],[179362,"einmaleins7620_druck.js"],[179497,"zentrum7630.js"],[179753,"zentrum7630_pm.js"],[179866,"zentrum7630_za.js"],[179960,"zentrum7630_uz.js"],[180058,"zentrum7630_ge.js"],[180141,"zentrum7630_lf.js"],[180239,"mathe7630_mix.js"],[180446,"einmaleins7630.js"],[180585,"zentrum7640.js"],[180774,"zentrum7640_deutsch.js"],[181163,"zentrum7640_sprachen.js"],[181461,"zentrum7640_sach.js"],[181750,"zentrum7640_mehr.js"],[182012,"zentrum7650.js"],[182260,"zentrum7670.js"],[182525,"klasse2_7720a.js"],[182760,"klasse2_7720b.js"],[183063,"klasse2_7720c.js"],[183390,"spiele7650.js"],[183766,"lerntyp7650.js"],[183855,"reise7660.js"],[184328,"flug7660.js"],[184390,"ferien7660.js"],[184745,"schnell7670.js"],[184761,"reise7670.js"],[185021,"hits7680a.js"],[185649,"hits7680b.js"],[186113,"hits7680c.js"],[186466,"hits7680d.js"],[186760,"hits7690a.js"],[186988,"hits7690b.js"],[187191,"hits7690c.js"],[187365,"hits7690d.js"],[187478,"hype7700a.js"],[187848,"hype7700b.js"],[188095,"hype7700c.js"],[188360,"hype7710a.js"],[188483,"hype7710b.js"],[188591,"hype7710c.js"],[188704,"hype7710d.js"],[188816,"hype7710e.js"],[189040,"funkel7560_kern.js"],[189460,"funkel7560_level.js"],[189802,"funkel7560_bild.js"],[190215,"funkel7570_motive.js"],[190478,"funkel7560.js"],[190999,"druck7360.js"],[191112,"freunde.js"],[191249,"start.js"],[191259,null],[191269,null]]};
+var VER = '7.73.0';
+var MAP = {"probe":0,"files":[[12335,"fehler_kern.js"],[12625,null],[12627,"data.js"],[13436,"data_more.js"],[13815,"data_su2.js"],[14045,"data_es.js"],[14418,"data_wissen.js"],[14620,"data_v21.js"],[15309,"data_v24.js"],[15806,"data_v25.js"],[16297,"data_v26.js"],[16396,"data_v29.js"],[16708,"data_v30.js"],[17069,"data_v31.js"],[17375,"data_kunst.js"],[17572,"data_v214.js"],[17675,"data_v216.js"],[17968,"schrift.js"],[18272,"eingabe.js"],[18483,"data_k34m.js"],[19006,"data_k34d.js"],[19360,"data_k34s.js"],[19818,"data_v224.js"],[20693,"data_v225w.js"],[21062,"data_v225k.js"],[21506,"data_herz.js"],[21860,"data_fb226.js"],[22003,"data_tf226.js"],[22210,"data_v227a.js"],[23318,"data_v227b.js"],[24272,"data_h28b.js"],[24312,"data_l28a.js"],[25178,"data_l28b.js"],[26358,"data_schaetz.js"],[26840,"data_party8.js"],[26890,"data_alce.js"],[27565,"data_alce2.js"],[27814,"data_alce3.js"],[28231,"data_alce4.js"],[29057,"registry.js"],[29571,"app.js"],[30958,"fun.js"],[31559,"fun2.js"],[31875,"atelier.js"],[32249,"kunst225.js"],[32439,"herz.js"],[32803,"reise.js"],[33105,"iglu.js"],[33271,"offline.js"],[33453,"party.js"],[33937,"meine.js"],[34293,"loeffel.js"],[34464,"trend.js"],[35006,"fun228a.js"],[35868,"fun228b.js"],[36545,"kueche.js"],[37584,"stimme.js"],[37639,"klassen.js"],[37792,"freunde_vorab.js"],[37813,"mut.js"],[38235,"schule.js"],[38724,"fussball226.js"],[39046,"schaetzen.js"],[39477,"party8.js"],[40096,"tiere.js"],[40555,"fussball232.js"],[40770,"party8b.js"],[41072,"weg.js"],[41293,"px.js"],[41749,"px_fein.js"],[41826,"px_data.js"],[42083,"pxwelt.js"],[42167,"px_abenteuer.js"],[43000,"px_abenteuer2.js"],[43755,"px_abenteuer3.js"],[44146,"px_abenteuer4.js"],[44356,"px_baukasten.js"],[44483,"px_abenteuer_fein.js"],[44712,"px_abenteuer_fein2.js"],[45064,"px_abenteuer5.js"],[45471,"px_abenteuer6.js"],[45748,"px_abenteuer7.js"],[46104,"px_level300.js"],[46655,"px_schwach300.js"],[46729,"px_zwei300.js"],[46843,"px_abenteuer8.js"],[47200,"px_abenteuer9.js"],[47554,"px_level660.js"],[47895,"px_abenteuer10.js"],[48044,"px_level730.js"],[48133,"px_abenteuer11.js"],[48287,"px_level740.js"],[48376,"px_geist740.js"],[48472,"px_abenteuer12.js"],[48618,"px_level760.js"],[48707,"px_abenteuer13.js"],[48843,"px_level770.js"],[48932,"px_abenteuer14.js"],[49056,"px_level7130.js"],[49145,"px_abenteuer15.js"],[49312,"px_level7180.js"],[49578,"px_abenteuer16.js"],[49809,"px_level7270.js"],[49983,"px_abenteuer17.js"],[50183,"px_level7440.js"],[50272,"px_abenteuer18.js"],[50438,"px_abenteuer19.js"],[50826,"px_level7460.js"],[50915,"px_level7720.js"],[51340,"lumicheckt300.js"],[51533,"schreiben300.js"],[51747,"rechenkarte300.js"],[51867,"einmaleins730.js"],[52044,"lerncheck300.js"],[52267,"material300.js"],[52597,"lernweg300.js"],[53121,"px_ski.js"],[53763,"px_wurf.js"],[54292,"px_insel.js"],[55493,"px_kicker.js"],[56428,"px_eis.js"],[57414,"px_run.js"],[58730,"px_brk.js"],[59692,"px_pol.js"],[61043,"px_frog.js"],[62303,"px_angel.js"],[63618,"px_golf.js"],[64652,"px_tauch.js"],[65917,"px_hockey.js"],[66873,"px_lab.js"],[68208,"px_plopp.js"],[69414,"px_stadion.js"],[70925,"px_stadion2.js"],[70977,"px_training.js"],[71346,"cm.js"],[71836,"cmwelt.js"],[71892,"cm_baeck.js"],[72685,"cm_bahn.js"],[73449,"cm_detek.js"],[74166,"cm_markt.js"],[74879,"ff.js"],[75036,"ff_mathe.js"],[77026,"ff_deutsch.js"],[78618,"ff_sach_a.js"],[80878,"ff_sach_b.js"],[83108,"ff_sprachen.js"],[85520,"zm.js"],[86433,"tt.js"],[86646,"data_tagebuch.js"],[86689,"data_hoerspiel.js"],[86848,"leseecke.js"],[87175,"kt.js"],[87478,"comicbuch.js"],[87756,"alce.js"],[87919,"alce_aufg.js"],[88110,"formen.js"],[88561,"data_formen.js"],[88802,"data_formen2.js"],[89024,"spielzeit.js"],[89246,"data_faktmeinung.js"],[89365,"data_es248.js"],[89652,"data_en249.js"],[89891,"data_wissen249.js"],[90322,"data_kunst249.js"],[90605,"data_fussball250.js"],[90730,"data_werte252.js"],[90983,"data_lesen252.js"],[91044,"data_k34_252.js"],[91130,"art254.js"],[91248,"data_werte255.js"],[91386,"data_lesen255.js"],[91522,"forscher255.js"],[91670,"zufall250.js"],[91716,"stufe259.js"],[91726,"advent.js"],[91989,"wdh.js"],[92087,"eswarm288.js"],[92138,"abwechslung294.js"],[92213,"bilder293a.js"],[92303,"bilder293b.js"],[92433,"bilder293c.js"],[92531,"bilder293d.js"],[92653,"bilder293e.js"],[92817,"bilder293f.js"],[92898,"bilder292.js"],[93344,"denk.js"],[93381,"data_viaje265.js"],[93524,"klassenarbeit.js"],[93657,"quizduell.js"],[93780,"neu267.js"],[94045,"prog.js"],[94150,"lernstand.js"],[94217,"blatt.js"],[94319,"uebung295.js"],[94641,"schuh296.js"],[94849,"uebung297.js"],[95236,"minus298.js"],[95477,"schrift299.js"],[95605,"data_es271.js"],[95719,"plus269.js"],[95813,"schach.js"],[96045,"schachtaktik.js"],[96297,"schachreise740.js"],[96382,"fun270.js"],[96545,"data_neu274.js"],[96762,"plus272.js"],[96816,"spiele274.js"],[96939,"kasten.js"],[97043,"erklaer.js"],[97156,"apa.js"],[97237,"neu276.js"],[97378,"spiele276.js"],[97428,"neu277.js"],[97607,"spiele277.js"],[97862,"lernen278.js"],[98133,"spiele278.js"],[98476,"lernen279.js"],[98802,"lernen279b.js"],[99211,"spanisch280.js"],[99503,"spanisch283.js"],[99736,"mehr281.js"],[99882,"grafik280.js"],[100261,"tiefsee280.js"],[100539,"abenteuer280.js"],[100751,"abenteuer281.js"],[100863,"design281.js"],[100995,"party281.js"],[101126,"grafik281.js"],[101343,"traumtor292.js"],[101550,"kart293.js"],[101827,"lumi_live.js"],[101943,"sicher.js"],[102127,"stil.js"],[102181,"zurueck287.js"],[102224,"nfbilder300.js"],[102387,"formen300.js"],[102998,"musik300.js"],[103210,"lernweg300b.js"],[103333,"lernweg300c.js"],[103493,"espanol300.js"],[103599,"fabel310_bild.js"],[103850,"fabel310.js"],[104241,"eisbude310.js"],[104467,"turbo310.js"],[104672,"sumo310.js"],[104807,"beifahrer310.js"],[104882,"dreier310.js"],[104998,"ring310.js"],[105107,"loch330.js"],[105457,"reise340.js"],[105535,"fisch340.js"],[106091,"rutsche340.js"],[106502,"knobel340.js"],[106740,"frucht350.js"],[107104,"vulkan350.js"],[107347,"delfin350.js"],[107542,"musik350.js"],[107712,"arcade360.js"],[107828,"strasse360.js"],[108124,"blasen360.js"],[108332,"meer360.js"],[108501,"spirale360.js"],[108665,"sterne360.js"],[108872,"alt360a.js"],[109142,"alt360b.js"],[109335,"alt360c.js"],[109589,"alt360d.js"],[109752,"alt370a.js"],[109949,"alt370b.js"],[110153,"alt370c.js"],[110291,"gl390.js"],[110534,"lauf390.js"],[111043,"ab3_level.js"],[111388,"ab3_level7720.js"],[111818,"abenteuer400.js"],[112329,"abenteuer7720.js"],[112405,"figuren410.js"],[112500,"kart410.js"],[112853,"show410.js"],[113168,"ball410.js"],[113481,"fussball420.js"],[113906,"farbe420.js"],[114187,"flug430.js"],[114377,"sport430.js"],[114748,"insel440.js"],[115028,"buddel440.js"],[115387,"party450.js"],[115795,"tiere450.js"],[116207,"malbuch460a.js"],[116530,"malbuch460b.js"],[116789,"malbuch460c.js"],[116894,"malkunst590.js"],[117436,"malweihn7180.js"],[117847,"malweihn7230.js"],[118178,"malweich7240.js"],[118722,"malweich7250.js"],[119052,"malszene7260.js"],[119862,"malprofi7590.js"],[120639,"airhockey470.js"],[120916,"zwei480.js"],[120950,"minigolf480.js"],[121227,"schneeball480.js"],[121525,"billard480.js"],[121750,"kissen490.js"],[122096,"gleiter490.js"],[122470,"koch490.js"],[122904,"pxzwei501.js"],[122927,"belohnung311.js"],[123088,"belohnung480.js"],[123171,"einst502.js"],[123212,"pixmal510_bilder.js"],[123524,"pixmal530_bilder.js"],[123646,"pixmal7180_bilder.js"],[123686,"pixmal510.js"],[124288,"druck311.js"],[124470,"zwei580.js"],[124657,"gym550.js"],[124981,"gym550_mathe5.js"],[125249,"gym550_deutsch5.js"],[125453,"gym550_englisch5.js"],[125564,"gym550_nawi5.js"],[125827,"gym550_gesell5.js"],[126061,"gym550_mehr5.js"],[126215,"gym600_mathe6.js"],[126461,"gym600_deutsch6.js"],[126623,"gym600_englisch6.js"],[126776,"gym600_nawi6.js"],[127064,"gym600_gesell6.js"],[127269,"gym630_mathe7.js"],[127550,"gym630_mathe8.js"],[127769,"gym630_deutsch.js"],[128041,"gym630_englisch.js"],[128261,"gym630_nawi7.js"],[128509,"gym630_nawi8.js"],[128749,"gym630_gesell.js"],[129125,"gym630_mehr.js"],[129493,"gym700_5.js"],[130028,"gym700_6a.js"],[130419,"gym700_6b.js"],[130779,"gym720_7a.js"],[131084,"gym720_7b.js"],[131473,"gym720_8a.js"],[131756,"gym720_8b.js"],[132271,"gym730_56.js"],[132488,"gym740_mehr.js"],[132657,"gym740_9.js"],[133043,"gym750_d5.js"],[133172,"gym750_e5.js"],[133378,"gym750_e67.js"],[133473,"gym750_nawi.js"],[133618,"gym750_gesell.js"],[133771,"gym750_mathe.js"],[134042,"gym790_9m.js"],[134354,"gym790_9de.js"],[134793,"gym790_9n.js"],[135206,"gym790_9g.js"],[135593,"gym790_tief.js"],[135887,"gym7100_9.js"],[136065,"gym7130_10m.js"],[136504,"gym7130_10g.js"],[136886,"gym7130_10s.js"],[137105,"k2_610.js"],[137184,"k2_sach610a.js"],[137433,"k2_sach610b.js"],[137928,"k2_deutsch610.js"],[138262,"k2_englisch610.js"],[138427,"k34_650.js"],[138704,"k34_sach650b.js"],[139013,"k34_sach650c.js"],[139442,"k34_deutsch650.js"],[139821,"k34_mehr650.js"],[140493,"lern670.js"],[140569,"werte680.js"],[140991,"kunst680.js"],[141397,"englisch680.js"],[141617,"englisch750.js"],[141815,"kunst690.js"],[141909,"hoeren690.js"],[142051,"werte700.js"],[142321,"kunst700.js"],[142653,"es710.js"],[143108,"mehr710.js"],[143465,"es720.js"],[143977,"mehr730.js"],[144244,"mehr730d.js"],[144348,"mathe740.js"],[144629,"es740.js"],[144713,"es750.js"],[144861,"deutsch740.js"],[145032,"deutsch750.js"],[145248,"spiele760.js"],[145478,"lernen770.js"],[145705,"m4_7100.js"],[145952,"k4_7100.js"],[146315,"musport_7110.js"],[146996,"fit_7130.js"],[147132,"es7130.js"],[147252,"kunst7140.js"],[147296,"lehrplan7140.js"],[147484,"merkblatt7140.js"],[147773,"ratebremse770.js"],[147829,"pixel611.js"],[147865,"px620.js"],[148052,"px_arena.js"],[148445,"px_billard.js"],[148706,"px_koch.js"],[149105,"px_kart.js"],[149465,"px640.js"],[149488,"px_kissen.js"],[149869,"px_autoball.js"],[150164,"px_buddel.js"],[150396,"px_inselab.js"],[150628,"px720.js"],[150747,"px_tennis.js"],[151140,"px_natur.js"],[151704,"px_zweiweg.js"],[152082,"px_takt.js"],[152427,"px_buch.js"],[152802,"px_dorf.js"],[153212,"px_turm770.js"],[153504,"px_schlange770.js"],[153707,"px_bloecke770.js"],[153929,"px_kraft7180.js"],[154380,"px_karriere7180.js"],[154695,"px_tierfreunde7180.js"],[154967,"px_geschichte7180.js"],[155234,"lg800_basis.js"],[155398,"lg800_garten.js"],[155623,"lg800_bahnhof.js"],[155847,"lg800_karte.js"],[156136,"gym800_koord.js"],[156286,"lg810_kombi.js"],[156521,"lg810_buecherei.js"],[156738,"uebung7190.js"],[157024,"uebung7200.js"],[157294,"uebung7210.js"],[157422,"uebung7220.js"],[157724,"uebung7280.js"],[158284,"uebung7281.js"],[158622,"klasse7320.js"],[159140,"klasse7321.js"],[159596,"klasse7322.js"],[159912,"klasse7330.js"],[160210,"klasse7331.js"],[160460,"klasse7332.js"],[160697,"aufg7340.js"],[161131,"neu7340a.js"],[161345,"neu7340b.js"],[161452,"neu7340c.js"],[161594,"lernweg7350.js"],[161690,"lernweg7351.js"],[161844,"lernweg7360.js"],[162003,"kurs7370.js"],[162407,"schreiben7380.js"],[162791,"verkehr7380.js"],[163022,"kl34_7380.js"],[163486,"dicht7390.js"],[163699,"gym7280.js"],[164072,"gym7340.js"],[164219,"gym7341.js"],[164396,"schlitten7280.js"],[164733,"px_comic7290.js"],[164870,"px_comicfig7300.js"],[165179,"px_comicfig7310.js"],[165969,"px_comicfig7320.js"],[166655,"px_kulisse7410.js"],[166868,"px_kulisse7430.js"],[166955,"data_vokabel7420.js"],[167556,"data_vokabel7430.js"],[167801,"vokabel7420.js"],[168039,"reisetag7440.js"],[168153,"bordbuch7440.js"],[168344,"auftrag7440.js"],[168472,"seil7470.js"],[168802,"farbe7470.js"],[169044,"px_party7480.js"],[170029,"frucht7480.js"],[170100,"px_rallye7490.js"],[170585,"px_leucht7490.js"],[170953,"px_turbo7500.js"],[171369,"px_jetpack7500.js"],[171733,"px_flipper7500.js"],[171995,"px_suw7510_kern.js"],[172880,"px_suw7510_gegner.js"],[173257,"px_suw7510_figuren.js"],[173601,"px_suw7510_bild.js"],[174104,"px_suw7510_musik.js"],[174222,"px_suw7510_karte.js"],[174616,"px_suw7520_extra.js"],[174765,"px_suw7510_level.js"],[174906,"px_leg7520_welt.js"],[174966,"px_leg7520_figuren.js"],[175325,"px_leg7520_gegner.js"],[175527,"px_leg7520_kern.js"],[176162,"px_leg7520_bild.js"],[176597,"formen7530.js"],[176778,"lern7530_mathe.js"],[177019,"lern7530_deutsch.js"],[177206,"lern7530_englisch.js"],[177288,"lern7530_sach.js"],[177432,"lern7530_gym5.js"],[177512,"lern7530.js"],[177809,"kv7600_mathe.js"],[178209,"kv7600_deutsch.js"],[178440,"kv7600_englisch.js"],[178550,"kv7600_sach.js"],[178666,"malstart7610.js"],[178834,"einmaleins7620.js"],[179147,"einmaleins7620_aufg.js"],[179369,"einmaleins7620_druck.js"],[179504,"zentrum7630.js"],[179760,"zentrum7630_pm.js"],[179873,"zentrum7630_za.js"],[179967,"zentrum7630_uz.js"],[180065,"zentrum7630_ge.js"],[180148,"zentrum7630_lf.js"],[180246,"mathe7630_mix.js"],[180453,"einmaleins7630.js"],[180592,"zentrum7640.js"],[180781,"zentrum7640_deutsch.js"],[181170,"zentrum7640_sprachen.js"],[181468,"zentrum7640_sach.js"],[181757,"zentrum7640_mehr.js"],[182019,"zentrum7650.js"],[182267,"zentrum7670.js"],[182532,"klasse2_7720a.js"],[182767,"klasse2_7720b.js"],[183070,"klasse2_7720c.js"],[183397,"spiele7650.js"],[183773,"lerntyp7650.js"],[183862,"reise7660.js"],[184335,"flug7660.js"],[184397,"ferien7660.js"],[184752,"schnell7670.js"],[184768,"reise7670.js"],[185028,"hits7680a.js"],[185656,"hits7680b.js"],[186120,"hits7680c.js"],[186473,"hits7680d.js"],[186767,"hits7690a.js"],[186995,"hits7690b.js"],[187198,"hits7690c.js"],[187372,"hits7690d.js"],[187485,"hype7700a.js"],[187866,"hype7700b.js"],[188115,"hype7700c.js"],[188382,"hype7710a.js"],[188506,"hype7710b.js"],[188615,"hype7710c.js"],[188729,"hype7710d.js"],[188842,"hype7710e.js"],[189066,"hype7730a.js"],[189190,"hype7730b.js"],[189317,"hype7730c.js"],[189433,"funkel7560_kern.js"],[189853,"funkel7560_level.js"],[190195,"funkel7560_bild.js"],[190608,"funkel7570_motive.js"],[190871,"funkel7560.js"],[191392,"druck7360.js"],[191505,"freunde.js"],[191642,"start.js"],[191652,null],[191662,null]]};
 var PROBE = (function () { try { throw new Error('probe'); } catch (e) { return String(e.stack || ''); } })();
 var OFF = 0, list = null, cfg = null, crumbs = [], subs = [], busy = false, timer = 0, lastTry = 0, started = Date.now();
 (function () {
@@ -29566,9 +29572,10 @@ const ACCESSORIES = [
 
 
 
-const APP_VERSION = '7.72.0';
+const APP_VERSION = '7.73.0';
 const APP_COPY = '© 2026 Martin Gl.';
 const CHANGELOG = [
+{ v: "7.73.0", d: "19.12.2026", t: ["Drei neue Spiele in echtem 3D bei den Hits 2026, nach den Spielen, die 2025 und 2026 ganz oben standen. Alle laufen ohne Internet.", "Pizza-Laden 3D: Führe deinen eigenen Laden! Pizzen vom Ofen zur Theke tragen, Gäste bedienen und Münzen sammeln. Auf den leuchtenden Feldern baust du aus: mehr tragen, neue Öfen, ein Helfer, Flitze-Schuhe und Tische. Jeder vierte Gast ist ein Rechen-Gast: Anzahl mal Preis richtig rechnen, dann zahlt er doppelt. In Klasse 2 mit den Reihen 2, 5 und 10. 30 Level in drei Läden.", "Eier-Räuber 3D: Hol die Eier vom Zauberbaum in dein Nest, dort schlüpfen die Tiere aus den Wunder-Eiern. Frechdachse stibitzen ungeschlüpfte Eier. Lauf ihnen nach und berühre sie, dann ist das Ei zurück. Mit dem Schild schützt du dein Nest. Wer zuerst die Ziel-Punkte hat, gewinnt. 30 Level auf Wiese, Strand und Schnee.", "Mahjong-Turm 3D: Räum den Turm aus Steinen ab. Zwei freie Steine mit gleicher Form und gleicher Farbe antippen. Pyramide, Zwei Türme, Kreuz, Treppe und Burg in 30 Leveln. Jedes Level ist lösbar, mit Tipp und Mischen.", "Mehr Level in den 3D-Hits, jeweils mit einer neuen Welt: Hungriges Loch 3D hat jetzt 72 Level und das Spielzimmer mit Murmeln, Kuschelbär, Puppenhaus und Riesen-Rakete. Spiral-Turm 3D, Zahlen-Tore 3D, Straßen-Hüpfer 3D, Block-Puzzle 3D, Kugel-Bahn 3D und Würfel-Sprung 3D haben jetzt 50 Level, Schlangen-Arena 3D und Frucht-Schnitt 3D haben 40. Zusammen sind das 92 neue Level.", "Die Hits 2026 haben jetzt 21 Spiele, davon 13 mit Leveln in echtem 3D."] },
 { v: "7.72.0", d: "19.12.2026", t: ["Fünf neue Welten in Lumis Pixel-Abenteuer: Regenbogen-Tal, Roboter-Werkstatt, Herbstwald, Ferieninsel und Märchenland. Zusammen 30 neue Level mit neuen Gegnern, fünf Endgegnern, neuen Sammelsternen und fünf neuen Hüten. Die Welten gibt es in allen Grafik-Stufen: Einfach, Fein, Super fein und Comic.", "So kommst du hin: Tippe auf der Karte oben auf FLUGHAFEN und dann in der Mitte auf NEUE WELTEN. Das erste Level jeder neuen Welt ist sofort offen, auch wenn die alten Welten noch nicht geschafft sind.", "Dieselben fünf Welten gibt es auch in Lumis 3D-Abenteuer: 25 neue 3D-Level mit eigenem Himmel, eigener Landschaft und eigenen Farben. Auch dort sind die neuen Welten sofort offen.", "Klasse 2, Mathe: neue Gruppe Plus-Tricks. Eine Lernseite zeigt sechs Tricks Schritt für Schritt am Zahlenstrahl. Dazu acht Übungen: bis zum Zehner und weiter, erst Zehner dann Einer, Zehner zu Zehnern, plus 9, fast verdoppeln, tauschen und Partner suchen, Ergebnisse prüfen und das Quiz Welcher Plus-Trick passt. Außerdem neu: Zahlenhäuser und Zauberquadrate zum Eintragen.", "Klasse 2, Deutsch: neue Gruppe Klasse 2 Werkstatt mit sechs Übungen: Laut-Detektiv (Qu, Pf, ch, sch, ng, nk, au, ei, eu), Fehlerwörter finden, Lese-Werkstatt mit zwölf neuen Texten, Satzarten und Satzzeichen, Aus groß wird klein (-chen und -lein) und die Erzähl-Werkstatt.", "Klasse 2, Englisch: fünf neue Übungen: Pets, Toys and games, Odd one out, Rhyme time und Let’s talk mit kleinen Gesprächen.", "Klasse 2, Sachunterricht: vier neue Übungen: Frühblüher, Schwimmen und Sinken, Magnet-Forscher und Obst und Gemüse (wo wächst es, wann wird geerntet).", "Zusammen 24 neue Übungen mit je drei Stufen und über 400 neuen Aufgaben, dazu Rechenaufgaben mit immer neuen Zahlen. Viele Formen wechseln sich ab: antippen, eintragen, sortieren, zuordnen, ordnen, Lücken füllen, Wörter schreiben und Tabellen ausfüllen. Nach jeder Antwort erklärt die App die Regel oder den Trick."] },
 { v: "7.71.0", d: "18.12.2026", t: ["Fünf weitere Hype-Spiele in echtem 3D, bei den Hits 2026 in der Spielhalle: Block-Puzzle 3D, Kugel-Bahn 3D, Würfel-Sprung 3D, Frucht-Schnitt 3D und Farb-Eroberung 3D. Zusammen 190 Level, alles ohne Internet.", "Block-Puzzle 3D: Zieh die bunten Steine auf das Brett. Volle Reihen und Spalten lösen sich auf, mehrere auf einmal zählen viel mehr. 40 Level mit immer neuen Formen und vorbelegten Brettern.", "Kugel-Bahn 3D: Lenk die rollende Kugel über schmale Bahnen, Rampen, Treppen und an Schiebern vorbei bis ins Ziel. Sammle drei Sterne, an den Fahnen geht es nach einem Sturz weiter. 40 Level in vier Welten.", "Würfel-Sprung 3D: Der Würfel rennt von selbst, du tippst zum Springen über Stacheln, Blöcke und Treppen. Nach einem Fehler geht es an der letzten Fahne weiter, nach fünf Fehlern am Stück hilft ein Schutzschild. 40 Level.", "Frucht-Schnitt 3D: Wisch durch fliegendes Obst, mach Kombis und lass die Stachel-Kugeln in Ruhe. In der Rechen-Runde wird nur die Melone mit der richtigen Antwort zerschnitten, passend zu Klasse 2 bis 5. 30 Level.", "Farb-Eroberung 3D: Lauf mit deinem Würfel über das Brett, zieh eine Spur und umrunde Land. Zurück im eigenen Land gehört dir alles darin. Das Ziel steht oben in Prozent. 40 Level in vier Welten. In allen fünf Spielen gibt es einmal je Level eine zweite Chance mit einer Lernfrage.", "Fehler behoben im Hungrigen Loch 3D: Wo sich Schatten überlappt haben, hat das Bild geflimmert. Schatten und Bodenschmuck werden jetzt in einem eigenen Durchgang gemalt, das Bild steht ruhig. Dasselbe gilt für die Tupfen in der Schlangen-Arena 3D."] },
 { v: "7.70.0", d: "18.12.2026", t: ["Fünf neue Hype-Spiele in echtem 3D, bei den Hits 2026 in der Spielhalle: Hungriges Loch 3D, Spiral-Turm 3D, Schlangen-Arena 3D, Zahlen-Tore 3D und Straßen-Hüpfer 3D. Zusammen 210 Level, alles ohne Internet.", "Hungriges Loch 3D: Schieb dein Loch durch Stadtpark, Bauernhof, Strand, Stadt und Zuckerland. Alles, was hineinpasst, fällt wirklich in das Loch hinein, und es wächst, bis ganze Häuser verschwinden. 60 Level mit Sternen, Wettrennen gegen andere Löcher und Rechen-Kisten, die Zeit schenken.", "Spiral-Turm 3D: Dreh den Turm, der Ball hüpft durch die Lücken nach unten. Rote Felder sind verboten, drei Etagen am Stück machen den Feuerball. 40 Level in vier Türmen mit Sternen zum Einsammeln.", "Schlangen-Arena 3D: Kugeln fressen, wachsen und den anderen Schlangen ausweichen. Rennt eine andere Schlange in dich hinein, zerfällt sie zu Futter. 30 Level auf der Wiese, im Eis und in der Neon-Nacht.", "Zahlen-Tore 3D: Deine Truppe rennt, und du wählst vor jedem Tor-Paar das bessere Tor, zum Beispiel plus 12 oder mal 2. Mit Plus, Minus, Mal und Geteilt passend zu Klasse 2 bis 5. Nach dem Level steht da, welches Tor besser gewesen wäre. 40 Level.", "Straßen-Hüpfer 3D: über Straßen, auf Baumstämmen über Flüsse und über Gleise bis zur Zielfahne, 40 Level in vier Welten. In allen fünf Spielen gibt es einmal je Level eine zweite Chance mit einer Lernfrage. Die flachen Spiele Loch-Reise, Spiral-Turm und Straßen-Hüpfer bleiben für Geräte ohne 3D-Grafik."] },
@@ -187662,9 +187669,20 @@ const H27_LOCH_WELT = [
 ['Torte', 1.8, 11, B => { B.zyl(0, 0, 0, 1.8, 1.8, .9, 18, '#fff3c4', true, '#ffb4d2'); B.zyl(0, .9, 0, 1.2, 1.2, .8, 16, '#ffe0a0', true, '#ffffff'); for (let k = 0; k < 8; k++) B.kugel(Math.cos(k * .785) * 1.5, 1, Math.sin(k * .785) * 1.5, .18, .18, .18, '#e2453a', 0); B.zyl(0, 1.7, 0, .06, .06, .5, 5, '#5cc0f0'); B.kugel(0, 2.3, 0, .08, .13, .08, '#ffd83a', 0); }],
 ['Pralinen-Turm', 2.3, 15, B => { for (let k = 0; k < 4; k++) { B.zyl(0, k * 1.1, 0, 2.2 - k * .5, 2.2 - k * .5, .7, 14, k % 2 ? '#7a4a2e' : '#5a3422', true); B.zyl(0, k * 1.1 + .7, 0, 2.3 - k * .5, 2.3 - k * .5, .14, 14, '#ffffff', true); } B.kugel(0, 4.7, 0, .4, .4, .4, '#e2453a', 1); }],
 ['Lebkuchenhaus', 3.1, 22, B => { B.kiste(0, 0, 0, 4.4, 3, 3.8, '#b9783e'); B.dach(0, 3, 0, 5.2, 2.4, 4.4, '#ffffff', '#b9783e'); B.kiste(0, 0, 1.92, 1, 1.8, .08, '#7a4a2e'); [-1.4, 1.4].forEach(x => B.kiste(x, 1.4, 1.92, .9, .9, .08, '#fff4a0')); for (let k = 0; k < 6; k++) B.kugel(-2 + k * .8, 3.06, 2.2, .2, .2, .2, ['#e2453a', '#5cc85c', '#ffd83a'][k % 3], 0); }],
-['Zucker-Schloss', 4, 34, B => { B.kiste(0, 0, 0, 5.4, 4, 5.4, '#ffc4dc'); [[-2.7, -2.7], [2.7, -2.7], [-2.7, 2.7], [2.7, 2.7]].forEach(([x, z]) => { B.zyl(x, 0, z, 1, 1, 6, 10, '#fff3c4', true); B.zyl(x, 6, z, 1.3, 0, 2.2, 10, '#ff6aa8'); }); B.zyl(0, 4, 0, 1.5, 1.5, 3.4, 12, '#ffffff', true); B.zyl(0, 7.4, 0, 1.9, 0, 3, 12, '#b57beb'); B.kiste(0, 0, 2.72, 1.6, 2.4, .1, '#b57beb'); }]] }
+['Zucker-Schloss', 4, 34, B => { B.kiste(0, 0, 0, 5.4, 4, 5.4, '#ffc4dc'); [[-2.7, -2.7], [2.7, -2.7], [-2.7, 2.7], [2.7, 2.7]].forEach(([x, z]) => { B.zyl(x, 0, z, 1, 1, 6, 10, '#fff3c4', true); B.zyl(x, 6, z, 1.3, 0, 2.2, 10, '#ff6aa8'); }); B.zyl(0, 4, 0, 1.5, 1.5, 3.4, 12, '#ffffff', true); B.zyl(0, 7.4, 0, 1.9, 0, 3, 12, '#b57beb'); B.kiste(0, 0, 2.72, 1.6, 2.4, .1, '#b57beb'); }]] },
+{ n: 'Spielzimmer', st: 'innen', boden: '#f2d8a8', weg: '#e8c48c', zaun: '#b98a52', dinge: [
+['Murmel', .3, 1, B => { B.kugel(0, .22, 0, .22, .22, .22, '#ffffff', 1); B.kugel(0, .22, 0, .23, .08, .23, '#8fd8ff', 1); }, 1],
+['Bauklotz', .4, 1, B => { B.kiste(0, 0, 0, .5, .5, .5, '#ffffff', '#f2f2f2'); B.zyl(0, .5, 0, .14, .14, .08, 8, '#ffffff'); }, 1],
+['Ball', .7, 2, B => { B.kugel(0, .6, 0, .6, .6, .6, '#ffd23f', 2); B.kugel(0, .6, 0, .61, .2, .61, '#e2453a', 1); }],
+['Kegel', .6, 3, B => { B.zyl(0, 0, 0, .3, .22, .7, 10, '#ffffff', true); B.kugel(0, .95, 0, .26, .3, .26, '#ffffff', 1); B.zyl(0, .62, 0, .25, .25, .1, 10, '#e2453a', true); }],
+['Trommel', 1, 4, B => { B.zyl(0, 0, 0, .8, .8, .9, 14, '#e2453a', true, '#f6f1e2'); B.zyl(0, 0, 0, .84, .84, .1, 14, '#ffd23f', true); B.zyl(0, .8, 0, .84, .84, .1, 14, '#ffd23f', true); }],
+['Kuschelbär', 1.38, 8, B => { B.kugel(0, .9, 0, .95, .9, .85, '#c8905a', 1); B.kugel(0, 2.1, 0, .7, .65, .65, '#c8905a', 1); [-.5, .5].forEach(x => { B.kugel(x, 2.7, 0, .24, .24, .16, '#b07a44', 1); B.kugel(x * 1.9, 1.1, 0, .32, .5, .32, '#b07a44', 1); B.kugel(x * 1.2, .25, .3, .36, .26, .44, '#b07a44', 1); }); B.kugel(0, 2, .56, .28, .22, .2, '#f2dcb8', 1); B.kugel(0, 2.06, .74, .08, .06, .05, '#3a2a20', 0); }],
+['Spielzeug-Lok', 1.75, 9, B => { B.kiste(0, .4, 0, 1.5, 1, 2.9, '#3f8fe0', '#5aa4f0'); B.kiste(0, 1.4, -.8, 1.5, 1.1, 1.2, '#e2453a', '#ffd23f'); B.zyl(0, 1.4, .8, .3, .4, .9, 10, '#3a3a44'); [[-.8, -.9], [.8, -.9], [-.8, .9], [.8, .9]].forEach(([x, z]) => B.kugel(x, .45, z, .16, .45, .45, '#3a3a44', 1)); }],
+['Schaukelpferd', 2.2, 14, B => { B.kiste(0, .9, 0, .9, 1, 2.6, '#f6e6c8', '#fff4dc'); B.kiste(0, 1.9, 1.3, .7, 1.5, .8, '#f6e6c8'); B.kiste(0, 2.9, 1.7, .6, .6, 1.1, '#f6e6c8'); B.kiste(0, 1.9, .95, .2, 1.6, .2, '#b8553a'); [[-.3, 1], [.3, 1], [-.3, -1], [.3, -1]].forEach(([x, z]) => B.kiste(x, .2, z, .2, .8, .2, '#e8d4ac')); [-.5, .5].forEach(x => B.kiste(x, 0, 0, .16, .2, 3.6, '#e2453a')); B.kiste(0, 1.9, -.2, 1, .12, .9, '#3f8fe0'); }],
+['Puppenhaus', 3.1, 24, B => { B.kiste(0, 0, 0, 4.4, 3, 3.6, '#ffe0ec'); B.dach(0, 3, 0, 5, 2.2, 4.2, '#e2453a', '#ffe0ec'); B.kiste(0, 0, 1.82, .9, 1.7, .08, '#b8553a'); [-1.3, 1.3].forEach(x => B.kiste(x, 1.4, 1.82, .8, .8, .06, '#8fd8ff')); B.zyl(1.4, 4, -.6, .3, .3, 1.4, 6, '#b98a52'); }],
+['Riesen-Rakete', 4, 34, B => { B.zyl(0, 0, 0, 1.5, 1.5, 6, 14, '#f6f1e2', true); B.zyl(0, 6, 0, 1.5, 0, 2.6, 14, '#e2453a', true); B.zyl(0, 0, 0, 2.2, 1.5, 1.2, 14, '#3f8fe0', true); [0, 1, 2, 3].forEach(k => B.mit(0, 0, 0, k * 1.571, 0, 0, 1, 1, 1, () => B.kiste(2.2, 0, 0, 1.8, 2.6, .2, '#e2453a'))); B.kugel(0, 4.4, 1.4, .6, .6, .2, '#8fd8ff', 1); }]] }
 ];
-const H27_LOCH_MAX = 60;
+const H27_LOCH_MAX = 72;
 
 function h27LochLevel(lv) {
 const wi = Math.floor((lv - 1) / 12) % H27_LOCH_WELT.length, W = H27_LOCH_WELT[wi], k = (lv - 1) % 12, z = h27Zufall(7700 + lv * 977);
@@ -187726,7 +187744,7 @@ if (L.wi === 2) { B.boden(-a, a, -a, -h - 5, .01, G3.hell('#3fa8dc', .8)); B.bod
 for (let i = 0; i < 26; i++) B.scheibe((zf() * 2 - 1) * h * .92, .012, (zf() * 2 - 1) * h * .92, 1.2 + zf() * 2.4, 10, G3.hell(W.boden, i % 2 ? 1.05 : .95));
 B.boden(-1.3, 1.3, -h, h, .022, W.weg); B.boden(-h, h, -1.3, 1.3, .022, W.weg); B.scheibe(0, .026, 0, 2.6, 20, W.weg);
 
-const [tx, tz, tr] = L.teich, wf = G3.hell(['#5cb8ea', '#5cb8ea', '#4fc4e0', '#dfe3ea', '#ff9ccc'][L.wi], .8);
+const [tx, tz, tr] = L.teich, wf = G3.hell(['#5cb8ea', '#5cb8ea', '#4fc4e0', '#dfe3ea', '#ff9ccc', '#7ab8f0'][L.wi], .8);
 B.scheibe(tx, .03, tz, tr + .4, 24, G3.hell(W.weg, .86)); B.scheibe(tx, .038, tz, tr, 24, wf); B.scheibe(tx - tr * .25, .046, tz - tr * .2, tr * .45, 14, G3.hell(wf, 1.12)); B.scheibe(tx + tr * .4, .046, tz + tr * .35, tr * .2, 10, G3.hell(wf, 1.12));
 if (L.wi === 1) for (let i = 0; i < 4; i++) { const fx = (zf() * 2 - 1) * h * .7, fz = (zf() * 2 - 1) * h * .7, fw = 3 + zf() * 3, ft = 3 + zf() * 3; for (let k = 0; k < 6; k++) B.boden(fx - fw, fx + fw, fz - ft + k * ft / 3, fz - ft + (k + .55) * ft / 3, .014, G3.hell('#a87840', .8)); }
 if (L.wi === 2) for (let i = 0; i < 9; i++) { const fx = (zf() * 2 - 1) * h * .85, fz = (zf() * 2 - 1) * h * .85, f = ['#ff6a5a', '#3f8fe0', '#ffd83a', '#5cc85c'][i % 4]; B.boden(fx - .9, fx + .9, fz - .5, fz + .5, .014, G3.hell(f, .8)); B.boden(fx - .9, fx + .9, fz - .12, fz + .12, .018, G3.hell('#ffffff', .85)); }
@@ -187842,7 +187860,7 @@ D.mal(netz[o.t], o.x, o.y, o.z, o.ry, 1, W.dinge[o.t][4] ? { tint: H27_BUNT[o.ti
 if (kisten) kisten.k.forEach((c, i) => { D.mal(M.kiste, c.x, c.y, c.z, i, 1, undefined, c.f >= 0 ? Math.min(1.2, c.f * 4) : 0); D.setze(schilder[i], c.x, c.y + 1.5, c.z); if (c.f >= 0) schilder[i].hidden = true; });
 });
 }
-FUN_GAMES.loch3d = { c: 'hits26', vorn: 1, t: 'Hungriges Loch 3D', d: 'Neu in echtem 3D: Schieb dein Loch durch Park, Bauernhof, Strand, Stadt und Zuckerland. Alles, was hineinpasst, plumpst hinein, und dein Loch wächst, bis ganze Häuser verschwinden! 60 Level mit Sternen, Wettrennen gegen andere Löcher und Rechen-Kisten.', i: '🕳️' };
+FUN_GAMES.loch3d = { c: 'hits26', vorn: 1, t: 'Hungriges Loch 3D', d: 'Neu in echtem 3D: Schieb dein Loch durch Park, Bauernhof, Strand, Stadt, Zuckerland und Spielzimmer. Alles, was hineinpasst, plumpst hinein, und dein Loch wächst, bis ganze Häuser verschwinden! 72 Level mit Sternen, Wettrennen gegen andere Löcher und Rechen-Kisten.', i: '🕳️' };
 FUN_IMPL.loch3d = h27Loch;
 
 /*@@src hype7700b.js@@*/
@@ -187855,15 +187873,16 @@ FUN_IMPL.loch3d = h27Loch;
 
 
 
-const H27_TURM_MAX = 40, H27_TURM_GAP = 3.2;
+const H27_TURM_MAX = 50, H27_TURM_GAP = 3.2;
 const H27_TURM_WELT = [
 { n: 'Bonbon-Turm', st: 'bogen', unten: '#ffd6ec', fest: ['#ff8ac0', '#ffb4d2'], saeule: ['#ffffff', '#ffe0ee'], ball: '#3f8fe0', wolke: '#ffffff' },
 { n: 'Meeres-Turm', st: 'see', unten: '#2f86c8', fest: ['#2fb8c8', '#58d0d8'], saeule: ['#f6f1e2', '#e8dcc0'], ball: '#ffd83a', wolke: '#e8f8ff' },
 { n: 'Vulkan-Turm', st: 'insel', unten: '#7a2a2a', fest: ['#8a6a5a', '#a07a64'], saeule: ['#4a3a3a', '#5a4644'], ball: '#5cc0f0', wolke: '#ffc890' },
-{ n: 'Sternen-Turm', st: 'nacht', unten: '#141a4a', fest: ['#6a5ad8', '#8474f0'], saeule: ['#2a2f6a', '#3a408a'], ball: '#5cf2a8', wolke: '#8090d0' }
+{ n: 'Sternen-Turm', st: 'nacht', unten: '#141a4a', fest: ['#6a5ad8', '#8474f0'], saeule: ['#2a2f6a', '#3a408a'], ball: '#5cf2a8', wolke: '#8090d0' },
+{ n: 'Dschungel-Turm', st: 'wald', unten: '#3f8a5a', fest: ['#58b86a', '#7ad088'], saeule: ['#8a5a2e', '#a06a3a'], ball: '#ff9b26', wolke: '#dff2e0' }
 ];
 function h27TurmLevel(lv) {
-const z = h27Zufall(8800 + lv * 313), wi = Math.floor((lv - 1) / 10) % 4, n = Math.min(32, 9 + Math.floor(lv * .6)), ringe = [];
+const z = h27Zufall(8800 + lv * 313), wi = Math.floor((lv - 1) / 10) % H27_TURM_WELT.length, n = Math.min(32, 9 + Math.floor(lv * .6)), ringe = [];
 for (let i = 0; i < n; i++) {
 const typ = Array(12).fill(1), letzter = i === n - 1;
 if (!letzter) {
@@ -187879,7 +187898,7 @@ return { lv, wi, W: H27_TURM_WELT[wi], n, ringe };
 }
 function h27Turm(stage) {
 h27Start(stage, 'spirale3d', 'Der Ball hüpft von allein. Wisch nach links oder rechts und dreh den Turm, damit der Ball durch die Lücken nach unten fällt. Rote Felder sind verboten! Fällt der Ball durch drei Etagen am Stück, wird er zum Feuerball und zerschlägt die nächste Etage. Sammle unterwegs die drei Sterne.',
-H27_TURM_MAX, h27TurmSpiel, lv => H27_TURM_WELT[Math.floor((lv - 1) / 10) % 4].n);
+H27_TURM_MAX, h27TurmSpiel, lv => H27_TURM_WELT[Math.floor((lv - 1) / 10) % H27_TURM_WELT.length].n);
 }
 function h27TurmSpiel(stage, lv) {
 if (!FUN) return;
@@ -187954,28 +187973,29 @@ D.mal(M.ball, 0, y - quetsch * .1, RB, t * 4, 1 + quetsch * .14, { tint: feuer ?
 if (feuer && Math.random() < dt * 40) D.teile.push({ x: (Math.random() - .5) * .3, y: y + .2, z: RB, vx: 0, vy: 2.5, vz: 0, s: .09, f: Math.random() < .5 ? '#ff7a1f' : '#ffd83a', t: .4 });
 });
 }
-FUN_GAMES.spirale3d = { c: 'hits26', vorn: 1, t: 'Spiral-Turm 3D', d: 'Neu in echtem 3D: Dreh den Turm und lass den Ball durch die Lücken nach unten hüpfen. Rote Felder sind verboten, drei Etagen am Stück machen den Feuerball! 40 Level in vier Türmen, mit Sternen zum Einsammeln.', i: '🌀' };
+FUN_GAMES.spirale3d = { c: 'hits26', vorn: 1, t: 'Spiral-Turm 3D', d: 'Neu in echtem 3D: Dreh den Turm und lass den Ball durch die Lücken nach unten hüpfen. Rote Felder sind verboten, drei Etagen am Stück machen den Feuerball! 50 Level in fünf Türmen, mit Sternen zum Einsammeln.', i: '🌀' };
 FUN_IMPL.spirale3d = h27Turm;
 
 
 
 
 
-const H27_SCHL_MAX = 30;
+const H27_SCHL_MAX = 40;
 const H27_SCHL_WELT = [
 { n: 'Wiesen-Arena', st: 'tag', boden: ['#8ed06c', '#84c862'], aussen: '#5a9a4a', rand: '#f6f1e2' },
 { n: 'Eis-Arena', st: 'nordsee', boden: ['#dcf2fa', '#c6e8f6'], aussen: '#8fbcd4', rand: '#3f8fe0' },
-{ n: 'Neon-Arena', st: 'nacht', boden: ['#1e2450', '#272e62'], aussen: '#10142e', rand: '#5cf2a8' }
+{ n: 'Neon-Arena', st: 'nacht', boden: ['#1e2450', '#272e62'], aussen: '#10142e', rand: '#5cf2a8' },
+{ n: 'Wüsten-Arena', st: 'insel', boden: ['#f2d9a0', '#e8cb8c'], aussen: '#c89a58', rand: '#b8553a' }
 ];
 const H27_SCHL_FARBE = ['#3f8fe0', '#e2453a', '#ff9b26', '#a46bff', '#ff6aa8', '#2fb8c8', '#ffd23f', '#f6f1e2'];
 const H27_FUTTER = [[1, .35, .3], [1, .75, .2], [1, .95, .35], [.4, .9, .45], [.35, .7, 1], [.8, .5, 1]];
 function h27SchlLevel(lv) {
-const wi = Math.floor((lv - 1) / 10) % 3;
+const wi = Math.floor((lv - 1) / 10) % H27_SCHL_WELT.length;
 return { lv, wi, W: H27_SCHL_WELT[wi], RA: Math.min(44, 25 + lv * .65), ziel: Math.min(150, 20 + lv * 4), bots: Math.min(7, 2 + Math.floor(lv / 3)), futter: Math.min(150, 80 + lv * 3), klug: Math.min(1, lv / 24), treffer: lv <= 10 ? 1 : lv <= 20 ? 2 : 3 };
 }
 function h27Schlange(stage) {
 h27Start(stage, 'schlange3d', 'Zieh mit dem Finger, deine Schlange kriecht in diese Richtung. Friss die bunten Kugeln, dann wirst du länger. Pass auf: Stößt dein Kopf gegen eine andere Schlange, ist die Runde vorbei. Stößt eine andere Schlange mit dem Kopf gegen dich, zerfällt sie zu Futter!',
-H27_SCHL_MAX, h27SchlSpiel, lv => H27_SCHL_WELT[Math.floor((lv - 1) / 10) % 3].n);
+H27_SCHL_MAX, h27SchlSpiel, lv => H27_SCHL_WELT[Math.floor((lv - 1) / 10) % H27_SCHL_WELT.length].n);
 }
 function h27SchlSpiel(stage, lv) {
 if (!FUN) return;
@@ -188089,7 +188109,7 @@ if (S === chef && alle.length > 1) D.mal(M.krone, S.x, r * 2.1 + Math.sin(t * 4)
 });
 });
 }
-FUN_GAMES.schlange3d = { c: 'hits26', vorn: 1, t: 'Schlangen-Arena 3D', d: 'Neu in echtem 3D: Friss die bunten Kugeln und werde die längste Schlange der Arena! Wer mit dem Kopf gegen eine andere Schlange stößt, scheidet aus. 30 Level auf der Wiese, im Eis und in der Neon-Nacht.', i: '🐍' };
+FUN_GAMES.schlange3d = { c: 'hits26', vorn: 1, t: 'Schlangen-Arena 3D', d: 'Neu in echtem 3D: Friss die bunten Kugeln und werde die längste Schlange der Arena! Wer mit dem Kopf gegen eine andere Schlange stößt, scheidet aus. 40 Level auf der Wiese, im Eis, in der Neon-Nacht und in der Wüste.', i: '🐍' };
 FUN_IMPL.schlange3d = h27Schlange;
 
 /*@@src hype7700c.js@@*/
@@ -188102,17 +188122,18 @@ FUN_IMPL.schlange3d = h27Schlange;
 
 
 
-const H27_TORE_MAX = 40;
+const H27_TORE_MAX = 50;
 const H27_TORE_WELT = [
 { n: 'Wiesen-Bahn', st: 'tag', bahn: ['#f2e6c0', '#e8d8a8'], seite: '#8ed06c', rand: '#f6f1e2' },
 { n: 'Wüsten-Bahn', st: 'insel', bahn: ['#f6d9a0', '#eccb8c'], seite: '#d8a868', rand: '#b8553a' },
 { n: 'Eis-Bahn', st: 'nordsee', bahn: ['#eaf8ff', '#d4eefa'], seite: '#b8dcee', rand: '#3f8fe0' },
-{ n: 'Sternen-Bahn', st: 'nacht', bahn: ['#3a408a', '#32387a'], seite: '#141a3a', rand: '#5cf2a8' }
+{ n: 'Sternen-Bahn', st: 'nacht', bahn: ['#3a408a', '#32387a'], seite: '#141a3a', rand: '#5cf2a8' },
+{ n: 'Kristall-Bahn', st: 'bogen', bahn: ['#f4e0ff', '#e8ccfa'], seite: '#c8a0e8', rand: '#ff6aa8' }
 ];
 const h27TorText = o => ({ p: '+ ', m: '− ', x: '· ', d: ': ' })[o.k] + h26Zahl(o.w);
 const h27TorRechne = (o, n) => o.k === 'p' ? n + o.w : o.k === 'm' ? n - o.w : o.k === 'x' ? n * o.w : n / o.w;
 function h27ToreLevel(lv, kl) {
-const z = h27Zufall(9900 + lv * 211 + kl * 7), wi = Math.floor((lv - 1) / 10) % 4, nTore = Math.min(9, 4 + Math.floor((lv + 2) / 5)), max = kl <= 2 ? 100 : kl === 3 ? 1000 : 10000;
+const z = h27Zufall(9900 + lv * 211 + kl * 7), wi = Math.floor((lv - 1) / 10) % H27_TORE_WELT.length, nTore = Math.min(9, 4 + Math.floor((lv + 2) / 5)), max = kl <= 2 ? 100 : kl === 3 ? 1000 : 10000;
 const start = kl <= 2 ? z.int(2, 6) : kl === 3 ? z.int(3, 12) : z.int(5, 20), E = [];
 let P = new Set([start]), d = 16;
 const paar = () => {
@@ -188149,7 +188170,7 @@ return { lv, kl, wi, W: H27_TORE_WELT[wi], start, E, best, boss, lang: d + 6, te
 }
 function h27Tore(stage) {
 h27Start(stage, 'tore3d', 'Deine Truppe rennt von allein. Wisch nach links oder rechts und lauf durch das bessere Tor: <b>+ 12</b> oder <b>· 2</b>? Rechne nach, welches Tor deine Truppe größer macht! Weich den roten Walzen aus. Am Ende wartet ein Turm: Deine Truppe muss mindestens so groß sein wie seine Zahl. Die Zahlen passen zu deiner Klasse.',
-H27_TORE_MAX, h27ToreSpiel, lv => H27_TORE_WELT[Math.floor((lv - 1) / 10) % 4].n);
+H27_TORE_MAX, h27ToreSpiel, lv => H27_TORE_WELT[Math.floor((lv - 1) / 10) % H27_TORE_WELT.length].n);
 }
 function h27ToreSpiel(stage, lv) {
 if (!FUN) return;
@@ -188230,23 +188251,24 @@ zeig(h26Zahl(Math.round(gezeigt)), 'ich', x, 2.4 + Math.min(1, m / 30) * .5, pz 
 for (; en < etik.length; en++) etik[en].hidden = true;
 });
 }
-FUN_GAMES.tore3d = { c: 'hits26', vorn: 1, t: 'Zahlen-Tore 3D', d: 'Neu in echtem 3D: Deine Truppe rennt los, und du wählst vor jedem Tor-Paar das bessere Tor. Plus, Minus, Mal und Geteilt, passend zu Klasse 2 bis 5. Am Ende wartet ein Turm! 40 Level auf vier Bahnen, mit einer Liste, welches Tor besser gewesen wäre.', i: '🚪' };
+FUN_GAMES.tore3d = { c: 'hits26', vorn: 1, t: 'Zahlen-Tore 3D', d: 'Neu in echtem 3D: Deine Truppe rennt los, und du wählst vor jedem Tor-Paar das bessere Tor. Plus, Minus, Mal und Geteilt, passend zu Klasse 2 bis 5. Am Ende wartet ein Turm! 50 Level auf fünf Bahnen, mit einer Liste, welches Tor besser gewesen wäre.', i: '🚪' };
 FUN_IMPL.tore3d = h27Tore;
 
 
 
 
 
-const H27_STR_MAX = 40;
+const H27_STR_MAX = 50;
 const H27_STR_WELT = [
 { n: 'Dorf', st: 'tag', gras: ['#8ed06c', '#84c862'], strasse: '#5a6270', wasser: '#4fb0e0', baum: 0 },
 { n: 'Winterwald', st: 'nordsee', gras: ['#f4fbff', '#e2f2fa'], strasse: '#6a7482', wasser: '#7fc8e8', baum: 1 },
 { n: 'Wüste', st: 'tag', gras: ['#f2d9a0', '#e8cb8c'], strasse: '#6a5a52', wasser: '#3fa8c0', baum: 2 },
-{ n: 'Nacht-Stadt', st: 'nacht', gras: ['#2e3a6a', '#28335e'], strasse: '#1c2140', wasser: '#2a48a8', baum: 3 }
+{ n: 'Nacht-Stadt', st: 'nacht', gras: ['#2e3a6a', '#28335e'], strasse: '#1c2140', wasser: '#2a48a8', baum: 3 },
+{ n: 'Blumen-Land', st: 'bogen', gras: ['#a8e08a', '#9cd67e'], strasse: '#7a6a8a', wasser: '#6ac8f0', baum: 0 }
 ];
 const H27_AUTOFARBE = [[1, .4, .35], [.4, .65, 1], [1, .85, .3], [.6, .9, .55], [1, 1, 1], [1, .6, .85]];
 function h27StrLevel(lv) {
-const z = h27Zufall(6600 + lv * 419), wi = Math.floor((lv - 1) / 10) % 4, N = Math.min(60, 18 + Math.floor(lv * 1.2)), schwer = Math.min(1, lv / 36), reihen = [{ art: 'gras', hind: [] }, { art: 'gras', hind: [] }];
+const z = h27Zufall(6600 + lv * 419), wi = Math.floor((lv - 1) / 10) % H27_STR_WELT.length, N = Math.min(60, 18 + Math.floor(lv * 1.2)), schwer = Math.min(1, lv / 36), reihen = [{ art: 'gras', hind: [] }, { art: 'gras', hind: [] }];
 while (reihen.length < N) {
 const w = z(), n = z.int(1, lv < 5 ? 2 : 3);
 if (w < .5) for (let j = 0; j < n && reihen.length < N; j++) { const lang = z() < .25 + schwer * .15 ? 2.6 : 1.7, abst = lang + 4.2 + z() * 3 - schwer * 1.2, anz = Math.max(2, Math.floor(30 / abst)); reihen.push({ art: 'strasse', dir: z() < .5 ? -1 : 1, v: 1.6 + z() * 1.4 + schwer * 1.6, lang, span: anz * abst, anz, vers: z() * 20, farbe: z.int(0, 5) }); }
@@ -188264,7 +188286,7 @@ return { lv, wi, W: H27_STR_WELT[wi], N, reihen };
 }
 function h27Strasse(stage) {
 h27Start(stage, 'strasse3d', 'Tipp auf das Bild, dann hüpft dein Pinguin ein Feld nach vorn. Wisch nach links, rechts oder unten für die anderen Richtungen. Warte an der Straße auf eine Lücke, reite auf dem Fluss auf den Baumstämmen und achte am Gleis auf das rote Blinklicht. Sammle die drei Sterne bis zur Zielfahne!',
-H27_STR_MAX, h27StrSpiel, lv => H27_STR_WELT[Math.floor((lv - 1) / 10) % 4].n);
+H27_STR_MAX, h27StrSpiel, lv => H27_STR_WELT[Math.floor((lv - 1) / 10) % H27_STR_WELT.length].n);
 }
 function h27StrSpiel(stage, lv) {
 if (!FUN) return;
@@ -188351,7 +188373,7 @@ if (r.stern !== undefined && !r.geholt) D.mal(M.stern, r.stern, .75 + Math.sin(t
 if (platsch <= 0 || Math.sin(t * 30) > 0) { h26MaskMal(D, mask, ax, ay + (RZ[Math.round(ar)] && RZ[Math.round(ar)].art === 'fluss' && hop >= 1 ? .3 : 0), -ar, ry, .5, hop < 1 ? 1 : 0, 0); G.schatten(ax, RZ[Math.round(ar)] && RZ[Math.round(ar)].art === 'fluss' ? .32 : .01, -ar, .3 - ay * .2, .4); }
 });
 }
-FUN_GAMES.strasse3d = { c: 'hits26', vorn: 1, t: 'Straßen-Hüpfer 3D', d: 'Neu in echtem 3D: Hüpf mit deinem Pinguin über Straßen, auf Baumstämmen über Flüsse und über Gleise bis zur Zielfahne. 40 Level durch Dorf, Winterwald, Wüste und Nacht-Stadt, mit drei Sternen je Level.', i: '🐧' };
+FUN_GAMES.strasse3d = { c: 'hits26', vorn: 1, t: 'Straßen-Hüpfer 3D', d: 'Neu in echtem 3D: Hüpf mit deinem Pinguin über Straßen, auf Baumstämmen über Flüsse und über Gleise bis zur Zielfahne. 50 Level durch Dorf, Winterwald, Wüste, Nacht-Stadt und Blumen-Land, mit drei Sternen je Level.', i: '🐧' };
 FUN_IMPL.strasse3d = h27Strasse;
 
 
@@ -188371,7 +188393,7 @@ if (typeof BLW_FUN_ID !== 'undefined') Object.assign(BLW_FUN_ID, { loch3d: 'gesc
 
 
 
-const H27_BLOCK_MAX = 40;
+const H27_BLOCK_MAX = 50;
 
 const H27_BLOCK_FORM = [
 [[[0, 0]], 1], [[[0, 0], [1, 0]], 1], [[[0, 0], [0, 1]], 1], [[[0, 0], [1, 0], [2, 0]], 1], [[[0, 0], [0, 1], [0, 2]], 1],
@@ -188385,7 +188407,8 @@ const H27_BLOCK_WELT = [
 { n: 'Holz-Tisch', st: 'brett', feld: ['#b48e62', '#a88156'], rahmen: '#7a4a26' },
 { n: 'Eis-Tisch', st: 'nordsee', feld: ['#4f86b4', '#5a92c0'], rahmen: '#dff2fa' },
 { n: 'Nacht-Tisch', st: 'nacht', feld: ['#2a2f6a', '#32387a'], rahmen: '#5cf2a8' },
-{ n: 'Bonbon-Tisch', st: 'bogen', feld: ['#b8689a', '#c474a6'], rahmen: '#fff3c4' }
+{ n: 'Bonbon-Tisch', st: 'bogen', feld: ['#b8689a', '#c474a6'], rahmen: '#fff3c4' },
+{ n: 'Wald-Tisch', st: 'wald', feld: ['#4f8a5a', '#5a9666'], rahmen: '#f6e6b0' }
 ];
 function h27BlockLevel(lv) {
 const z = h27Zufall(5100 + lv * 173), feld = Array(64).fill(0), n = Math.min(20, 3 + Math.floor(lv * .5));
@@ -188395,13 +188418,13 @@ feld[r * 8 + c] = 9; let a = 0, b = 0; for (let k = 0; k < 8; k++) { if (feld[r 
 if (a > 5 || b > 5) feld[r * 8 + c] = 0; else i++;
 }
 const ziel = Math.min(300, 80 + lv * 8), p3 = Math.round(ziel / (lv < 3 ? 4.2 : lv < 12 ? 6 : 8));
-return { lv, wi: Math.floor((lv - 1) / 10) % 4, feld, ziel, p3, p2: Math.round(p3 * 1.35), formen: H27_BLOCK_FORM.map((f, i) => i).filter(i => H27_BLOCK_FORM[i][1] <= lv) };
+return { lv, wi: Math.floor((lv - 1) / 10) % H27_BLOCK_WELT.length, feld, ziel, p3, p2: Math.round(p3 * 1.35), formen: H27_BLOCK_FORM.map((f, i) => i).filter(i => H27_BLOCK_FORM[i][1] <= lv) };
 }
 const h27BlockPasst = (feld, f, c, r) => H27_BLOCK_FORM[f][0].every(([x, y]) => c + x >= 0 && c + x < 8 && r + y >= 0 && r + y < 8 && !feld[(r + y) * 8 + c + x]);
 function h27BlockPlatz(feld, f) { for (let r = 0; r < 8; r++) for (let c = 0; c < 8; c++) if (h27BlockPasst(feld, f, c, r)) return [c, r]; return null; }
 function h27Block(stage) {
 h27Start(stage, 'block3d', 'Unten liegen drei Teile. Zieh ein Teil mit dem Finger auf das Feld und lass los. Ist eine Reihe oder Spalte ganz voll, verschwindet sie und gibt viele Punkte. Zwei Reihen auf einmal zählen vierfach! Passt kein Teil mehr, bekommst du zweimal je Level neue Teile. Danach ist die Runde vorbei. Plane also vor, wo Platz bleiben soll.',
-H27_BLOCK_MAX, h27BlockSpiel, lv => H27_BLOCK_WELT[Math.floor((lv - 1) / 10) % 4].n);
+H27_BLOCK_MAX, h27BlockSpiel, lv => H27_BLOCK_WELT[Math.floor((lv - 1) / 10) % H27_BLOCK_WELT.length].n);
 }
 function h27BlockSpiel(stage, lv) {
 if (!FUN) return;
@@ -188477,7 +188500,7 @@ FORM[tl.f][0].forEach(([x, y]) => D.mal(M.block, zieh.x + x - (w - 1) / 2, 1, zi
 }
 });
 }
-FUN_GAMES.block3d = { c: 'hits26', vorn: 1, t: 'Block-Puzzle 3D', d: 'Neu in echtem 3D: Zieh die bunten Teile auf das Feld. Volle Reihen und Spalten verschwinden, mehrere auf einmal zählen vielfach. 40 Level auf vier Tischen, mit Sternen für kluges Planen.', i: '🧩' };
+FUN_GAMES.block3d = { c: 'hits26', vorn: 1, t: 'Block-Puzzle 3D', d: 'Neu in echtem 3D: Zieh die bunten Teile auf das Feld. Volle Reihen und Spalten verschwinden, mehrere auf einmal zählen vielfach. 50 Level auf fünf Tischen, mit Sternen für kluges Planen.', i: '🧩' };
 FUN_IMPL.block3d = h27Block;
 
 /*@@src hype7710b.js@@*/
@@ -188486,15 +188509,16 @@ FUN_IMPL.block3d = h27Block;
 
 
 
-const H27_KUGEL_MAX = 40;
+const H27_KUGEL_MAX = 50;
 const H27_KUGEL_WELT = [
 { n: 'Wolken-Bahn', st: 'tag', unten: '#bfe6ff', bahn: ['#ffd9a0', '#ffc878'], seite: '#d89a50', ball: '#3f8fe0', deko: '#ffffff' },
 { n: 'Dschungel-Bahn', st: 'wald', unten: '#3f8a5a', bahn: ['#d8ec9a', '#c4de84'], seite: '#7a9a4a', ball: '#ffd23f', deko: '#4c9a50' },
 { n: 'Eis-Bahn', st: 'nordsee', unten: '#9fd0ea', bahn: ['#f2fbff', '#d6eef8'], seite: '#8fc0dc', ball: '#e2453a', deko: '#e8f8ff' },
-{ n: 'Sternen-Bahn', st: 'nacht', unten: '#141a4a', bahn: ['#6a72d8', '#5a62c4'], seite: '#3a408a', ball: '#ff6aa8', deko: '#8090d0' }
+{ n: 'Sternen-Bahn', st: 'nacht', unten: '#141a4a', bahn: ['#6a72d8', '#5a62c4'], seite: '#3a408a', ball: '#ff6aa8', deko: '#8090d0' },
+{ n: 'Abendrot-Bahn', st: 'insel', unten: '#f0a070', bahn: ['#fff0d0', '#ffe0b0'], seite: '#d89060', ball: '#3fae8a', deko: '#ffe6c8' }
 ];
 function h27KugelLevel(lv) {
-const z = h27Zufall(4300 + lv * 257), wi = Math.floor((lv - 1) / 10) % 4, schwer = Math.min(1, lv / 34), P = [], H = [], S = [], CP = [];
+const z = h27Zufall(4300 + lv * 257), wi = Math.floor((lv - 1) / 10) % H27_KUGEL_WELT.length, schwer = Math.min(1, lv / 34), P = [], H = [], S = [], CP = [];
 let zz = 0, x = 0, y = 0;
 const platte = (lang, breit, o) => { const p = Object.assign({ z0: zz, z1: zz - lang, x0: x - breit / 2, x1: x + breit / 2, y, st: 0 }, o || {}); P.push(p); zz -= lang; return p; };
 const merk = () => CP.push({ x, y, z: zz - 1.2 });
@@ -188518,7 +188542,7 @@ return { lv, wi, W: H27_KUGEL_WELT[wi], P, H, S, CP, lang: -zz, tempo: 7 + schwe
 }
 function h27Kugel(stage) {
 h27Start(stage, 'kugel3d', 'Die Kugel rollt von allein nach vorn. Wisch nach links oder rechts und lenke sie über die Bahn. Fall nicht von den schmalen Stegen, nimm die Sprungschanzen mit Schwung und weich den roten Hindernissen aus. Du hast drei Herzen. Sammle unterwegs die drei Sterne!',
-H27_KUGEL_MAX, h27KugelSpiel, lv => H27_KUGEL_WELT[Math.floor((lv - 1) / 10) % 4].n);
+H27_KUGEL_MAX, h27KugelSpiel, lv => H27_KUGEL_WELT[Math.floor((lv - 1) / 10) % H27_KUGEL_WELT.length].n);
 }
 function h27KugelSpiel(stage, lv) {
 if (!FUN) return;
@@ -188585,7 +188609,7 @@ const p = unter(); if (p && y - RB - hoehe(p) < 5 && y - RB >= hoehe(p) - .2) G.
 if (schutz <= 0 || Math.sin(t * 26) > 0) D.mal(M.ball, x, y, z, 0, 1, { glanz: 1 }, -roll / RB);
 });
 }
-FUN_GAMES.kugel3d = { c: 'hits26', vorn: 1, t: 'Kugel-Bahn 3D', d: 'Neu in echtem 3D: Lenke die rollende Kugel über schmale Stege, versetzte Platten und Sprungschanzen hoch über den Wolken. Rote Hindernisse umfahren, Sterne sammeln! 40 Level auf vier Bahnen.', i: '🔵' };
+FUN_GAMES.kugel3d = { c: 'hits26', vorn: 1, t: 'Kugel-Bahn 3D', d: 'Neu in echtem 3D: Lenke die rollende Kugel über schmale Stege, versetzte Platten und Sprungschanzen hoch über den Wolken. Rote Hindernisse umfahren, Sterne sammeln! 50 Level auf fünf Bahnen.', i: '🔵' };
 FUN_IMPL.kugel3d = h27Kugel;
 
 /*@@src hype7710c.js@@*/
@@ -188594,15 +188618,16 @@ FUN_IMPL.kugel3d = h27Kugel;
 
 
 
-const H27_WUERFEL_MAX = 40, H27_WJ = 11.2, H27_WG = 36;
+const H27_WUERFEL_MAX = 50, H27_WJ = 11.2, H27_WG = 36;
 const H27_WUERFEL_WELT = [
 { n: 'Neon-Stadt', st: 'nacht', boden: ['#2f3578', '#383f8a'], block: '#3f8fe0', spitze: '#ff6aa8', ich: '#ffd23f', fern: ['#3a408a', '#4a52a8', '#5cf2a8'] },
 { n: 'Bonbon-Tal', st: 'bogen', boden: ['#ff9ccc', '#ffb0d8'], block: '#b57beb', spitze: '#e2453a', ich: '#3f8fe0', fern: ['#ff9cc4', '#ffd98a', '#ffffff'] },
 { n: 'Lava-Höhle', st: 'insel', boden: ['#5a3428', '#6a4032'], block: '#8a5a4a', spitze: '#ffd23f', ich: '#5cc0f0', fern: ['#7a4a3a', '#5a3428', '#ff7a1f'] },
-{ n: 'Eis-Welt', st: 'nordsee', boden: ['#9fcfe8', '#b4dcf0'], block: '#3f8fe0', spitze: '#e2453a', ich: '#ff9b26', fern: ['#e8f8ff', '#cfeaf8', '#ffffff'] }
+{ n: 'Eis-Welt', st: 'nordsee', boden: ['#9fcfe8', '#b4dcf0'], block: '#3f8fe0', spitze: '#e2453a', ich: '#ff9b26', fern: ['#e8f8ff', '#cfeaf8', '#ffffff'] },
+{ n: 'Dschungel-Lauf', st: 'wald', boden: ['#4f9a58', '#5aa864'], block: '#8a5a2e', spitze: '#e2453a', ich: '#ffd23f', fern: ['#3f8a48', '#4c9a50', '#ffd83a'] }
 ];
 function h27WuerfelLevel(lv) {
-const z = h27Zufall(3700 + lv * 311), wi = Math.floor((lv - 1) / 10) % 4, schwer = Math.min(1, lv / 32), E = [], S = [], CP = [0];
+const z = h27Zufall(3700 + lv * 311), wi = Math.floor((lv - 1) / 10) % H27_WUERFEL_WELT.length, schwer = Math.min(1, lv / 32), E = [], S = [], CP = [0];
 const n = 9 + Math.floor(lv * .7), muster = lv < 3 ? ['s1', 's1', 'b1'] : lv < 8 ? ['s1', 's2', 'b1', 'ss'] : lv < 16 ? ['s1', 's2', 'b1', 'ss', 'bs', 'tr'] : ['s2', 's2', 'b1', 'ss', 'bs', 'tr', 'bb'];
 const sternBei = [Math.floor(n * .2), Math.floor(n * .5), Math.floor(n * .8)];
 let x = 12;
@@ -188636,7 +188661,7 @@ return s.x >= L.lang ? 2 : 0;
 }
 function h27Wuerfel(stage) {
 h27Start(stage, 'wuerfel3d', 'Der Würfel saust von allein los. Tipp auf das Bild, dann springt er. Halte gedrückt, dann springt er immer wieder. Spring über die Stacheln und auf die Blöcke, aber stoß nirgends an! Die Fahnen merken sich, wie weit du schon bist. Je weniger Versuche du brauchst, desto mehr Sterne gibt es. Unterwegs warten drei Edelsteine.',
-H27_WUERFEL_MAX, h27WuerfelSpiel, lv => H27_WUERFEL_WELT[Math.floor((lv - 1) / 10) % 4].n);
+H27_WUERFEL_MAX, h27WuerfelSpiel, lv => H27_WUERFEL_WELT[Math.floor((lv - 1) / 10) % H27_WUERFEL_WELT.length].n);
 }
 function h27WuerfelSpiel(stage, lv) {
 if (!FUN) return;
@@ -188698,7 +188723,7 @@ if (schild || frei > 0) D.mal(M.schild, s.x, s.y + .4, 0, t * 2, 1, { alpha: .3,
 if (Math.random() < dt * 30 && s.boden) D.teile.push({ x: s.x - .4, y: s.y + .1, z: (Math.random() - .5) * .6, vx: -1.5, vy: .8, vz: 0, s: .07, f: W.ich, t: .35 }); }
 });
 }
-FUN_GAMES.wuerfel3d = { c: 'hits26', vorn: 1, t: 'Würfel-Sprung 3D', d: 'Neu in echtem 3D: Der Würfel saust los, und du tippst im richtigen Moment. Über Stacheln, auf Blöcke und Treppen, mit Rücksetz-Fahnen, Edelsteinen und einem Schutzschild für knifflige Stellen. 40 Level in vier Welten.', i: '🟨' };
+FUN_GAMES.wuerfel3d = { c: 'hits26', vorn: 1, t: 'Würfel-Sprung 3D', d: 'Neu in echtem 3D: Der Würfel saust los, und du tippst im richtigen Moment. Über Stacheln, auf Blöcke und Treppen, mit Rücksetz-Fahnen, Edelsteinen und einem Schutzschild für knifflige Stellen. 50 Level in fünf Welten.', i: '🟨' };
 FUN_IMPL.wuerfel3d = h27Wuerfel;
 
 /*@@src hype7710d.js@@*/
@@ -188707,15 +188732,16 @@ FUN_IMPL.wuerfel3d = h27Wuerfel;
 
 
 
-const H27_FRUCHT_MAX = 30;
+const H27_FRUCHT_MAX = 40;
 const H27_FRUCHT = [['Apfel', .74, '#e2453a', '#fff3d6'], ['Orange', .72, '#ff9b26', '#ffc46a'], ['Melone', 1.05, '#3f9a4a', '#ff5a5a'], ['Kiwi', .6, '#8a6a3a', '#9ad06a'], ['Zitrone', .64, '#ffd83a', '#fff7b0'], ['Pflaume', .6, '#7a4ab0', '#ffd08a'], ['Kokosnuss', .78, '#7a5230', '#ffffff']];
 const H27_FRUCHT_WELT = [
 { n: 'Strandbar', st: 'see', wand: ['#e8c890', '#d8b478'], brett: '#a8703a', deko: '#ff6aa8', dach: '#e2453a', grund: '#f3dc9c' },
 { n: 'Dschungel-Markt', st: 'wald', wand: ['#c9955a', '#b98448'], brett: '#7a5230', deko: '#ffd83a', dach: '#3f9a4a', grund: '#63b356' },
-{ n: 'Vulkan-Nacht', st: 'insel', wand: ['#8a6272', '#765262'], brett: '#4a3640', deko: '#ff7a1f', dach: '#ff9b26', grund: '#3a2a3a' }
+{ n: 'Vulkan-Nacht', st: 'insel', wand: ['#8a6272', '#765262'], brett: '#4a3640', deko: '#ff7a1f', dach: '#ff9b26', grund: '#3a2a3a' },
+{ n: 'Insel-Fest', st: 'bogen', wand: ['#f6d8e8', '#ecc4dc'], brett: '#b8689a', deko: '#ffd23f', dach: '#3f8fe0', grund: '#a8dc86' }
 ];
 function h27FruchtLevel(lv) {
-const z = h27Zufall(2900 + lv * 199), wi = Math.floor((lv - 1) / 10) % 3, wellen = [], n = 8 + Math.floor(lv / 2.5);
+const z = h27Zufall(2900 + lv * 199), wi = Math.floor((lv - 1) / 10) % H27_FRUCHT_WELT.length, wellen = [], n = 8 + Math.floor(lv / 2.5);
 let t = 1.2, gesamt = 0;
 for (let i = 0; i < n; i++) {
 const rechen = lv >= 2 && (i === Math.floor(n * .35) || i === Math.floor(n * .7)), k = rechen ? 0 : z.int(1, Math.min(4, 2 + Math.floor(lv / 6)));
@@ -188726,7 +188752,7 @@ return { lv, wi, W: H27_FRUCHT_WELT[wi], wellen, gesamt, dauer: t + 2.6 };
 }
 function h27Frucht(stage) {
 h27Start(stage, 'frucht3d', 'Das Obst fliegt von unten hoch. Wisch mit dem Finger hindurch und zerschneide es! Mehrere Früchte mit einem Wisch sind eine Kombi. Die dunklen Stachel-Kugeln darfst du nicht berühren, sie kosten ein Herz. In der Rechen-Runde tragen drei Melonen Zahlen: Zerschneide nur die richtige Antwort.',
-H27_FRUCHT_MAX, h27FruchtSpiel, lv => H27_FRUCHT_WELT[Math.floor((lv - 1) / 10) % 3].n);
+H27_FRUCHT_MAX, h27FruchtSpiel, lv => H27_FRUCHT_WELT[Math.floor((lv - 1) / 10) % H27_FRUCHT_WELT.length].n);
 }
 function h27FruchtSpiel(stage, lv) {
 if (!FUN) return;
@@ -188810,7 +188836,7 @@ O.forEach(o => { if (o.art === 's') D.mal(M.stachel, o.x, o.y, 0, o.a, 1.2, GLAN
 HA.forEach(q => D.R.mal(M.halb[q.typ], G3.mal(G3.pose(D.M, q.x, q.y, 0, 0, 0, q.a), G3.pose(D.M2, 0, 0, 0, .45 + Math.min(.4, q.t * .9), 0, 0), D.M3), GLANZ));
 });
 }
-FUN_GAMES.frucht3d = { c: 'hits26', vorn: 1, t: 'Frucht-Schnitt 3D', d: 'Neu in echtem 3D: Wisch durch fliegendes Obst, mach Kombis und lass die Stachel-Kugeln in Ruhe. In der Rechen-Runde wird nur die Melone mit der richtigen Antwort zerschnitten. 30 Level von der Strandbar bis zur Vulkan-Nacht.', i: '🍉' };
+FUN_GAMES.frucht3d = { c: 'hits26', vorn: 1, t: 'Frucht-Schnitt 3D', d: 'Neu in echtem 3D: Wisch durch fliegendes Obst, mach Kombis und lass die Stachel-Kugeln in Ruhe. In der Rechen-Runde wird nur die Melone mit der richtigen Antwort zerschnitten. 40 Level von der Strandbar bis zum Insel-Fest.', i: '🍉' };
 FUN_IMPL.frucht3d = h27Frucht;
 
 /*@@src hype7710e.js@@*/
@@ -189036,6 +189062,373 @@ if (P.ich) D.mal(M.pfeil, x, y + 1.5 + Math.sin(t * 5) * .1, z, t * 2);
 FUN_GAMES.farbe3d = { c: 'hits26', vorn: 1, t: 'Farb-Eroberung 3D', d: 'Neu in echtem 3D: Lauf mit deinem Würfel über das Brett, zieh eine Spur und umrunde Land. Zurück im eigenen Land gehört dir alles darin. Schnapp dir fremde Spuren und pass auf deine eigene auf! 40 Level von der bunten Wiese bis zur Neon-Stadt.', i: '🎨' };
 FUN_IMPL.farbe3d = h27Farbe;
 if (typeof BLW_FUN_ID !== 'undefined') Object.assign(BLW_FUN_ID, { block3d: 'knobeln', kugel3d: 'geschick', wuerfel3d: 'geschick', frucht3d: 'geschick', farbe3d: 'geschick' });
+
+/*@@src hype7730a.js@@*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+const H27_PIZZA_MAX = 30;
+const H27_PIZZA_WELT = [
+{ n: 'Strand-Bude', st: 'see', boden: ['#f6e6bc', '#ecd6a0'], wand: '#58b4d8', theke: '#ff8a4a', aussen: '#f0dca8' },
+{ n: 'Stadt-Pizzeria', st: 'innen', boden: ['#f6eee0', '#e2725e'], wand: '#9a6a48', theke: '#3a8a5a', aussen: '#b8b4ac' },
+{ n: 'Berg-Hütte', st: 'nordsee', boden: ['#ecdcc4', '#cfae84'], wand: '#7a5230', theke: '#b8342a', aussen: '#f2f8fc' }
+];
+const H27_PIZZA_FELD = { tragen: ['🧺', 'Mehr tragen', 'Jetzt trägst du sechs Pizzen!'], ofen2: ['🔥', 'Zweiter Ofen', 'Der zweite Ofen backt mit!'], helfer: ['🤝', 'Helfer', 'Dein Helfer bedient jetzt die Gäste!'],
+schuhe: ['👟', 'Flitze-Schuhe', 'Jetzt bist du viel schneller!'], tische: ['🍽️', 'Tische', 'Mit Tischen gibt es Trinkgeld!'], ofen3: ['🔥', 'Dritter Ofen', 'Drei Öfen backen für dich!'] };
+function h27PizzaLevel(lv, kl) {
+const wi = Math.floor((lv - 1) / 10) % 3, n = 7 + lv, preis = (kl <= 2 ? [2, 5, 10] : kl === 3 ? [3, 6, 8] : [6, 7, 9])[wi];
+const F = [['tragen', 6, -8.4, 2.6], ['ofen2', 10, -4, -3.1], ['helfer', 14, 1.4, -3.1], ['schuhe', 8, -8.4, -.6], ['tische', 12, -4, 4], ['ofen3', 16, -1, -3.1]];
+const offen = lv < 2 ? 1 : lv < 3 ? 2 : lv < 5 ? 3 : lv < 7 ? 4 : lv < 12 ? 5 : 6;
+return { lv, wi, W: H27_PIZZA_WELT[wi], n, preis, maxWunsch: lv < 4 ? 3 : lv < 12 ? 4 : 5, felder: F.slice(0, offen).map(f => ({ art: f[0], preis: f[1] * preis, rest: f[1] * preis, x: f[2], z: f[3] })), zeit3: 80 + n * 6, zeit2: 120 + n * 10 };
+}
+function h27Pizza(stage) {
+h27Start(stage, 'pizza3d', 'Zieh mit dem Finger und lauf durch deinen Pizza-Laden. Am Ofen nimmst du fertige Pizzen mit, an der Theke legst du sie ab. Bleib an der Theke stehen, dann bekommen die Gäste ihre Pizzen und bezahlen. Sammle die Münzen am Ende der Theke ein und stell dich auf die leuchtenden Felder: Dort kaufst du mehr Öfen, einen Helfer und schnelle Schuhe. Manche Gäste stellen eine Rechenfrage und zahlen dann doppelt!',
+H27_PIZZA_MAX, h27PizzaSpiel, lv => H27_PIZZA_WELT[Math.floor((lv - 1) / 10) % 3].n);
+}
+function h27PizzaSpiel(stage, lv) {
+if (!FUN) return;
+const L = h27PizzaLevel(lv, h26Kl()), W = L.W, preis = L.preis;
+const X = h27Szene(stage, 'pizza3d', lv, { hud: ['lv', 'gast', 'geld', 'zeit'], drei: { st: Object.assign({}, H26_ST[W.st], { unten: W.aussen }), fov: 40 } }); if (!X) return;
+const D = X.D, G = D.R, J = h27Stick(X.box), mask = h26Maskottchen(D), zf = h27Zufall(7300 + lv * 131);
+const FARBE = ['#e8563a', '#3f8fe0', '#5cc85c', '#ffb02e', '#a46bff', '#ff7ab0'], dk = f => G3.hell(f, .8);
+const figur = (B, f, hut) => { B.kugel(0, .5, 0, .4, .5, .4, dk(f), 2); B.kugel(0, 1.12, 0, .3, .3, .3, '#f2d2b0', 2); [-.11, .11].forEach(x => B.kugel(x, 1.17, -.27, .045, .055, .03, '#1e2a40', 1)); B.kugel(0, 1.06, -.29, .07, .04, .03, '#d8563a', 1);
+if (hut) { B.zyl(0, 1.36, 0, .24, .24, .12, 10, '#ffffff'); B.kugel(0, 1.56, 0, .3, .18, .3, '#ffffff', 1); } else B.kugel(0, 1.36, .02, .31, .16, .31, dk(f), 1); };
+const M = {
+raum: D.bau(B => {
+for (let a = -11; a < 13; a += 2) for (let b = -7; b < 7; b += 2) B.boden(a, a + 2, b, b + 2, 0, dk(W.boden[((a + 11) / 2 + (b + 7) / 2) & 1]));
+B.kiste(1, 0, -6.4, 24, 3.4, .5, dk(W.wand), dk(G3.hell(W.wand, 1.2))); B.kiste(-11.2, 0, 0, .5, 1.2, 13, dk(W.wand)); B.kiste(13.2, 0, -3.6, .5, 3.4, 5.4, dk(W.wand));
+B.kiste(4.6, 0, 0, 1.1, 1.05, 6.4, dk(W.theke), '#f6eee0'); B.kiste(4.6, 0, 4.2, 1.1, .8, 1.6, dk(G3.hell(W.theke, .8)), '#d8dce4');
+B.kiste(4.6, 1.05, 2.5, .6, .45, .6, '#3a4458', '#5cc85c');
+for (let k = 0; k < 4; k++) B.kiste(-6 + k * 4.4, 2.2, -6.1, 1.6, .9, .1, '#fff4c4');
+[[10.6, 4.4], [12, -5]].forEach(([x, z]) => { B.zyl(x, 0, z, .3, .24, .5, 8, '#b8683a'); B.kugel(x, 1, z, .6, .6, .6, '#3c9a4a', 1); });
+}),
+ofen: D.bau(B => { B.kiste(0, 0, 0, 2.1, 1.1, 1.5, '#a8563a', '#8a4630'); B.kugel(0, 1.1, 0, 1.05, .8, .75, '#b8623e', 2); B.kiste(0, .45, .7, 1, .62, .16, '#2a1a14'); B.kiste(0, .47, .74, .76, .3, .1, '#ff9b26'); B.zyl(.6, 1.6, -.2, .16, .16, 1.1, 8, '#6a4636'); B.kiste(0, 0, 1.2, 1.8, .7, .9, '#c8ccd4', '#e4e8ee'); }),
+pizza: D.bau(B => { B.zyl(0, 0, 0, .44, .44, .06, 14, '#d8a050'); B.zyl(0, .06, 0, .37, .37, .025, 14, '#d8422e'); [[.14, .1], [-.16, .08], [.02, -.18], [-.05, .2], [.2, -.1]].forEach(([x, z]) => B.zyl(x, .085, z, .07, .07, .02, 6, '#ffe07a')); }),
+gast: FARBE.map(f => D.bau(B => figur(B, f, false))),
+helfer: D.bau(B => figur(B, '#f4f4f8', true)),
+muenze: D.bau(B => { B.zyl(0, 0, 0, .2, .2, .07, 10, '#ffc21f'); B.zyl(0, .07, 0, .13, .13, .012, 10, '#ffe07a'); }),
+feld: D.bau(B => { B.kiste(0, 0, 0, 1.7, .06, 1.7, '#ffd23f', '#fff4a8'); B.kiste(0, .06, 0, 1.3, .02, 1.3, '#ffffff'); }),
+tisch: D.bau(B => { B.zyl(0, 0, 0, .18, .14, .7, 8, '#8a5a3a'); B.zyl(0, .7, 0, .85, .85, .09, 14, '#f6eee0'); [-1.2, 1.2].forEach(x => { B.zyl(x, 0, 0, .3, .3, .42, 10, dk(W.theke)); }); }),
+blase: D.schild('h27-kzahl'), felder: L.felder.map(() => D.schild('h27-kzahl')), txt: {}
+};
+const OFEN = [-7, -4, -1].map((x, i) => ({ x, z: -5.2, n: i ? 0 : 2, t: 0, an: !i }));
+const S = { x: 0, z: 1.5, ry: Math.PI, trag: 0, cap: 3, tempo: 5.5, theke: 0, haufen: 0, geld: 0, bedient: 0, gekommen: 0, T: 0, helfer: false, tische: false, lauf: 0, cd: 0, richtig: 0 };
+const gaeste = []; let ende = false, naechster = .6, gib = 0, cx = 1;
+const anTheke = () => S.x > 2.3 && Math.abs(S.z) < 3;
+const setz = (el, k, html) => { if (M.txt[k] !== html) { M.txt[k] = html; el.innerHTML = html; } };
+const hud = () => { X.hud('lv', `Level ${lv} · ${esc(W.n)}`); X.hud('gast', `🧑 ${S.bedient} von ${L.n}`); X.hud('geld', `💰 ${S.geld}`); X.hud('zeit', `⏱ ${Math.floor(S.T / 60)}:${String(Math.floor(S.T % 60)).padStart(2, '0')}`); };
+const fertig = () => {
+if (ende) return; ende = true; S.geld += S.haufen; S.haufen = 0; const st = S.T <= L.zeit3 ? 3 : S.T <= L.zeit2 ? 2 : 1;
+h26T(600, () => h27Ziel(X, H27_PIZZA_MAX, st, `Feierabend! Alle ${L.n} Gäste sind satt. Du hast ${S.geld} Münzen verdient${S.richtig ? ` und ${S.richtig} Rechenfragen richtig beantwortet` : ''}.`, h27PizzaSpiel, st < 3 ? `<p>Für drei Sterne: schneller als ${Math.floor(L.zeit3 / 60)}:${String(L.zeit3 % 60).padStart(2, '0')} Minuten. Kauf früh den zweiten Ofen und den Helfer!</p>` : ''));
+};
+const zahl = (g, betrag) => { S.haufen += S.tische ? Math.ceil(betrag * 1.5) : betrag; g.st = 'geht'; S.bedient++; Sound.tone(880, 0, .08, 'triangle', .06); D.funke(4.6, 1.3, 2.5, ['#ffc21f', '#ffffff'], 8, 2.5, .5); if (S.bedient >= L.n) fertig(); };
+const frage = (g, summe) => {
+const F = [summe + preis, summe > preis ? summe - preis : summe + 2 * preis], opt = [summe].concat(F).sort(() => zf() - .5);
+h26Panel(X.stage, '🧮 Rechen-Gast', `<div class="h26-neu"><p>Ich nehme <b>${g.wunsch} ${g.wunsch === 1 ? 'Pizza' : 'Pizzen'}</b>. Eine Pizza kostet <b>${preis} Münzen</b>. Wie viel muss ich bezahlen?</p><p class="h26-gross">${g.wunsch} · ${preis}</p><div class="h26-pk">${opt.map(o => `<button class="btn" data-k="a:${o}">${o} Münzen</button>`).join('')}</div></div>`,
+(k, b, p) => { if (p) p.remove(); if (k === 'a:' + summe) { S.richtig++; Sound.sparkle(); X.sag(`Richtig! ${g.wunsch} · ${preis} = ${summe}. Der Gast zahlt doppelt!`, 1700, 'gut'); zahl(g, summe * 2); } else { Sound.bad(); X.sag(`${g.wunsch} · ${preis} = ${summe}`, 1700); zahl(g, summe); } }, 'h27-rechen');
+};
+const kauf = f => {
+f.rest = 0; Sound.win(); D.funke(f.x, .5, f.z, ['#ffd23f', '#ffffff', '#5cc85c'], 24, 5, .9); X.sag(H27_PIZZA_FELD[f.art][2], 1800, 'gut');
+if (f.art === 'tragen') S.cap = 6; else if (f.art === 'ofen2') { OFEN[1].an = true; OFEN[1].n = 1; } else if (f.art === 'ofen3') { OFEN[2].an = true; OFEN[2].n = 1; } else if (f.art === 'helfer') S.helfer = true; else if (f.art === 'schuhe') S.tempo = 7.6; else if (f.art === 'tische') S.tische = true;
+};
+const sim = h => {
+if (ende || X.offen()) return;
+S.T += h; S.cd = Math.max(0, S.cd - h);
+let jx = J.x + J.kx, jz = J.z + J.kz; const l = Math.hypot(jx, jz); if (l > 1) { jx /= l; jz /= l; }
+S.lauf = l > .15 ? 1 : 0;
+if (S.lauf) { S.x = h27Klemm(S.x + jx * S.tempo * h, -10.2, 3.5); S.z = h27Klemm(S.z + jz * S.tempo * h, -3.3, 5.6); S.ry = Math.atan2(-jx, -jz); }
+OFEN.forEach(o => {
+if (!o.an) return; if (o.n < 6) { o.t += h; if (o.t >= 1.5) { o.t = 0; o.n++; } }
+if (o.n && S.trag < S.cap && !S.cd && Math.hypot(S.x - o.x, S.z + 3.4) < 1.6) { o.n--; S.trag++; S.cd = .11; Sound.tone(520 + S.trag * 40, 0, .04, 'sine', .05); }
+});
+const da = anTheke();
+if (da && S.trag && S.theke < 12 && !S.cd) { S.trag--; S.theke++; S.cd = .09; Sound.tone(420, 0, .04, 'sine', .05); }
+const vorn = gaeste.find(g => g.st === 'wartet');
+if (vorn && S.theke > 0 && (da || S.helfer)) { gib += h; if (gib >= .22) { gib = 0; S.theke--; vorn.hat++; if (vorn.hat >= vorn.wunsch) { const summe = vorn.wunsch * preis; if (vorn.frage && da) { vorn.st = 'fragt'; frage(vorn, summe); } else zahl(vorn, summe); } } }
+if (S.gekommen < L.n && gaeste.filter(g => g.st !== 'geht').length < 5) { naechster -= h; if (naechster <= 0) { gaeste.push({ x: 13, z: 0, wunsch: zf.int(1, L.maxWunsch), hat: 0, st: 'kommt', f: zf.int(0, 5), frage: S.gekommen % 4 === 3 }); S.gekommen++; naechster = 1 + zf() * 1.3; } }
+let platz = 0;
+for (let i = gaeste.length - 1; i >= 0; i--) { const g = gaeste[i]; if (g.st === 'geht') { g.x += 3.6 * h; g.z += 2.2 * h; if (g.x > 13.5) gaeste.splice(i, 1); } }
+gaeste.forEach(g => { if (g.st === 'geht') return; const zx = 5.95 + platz * 1.3; platz++; if (g.x > zx) g.x = Math.max(zx, g.x - 3.4 * h); else if (g.st === 'kommt' && platz === 1) g.st = 'wartet'; });
+if (S.haufen && Math.hypot(S.x - 3.4, S.z - 4.2) < 1.5) { S.geld += S.haufen; S.haufen = 0; Sound.sparkle(); D.funke(4.6, 1, 4.2, ['#ffc21f', '#ffe07a'], 14, 3.5, .6); }
+L.felder.forEach(f => { if (f.rest > 0 && S.geld > 0 && Math.hypot(S.x - f.x, S.z - f.z) < 1.1) { const d = Math.min(S.geld, f.rest, Math.max(1, Math.round(f.preis * h * 1.4))); S.geld -= d; f.rest -= d; if (f.rest <= 0) kauf(f); } });
+};
+if (lv <= 2) X.sag('Hol Pizzen am Ofen und bring sie zur Theke!', 2600);
+FUN.h27 = () => ({ L, S, OFEN, gaeste, J, D, ende, sim, anTheke });
+const stapel = (n, x, y, z, je) => { for (let i = 0; i < n; i++) D.mal(M.pizza, x, y + (je ? i % je : i) * .1, z + (je ? Math.floor(i / je) * .95 : 0)); };
+D.lauf((dt, t) => {
+for (let rest = dt; rest > 1e-4; rest -= .02) sim(Math.min(.02, rest));
+hud();
+const hoch = D.H > D.W * 1.05; cx = g3Weich(cx, h27Klemm(S.x + 2.5, hoch ? -7.5 : -3, hoch ? 8 : 2.6), dt * 3);
+D.kam.ziel = [cx, 0, hoch ? .2 : -.1]; D.kam.auge = [cx, hoch ? 23 : 18.5, hoch ? 15 : 13.5];
+D.mal(M.raum, 0, 0, 0);
+OFEN.forEach(o => { if (!o.an) return; D.mal(M.ofen, o.x, 0, o.z, 0, 1, { glanz: .3 }); stapel(o.n, o.x, .72, o.z + 1.2); });
+stapel(S.theke, 4.6, 1.06, -2.2, 4);
+if (S.tische) [[-6.4, 4.6], [-1.6, 4.6]].forEach(([x, z]) => D.mal(M.tisch, x, 0, z));
+if (S.helfer) D.mal(M.helfer, 3.4, 0, -1.2, -Math.PI / 2 + Math.sin(t * 2) * .15, .95);
+for (let i = 0, n = Math.min(30, Math.ceil(S.haufen / preis)); i < n; i++) D.mal(M.muenze, 4.3 + (i % 3) * .3, .81 + Math.floor(i / 6) * .08, 3.9 + (Math.floor(i / 3) % 2) * .5, 0, 1, { glanz: 1 });
+L.felder.forEach((f, i) => { const el = M.felder[i]; if (f.rest <= 0) { el.style.display = 'none'; return; } D.mal(M.feld, f.x, .01, f.z, 0, 1 + Math.sin(t * 4 + i) * .04, { leucht: .5 }); D.setze(el, f.x, 1.1, f.z); setz(el, 'f' + i, `${H27_PIZZA_FELD[f.art][0]} ${esc(H27_PIZZA_FELD[f.art][1])} · 💰 ${f.rest}`); });
+let erster = null;
+gaeste.forEach((g, i) => { G.schatten(g.x, .02, g.z, .45, .35); D.mal(M.gast[g.f], g.x, g.st === 'geht' ? 0 : Math.abs(Math.sin(t * 5 + i)) * .04, g.z, g.st === 'geht' ? -Math.PI / 2 : Math.PI / 2, 1, { glanz: .25 }); if (g.st !== 'geht' && !erster) erster = g; if (g.hat) stapel(g.hat, g.x - .55, .7, g.z); });
+if (erster && !ende) { D.setze(M.blase, erster.x, 2.2, erster.z); setz(M.blase, 'b', `${erster.frage ? '🧮 ' : ''}🍕 × ${erster.wunsch - erster.hat}`); } else M.blase.style.display = 'none';
+G.schatten(S.x, .02, S.z, .5, .4); h26MaskMal(D, mask, S.x, 0, S.z, S.ry, .8, S.lauf, S.trag ? .9 : 0);
+stapel(S.trag, S.x, 1.75, S.z);
+});
+}
+FUN_GAMES.pizza3d = { c: 'hits26', vorn: 1, t: 'Pizza-Laden 3D', d: 'Neu in echtem 3D: Führe deinen eigenen Pizza-Laden! Pizzen vom Ofen zur Theke tragen, Gäste bedienen, Münzen sammeln und den Laden ausbauen: mehr Öfen, ein Helfer, schnelle Schuhe. Rechen-Gäste zahlen doppelt. 30 Level in drei Läden.', i: '🍕' };
+FUN_IMPL.pizza3d = h27Pizza;
+
+/*@@src hype7730b.js@@*/
+
+
+
+
+
+
+
+const H27_EIER_MAX = 30;
+const H27_EIER_WELT = [
+{ n: 'Blumen-Wiese', st: 'tag', boden: '#8ed06a', hell: '#a6dc84', baum: '#3c9a4a', deko: ['#ff7ab0', '#ffd23f', '#ffffff'] },
+{ n: 'Sand-Strand', st: 'see', boden: '#f0d898', hell: '#f8e8ba', baum: '#4cae6a', deko: ['#ff9b7a', '#ffffff', '#7ad0e8'] },
+{ n: 'Schnee-Feld', st: 'nordsee', boden: '#eaf4fb', hell: '#ffffff', baum: '#3f8a6a', deko: ['#cfe6f6', '#ffffff', '#a8d0ec'] }
+];
+const H27_EI = [['#fff6e4', '#e6d2ac', 1], ['#6ab8f0', '#3f8fe0', 2], ['#ffd23f', '#ff9b26', 4], ['#ff7ab0', '#a46bff', 8]];
+const H27_EIER_F = [['#3f8fe0', '🔵', 'Du'], ['#e8463a', '🔴', 'Rot'], ['#ffb02e', '🟡', 'Gelb'], ['#a46bff', '🟣', 'Lila']];
+function h27EierLevel(lv) {
+const wi = Math.floor((lv - 1) / 10) % 3, gegner = lv < 4 ? 1 : lv < 12 ? 2 : 3;
+return { lv, wi, W: H27_EIER_WELT[wi], gegner, ziel: 10 + Math.round(lv * 1.4), tempo: Math.min(.8, .5 + lv * .011), frech: Math.min(.7, .1 + lv * .022), takt: Math.max(1.05, 2 - lv * .03),
+sorten: lv < 2 ? [0, 0, 0, 1] : lv < 5 ? [0, 0, 1, 1] : lv < 10 ? [0, 0, 1, 1, 2] : [0, 0, 1, 1, 2, 2, 3], schildBots: lv >= 9,
+nester: [[0, 8.2]].concat(gegner === 1 ? [[0, -8.2]] : gegner === 2 ? [[-8.4, -1], [8.4, -1]] : [[-8.4, 0], [0, -8.2], [8.4, 0]]) };
+}
+function h27Eier(stage) {
+h27Start(stage, 'eier3d', 'Zieh mit dem Finger und lauf über die Wiese. In der Mitte legt der Zauberbaum Eier: Lauf hin, nimm eins und trag es in dein blaues Nest. Dort schlüpft nach kurzer Zeit ein Tier, und das kann dir niemand mehr nehmen. Aufgepasst: Die Frechdachse stibitzen ungeschlüpfte Eier aus deinem Nest. Lauf ihnen nach und berühre sie, dann ist das Ei wieder da. Du darfst das bei ihnen auch! Mit dem Schild-Knopf ist dein Nest kurz geschützt. Wer zuerst die Ziel-Punkte hat, gewinnt.',
+H27_EIER_MAX, h27EierSpiel, lv => H27_EIER_WELT[Math.floor((lv - 1) / 10) % 3].n);
+}
+function h27EierSpiel(stage, lv) {
+if (!FUN) return;
+const L = h27EierLevel(lv), W = L.W, dk = f => G3.hell(f, .8);
+const X = h27Szene(stage, 'eier3d', lv, { hud: ['lv', 'ich', 'gegner'], unten: '<button class="btn h27-schild" data-schild="1">🛡️ Nest schützen</button>',
+drei: { st: H26_ST[W.st], fov: 38, passen: D0 => { const hoch = D0.W / Math.max(1, D0.H) < .8; D0.rahmen([0, 0, .4], [[-11.4, 0, -10.4], [11.4, 0, -10.4], [-11.4, 0, 11], [11.4, 0, 11], [0, 3.4, -10]], luN(0, hoch ? .9 : .8, hoch ? .44 : .6), { x: .98, o: .8, u: .7 }); } } }); if (!X) return;
+const D = X.D, G = D.R, J = h27Stick(X.box), mask = h26Maskottchen(D), zf = h27Zufall(8100 + lv * 173), knopf = X.box.querySelector('[data-schild]');
+const M = {
+boden: D.bau(B => {
+B.zyl(0, -.4, 0, 12.6, 12.6, .4, 44, dk(W.boden)); B.zyl(0, 0, 0, 4.1, 4.1, .02, 30, dk(W.hell));
+const z = h27Zufall(lv * 7 + 3);
+for (let k = 0; k < 46; k++) { const a = z() * 6.283, r = 4.8 + z() * 7.2, x = Math.cos(a) * r, y = Math.sin(a) * r; if (L.nester.some(n => Math.hypot(n[0] - x, n[1] - y) < 2.6)) continue;
+if (L.wi === 0) { B.zyl(x, 0, y, .03, .03, .22, 4, '#3c9a4a'); B.kugel(x, .26, y, .11, .08, .11, z.pick(W.deko), 1); } else if (L.wi === 1) B.kugel(x, .03, y, .16, .06, .13, z.pick(W.deko), 1); else B.kugel(x, .02, y, .3 + z() * .3, .07, .3 + z() * .3, z.pick(W.deko), 1); }
+}),
+baum: D.bau(B => { B.zyl(0, 0, 0, .75, .55, 2.3, 9, '#8a5a2e'); [[0, 3.2, 0, 1.9], [-1.1, 2.7, .3, 1.2], [1.1, 2.8, -.2, 1.25], [.1, 2.6, 1, 1.1]].forEach(([x, y, z, r]) => B.kugel(x, y, z, r, r * .85, r, dk(W.baum), 2)); [[-.9, 3.4, .9, 0], [.8, 3.7, .6, 1], [.2, 2.2, 1.5, 2], [-1.5, 2.5, -.2, 1]].forEach(([x, y, z, s]) => B.kugel(x, y, z, .2, .26, .2, H27_EI[s][0], 1)); }),
+nest: H27_EIER_F.map(([f]) => D.bau(B => { for (let k = 0; k < 14; k++) { const a = k / 14 * 6.283; B.kugel(Math.cos(a) * 1.45, .16, Math.sin(a) * 1.45, .36, .22, .36, k & 1 ? '#b88a4a' : '#9a7038', 1); } B.zyl(0, 0, 0, 1.4, 1.4, .06, 18, '#d8b878'); B.zyl(1.5, 0, -1.2, .05, .05, 2.2, 5, '#e8e8f0'); B.kiste(1.86, 1.75, -1.2, .7, .42, .04, dk(f)); })),
+ei: H27_EI.map(([a, b]) => D.bau(B => { B.kugel(0, .34, 0, .27, .35, .27, dk(a), 2); [[.14, .42, -.2], [-.17, .3, -.18], [.02, .56, -.16], [-.1, .2, .21], [.18, .3, .16]].forEach(([x, y, z]) => B.kugel(x, y, z, .07, .08, .05, dk(b), 1)); })),
+dachs: H27_EIER_F.map(([f]) => D.bau(B => { B.kugel(0, .46, .05, .42, .44, .5, dk(f), 2); B.kugel(0, .98, -.2, .34, .3, .32, dk(f), 2); B.kugel(0, .92, -.47, .16, .12, .12, '#fff6e4', 1); B.kugel(0, .95, -.58, .05, .04, .04, '#1e2a40', 1);
+[-.13, .13].forEach(x => { B.kugel(x, 1.06, -.46, .05, .06, .03, '#1e2a40', 1); B.zyl(x * 1.7, 1.2, -.14, .1, 0, .2, 4, dk(G3.hell(f, .7))); }); B.kiste(0, 1.0, -.2, .7, .1, .1, '#1e2a40'); B.kugel(0, .5, .6, .14, .14, .3, '#fff6e4', 1); })),
+schild: D.bau(B => B.kugel(0, 0, 0, 2.2, 1.7, 2.2, '#ffffff', 2)),
+tier: {}, zahl: L.nester.map(() => D.schild('h27-kzahl')), txt: {}
+};
+const tier = a => M.tier[a] || (M.tier[a] = D.netz(h26Tier3(a, false)));
+const N = L.nester.map(([x, z], i) => ({ i, x, z, eier: [], tiere: [], schild: 0, cd: 0 }));
+const R = N.map((n, i) => ({ i, ich: !i, x: n.x * .8, z: n.z * .8, ry: Math.atan2(n.x, n.z), ei: null, stun: 0, t: 0, lauf: 0, plan: null, pt: zf() * .3 }));
+const mitte = []; let ende = false, T = 0, legt = 1, chance = true, beutel = [];
+const d = (a, b) => Math.hypot(a.x - b.x, a.z - b.z), punkte = n => n.eier.reduce((s, e) => s + e.w, 0) + n.tiere.reduce((s, e) => s + e.w, 0);
+const setz = (el, k, html) => { if (M.txt[k] !== html) { M.txt[k] = html; el.innerHTML = html; } };
+const hud = () => { X.hud('lv', `Level ${lv} · ${esc(W.n)}`); X.hud('ich', `🔵 Du: ${punkte(N[0])} von ${L.ziel}`); X.hud('gegner', N.slice(1).map(n => `${H27_EIER_F[n.i][1]} ${punkte(n)}`).join(' · '));
+const n = N[0], txt = n.schild > 0 ? `🛡️ Schutz ${Math.ceil(n.schild)}` : n.cd > 0 ? `🛡️ wieder in ${Math.ceil(n.cd)}` : '🛡️ Nest schützen'; if (knopf.textContent !== txt) { knopf.textContent = txt; knopf.disabled = n.schild > 0 || n.cd > 0; } };
+const pruef = () => {
+if (ende) return; const sieger = N.find(n => punkte(n) >= L.ziel); if (!sieger) return; ende = true;
+if (!sieger.i) { const br = Math.max(...N.slice(1).map(punkte)), st = br <= L.ziel * .55 ? 3 : br <= L.ziel * .8 ? 2 : 1;
+h26T(500, () => h27Ziel(X, H27_EIER_MAX, st, `Gewonnen! In deinem Nest sind ${N[0].tiere.length} Tiere geschlüpft. Der beste Frechdachs hatte ${br} von ${L.ziel} Punkten.`, h27EierSpiel)); }
+else h26T(400, () => h27Pech(X, 'Ein Frechdachs war schneller!', `${H27_EIER_F[sieger.i][2]} hat zuerst ${L.ziel} Punkte. Du hattest ${punkte(N[0])}. Tipp: Hol die bunten Eier zuerst und hüte dein Nest, bis die Tiere geschlüpft sind.`, h27EierSpiel, chance ? () => {
+chance = false; N.slice(1).forEach(n => { n.eier = []; while (n.tiere.length && punkte(n) > L.ziel - 5) n.tiere.pop(); }); R.forEach(r => { if (!r.ich) { r.stun = 3; r.ei = null; } }); ende = false; X.sag('Die Frechdachse fangen fast von vorn an!', 1700, 'gut'); } : null));
+};
+const schild = () => { const n = N[0]; if (ende || n.schild > 0 || n.cd > 0) return; n.schild = 6; n.cd = 20; Sound.sparkle(); X.sag('🛡️ Dein Nest ist geschützt!', 1100, 'gut'); };
+knopf.addEventListener('click', () => { if (FUN && !X.offen()) schild(); });
+const plane = r => {
+const dieb = R.find(q => q.ei && q.ei.von === r.i);
+if (dieb && !r.ei && d(r, dieb) < 8) return { art: 'jagd', q: dieb };
+if (r.ei) return { art: 'heim' };
+let best = null, bw = 0;
+mitte.forEach(e => { const w = e.w / (d(r, e) + 2); if (w > bw) { bw = w; best = { art: 'ei', e }; } });
+N.forEach((m, k) => { if (k === r.i || !m.eier.length || m.schild > 0) return; const top = Math.max(...m.eier.map(e => e.w)), w = L.frech * (k ? 1 : .85) * top / (d(r, m) + 3); if (w > bw) { bw = w; best = { art: 'klau', k }; } });
+return best || { art: 'warte' };
+};
+const sim = h => {
+if (ende || X.offen()) return;
+T += h; legt -= h;
+if (legt <= 0 && mitte.length < 6) { legt = L.takt; if (!beutel.length) beutel = [0, 1, 2, 3, 4, 5].sort(() => zf() - .5); const frei = beutel.filter(k => !mitte.some(e => e.platz === k)), k = frei.length ? frei[0] : [0, 1, 2, 3, 4, 5].find(q => !mitte.some(e => e.platz === q)); beutel = beutel.filter(q => q !== k); const a = k / 6 * 6.283 + .5, s = zf.pick(L.sorten); mitte.push({ s, w: H27_EI[s][2], platz: k, x: Math.cos(a) * 2.9, z: Math.sin(a) * 2.9, t: 0, von: -1, neu: T }); }
+N.forEach(n => {
+n.schild = Math.max(0, n.schild - h); n.cd = Math.max(0, n.cd - h);
+for (let i = n.eier.length - 1; i >= 0; i--) { const e = n.eier[i]; e.t -= h; if (e.t <= 0) { n.eier.splice(i, 1); n.tiere.push({ a: ((L.wi * 2 + n.i) % 6) * 5 + Math.min(4, e.s + (zf() < .2 ? 1 : 0)), w: e.w + 1, neu: T }); D.funke(n.x, .8, n.z, ['#ffffff', '#ffd23f', G3.f(H27_EIER_F[n.i][0])], 16, 4, .8); if (!n.i) { Sound.sparkle(); X.sag('🐣 Geschlüpft! Ein Punkt dazu.', 1000, 'gut'); } } }
+if (n.i && L.schildBots && n.cd <= 0 && n.eier.length >= 2 && R.some(q => q.i !== n.i && !q.ei && d(q, n) < 3)) { n.schild = 4; n.cd = 24; }
+});
+R.forEach(r => {
+if (ende) return;
+r.stun = Math.max(0, r.stun - h); if (r.stun > 0) { r.lauf = 0; return; }
+const v = 6.2 * (r.ich ? 1 : L.tempo) * (r.ei ? .88 : 1);
+if (r.ich) { let jx = J.x + J.kx, jz = J.z + J.kz; const l = Math.hypot(jx, jz); if (l > 1) { jx /= l; jz /= l; } r.lauf = l > .15 ? 1 : 0; if (r.lauf) { r.x += jx * v * h; r.z += jz * v * h; r.ry = Math.atan2(-jx, -jz); } }
+else {
+r.pt -= h; if (r.pt <= 0 || !r.plan || (r.plan.art === 'ei' && !mitte.includes(r.plan.e))) { r.plan = plane(r); r.pt = .3; }
+const p = r.plan, zl = p.art === 'jagd' ? p.q : p.art === 'heim' ? N[r.i] : p.art === 'ei' ? p.e : p.art === 'klau' ? N[p.k] : { x: N[r.i].x * .5, z: N[r.i].z * .5 };
+const dx = zl.x - r.x, dz = zl.z - r.z, l = Math.hypot(dx, dz); r.lauf = l > .25 ? 1 : 0; if (r.lauf) { r.x += dx / l * Math.min(l, v * h); r.z += dz / l * Math.min(l, v * h); r.ry = Math.atan2(-dx, -dz); }
+}
+let l = Math.hypot(r.x, r.z); if (l > 10.8) { r.x *= 10.8 / l; r.z *= 10.8 / l; } else if (l < 1.5) { l = Math.max(l, .01); r.x *= 1.5 / l; r.z *= 1.5 / l; }
+N.forEach(n => { if (n.i !== r.i && n.schild > 0) { const a = d(r, n); if (a < 2.4) { r.x = n.x + (r.x - n.x) / Math.max(a, .01) * 2.4; r.z = n.z + (r.z - n.z) / Math.max(a, .01) * 2.4; } } });
+if (r.ei && r.ei.von >= 0) { const o = R[r.ei.von]; if (o.stun <= 0 && d(r, o) < 1.2) { const e = r.ei; e.von = -1; N[o.i].eier.push(e); r.ei = null; r.stun = 1.4; D.funke(r.x, 1.2, r.z, ['#ffffff', '#ffd23f'], 12, 4, .6); if (o.ich) { Sound.win(); X.sag('Erwischt! Das Ei ist zurück im Nest.', 1300, 'gut'); } else if (r.ich) { Sound.bad(); X.sag('Erwischt! Das Ei ist wieder weg.', 1300); } return; } }
+if (r.ei && d(r, N[r.i]) < 1.5) { const e = r.ei; r.ei = null; e.von = -1; e.t = Math.max(e.t, 4) || 9; if (!(e.t > 0)) e.t = 9; N[r.i].eier.push(e); if (r.ich) Sound.tone(660, 0, .1, 'triangle', .07); pruef(); return; }
+if (r.ei) return;
+const e = mitte.find(q => d(r, q) < 1); if (e) { mitte.splice(mitte.indexOf(e), 1); e.t = 9; r.ei = e; if (r.ich) Sound.tone(520, 0, .06, 'sine', .06); return; }
+const n = N.find(q => q.i !== r.i && q.eier.length && q.schild <= 0 && d(r, q) < 1.5);
+if (n) { r.t += h; if (r.t >= .7) { r.t = 0; const top = n.eier.reduce((a, b) => b.w > a.w ? b : a); n.eier.splice(n.eier.indexOf(top), 1); top.von = n.i; r.ei = top; if (!n.i) { Sound.bad(); X.sag(`${H27_EIER_F[r.i][1]} stibitzt ein Ei! Lauf hinterher!`, 1400); } else if (r.ich) Sound.tone(740, 0, .08, 'square', .05); } } else r.t = 0;
+});
+pruef();
+};
+if (lv <= 2) X.sag('Hol ein Ei vom Baum und trag es in dein blaues Nest!', 2600);
+FUN.h27 = () => ({ L, N, R, mitte, J, D, T, ende, sim, punkte, schild });
+D.lauf((dt, t) => {
+for (let rest = dt; rest > 1e-4; rest -= .02) sim(Math.min(.02, rest));
+hud();
+D.mal(M.boden, 0, 0, 0); G.schatten(0, .03, 0, 2.6, .35); D.mal(M.baum, 0, 0, 0, 0, 1, { glanz: .2 });
+N.forEach(n => {
+D.mal(M.nest[n.i], n.x, 0, n.z, Math.atan2(n.x, n.z) + Math.PI);
+n.eier.forEach((e, k) => { const a = k * 2.4 + n.i; D.mal(M.ei[e.s], n.x + Math.cos(a) * Math.min(.85, .3 + k * .12), .05, n.z + Math.sin(a) * Math.min(.85, .3 + k * .12), a, .9 + (e.t < 2 ? Math.sin(t * 22) * .06 : 0), { glanz: .8 }, 0, e.t < 2 ? Math.sin(t * 18) * .14 : 0); });
+n.tiere.forEach((e, k) => { const a = Math.atan2(n.z, n.x) + (k - (n.tiere.length - 1) / 2) * .42, r = 2.35 + (k % 2) * .5, x = n.x + Math.cos(a) * r, z = n.z + Math.sin(a) * r; G.schatten(x, .03, z, .34, .3); D.mal(tier(e.a), x, Math.abs(Math.sin(t * 4 + k)) * .08, z, Math.atan2(x, z), Math.min(.55, (T - e.neu) * 1.6 + .1), { glanz: .3 }); });
+if (n.schild > 0) D.mal(M.schild, n.x, 0, n.z, t, 1, { alpha: .28 + Math.sin(t * 8) * .06, tint: G3.f(H27_EIER_F[n.i][0]), leucht: .7 });
+D.setze(M.zahl[n.i], n.x, 3.1, n.z); setz(M.zahl[n.i], 'n' + n.i, `${H27_EIER_F[n.i][1]} ${punkte(n)} / ${L.ziel}`);
+});
+mitte.forEach((e, k) => D.mal(M.ei[e.s], e.x, .05 + Math.max(0, .9 - (T - e.neu) * 2.2), e.z, k + t * .4, 1, { glanz: .8 }));
+R.forEach(r => {
+G.schatten(r.x, .03, r.z, .5, .4); const wackel = r.stun > 0 ? Math.sin(t * 30) * .25 : 0;
+if (r.ich) h26MaskMal(D, mask, r.x, 0, r.z, r.ry + wackel, .8, r.lauf, r.ei ? .9 : 0); else D.mal(M.dachs[r.i], r.x, r.lauf ? Math.abs(Math.sin(t * 11 + r.i)) * .12 : 0, r.z, r.ry + wackel, 1, { glanz: .25 });
+if (r.ei) D.mal(M.ei[r.ei.s], r.x, r.ich ? 1.7 : 1.3, r.z, t * 2, .95, { glanz: .8 });
+});
+});
+}
+FUN_GAMES.eier3d = { c: 'hits26', vorn: 1, t: 'Eier-Räuber 3D', d: 'Neu in echtem 3D: Hol die Eier vom Zauberbaum in dein Nest und lass Tiere schlüpfen! Die Frechdachse stibitzen Eier, aber du kannst sie erwischen und dein Nest mit dem Schild schützen. 30 Level auf Wiese, Strand und Schnee.', i: '🥚' };
+FUN_IMPL.eier3d = h27Eier;
+
+/*@@src hype7730c.js@@*/
+
+
+
+
+
+
+const H27_MAHJ_MAX = 30, H27_MAHJ_H = .46;
+const H27_MAHJ_WELT = [
+{ n: 'Holz-Tisch', st: 'brett', tisch: '#b8824a', rand: '#8a5a2e', stein: ['#fff8e8', '#e8dcc0', '#3f9a78'] },
+{ n: 'Garten-Tisch', st: 'tag', tisch: '#6fae5c', rand: '#4c8a44', stein: ['#ffffff', '#e2e8ee', '#3f8fe0'] },
+{ n: 'Abend-Tisch', st: 'insel', tisch: '#6a5a9a', rand: '#4a3e78', stein: ['#fff4e0', '#ecd8b8', '#d8563a'] }
+];
+const H27_MAHJ_F = ['#e2453a', '#3f8fe0', '#3fae5a', '#ff9b26', '#a46bff'], H27_MAHJ_FORM = ['Kreis', 'Quadrat', 'Dreieck', 'Stern', 'Ring', 'Punkte'];
+const H27_MAHJ_BAU = ['Pyramide', 'Zwei Türme', 'Kreuz', 'Treppe', 'Burg'];
+function h27MahjLevel(lv) {
+const gr = Math.min(4, Math.floor((lv - 1) / 6)), form = (lv - 1) % 5, W = [6, 6, 8, 8, 10][gr], H = [3, 4, 4, 5, 5][gr], lagen = [2, 2, 3, 3, 4][gr], P = [], mx = (W - 1) / 2, my = (H - 1) / 2;
+for (let z = 0; z < lagen; z++) for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+let da;
+if (form === 0) da = x >= z && x <= W - 1 - z && y >= z && y <= H - 1 - z;
+else if (form === 1) da = Math.abs(x - mx) >= 1 + z && y >= Math.min(z, 1) && y <= H - 1 - Math.min(z, 1);
+else if (form === 2) da = z === 0 ? Math.abs(x - mx) < 1.6 || Math.abs(y - my) < 1.1 : Math.abs(x - mx) < 1.6 - (z - 1) && Math.abs(y - my) < 1.1;
+else if (form === 3) da = x >= z * 2 && y >= (z > 1 ? 1 : 0) && y <= H - 1 - (z > 1 ? 1 : 0);
+else da = z === 0 ? true : z === 1 ? x === 0 || x === W - 1 || y === 0 || y === H - 1 : (x === 0 || x === W - 1) && (y === 0 || y === H - 1);
+if (da && (z === 0 || P.some(p => p.x === x && p.y === y && p.z === z - 1))) P.push({ x, y, z });
+}
+while (P.length > 72) P.pop();
+if (P.length % 2) P.pop();
+return { lv, wi: Math.floor((lv - 1) / 10) % 3, form, W, H, lagen, P, arten: Math.min(30, Math.ceil(P.length / 2 * (gr < 2 ? .6 : .8))) };
+}
+
+const h27MahjFrei = (p, S) => !S.has(`${p.x},${p.y},${p.z + 1}`) && (!S.has(`${p.x - 1},${p.y},${p.z}`) || !S.has(`${p.x + 1},${p.y},${p.z}`));
+
+function h27MahjPaare(T, zf) {
+for (let v = 0; v < 300; v++) {
+const rest = T.slice(), S = new Set(rest.map(p => `${p.x},${p.y},${p.z}`)), paare = [];
+while (rest.length) { const frei = rest.filter(p => h27MahjFrei(p, S)); if (frei.length < 2) break; const a = zf.pick(frei); let b = zf.pick(frei); while (b === a) b = zf.pick(frei); paare.push([a, b]); [a, b].forEach(p => { rest.splice(rest.indexOf(p), 1); S.delete(`${p.x},${p.y},${p.z}`); }); }
+if (!rest.length) return paare;
+}
+return null;
+}
+function h27Mahj(stage) {
+h27Start(stage, 'mahjong3d', 'Tipp zwei gleiche Steine an: gleiche Form und gleiche Farbe. Dann verschwinden beide. Ein Stein ist nur frei, wenn kein anderer auf ihm liegt und links oder rechts neben ihm Platz ist. Freie Steine sind hell, die anderen etwas dunkler. Räum den ganzen Turm ab! Ohne Tipp gibt es drei Sterne.',
+H27_MAHJ_MAX, h27MahjSpiel, lv => `${H27_MAHJ_BAU[(lv - 1) % 5]} auf dem ${H27_MAHJ_WELT[Math.floor((lv - 1) / 10) % 3].n}`);
+}
+function h27MahjSpiel(stage, lv) {
+if (!FUN) return;
+const L = h27MahjLevel(lv), W = H27_MAHJ_WELT[L.wi], zf = h27Zufall(9100 + lv * 97), TH = H27_MAHJ_H, wx = p => (p.x - (L.W - 1) / 2) * 1.02, wz = p => (p.y - (L.H - 1) / 2) * 1.32;
+const bx = L.W * .51 + 1.2, bz = L.H * .66 + 1.2;
+const X = h27Szene(stage, 'mahjong3d', lv, { hud: ['lv', 'rest', 'tipp'], unten: '<div class="h27-reihe"><button class="btn ghost" data-m="tipp">💡 Tipp</button><button class="btn ghost" data-m="misch">🔀 Mischen</button></div>',
+drei: { st: Object.assign({}, H26_ST[W.st], { unten: W.rand }), fov: 36, passen: D0 => D0.rahmen([0, .4, 0], [[-bx + .7, 0, -bz + .7], [bx - .7, 0, -bz + .7], [-bx + .7, 0, bz - .7], [bx - .7, 0, bz - .7], [0, L.lagen * TH + .4, -bz + .7]], luN(0, .88, .47), { x: .96, o: .74, u: .66 }) } }); if (!X) return;
+const D = X.D, S3 = W.stein.map(f => G3.hell(f, .8));
+const zeichen = (B, form, f, y) => {
+const c = G3.hell(f, .8);
+if (form === 0) B.zyl(0, y, 0, .32, .32, .05, 18, c); else if (form === 1) B.kiste(0, y, 0, .54, .05, .54, c); else if (form === 2) B.zyl(0, y, .06, .4, .4, .05, 3, c);
+else if (form === 3) { B.zyl(0, y, 0, .38, .38, .05, 3, c); B.mit(0, y, 0, Math.PI, 0, 0, 1, 1, 1, () => B.zyl(0, 0, 0, .38, .38, .05, 3, c)); }
+else if (form === 4) { B.zyl(0, y, 0, .36, .36, .05, 18, c); B.zyl(0, y + .05, 0, .19, .19, .012, 14, S3[0]); }
+else [[-.2, -.3], [.2, 0], [-.2, .3]].forEach(([x, z]) => B.zyl(x, y, z, .15, .15, .05, 12, c));
+};
+const M = {
+tisch: D.bau(B => { B.kiste(0, -.5, 0, bx * 2 + 2, .5, bz * 2 + 2, G3.hell(W.rand, .8), G3.hell(W.tisch, .8)); B.kiste(0, 0, 0, bx * 2, .03, bz * 2, G3.hell(W.tisch, .9)); }),
+k: Array.from({ length: 30 }, (_, k) => D.bau(B => { B.kiste(0, 0, 0, .96, .1, 1.26, S3[2]); B.kiste(0, .1, 0, .96, TH - .12, 1.26, S3[1], S3[0]); zeichen(B, Math.floor(k / 5), H27_MAHJ_F[k % 5], TH - .02); }))
+};
+const T = L.P.map(p => ({ x: p.x, y: p.y, z: p.z, k: 0, weg: 0, schub: 0 }));
+let wahl = null, tipps = 0, zuege = 0, ende = false, zeig = null, zeigBis = 0;
+const belegt = () => new Set(T.filter(t => !t.weg).map(t => `${t.x},${t.y},${t.z}`));
+const verteile = arten => {
+const da = T.filter(t => !t.weg); let paare = h27MahjPaare(da, zf);
+if (!paare) { da.forEach((t, i) => { t.x = i - Math.floor(da.length / 2) + Math.floor(L.W / 2); t.y = Math.floor(L.H / 2); t.z = 0; }); paare = h27MahjPaare(da, zf) || da.map((t, i) => i % 2 ? null : [t, da[i + 1]]).filter(Boolean); }
+paare.forEach((p, i) => { p[0].k = p[1].k = arten[i]; });
+};
+{ const n = T.length / 2, misch = Array.from({ length: 30 }, (_, i) => i).sort(() => zf() - .5).slice(0, L.arten); verteile(Array.from({ length: n }, (_, i) => misch[i % L.arten])); }
+const frei = (t, S) => !t.weg && h27MahjFrei(t, S || belegt());
+const paar = () => { const S = belegt(), F = T.filter(t => frei(t, S)); for (let i = 0; i < F.length; i++) for (let j = i + 1; j < F.length; j++) if (F[i].k === F[j].k) return [F[i], F[j]]; return null; };
+const hud = () => { X.hud('lv', `Level ${lv} · ${H27_MAHJ_BAU[L.form]}`); X.hud('rest', `🀄 noch ${T.filter(t => !t.weg).length} Steine`); X.hud('tipp', tipps ? `💡 ${tipps}` : ''); };
+const mische = (auto) => {
+if (ende) return; const da = T.filter(t => !t.weg), arten = da.map(t => t.k).sort((a, b) => a - b), je = []; for (let i = 0; i < arten.length; i += 2) je.push(arten[i]);
+je.sort(() => zf() - .5); verteile(je); wahl = null; zeig = null; if (!auto) tipps++; Sound.tone(500, 0, .12, 'triangle', .06); da.forEach(t => { t.schub = .35; });
+X.sag(auto ? 'Kein Paar mehr frei. Die Steine werden neu gemischt!' : 'Neu gemischt!', 1500);
+};
+const tipp = () => { if (ende) return; const p = paar(); if (!p) { mische(true); return; } tipps++; zeig = p; zeigBis = D.zeit + 2.6; wahl = null; Sound.tap(); };
+const waehl = t => {
+if (ende || !t || t.weg) return false;
+if (!frei(t)) { t.schub = .3; Sound.tone(180, 0, .08, 'sine', .05); if (zuege < 3) X.sag('Dieser Stein ist noch nicht frei.', 1100); return false; }
+if (wahl === t) { wahl = null; Sound.tap(); return true; }
+if (wahl && wahl.k === t.k) {
+[wahl, t].forEach(s => { s.weg = 1; D.funke(wx(s), (s.z + 1) * TH, wz(s), ['#ffffff', '#ffd23f', G3.f(H27_MAHJ_F[s.k % 5])], 10, 3.2, .6); }); wahl = null; zeig = null; zuege++; Sound.sparkle();
+if (!T.some(s => !s.weg)) { ende = true; const st = tipps === 0 ? 3 : tipps <= 2 ? 2 : 1; h26T(500, () => h27Ziel(X, H27_MAHJ_MAX, st, `Der ganze Turm ist abgeräumt: ${T.length} Steine in ${zuege} Zügen${tipps ? `, mit ${tipps} ${tipps === 1 ? 'Hilfe' : 'Hilfen'}` : ', ganz ohne Hilfe'}.`, h27MahjSpiel)); }
+else if (!paar()) h26T(500, () => { if (!ende && !paar()) mische(true); });
+return true;
+}
+wahl = t; Sound.tap(); return true;
+};
+const treffer = e => { for (let z = L.lagen - 1; z >= 0; z--) { const [x, zz] = D.boden(e, (z + 1) * TH), t = T.find(s => !s.weg && s.z === z && Math.abs(wx(s) - x) < .51 && Math.abs(wz(s) - zz) < .66); if (t) return t; } return null; };
+X.box.addEventListener('click', e => {
+if (!FUN || X.offen()) return; const b = e.target.closest('[data-m]');
+if (b) { if (b.dataset.m === 'tipp') tipp(); else mische(false); return; }
+if (e.target.closest('button')) return; waehl(treffer(e));
+});
+if (lv <= 2) X.sag('Tipp zwei gleiche helle Steine an!', 2400);
+FUN.h27 = () => ({ L, T, D, ende, tipps, zuege, wahl, frei, paar, waehl, tipp, mische, wx, wz });
+D.lauf((dt, t) => {
+hud(); D.mal(M.tisch, 0, 0, 0);
+if (zeig && t > zeigBis) zeig = null;
+const S = belegt();
+T.forEach(s => {
+if (s.weg) return; s.schub = Math.max(0, s.schub - dt);
+const f = h27MahjFrei(s, S), gew = s === wahl, hin = zeig && zeig.includes(s);
+D.mal(M.k[s.k], wx(s) + Math.sin(s.schub * 40) * s.schub * .12, s.z * TH + (gew ? .16 : 0), wz(s), 0, 1, gew ? { leucht: .45, glanz: .5 } : hin ? { leucht: .3 + Math.sin(t * 9) * .25, glanz: .5 } : f ? { glanz: .5 } : { tint: [.74, .74, .78], glanz: .2 });
+});
+});
+}
+FUN_GAMES.mahjong3d = { c: 'hits26', vorn: 1, t: 'Mahjong-Turm 3D', d: 'Neu in echtem 3D: Räum den Turm aus Steinen ab! Tipp zwei freie Steine mit gleicher Form und Farbe an. Pyramide, Türme, Kreuz, Treppe und Burg in 30 Leveln, jedes ist lösbar. Mit Tipp und Mischen, wenn du nicht weiterweißt.', i: '🀄' };
+FUN_IMPL.mahjong3d = h27Mahj;
+if (typeof BLW_FUN_ID !== 'undefined') Object.assign(BLW_FUN_ID, { pizza3d: 'geschick', eier3d: 'geschick', mahjong3d: 'knobeln' });
 
 /*@@src funkel7560_kern.js@@*/
 
