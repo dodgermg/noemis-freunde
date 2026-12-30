@@ -1,6 +1,6 @@
-/* Lernwelt – Service Worker 10.90.0 */
-const CACHE = 'lwf-lernwelt-10.90.0';
-const DATEN = 'lernwelt-daten-d7cbd8089c.bin', DATEN_N = 1945241;   // v10.90: Bilder und Töne. Der Name enthält die Prüfsumme und passt nur zu dieser index.html
+/* Lernwelt – Service Worker 11.0.0 */
+const CACHE = 'lwf-lernwelt-11.0.0';
+const DATEN = 'lernwelt-daten-1df45df2e8.bin', DATEN_N = 1961972;   // v10.90: Bilder und Töne. Der Name enthält die Prüfsumme und passt nur zu dieser index.html
 const FILES = [DATEN, 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 // Immer frisch vom Server laden – manche Server (z. B. Home Assistant /local) lassen Dateien wochenlang zwischenspeichern
 // v2.18: Update nur übernehmen, wenn ALLE Dateien vollständig da sind und index.html wirklich die Lernwelt ist
@@ -17,7 +17,7 @@ self.addEventListener('install', e => {
       if (f === DATEN) return r.blob().then(b => { if (b.size !== DATEN_N) throw new Error('Daten unvollständig'); return [f, new Response(b, { headers: { 'Content-Type': 'application/octet-stream' } })]; });
       if (f !== 'index.html') return [f, r];
       // als frische Antwort speichern – Safari lehnt umgeleitete (redirected) Antworten beim Öffnen der App ab
-      return r.text().then(t => { if (t.indexOf('lernwelt-freunde-app') < 0 || t.lastIndexOf('</html>') < 0 || t.indexOf("APP_VERSION = '10.90.0'") < 0) throw new Error('index passt nicht'); return [f, html(t)]; });
+      return r.text().then(t => { if (t.indexOf('lernwelt-freunde-app') < 0 || t.lastIndexOf('</html>') < 0 || t.indexOf("APP_VERSION = '11.0.0'") < 0) throw new Error('index passt nicht'); return [f, html(t)]; });
     })));
   }).then(list => caches.open(CACHE).then(c => list.reduce((p, [f, r]) => p.then(() => c.put(f, r)), Promise.resolve()))).then(() => self.skipWaiting()));
 });
@@ -52,7 +52,7 @@ self.addEventListener('fetch', e => {
         if (txt.indexOf('lernwelt-freunde-app') < 0 || txt.lastIndexOf('</html>') < 0) throw new Error('keine Lernwelt');
         const page = () => new Response(txt, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
         // nur speichern, wenn die Seite zu DIESEM Service Worker passt – eine neue Version speichert ihr eigener SW (mit Notfall-Kopie der alten)
-        if (txt.indexOf("APP_VERSION = '10.90.0'") >= 0) caches.open(CACHE).then(c => c.put('index.html', page()));
+        if (txt.indexOf("APP_VERSION = '11.0.0'") >= 0) caches.open(CACHE).then(c => c.put('index.html', page()));
         return page();
       });
     });
