@@ -1,8 +1,8 @@
-/* Lernwelt – Service Worker 11.4.0 */
-const CACHE = 'lwf-lernwelt-11.4.0';
+/* Lernwelt – Service Worker 11.5.0 */
+const CACHE = 'lwf-lernwelt-11.5.0';
 const DATEN = 'lernwelt-daten-30c89ffcbc.bin', DATEN_N = 1969336;   // v10.90: Bilder und Töne. Der Name enthält die Prüfsumme und passt nur zu dieser index.html
 const FILES = [DATEN, 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
-const INDEX_H = 'ed65e88695c33bb3700cd7e3';   // v11.20: Prüfsumme der ausgelieferten index.html (setzt build.py beim Packen ein)
+const INDEX_H = 'd0f1b58b239e285cf6fcc0c7';   // v11.20: Prüfsumme der ausgelieferten index.html (setzt build.py beim Packen ein)
 
 
 
@@ -46,8 +46,8 @@ async function holDatei(f, marke, summe, melde, nurLaden) {
 }
 
 /* Fortschritt an alle offenen Fenster melden */
-const sagen = x => self.clients.matchAll({ includeUncontrolled: true, type: 'window' }).then(L => L.forEach(c => c.postMessage({ lwNeu: Object.assign({ v: '11.4.0' }, x) }))).catch(() => null);
-const MARKE = '11.4.0-' + (INDEX_H || 'x').slice(0, 8);
+const sagen = x => self.clients.matchAll({ includeUncontrolled: true, type: 'window' }).then(L => L.forEach(c => c.postMessage({ lwNeu: Object.assign({ v: '11.5.0' }, x) }))).catch(() => null);
+const MARKE = '11.5.0-' + (INDEX_H || 'x').slice(0, 8);
 /* Bilder und Töne: Liegt dieselbe Datei schon im Speicher der alten Version, wird sie übernommen */
 const datenHolen = async () => { try { const alt = await caches.match(DATEN, { ignoreSearch: true }); if (alt) { const b = await alt.blob(); if (b.size === DATEN_N) return b; } } catch (e) { } const r = await fetch(new Request(DATEN, { cache: 'reload' })); if (!r.ok) throw new Error('fehlt: ' + DATEN); const b = await r.blob(); if (b.size !== DATEN_N) throw new Error('Daten unvollständig'); return b; };
 // Immer frisch vom Server laden – manche Server (z. B. Home Assistant /local) lassen Dateien wochenlang zwischenspeichern
@@ -64,7 +64,7 @@ self.addEventListener('install', e => {
       if (f === DATEN) return datenHolen().then(b => [f, new Response(b, { headers: { 'Content-Type': 'application/octet-stream' } })]);
       if (f !== 'index.html') return fetch(new Request(f, { cache: 'reload' })).then(r => { if (!r.ok) throw new Error('fehlt: ' + f); return [f, r]; });
       // als frische Antwort speichern – Safari lehnt umgeleitete (redirected) Antworten beim Öffnen der App ab
-      return holDatei(f, MARKE, INDEX_H, (da, z) => sagen({ da, z })).then(b => { const t = new TextDecoder().decode(b); if (t.indexOf('lernwelt-freunde-app') < 0 || t.lastIndexOf('</html>') < 0 || t.indexOf("APP_VERSION = '11.4.0'") < 0) throw new Error('index passt nicht'); return [f, html(t)]; });
+      return holDatei(f, MARKE, INDEX_H, (da, z) => sagen({ da, z })).then(b => { const t = new TextDecoder().decode(b); if (t.indexOf('lernwelt-freunde-app') < 0 || t.lastIndexOf('</html>') < 0 || t.indexOf("APP_VERSION = '11.5.0'") < 0) throw new Error('index passt nicht'); return [f, html(t)]; });
     })));
   }).then(list => caches.open(CACHE).then(c => list.reduce((p, [f, r]) => p.then(() => c.put(f, r)), Promise.resolve()))).then(() => sagen({ fertig: 1 })).then(() => self.skipWaiting()).catch(e => sagen({ fehler: String(e && e.message || e).slice(0, 120) }).then(() => { throw e; })));
 });
@@ -100,7 +100,7 @@ self.addEventListener('fetch', e => {
         if (txt.indexOf('lernwelt-freunde-app') < 0 || txt.lastIndexOf('</html>') < 0) throw new Error('keine Lernwelt');
         const page = () => new Response(txt, { headers: { 'Content-Type': 'text/html; charset=utf-8' } });
         // nur speichern, wenn die Seite zu DIESEM Service Worker passt – eine neue Version speichert ihr eigener SW (mit Notfall-Kopie der alten)
-        if (txt.indexOf("APP_VERSION = '11.4.0'") >= 0) caches.open(CACHE).then(c => c.put('index.html', page()));
+        if (txt.indexOf("APP_VERSION = '11.5.0'") >= 0) caches.open(CACHE).then(c => c.put('index.html', page()));
         return page();
       });
     });
