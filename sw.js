@@ -2,7 +2,7 @@
 const CACHE = 'lwf-lernwelt-11.9.0';
 const DATEN = 'lernwelt-daten-30c89ffcbc.bin', DATEN_N = 1969336;   // v10.90: Bilder und Töne. Der Name enthält die Prüfsumme und passt nur zu dieser index.html
 const FILES = [DATEN, 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
-const INDEX_H = '2ea63b90fa19c31e113e2961';   // v11.20: Prüfsumme der ausgelieferten index.html (setzt build.py beim Packen ein)
+const INDEX_H = '03fa91db99569870498027e5';   // v11.20: Prüfsumme der ausgelieferten index.html (setzt build.py beim Packen ein)
 
 
 
